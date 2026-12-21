@@ -5,7 +5,7 @@ import { dieRoll, random } from '../rng'
 import { Action, Attack, Damage, Move, TARGET_ECV } from './actions'
 import {
   ENERGY_DEFENSE, FLASH_DEFENSE, NO_NORMAL_DEFENSE, PHYSICAL_DEFENSE, POWER_DEFENSE,
-  isResistant, nonResistant, perDefense,
+  RESISTANT_PHYSICAL_DEFENSE, isResistant, nonResistant, perDefense,
 } from './defense'
 import type { Narration } from './narration'
 import {
@@ -49,6 +49,13 @@ class CharBuf {
   toString(): string {
     return this.chars.join('')
   }
+}
+
+/** How a ranged attack is drawn: energy, mental, flash and power attacks are
+ * rays; physical and No Normal Defense attacks are missiles. */
+function projectileOf(attack: Attack): 'ray' | 'missile' {
+  const d = attack.defense
+  return d === PHYSICAL_DEFENSE || d === RESISTANT_PHYSICAL_DEFENSE || d === NO_NORMAL_DEFENSE ? 'missile' : 'ray'
 }
 
 export function attackRoll(): number {
@@ -413,6 +420,7 @@ export class CombatHero extends Hero {
       this.calculateDCV()
       this.calculateECV()
       this.commentln(`${this.name} unstuns.`)
+      this.commentStream?.step({ kind: 'unstun', who: this.name })
       this.frame()
       return
     }
@@ -450,7 +458,8 @@ export class CombatHero extends Hero {
   }
 
   /** Moves, drawing the path into the frame. */
-  move(distance: number, direction: number): void {
+  move(distance: number, direction: number, cause: 'move' | 'knockback' = 'move'): void {
+    const from = this.x
     const delta = distance * direction
     const buf = this.actionBuf
     while (this.x + delta + this.actionBuf0 < 0) {
@@ -462,6 +471,7 @@ export class CombatHero extends Hero {
     else for (let i = 0; i > delta; --i) buf.setCharAt(this.x + i + this.actionBuf0, '(')
     this.x += delta
     this.comment(` to hex ${this.x}`)
+    this.commentStream?.step({ kind: cause, who: this.name, from, to: this.x })
     buf.setCharAt(this.x + this.actionBuf0, charAt(this.name, this.idOffset))
   }
 
@@ -484,7 +494,12 @@ export class CombatHero extends Hero {
     else for (let i = this.x + 1; i < target.x; ++i) buf.setCharAt(i + this.actionBuf0, '-')
 
     // 18 always misses
-    if (roll <= toHit && roll < 18) {
+    const hit = roll <= toHit && roll < 18
+    this.commentStream?.step({
+      kind: 'attack', who: this.name, target: target.name, from: this.x, to: target.x,
+      ranged: attack.range > 0, hit, projectile: projectileOf(attack), overshoot: int(attack.damageClass) + 1,
+    })
+    if (hit) {
       this.commentln('; hits!')
       const hitloc = target.x
       // damage levels: +1/2 die each (a "cheap hack" in the original)
@@ -577,11 +592,15 @@ export class CombatHero extends Hero {
       this.calculateECV()
     }
     this.commentln('.')
+    this.commentStream?.step({ kind: 'hit', who: this.name, stunned: this.stunned })
     if (damage.knockback !== 0) {
       if (damage.direction !== 0) {
         this.comment('The knockback')
-        this.move(damage.knockback, damage.direction)
-      } else this.comment('The knockdown')
+        this.move(damage.knockback, damage.direction, 'knockback')
+      } else {
+        this.comment('The knockdown')
+        this.commentStream?.step({ kind: 'knockdown', who: this.name })
+      }
       const kb = new Damage(idiv(damage.knockback, 2))
       kb.knockback = 0
       this.comment(` does ${kb.toString()}; `)

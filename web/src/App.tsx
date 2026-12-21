@@ -2,6 +2,8 @@ import { useEffect, useMemo, useState, useSyncExternalStore } from 'react'
 import './App.css'
 import { Arena, type FightStep } from './app/arena'
 import { CombatLog } from './components/CombatLog'
+import { CombatStrip } from './components/CombatStrip'
+import { SPEEDS } from './app/pacing'
 import { HeroPanel } from './components/HeroPanel'
 
 const DATASETS = [
@@ -78,8 +80,32 @@ export default function App() {
           <button className="primary" onClick={() => fight('phase')}>Fight Phase</button>
           <button className="primary" onClick={() => fight('round')}>Fight Round</button>
           <button className="primary" onClick={() => fight('turn')}>Fight Turn</button>
+          <div className="auto-controls">
+            <button className="primary auto-button" aria-pressed={arena.auto} onClick={() => arena.toggleAuto()}>
+              {arena.auto ? '❚❚ Pause' : '▶ Auto'}
+            </button>
+            <label htmlFor="speed">Speed</label>
+            <span className="speed-end" aria-hidden="true">slow</span>
+            <input
+              id="speed"
+              type="range"
+              min={0}
+              max={SPEEDS.length - 1}
+              step={1}
+              value={arena.speedIndex}
+              aria-valuetext={`${arena.speed}×`}
+              onChange={(e) => arena.setSpeedIndex(Number(e.target.value))}
+            />
+            <span className="speed-end" aria-hidden="true">fast</span>
+            <output htmlFor="speed">{arena.speed}×</output>
+            <button className="sound-button" aria-pressed={arena.soundOn} onClick={() => arena.toggleSound()}
+              title={arena.soundOn ? 'Turn sound off' : 'Turn sound on'}>
+              {arena.soundOn ? '🔊 Sound' : '🔇 Muted'}
+            </button>
+          </div>
           {arena.message && <span className="error inline">{arena.message}</span>}
         </div>
+        <CombatStrip combat={combat} sideOf={sideOf} speed={arena.speed} sound={arena.soundOn} />
         <CombatLog combat={combat} sideOf={sideOf} />
       </section>
 

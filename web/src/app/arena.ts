@@ -9,6 +9,17 @@ import { Combat } from '../engine/combat/combat'
 import { CombatHero, RANDOM_ACTION, SPECIAL_ACTIONS } from '../engine/combat/combatHero'
 import type { Action } from '../engine/combat/actions'
 import { Hero } from '../engine/hero'
+import { actionMs, DEFAULT_SPEED, SPEEDS } from './pacing'
+
+const SOUND_KEY = 'hero-combat-sound'
+
+function readSoundSetting(): boolean {
+  try {
+    return localStorage.getItem(SOUND_KEY) !== 'off'
+  } catch {
+    return true
+  }
+}
 import { LineReader, SamBellParser, toSamBell } from '../engine/parser/samBell'
 
 export type Tab = 'select' | 'combat' | 'edit'
@@ -66,6 +77,7 @@ export class Arena {
     const { heroes, error } = new SamBellParser().readAll(text)
     this.roster = heroes
     this.loadError = error ? `Stopped reading after ${heroes.length} heroes: ${error.message}` : null
+    this.stopAuto()
     this.combat = null
     this.combatSides.clear()
     this.message = null
@@ -197,13 +209,13 @@ export class Arena {
     this.setTab(side, 'edit')
   }
 
-  /** CombatApplet's Fight buttons. Starts a new fight when needed. */
-  fight(step: FightStep): void {
+  /** The fight between the two selected heroes, starting a new one when
+   * needed (none yet, the last one is over, or a hero was changed). */
+  private currentCombat(): Combat | null {
     const [a, b] = this.sides
     if (!a.hero || !b.hero) {
       this.message = 'Select a hero on each side first.'
-      this.changed()
-      return
+      return null
     }
     this.message = null
     if (!this.combat || this.combat.finished() || !this.combat.includes(a.hero) || !this.combat.includes(b.hero)) {
@@ -213,12 +225,90 @@ export class Arena {
       this.combat = new Combat(a.hero, b.hero)
       this.combatSides = new Map([[a.hero.name, 0], [b.hero.name, 1]])
     }
-    if (step === 'phase') this.combat.nextAction()
-    else if (step === 'round') this.combat.nextRound()
-    else this.combat.nextTurn()
-    this.refreshCombatOptions(a)
-    this.refreshCombatOptions(b)
+    return this.combat
+  }
+
+  private afterFighting(): void {
+    this.refreshCombatOptions(this.sides[0])
+    this.refreshCombatOptions(this.sides[1])
     this.changed()
+  }
+
+  /** CombatApplet's Fight buttons (these stop auto mode). */
+  fight(step: FightStep): void {
+    this.stopAuto()
+    const combat = this.currentCombat()
+    if (combat) {
+      if (step === 'phase') combat.nextAction()
+      else if (step === 'round') combat.nextRound()
+      else combat.nextTurn()
+    }
+    this.afterFighting()
+  }
+
+  /** Auto mode: one action at a time, each given its animation's length at
+   * the chosen speed, until someone wins. */
+  auto = false
+  /** Index into SPEEDS. */
+  speedIndex: number = DEFAULT_SPEED
+  get speed(): number {
+    return SPEEDS[this.speedIndex] ?? 1
+  }
+  private autoTimer: ReturnType<typeof setTimeout> | null = null
+
+  toggleAuto(): void {
+    if (this.auto) this.stopAuto()
+    else this.startAuto()
+  }
+
+  startAuto(): void {
+    if (!this.currentCombat()) {
+      this.changed()
+      return
+    }
+    this.auto = true
+    this.autoStep()
+  }
+
+  stopAuto(): void {
+    if (this.autoTimer != null) clearTimeout(this.autoTimer)
+    this.autoTimer = null
+    if (this.auto) {
+      this.auto = false
+      this.changed()
+    }
+  }
+
+  /** Sound effects on or off, remembered between visits. */
+  soundOn: boolean = readSoundSetting()
+
+  toggleSound(): void {
+    this.soundOn = !this.soundOn
+    try {
+      localStorage.setItem(SOUND_KEY, this.soundOn ? 'on' : 'off')
+    } catch {
+      // storage unavailable (private mode): just don't remember it
+    }
+    this.changed()
+  }
+
+  setSpeedIndex(i: number): void {
+    this.speedIndex = Math.max(0, Math.min(SPEEDS.length - 1, Math.round(i)))
+    this.changed()
+  }
+
+  private autoStep = (): void => {
+    this.autoTimer = null
+    const [a, b] = this.sides
+    const combat = this.combat
+    if (!this.auto || !combat || !a.hero || !b.hero || !combat.includes(a.hero) || !combat.includes(b.hero)) {
+      this.stopAuto()
+      return
+    }
+    combat.nextAction()
+    this.afterFighting()
+    if (combat.finished()) this.stopAuto()
+    else this.autoTimer = setTimeout(this.autoStep, actionMs(combat.narration.lastAction(), this.speed))
   }
 
   /** Which side (0 = top/left, 1 = bottom/right) a combatant name belongs to. */

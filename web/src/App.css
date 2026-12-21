@@ -452,6 +452,248 @@
   min-width: 11rem;
 }
 
+/* Auto mode controls */
+.auto-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* running: looks pressed in */
+.auto-button[aria-pressed='true'] {
+  background: #7f1d1d;
+  border-color: #7f1d1d;
+  box-shadow: inset 0 2px 4px rgb(0 0 0 / 0.35);
+}
+
+.auto-controls input[type='range'] {
+  width: 7rem;
+}
+
+.speed-end {
+  font-size: 0.75rem;
+}
+
+.auto-controls output {
+  min-width: 2.6rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The combat strip: the fight as it stands, animated. Everything is placed
+   in hex coordinates; the camera (--lo, the first hex in view, and --span,
+   how many are in view) glides between views instead of jumping. */
+@property --lo {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 0;
+}
+
+@property --span {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 21;
+}
+
+@property --x {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --s {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --e {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+
+.strip {
+  transition:
+    --lo var(--camera-ms, 500ms) ease-in-out,
+    --span var(--camera-ms, 500ms) ease-in-out;
+  position: relative;
+  container-type: inline-size;
+  height: 8rem;
+  margin-bottom: 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  overflow: hidden;
+}
+
+.strip.empty {
+  height: 1.2rem;
+}
+
+/* Sizes scale with the hexes: --hex is one hex's width (the strip's width
+   over the hexes in view), and the ground line sits a little above the bottom. */
+.strip > * {
+  --hex: calc(100cqw / var(--span));
+  --ground: 0.7rem;
+  --feet: calc(var(--ground) + var(--hex) * 0.08);
+  /* a figure is one hex tall, but never too small to see when the
+     camera is zoomed far out */
+  --figure-h: max(18px, var(--hex));
+}
+
+.strip-hexes {
+  position: absolute;
+  left: calc((var(--from) - var(--lo)) * 100% / var(--span));
+  width: calc(var(--count) * 100% / var(--span));
+  bottom: var(--ground);
+  /* pointy-topped, so neighbours share an edge; a regular hex is 2/√3 as
+     tall as it is wide */
+  height: calc(var(--hex) * 1.155);
+  display: grid;
+  gap: calc(var(--hex) * 0.06);
+}
+
+.strip-hexes .cell {
+  background: var(--border);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+
+.strip-hexes .cell.origin {
+  background: color-mix(in srgb, var(--border), var(--muted) 30%);
+}
+
+.token {
+  position: absolute;
+  left: calc((var(--x) - var(--lo) + 0.5) * 100% / var(--span));
+  bottom: var(--feet);
+  translate: -50% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.figure {
+  display: block;
+  width: calc(var(--figure-h) * 2 / 3);
+  height: var(--figure-h);
+  color: var(--side);
+  filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.25));
+}
+
+.token-label {
+  position: absolute;
+  bottom: calc(100% + 0.15rem);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 5.5rem;
+}
+
+.token.name-left .token-label {
+  right: 25%;
+  align-items: flex-end;
+}
+
+.token.name-right .token-label {
+  left: 25%;
+  align-items: flex-start;
+}
+
+.token-name {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--side);
+  white-space: nowrap;
+  line-height: 1.1;
+}
+
+.mini-bar {
+  display: grid;
+  grid-template-columns: 2.1rem 1fr;
+  align-items: center;
+  gap: 0.2rem;
+  width: 100%;
+}
+
+.mini-bar-label {
+  font-size: 0.55rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+
+.token.name-left .mini-bar-label {
+  text-align: right;
+}
+
+.mini-bar-track {
+  height: 0.3rem;
+  border-radius: 99px;
+  background: var(--border);
+  overflow: hidden;
+}
+
+.mini-bar-fill {
+  display: block;
+  height: 100%;
+  background: var(--good);
+  transition: width 0.4s;
+}
+
+.mini-bar-fill[data-low='true'] {
+  background: var(--bad);
+}
+
+.token.stunned .figure {
+  rotate: 12deg;
+  filter: drop-shadow(0 0 3px var(--warn));
+}
+
+.token.unconscious .figure,
+.token.dying .figure,
+.token.dead .figure {
+  color: var(--muted);
+  rotate: 90deg;
+  translate: 0 calc(var(--figure-h) * 0.3);
+}
+
+.shot {
+  position: absolute;
+  /* arm height */
+  bottom: calc(var(--feet) + var(--figure-h) * 0.62);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.shot.ray {
+  left: calc((min(var(--s), var(--e)) - var(--lo) + 0.5) * 100% / var(--span));
+  width: calc(max(var(--e) - var(--s), var(--s) - var(--e)) * 100% / var(--span));
+  height: max(2px, var(--hex) * 0.16);
+  translate: 0 50%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #fff6, var(--side), #fff6);
+  box-shadow: 0 0 6px 1px var(--side);
+}
+
+.shot.missile {
+  left: calc((var(--e) - var(--lo) + 0.5) * 100% / var(--span));
+  width: max(4px, var(--hex) * 0.36);
+  height: max(4px, var(--hex) * 0.36);
+  translate: -50% 50%;
+  border-radius: 50%;
+  background: var(--side);
+  box-shadow: 0 0 0 2px var(--surface);
+}
+
+/* In the log: whoever takes damage is in bold */
+.log-text .took-hit {
+  font-weight: 800;
+}
+
 .log {
   height: 26rem;
   overflow: auto;
@@ -509,19 +751,20 @@
 
 .hex {
   flex: 0 0 auto;
-  width: 0.8rem;
+  /* pointy-topped like the combat strip's, so neighbours share an edge */
+  width: 0.87rem;
   height: 1rem;
   display: grid;
   place-items: center;
   font-size: 0.7rem;
   line-height: 1;
   background: var(--border);
-  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
   opacity: 0.55;
 }
 
 .hex.mid {
-  background: var(--muted);
+  background: color-mix(in srgb, var(--border), var(--muted) 30%);
 }
 
 .hex.move {
@@ -546,7 +789,6 @@
   color: #fff;
   font-weight: 800;
   opacity: 1;
-  width: 1rem;
 }
 
 .credits {
@@ -557,4 +799,10 @@
 
 .credits p {
   margin: 0.25rem 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .strip {
+    transition: none;
+  }
 }

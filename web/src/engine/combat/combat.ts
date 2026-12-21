@@ -1,7 +1,7 @@
 /** One-on-one HERO System combat. Port of hero/combat/Combat.java. */
 import { isSpace } from '../java'
 import { CombatHero } from './combatHero'
-import { Narration } from './narration'
+import { type HexPosition, Narration } from './narration'
 
 /** Picks the letter of each name that marks the hero in the action frames
  * (CombatHero.idOffset): the first letter where the names differ. If one name
@@ -95,7 +95,22 @@ export class Combat {
       if (this.hero2.actsOnPhase(this.phase)) this.heroesThisSegment.push(this.hero2)
     }
     this.narration.header(this.round, this.phase)
-    this.heroesThisSegment.shift()!.act()
+    const actor = this.heroesThisSegment.shift()!
+    this.narration.beginAction(this.round, this.phase, actor.name, this.positions())
+    actor.act()
+    this.narration.endAction(this.positions())
+  }
+
+  /** Both heroes' current hexes. */
+  positions(): HexPosition[] {
+    return [this.hero1, this.hero2].map((h) => ({
+      name: h.name,
+      x: h.x,
+      status: h.status(),
+      STUN: h.STUN.value,
+      BODY: h.BODY.value,
+      END: h.END.value,
+    }))
   }
 
   /** Runs through the end of segment 12. */
