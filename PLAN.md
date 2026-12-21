@@ -94,7 +94,7 @@ Original steps:
 - `DefensePower.checkDefense` accepts `defense == 8`, one past the array end.
 - `Damage`: a "+1 pip" remainder adds STUN but never BODY.
 - `CombatHero.actsOnPhase` spaces phases 12/SPD apart from segment 12, which
-  differs from the published Speed Chart for SPD 1, 5, 7, 8, 9, 10, 11
+  differs from the Speed Chart (5th ed. Revised, p. 357) for SPD 1, 5, 7, 9, 10, 11
   (e.g. SPD 5 acts on 2, 5, 7, 10, 12 instead of 3, 5, 8, 10, 12; SPD 1 acts on
   12, not 7). Documented in `web/src/engine/speed.test.ts`.
 - Spent charges are never restored between fights: `parsedPowers` and

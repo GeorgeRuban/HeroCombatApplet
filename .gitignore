@@ -3,3 +3,6 @@ dist/
 *.class
 *.zip
 /golden-build/
+
+# Licensed rulebooks: local reference only, never uploaded
+/Hero System rules/

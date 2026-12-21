@@ -1,5 +1,5 @@
 /** Documents the original applet's SPD chart, which differs from the
- * published HERO System Speed Chart for SPD 1, 5, 7, 8, 9 and 10
+ * HERO System Speed Chart (5th ed. Revised, p. 357) for SPD 1, 5, 7, 9, 10 and 11
  * (it spaces phases by 12/SPD from segment 12 downwards). Kept as-is in the
  * Phase 1 port; switching to the official chart is a Phase 2 decision. */
 import { describe, expect, it } from 'vitest'
