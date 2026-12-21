@@ -5,7 +5,7 @@ import { dieRoll, random } from '../rng'
 import { Action, Attack, Damage, Move, TARGET_ECV } from './actions'
 import {
   ENERGY_DEFENSE, FLASH_DEFENSE, NO_NORMAL_DEFENSE, PHYSICAL_DEFENSE, POWER_DEFENSE,
-  RESISTANT_DEFENSE, TOTAL_DEFENSES, checkDefense,
+  isResistant, nonResistant, perDefense,
 } from './defense'
 import type { Narration } from './narration'
 import {
@@ -13,13 +13,28 @@ import {
   DCV as DCV_LEVELS, OCV as OCV_LEVELS,
 } from './powers'
 import { identifyPowers } from './powersParser'
+import { phasesFor } from './speedChart'
 import type { Combat } from './combat'
 
 /** Special action choices. */
 export const RANDOM_ACTION = new Action('Random Action', -1)
 export const RANDOM_ATTACK = new Action('Random Attack', -1)
 export const BIGGEST_ATTACK = new Action('Biggest Attack', -1)
-export const NUMBER_SPECIAL_ACTIONS = 3
+/** The strategy choices listed ahead of a hero's own actions, in order. */
+export const SPECIAL_ACTIONS = [RANDOM_ATTACK, BIGGEST_ATTACK, RANDOM_ACTION] as const
+
+/** Adds an attack to a list of possible actions unless another attack in it
+ * is at least as good (Attack.compareTo < 0), removing any attacks the new
+ * one matches or beats. Since the list never holds an attack beaten by
+ * another, the new attack can't both beat one and be beaten by another, so
+ * the order of these checks doesn't matter. (The original compared the new
+ * attack with all but the last action in the list.) */
+function addUndominated(actions: Action[], attack: Attack): void {
+  if (actions.some((a) => a instanceof Attack && attack.compareTo(a) < 0)) return
+  const kept = actions.filter((a) => !(a instanceof Attack && attack.compareTo(a) > 0))
+  actions.length = 0
+  actions.push(...kept, attack)
+}
 
 /** The ASCII "comic frame" for an action, e.g. "____B*))))H____". */
 class CharBuf {
@@ -49,9 +64,9 @@ export class CombatHero extends Hero {
   ECV = 0
   OCV = 0
   /** Total defenses by type (see defense.ts). */
-  defenses: number[] = new Array(TOTAL_DEFENSES).fill(0)
-  stunReductions: number[] = new Array(TOTAL_DEFENSES).fill(0)
-  bodyReductions: number[] = new Array(TOTAL_DEFENSES).fill(0)
+  defenses: number[] = perDefense()
+  stunReductions: number[] = perDefense()
+  bodyReductions: number[] = perDefense()
   OCVOnlyLevels = 0
   DCVOnlyLevels = 0
   OCVLevels = 0
@@ -81,7 +96,7 @@ export class CombatHero extends Hero {
   target: CombatHero | null = null
   /** Only parsed powers matter in combat. */
   parsedPowers: ParsedPower[] = []
-  /** Same objects as parsedPowers (so charges never show "used/total"); kept as originally. */
+  /** Unspent copies of parsedPowers, index for index: the charges a new fight starts with. */
   origPowers: ParsedPower[] = []
 
   actionBuf = new CharBuf()
@@ -120,17 +135,21 @@ export class CombatHero extends Hero {
     return buf
   }
 
-  /** Back to full strength for a new fight. Note: spent charges are not
-   * restored (the parsed powers are shared) — as originally. */
+  /** Back to full strength for a new fight, spent charges included. */
   reinitialize(): void {
     this.copy(this.original)
+    // restore charges in place: actions, strength and moves refer to these power objects
+    this.parsedPowers.forEach((p, i) => (p.charges = this.origPowers[i].charges))
     this.target = null
-    this.actionsVector = [RANDOM_ATTACK, BIGGEST_ATTACK, RANDOM_ACTION, this.strength.getAction()]
+    this.actionsVector = [...SPECIAL_ACTIONS, this.strength.getAction()]
     for (const p of this.parsedPowers) {
-      if (p instanceof ActionPower && !(p instanceof MovementPower)) this.actionsVector.push(p.getAction())
+      // a "1/2 END STR" power is the strength itself (see parseStrength), already added above
+      if (p instanceof ActionPower && !(p instanceof MovementPower) && p !== this.strength) {
+        this.actionsVector.push(p.getAction())
+      }
     }
-    this.actionsVector.splice(NUMBER_SPECIAL_ACTIONS, 0, this.getMove(1))
-    this.actionsVector.splice(NUMBER_SPECIAL_ACTIONS, 0, this.getMove(-1))
+    this.actionsVector.splice(SPECIAL_ACTIONS.length, 0, this.getMove(1))
+    this.actionsVector.splice(SPECIAL_ACTIONS.length, 0, this.getMove(-1))
     this.currentActionsVector = []
     this.stunned = false
     this.x = 0
@@ -158,9 +177,9 @@ export class CombatHero extends Hero {
 
   /** PD, ED, armor, damage reduction and special defenses. */
   calculateDefenses(): void {
-    this.defenses = new Array(TOTAL_DEFENSES).fill(0)
-    this.stunReductions = new Array(TOTAL_DEFENSES).fill(0)
-    this.bodyReductions = new Array(TOTAL_DEFENSES).fill(0)
+    this.defenses = perDefense()
+    this.stunReductions = perDefense()
+    this.bodyReductions = perDefense()
     this.defenses[PHYSICAL_DEFENSE] = this.PD.value
     this.defenses[ENERGY_DEFENSE] = this.ED.value
     for (const p of this.parsedPowers) {
@@ -193,7 +212,7 @@ export class CombatHero extends Hero {
       const a = this.actionsVector[i]
       if (a == null) {
         console.error(`null action, i=${i}/${this.actionsVector.length}`)
-      } else if (i < NUMBER_SPECIAL_ACTIONS) {
+      } else if (i < SPECIAL_ACTIONS.length) {
         v.push(a)
       } else if (a.chargesLeft() === 0) {
         continue
@@ -220,21 +239,7 @@ export class CombatHero extends Hero {
           at.setHalfMove(halfMove)
           at.setDistance(distance)
         } else at = null
-        if (at != null) {
-          // drop dominated attacks (the last one is never compared — as originally)
-          for (let j = NUMBER_SPECIAL_ACTIONS; j < v.length - 1; ++j) {
-            const other = v[j]
-            if (other instanceof Attack) {
-              const comparison = at.compareTo(other)
-              if (comparison > 0) v.splice(j--, 1)
-              else if (comparison < 0) {
-                at = null
-                break
-              }
-            }
-          }
-          if (at != null) v.push(at)
-        }
+        if (at != null) addUndominated(v, at)
       }
     }
     return v
@@ -347,7 +352,7 @@ export class CombatHero extends Hero {
     }
 
     if (choice === RANDOM_ACTION) {
-      this.action = cav[NUMBER_SPECIAL_ACTIONS + int(random() * (cav.length - NUMBER_SPECIAL_ACTIONS))]
+      this.action = cav[SPECIAL_ACTIONS.length + int(random() * (cav.length - SPECIAL_ACTIONS.length))]
       if (random() > 0.5) this.useKnockdown = !this.useKnockdown
       this.calculateSkillLevels()
       this.assignRandomSkillLevels(this.freeLevels)
@@ -541,11 +546,10 @@ export class CombatHero extends Hero {
 
   /** Takes damage before defenses. */
   takeDamage(damage: Damage): void {
-    checkDefense(damage.defense)
     damage.BODY -= this.defenses[damage.defense]
     // killing attack vs any resistant defense: the whole defense counts vs STUN
-    if (damage.isKilling && damage.defense >= RESISTANT_DEFENSE && this.defenses[damage.defense] > 0) {
-      damage.STUN -= this.defenses[damage.defense - RESISTANT_DEFENSE]
+    if (damage.isKilling && isResistant(damage.defense) && this.defenses[damage.defense] > 0) {
+      damage.STUN -= this.defenses[nonResistant(damage.defense)]
     } else {
       damage.STUN -= this.defenses[damage.defense]
     }
@@ -556,7 +560,6 @@ export class CombatHero extends Hero {
 
   /** Takes damage that defenses don't apply to (damage reduction still does). */
   takeDamageAfterDefenses(damage: Damage): void {
-    checkDefense(damage.defense)
     const r = (x: number, red: number) => int(f32(f32(x * f32(1 - red)) + f32(0.49)))
     damage.BODY = r(damage.BODY, this.bodyReductions[damage.defense])
     damage.STUN = r(damage.STUN, this.stunReductions[damage.defense])
@@ -615,10 +618,7 @@ export class CombatHero extends Hero {
   /** Whether this hero acts in a segment (1-12), from the SPD chart. */
   actsOnPhase(phase: number): boolean {
     if (phase < 1 || phase > 12) throw new IllegalArgumentError(`phase ${phase} not between 1 and 12`)
-    for (let f = f32(12); jround(f) >= 1; f = f32(f - 12.0 / this.SPD.value)) {
-      if (jround(f) === phase) return true
-    }
-    return false
+    return phasesFor(this.SPD.value).includes(phase)
   }
 
   protected comment(s: string): void {

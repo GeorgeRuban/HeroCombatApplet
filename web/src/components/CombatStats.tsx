@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { Arena } from '../app/arena'
-import { NUMBER_SPECIAL_ACTIONS } from '../engine/combat/combatHero'
+import { SPECIAL_ACTIONS } from '../engine/combat/combatHero'
 
 function Meter({ label, value, max }: { label: string; value: number; max: number }) {
   const pct = max > 0 ? Math.max(0, Math.min(100, (value / max) * 100)) : 0
@@ -78,7 +78,7 @@ export function CombatStats({ arena, side }: { arena: Arena; side: number }) {
           onChange={(e) => arena.chooseStrategy(side, Number(e.target.value))}
         >
           {actions.map((a, i) => (
-            <option key={i} value={i} className={i < NUMBER_SPECIAL_ACTIONS ? 'special' : ''} title={a.toString().replace(/\t/g, ' ')}>
+            <option key={i} value={i} className={i < SPECIAL_ACTIONS.length ? 'special' : ''} title={a.toString().replace(/\t/g, ' ')}>
               {a.toString().replace(/\t/g, ' ')}
             </option>
           ))}

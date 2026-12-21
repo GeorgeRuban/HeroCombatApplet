@@ -3,7 +3,8 @@
 import { Power } from '../hero'
 import { StringTokenizer, f32, idiv, int, isSpace, jround } from '../java'
 import { Action, Attack, Move, TARGET_DCV } from './actions'
-import { TOTAL_DEFENSES, RESISTANT_DEFENSE, defenseName, reductionName } from './defense'
+import type { IndexOf } from '../indexOf'
+import { DEFENSES, PHYSICAL_DEFENSE, type Defense, defenseName, perDefense, reductionName, resistant } from './defense'
 
 /** A power whose name, END cost and charges have been worked out. */
 export class ParsedPower extends Power {
@@ -84,7 +85,7 @@ export class ActionPower extends ParsedPower {
 export class AttackPower extends ActionPower {
   /** Normal dice of damage (float). */
   damageClass = 0
-  defense = 0
+  defense: Defense = PHYSICAL_DEFENSE
   target = TARGET_DCV
   isKilling = false
   isStunOnly = false
@@ -175,8 +176,8 @@ export class MovementPower extends ActionPower {
 
 export class DefensePower extends ParsedPower {
   /** Points of each defense type, indexed by the constants in defense.ts. */
-  defenses: number[] = new Array(TOTAL_DEFENSES).fill(0)
-  hardened: number[] = new Array(TOTAL_DEFENSES).fill(0)
+  defenses: number[] = perDefense()
+  hardened: number[] = perDefense()
 
   constructor(name: string | null, p?: Power) {
     super()
@@ -187,8 +188,8 @@ export class DefensePower extends ParsedPower {
   override shortForm(): string {
     let buf = this.name != null ? `${this.name}: ` : ''
     let count = 0
-    for (let i = 0; i < TOTAL_DEFENSES; ++i) {
-      if (i < TOTAL_DEFENSES - RESISTANT_DEFENSE && this.defenses[i] === this.defenses[i + RESISTANT_DEFENSE]) {
+    for (const i of DEFENSES) {
+      if (resistant(i) !== i && this.defenses[i] === this.defenses[resistant(i)]) {
         // don't list redundant resistant/non-resistant pairs
       } else if (this.defenses[i] !== 0) {
         if (count++ > 0) buf += ', '
@@ -208,7 +209,7 @@ export class DefensePower extends ParsedPower {
   }
 
   equals(p: DefensePower): boolean {
-    for (let i = 0; i < TOTAL_DEFENSES; ++i) {
+    for (const i of DEFENSES) {
       if (p.defenses[i] !== this.defenses[i] || p.hardened[i] !== this.hardened[i]) return false
     }
     return true
@@ -217,7 +218,7 @@ export class DefensePower extends ParsedPower {
 
 export class DamageReduction extends ParsedPower {
   /** Fraction (float) of damage removed, per defense type. */
-  reductions: number[] = new Array(TOTAL_DEFENSES).fill(0)
+  reductions: number[] = perDefense()
   bodyOnly = false
 
   constructor(name: string, p?: Power) {
@@ -229,8 +230,8 @@ export class DamageReduction extends ParsedPower {
   override shortForm(): string {
     let buf = this.name != null ? `${this.name}: ` : ''
     let count = 0
-    for (let i = 0; i < TOTAL_DEFENSES; ++i) {
-      if (i < TOTAL_DEFENSES - RESISTANT_DEFENSE && this.reductions[i] === this.reductions[i + RESISTANT_DEFENSE]) {
+    for (const i of DEFENSES) {
+      if (resistant(i) !== i && this.reductions[i] === this.reductions[resistant(i)]) {
         // redundant
       } else if (this.reductions[i] !== 0) {
         if (count++ > 0) buf += ', '
@@ -250,7 +251,7 @@ export class DamageReduction extends ParsedPower {
   }
 }
 
-/** Skill level types. */
+/** Skill level types: the indexes of LEVEL_NAMES. */
 export const OVERALL = 0
 export const COMBAT = 1
 export const HAND_TO_HAND = 2
@@ -260,11 +261,14 @@ export const DCV = 5
 export const WEAPON = 6
 export const OCV = 7
 
-const LEVEL_NAMES = ['Overall', 'Combat', 'Hand to Hand', 'Melee', 'Ranged', 'DCV', '', 'OCV']
+const LEVEL_NAMES = ['Overall', 'Combat', 'Hand to Hand', 'Melee', 'Ranged', 'DCV', '', 'OCV'] as const
+
+/** A skill level type: 0 (OVERALL) through 7 (OCV). */
+export type SkillLevelType = IndexOf<typeof LEVEL_NAMES>
 
 export class SkillLevels extends ParsedPower {
   value = 0
-  type = 0
+  type: SkillLevelType = OVERALL
   /** What the levels are "with", e.g. "Multipower" or "Swords". */
   with: string | null = null
   private firstWord: string | null = null
@@ -290,8 +294,6 @@ export class SkillLevels extends ParsedPower {
       case WEAPON:
       case OCV:
         throw new Error(`No w/ specified with type: ${this.type}`)
-      default:
-        throw new Error(`Unknown type: ${this.type}`)
     }
   }
 
@@ -299,10 +301,8 @@ export class SkillLevels extends ParsedPower {
     return this.applyPower(a.original)
   }
 
-  static typeName(type: number): string {
-    const n = LEVEL_NAMES[type]
-    if (n === undefined) throw new Error(`Unknown type: ${type}`)
-    return n
+  static typeName(type: SkillLevelType): string {
+    return LEVEL_NAMES[type]
   }
 
   override shortForm(): string {

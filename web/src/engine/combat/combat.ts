@@ -1,7 +1,26 @@
 /** One-on-one HERO System combat. Port of hero/combat/Combat.java. */
-import { charAt } from '../java'
+import { isSpace } from '../java'
 import { CombatHero } from './combatHero'
 import { Narration } from './narration'
+
+/** Picks the letter of each name that marks the hero in the action frames
+ * (CombatHero.idOffset): the first letter where the names differ. If one name
+ * starts the other ("Flash", "Flash II"), the shorter uses its last letter and
+ * the longer its first non-space letter past the shared part ("h", "I").
+ * (The original ran off the end of the shorter name and threw.) */
+function setFrameLetters(a: CombatHero, b: CombatHero): void {
+  const shared = Math.min(a.name.length, b.name.length)
+  let i = 0
+  while (i < shared && a.name[i] === b.name[i]) ++i
+  if (i < shared) {
+    a.idOffset = b.idOffset = i
+    return
+  }
+  const [short, long] = a.name.length < b.name.length ? [a, b] : [b, a]
+  short.idOffset = Math.max(short.name.length - 1, 0)
+  while (i < long.name.length - 1 && isSpace(long.name[i])) ++i
+  long.idOffset = i
+}
 
 export class Combat {
   /** Higher DEX; acts first in a segment on ties. */
@@ -38,10 +57,7 @@ export class Combat {
     hero2.x = 1
     hero1.direction = 1
     hero2.direction = -1
-    // first letter that tells the two names apart
-    let letter = 0
-    while (charAt(hero1.name, letter) === charAt(hero2.name, letter)) ++letter
-    hero1.idOffset = hero2.idOffset = letter
+    setFrameLetters(hero1, hero2)
   }
 
   includes(h: CombatHero): boolean {

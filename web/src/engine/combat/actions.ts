@@ -3,7 +3,7 @@
 import { IllegalArgumentError, f32, idiv, int, substr } from '../java'
 import { dieRoll } from '../rng'
 import {
-  ENERGY_DEFENSE, PHYSICAL_DEFENSE, RESISTANT_PHYSICAL_DEFENSE, checkDefense, defenseName,
+  type Defense, ENERGY_DEFENSE, PHYSICAL_DEFENSE, RESISTANT_PHYSICAL_DEFENSE, defenseName,
 } from './defense'
 import type { ActionPower } from './powers'
 
@@ -115,7 +115,7 @@ export class Attack extends Action {
   /** Distance the attack is being used at. */
   distance = 0
   noRangeMod = false
-  defense = 0
+  defense: Defense = PHYSICAL_DEFENSE
   target = TARGET_DCV
 
   constructor(name: string, damageClass: number, enduranceCost: number) {
@@ -250,15 +250,14 @@ export class Damage {
   /** Also the number of penetrating pips that get through. */
   BODY = 0
   damageClass: number
-  defense: number
+  defense: Defense
   isKilling: boolean
   /** Hexes knocked back. */
   knockback = 0
   /** +1 right, -1 left, 0 straight down (knockdown). */
   direction = 0
 
-  constructor(damageClass: number, defense = PHYSICAL_DEFENSE, isKilling = false) {
-    checkDefense(defense)
+  constructor(damageClass: number, defense: Defense = PHYSICAL_DEFENSE, isKilling = false) {
     this.defense = defense
     this.damageClass = damageClass
     this.isKilling = isKilling

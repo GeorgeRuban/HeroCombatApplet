@@ -9,6 +9,12 @@
 #     and does not compile as shipped).
 #  2. Math.random() -> Rng.next() (seeded, mirrored in rng.ts).
 #  3. Integer.parseInt -> J11.parseInt (Java 1.1 rejected "+5").
+#  4. CombatHero.actsOnPhase uses SpeedChart (the HERO System Speed Chart)
+#     instead of the original 12/SPD arithmetic, matching the TypeScript fix.
+#  5. CombatHero.findActions compares a new attack with every action in the
+#     list, not all but the last (only the loop bound changes).
+#  6. CombatHero.reinitialize doesn't add the STR strike twice when a
+#     "1/2 END STR" power makes it one of the parsed powers.
 set -e
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 BUILD="$ROOT/golden-build"
@@ -19,12 +25,19 @@ mkdir -p "$BUILD/src" "$BUILD/classes" "$OUT"
 cp -r "$ROOT/CombatAppletSrc/hero" "$BUILD/src/"
 find "$BUILD/src" -name '*.class' -delete
 cp "$ROOT/tools/golden/Rng.java" "$ROOT/tools/golden/J11.java" "$BUILD/src/hero/"
+cp "$ROOT/tools/golden/SpeedChart.java" "$BUILD/src/hero/combat/"
 cp "$ROOT/tools/golden/Golden.java" "$BUILD/src/"
 
 cd "$BUILD/src"
 sed -i -E 's/Hero\.(SAMBELL|DEEJAY|HEROCREATOR|HEROMAKER|HTMLHERO|NSDEEJAY)\b/AllParsers.\1/' hero/parser/*.java
 find hero -name '*.java' ! -name 'Rng.java' ! -name 'J11.java' -exec \
   sed -i -e 's/Math\.random()/Rng.next()/g' -e 's/Integer\.parseInt(/J11.parseInt(/g' {} +
+perl -0pi -e 's/for\(float f=12\.0f;.*?return false;/return SpeedChart.acts(SPD.value, phase);/s' hero/combat/CombatHero.java
+grep -q 'SpeedChart.acts' hero/combat/CombatHero.java || { echo "actsOnPhase patch failed" >&2; exit 1; }
+sed -i 's/for(int j=NUMBER_SPECIAL_ACTIONS; j<v.size()-1; ++j)/for(int j=NUMBER_SPECIAL_ACTIONS; j<v.size(); ++j)/' hero/combat/CombatHero.java
+grep -q 'j<v.size(); ++j' hero/combat/CombatHero.java || { echo "findActions patch failed" >&2; exit 1; }
+sed -i 's/!(p instanceof MovementPower))$/!(p instanceof MovementPower) \&\& p != strength)/' hero/combat/CombatHero.java
+grep -q 'p != strength)' hero/combat/CombatHero.java || { echo "reinitialize patch failed" >&2; exit 1; }
 
 javac -nowarn -encoding ISO-8859-1 -d "$BUILD/classes" \
   hero/*.java hero/combat/*.java hero/parser/*.java Golden.java 2>&1 | grep -v '^Note' || true

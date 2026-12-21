@@ -6,7 +6,7 @@
  * number on every change and React re-renders from it.
  */
 import { Combat } from '../engine/combat/combat'
-import { CombatHero, NUMBER_SPECIAL_ACTIONS, RANDOM_ACTION } from '../engine/combat/combatHero'
+import { CombatHero, RANDOM_ACTION, SPECIAL_ACTIONS } from '../engine/combat/combatHero'
 import type { Action } from '../engine/combat/actions'
 import { Hero } from '../engine/hero'
 import { LineReader, SamBellParser, toSamBell } from '../engine/parser/samBell'
@@ -133,7 +133,7 @@ export class Arena {
   /** True when the player may assign free skill levels by hand. */
   levelsEditable(side: number): boolean {
     const s = this.sides[side]
-    return !!s.hero && s.strategyIndex >= NUMBER_SPECIAL_ACTIONS && s.hero.freeLevels > 0
+    return !!s.hero && s.strategyIndex >= SPECIAL_ACTIONS.length && s.hero.freeLevels > 0
   }
 
   /** Invalid assignments are re-randomised, as in the original. Returns false then. */

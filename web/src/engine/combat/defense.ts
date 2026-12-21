@@ -1,6 +1,20 @@
-/** Defense type indices, shared by attacks, defenses and damage reduction.
- * Port of the constants in hero/combat/DefensePower.java. */
-import { IllegalArgumentError } from '../java'
+/** Defense types, shared by attacks, defenses and damage reduction.
+ * Port of the constants in hero/combat/DefensePower.java.
+ *
+ * The defense types are the indexes of DEFENSE_NAMES, and the Defense type
+ * below is exactly those indexes, so the compiler rejects any other value.
+ * That replaces the original's runtime checkDefense (which also let one
+ * past the end through) and its separate TOTAL_DEFENSES count. */
+
+import type { IndexOf } from '../indexOf'
+
+const DEFENSE_NAMES = [
+  'Physical Defense', 'Energy Defense', 'Mental Defense', 'Flash Defense', 'Power Defense',
+  'No Normal Defense', 'Resistant Physical Defense', 'Resistant Energy Defense',
+] as const
+
+/** A defense type: 0 through 7. */
+export type Defense = IndexOf<typeof DEFENSE_NAMES>
 
 export const PHYSICAL_DEFENSE = 0
 export const ENERGY_DEFENSE = 1
@@ -8,31 +22,36 @@ export const MENTAL_DEFENSE = 2
 export const FLASH_DEFENSE = 3
 export const POWER_DEFENSE = 4
 export const NO_NORMAL_DEFENSE = 5
-/** Add to a defense index to get its resistant version. */
-export const RESISTANT_DEFENSE = 6
-export const RESISTANT_PHYSICAL_DEFENSE = PHYSICAL_DEFENSE + RESISTANT_DEFENSE
-export const RESISTANT_ENERGY_DEFENSE = ENERGY_DEFENSE + RESISTANT_DEFENSE
-export const TOTAL_DEFENSES = 8
+export const RESISTANT_PHYSICAL_DEFENSE = 6
+export const RESISTANT_ENERGY_DEFENSE = 7
 
-/** Validates a defense index. Like the original, this accepts 8 (one past
- * the end) — a known off-by-one kept for fidelity. */
-export function checkDefense(defense: number): void {
-  if (defense > TOTAL_DEFENSES || defense < 0) throw new IllegalArgumentError(`Unknown defense number: ${defense}`)
+/** Every defense type, in order. */
+export const DEFENSES: readonly Defense[] = DEFENSE_NAMES.map((_, i) => i as Defense)
+
+/** A zeroed value per defense type, indexed by Defense. */
+export function perDefense(): number[] {
+  return DEFENSES.map(() => 0)
 }
 
-const DEFENSE_NAMES = [
-  'Physical Defense', 'Energy Defense', 'Mental Defense', 'Flash Defense', 'Power Defense',
-  'No Normal Defense', 'Resistant Physical Defense', 'Resistant Energy Defense',
-]
-
-export function defenseName(defense: number): string {
-  const n = DEFENSE_NAMES[defense]
-  if (n === undefined) throw new IllegalArgumentError(`Unknown defense number: ${defense}`)
-  return n
+/** The resistant version of Physical or Energy Defense; other types are returned unchanged. */
+export function resistant(d: Defense): Defense {
+  return d === PHYSICAL_DEFENSE ? RESISTANT_PHYSICAL_DEFENSE : d === ENERGY_DEFENSE ? RESISTANT_ENERGY_DEFENSE : d
 }
 
-export function reductionName(defense: number): string {
-  const n = DEFENSE_NAMES[defense]
-  if (n === undefined) throw new IllegalArgumentError(`Unknown Damage Reduction number: ${defense}`)
-  return n.replace('Defense', 'Damage Reduction')
+/** True for Resistant Physical and Resistant Energy Defense. */
+export function isResistant(d: Defense): boolean {
+  return d === RESISTANT_PHYSICAL_DEFENSE || d === RESISTANT_ENERGY_DEFENSE
+}
+
+/** The non-resistant version of a resistant defense; other types are returned unchanged. */
+export function nonResistant(d: Defense): Defense {
+  return d === RESISTANT_PHYSICAL_DEFENSE ? PHYSICAL_DEFENSE : d === RESISTANT_ENERGY_DEFENSE ? ENERGY_DEFENSE : d
+}
+
+export function defenseName(d: Defense): string {
+  return DEFENSE_NAMES[d]
+}
+
+export function reductionName(d: Defense): string {
+  return DEFENSE_NAMES[d].replace('Defense', 'Damage Reduction')
 }

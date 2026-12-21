@@ -9,11 +9,11 @@ import {
 import { TARGET_ECV } from './actions'
 import {
   ENERGY_DEFENSE, FLASH_DEFENSE, MENTAL_DEFENSE, NO_NORMAL_DEFENSE, PHYSICAL_DEFENSE, POWER_DEFENSE,
-  RESISTANT_DEFENSE, RESISTANT_ENERGY_DEFENSE, RESISTANT_PHYSICAL_DEFENSE,
+  type Defense, RESISTANT_ENERGY_DEFENSE, RESISTANT_PHYSICAL_DEFENSE, resistant,
 } from './defense'
 import {
   ActionPower, AttackPower, DamageReduction, DefensePower, MovementPower, type ParsedPower, SkillLevels,
-  COMBAT, DCV, HAND_TO_HAND, OCV, OVERALL, WEAPON,
+  COMBAT, DCV, HAND_TO_HAND, OCV, OVERALL, type SkillLevelType, WEAPON,
 } from './powers'
 
 /** The parts of CombatHero the parsers need (avoids an import cycle). */
@@ -47,7 +47,7 @@ export function parseSkillLevels(p: Power): SkillLevels | null {
     let val = tok.nextToken()
     if (val.startsWith('CSL:')) val = tok.nextToken()
     let type = parseSkillLevelsType(val)
-    if (type >= 0) {
+    if (type != null) {
       sl.type = type
       sl.value = 1
     } else {
@@ -62,20 +62,21 @@ export function parseSkillLevels(p: Power): SkillLevels | null {
           typeBuf += next
         }
       }
-      sl.type = parseSkillLevelsType(typeBuf)
-      if (sl.type === OCV) {
+      const bufType = parseSkillLevelsType(typeBuf)
+      if (bufType === OCV) {
+        sl.type = OCV
         // "10 Block OCV levels, OIF"
         if (typeBuf.length > 3) {
           const start = p.text.indexOf(' ') + 1
           const stop = stristr(p.text, 'OCV')
           sl.with = trim(substr(p.text, start, stop))
         }
-      } else if (sl.type < 0) {
+      } else if (bufType == null) {
         // "5 multipower levels"
         const start = p.text.indexOf(' ') + 1
         sl.with = trim(substr(p.text, start, l))
         sl.type = WEAPON
-      }
+      } else sl.type = bufType
     }
 
     if (w < 0) {
@@ -91,7 +92,7 @@ export function parseSkillLevels(p: Power): SkillLevels | null {
         i = lc.indexOf('ocv')
         if (i + 3 === withText.length) sl.with = trim(substr(withText, 0, i))
         else sl.with = substr(withText, 0, i) + trim(substr(withText, i + 3))
-      } else if (type < 0) {
+      } else if (type == null) {
         sl.with = withText
       } else sl.type = type
     }
@@ -103,8 +104,8 @@ export function parseSkillLevels(p: Power): SkillLevels | null {
   }
 }
 
-/** Skill level type from its text, or -1. */
-export function parseSkillLevelsType(type: string): number {
+/** Skill level type from its text, or null if it isn't one. */
+export function parseSkillLevelsType(type: string): SkillLevelType | null {
   type = type.toLowerCase()
   if (type.length === 0) return WEAPON
   if (type === 'overall') return OVERALL
@@ -117,7 +118,7 @@ export function parseSkillLevelsType(type: string): number {
   if (type.endsWith('dcv')) return DCV
   if (type === 'csl') return WEAPON
   if (type.indexOf('ocv') >= 0) return OCV
-  return -1
+  return null
 }
 
 /** Sam Bell's martial art table rows, e.g.
@@ -234,7 +235,7 @@ export function parseKillingAttack(p: Power): AttackPower | null {
     }
   }
   if (ka.range === -1) ka.range = int(f32(ka.damageClass * 5))
-  if (ka.defense <= ENERGY_DEFENSE) ka.defense += RESISTANT_DEFENSE
+  ka.defense = resistant(ka.defense)
   return ka
 }
 
@@ -446,7 +447,7 @@ export function identifyPowers(hero: PowerHost): void {
       } else pp.name = name
     }
     hero.parsedPowers.push(pp)
-    hero.origPowers.push(pp)
+    hero.origPowers.push(pp.clone())
     if (pp instanceof MovementPower) {
       const lc = pp.name!.toLowerCase()
       if (lc.indexOf('run') >= 0) run = pp
@@ -456,12 +457,12 @@ export function identifyPowers(hero: PowerHost): void {
   if (run == null) {
     run = new MovementPower('run', 6)
     hero.parsedPowers.push(run)
-    hero.origPowers.push(run)
+    hero.origPowers.push(run.clone())
   }
   if (swim == null) {
     swim = new MovementPower('swim', 2)
     hero.parsedPowers.push(swim)
-    hero.origPowers.push(swim)
+    hero.origPowers.push(swim.clone())
   }
 }
 
@@ -688,7 +689,7 @@ export function parsePdEd(p: DefensePower, length: number): void {
 
 /** Mental, Flash or Power Defense. */
 export function parseDefensePower(p: Power): DefensePower | null {
-  let type: number
+  let type: Defense
   let nameIndex: number
   if ((nameIndex = stristr(p.text, 'Mental Def')) >= 0) type = MENTAL_DEFENSE
   else if ((nameIndex = stristr(p.text, 'Flash Def')) >= 0) type = FLASH_DEFENSE

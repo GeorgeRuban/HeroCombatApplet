@@ -91,25 +91,38 @@ Original steps:
 
 ## Known issues in the original (to flag, not silently fix)
 
-- `DefensePower.checkDefense` accepts `defense == 8`, one past the array end.
-- `Damage`: a "+1 pip" remainder adds STUN but never BODY.
-- `CombatHero.actsOnPhase` spaces phases 12/SPD apart from segment 12, which
+- ~~`DefensePower.checkDefense` accepts `defense == 8`, one past the array end.~~
+  Fixed: defense indexes are now a `Defense` type (0-7) checked by the compiler.
+- ~~`Damage`: a "+1 pip" remainder adds STUN but never BODY.~~
+  Not a bug: that is correct per the rules.
+- ~~`CombatHero.actsOnPhase` spaces phases 12/SPD apart from segment 12, which
   differs from the Speed Chart (5th ed. Revised, p. 357) for SPD 1, 5, 7, 9, 10, 11
   (e.g. SPD 5 acts on 2, 5, 7, 10, 12 instead of 3, 5, 8, 10, 12; SPD 1 acts on
-  12, not 7). Documented in `web/src/engine/speed.test.ts`.
-- Spent charges are never restored between fights: `parsedPowers` and
+  12, not 7). Documented in `web/src/engine/speed.test.ts`.~~
+  Fixed: `actsOnPhase` now uses the Speed Chart table (`speedChart.ts`); the
+  golden build applies the same fix to its Java copy (`tools/golden/SpeedChart.java`).
+- ~~Spent charges are never restored between fights: `parsedPowers` and
   `origPowers` are the same objects, so a new fight starts with the charges
-  left over from the last one (and the "used/total" charge display never shows).
+  left over from the last one (and the "used/total" charge display never shows).~~
+  Fixed: `origPowers` holds unspent clones, and `reinitialize` restores charges
+  from them (`web/src/engine/charges.test.ts`).
 - `Attack.setDistance` is not idempotent when a half move is set, and
   `Attack.equals` calls it (twice); this can drift OCV range modifiers.
-- In `findActions`, the last attack in the list is never compared when
-  dropping inferior attacks.
+- ~~In `findActions`, the last attack in the list is never compared when
+  dropping inferior attacks.~~
+  Fixed: every attack is compared, and the block is simplified to `addUndominated`;
+  the golden build applies the same one-line loop fix to its Java copy.
 - A hand-to-hand hit draws `*` over the target's letter in the frame.
-- Combat fails to start if one name is a prefix of the other (e.g. "Flash" vs
-  "Flash II"): the letter-finding loop runs off the end of the shorter name.
-- When a writeup has a "1/2 END STR"-style power, the STR strike appears twice
+- ~~Combat fails to start if one name is a prefix of the other (e.g. "Flash" vs
+  "Flash II"): the letter-finding loop runs off the end of the shorter name.~~
+  Fixed: the shorter name uses its last letter, the longer its next non-space
+  letter (`web/src/engine/frameLetters.test.ts`); no golden fight was affected.
+- ~~When a writeup has a "1/2 END STR"-style power, the STR strike appears twice
   in the action list (the modified `strength` is both the built-in punch and a
-  parsed power).
+  parsed power).~~
+  Fixed: `reinitialize` no longer adds the strength a second time when it is
+  also a parsed power (`web/src/engine/strength.test.ts`); patched in the golden
+  build's Java copy too.
 
 Any deliberate behaviour change will be documented and tested against
 the golden output so it is visible as a change.

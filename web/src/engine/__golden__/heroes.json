@@ -113,7 +113,6 @@
       "Offensive Strike\t-2/+1\t12d6, 1 END",
       "Dodge\t+0/+5, 1 END",
       "Choke Hold\t-2/+0\t2d6 v.s. No Normal Defense, 1 END",
-      "12d6 Energy Blast v.s. Physical Defense, 3 END",
       "14d6 Energy Blast v.s. Physical Defense, 1 charges"
     ]
   },
@@ -218,7 +217,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "16d6 strike v.s. Physical Defense, No Range, 3 END",
       "16d6 strike v.s. Physical Defense, No Range, 3 END"
     ]
   },
@@ -254,7 +252,6 @@
       "Random Action",
       "-45\" Superleap, 15 END",
       "+45\" Superleap, 15 END",
-      "20d6 strike v.s. Physical Defense, No Range, 5 END",
       "20d6 strike v.s. Physical Defense, No Range, 5 END",
       "7d6K Lightning Bolt v.s. Resistant Energy Defense, No Knockback, 10 END",
       "24d6 Hand Attack v.s. Physical Defense, 6 END"
@@ -327,9 +324,7 @@
       "-38\" Flight, 0 END",
       "+38\" Flight, 0 END",
       "2 1/2d6 strike v.s. Physical Defense, No Range, 1 END",
-      "18d6 Energy Blast v.s. Energy Defense, No Knockback, 4 END",
       "18d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END",
-      "13 1/2d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END",
       "30d6 Energy Blast v.s. Energy Defense, No Range, No Knockback, 70 END"
     ]
   },
@@ -453,7 +448,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "20d6 strike v.s. Physical Defense, No Range, 5 END",
       "20d6 strike v.s. Physical Defense, No Range, 5 END"
     ]
   },
@@ -535,7 +529,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "6d6 strike v.s. Physical Defense, No Range, 1 END",
       "Martial Strike\t+0/+2\t8d6, 1 END",
       "Offense Strike\t-2/+1\t10d6, 1 END"
     ]
@@ -680,7 +673,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "17 1/2d6 strike v.s. Physical Defense, No Range, 4 END",
       "17 1/2d6 strike v.s. Physical Defense, No Range, 4 END"
     ]
   },
@@ -719,7 +711,6 @@
       "Offensive Strike\t-2/+1\t21d6, 2 END",
       "Dodge\t+0/+5, 1 END",
       "Nerve Strike\t-1/+1\t8d6 v.s. No Normal Defense, 2 END",
-      "Choke Hold\t-2/+0\t8d6 v.s. No Normal Defense, 2 END",
       "Killing Strike\t-2/+0\t3d6+1K, 2 END"
     ]
   },
@@ -780,7 +771,6 @@
       "-6\" run, 1 END",
       "+6\" run, 1 END",
       "19d6 Energy Blast v.s. Energy Defense, No Knockback, 4 END",
-      "8d6 Energy Blast v.s. Energy Defense, 4 END",
       "Punch\t+0/+2\t5d6, 1 END",
       "Dodge\t+0/+5, 1 END"
     ]
@@ -846,9 +836,9 @@
       "Random Action",
       "-75\" Flight, 7 END",
       "+75\" Flight, 7 END",
+      "29d6 strike v.s. Physical Defense, No Range, 0 END",
       "8d6K Heat Vision v.s. Resistant Energy Defense, No Knockback, 6 END",
-      "10d6 Energy Blast v.s. Energy Defense, 2 END",
-      "29d6 strike v.s. Physical Defense, No Range, 0 END"
+      "10d6 Energy Blast v.s. Energy Defense, 2 END"
     ]
   },
   {
@@ -929,8 +919,7 @@
       "-6\" run, 1 END",
       "+6\" run, 1 END",
       "4d6 strike v.s. Physical Defense, No Range, 2 END",
-      "9d6 Energy Blast v.s. No Normal Defense, 0 END",
-      "7d6 Energy Blast v.s. No Normal Defense, 0 END"
+      "9d6 Energy Blast v.s. No Normal Defense, 0 END"
     ]
   },
   {
@@ -1072,8 +1061,7 @@
       "Random Action",
       "-6\" run, 1 END",
       "+6\" run, 1 END",
-      "22d6 Telekinesis v.s. Physical Defense, 0 END",
-      "15 1/2d6 Telekinesis v.s. Physical Defense, 0 END"
+      "22d6 Telekinesis v.s. Physical Defense, 0 END"
     ]
   },
   {
@@ -1099,7 +1087,6 @@
       "Random Action",
       "-6\" run, 1 END",
       "+6\" run, 1 END",
-      "6d6 strike v.s. Physical Defense, No Range, 3 END",
       "7d6 Telekinesis v.s. Physical Defense, 0 END"
     ]
   },
@@ -1183,8 +1170,7 @@
       "-75\" Flight, 7 END",
       "+75\" Flight, 7 END",
       "22 1/2d6 strike v.s. Physical Defense, No Range, 11 END",
-      "27d6 Energy Blast v.s. Energy Defense, 0 END",
-      "4d6 Energy Blast v.s. Energy Defense, 0 END"
+      "27d6 Energy Blast v.s. Energy Defense, 0 END"
     ]
   },
   {
@@ -1253,7 +1239,6 @@
       "Random Action",
       "-30\" Flight, 3 END",
       "+30\" Flight, 3 END",
-      "12d6 Energy Blast v.s. Energy Defense, No Range, 0 END",
       "18d6 Energy Blast v.s. Energy Defense, 0 END",
       "8d6K Killing Attack v.s. Resistant Physical Defense, No Range, No Knockback, 6 END",
       "6d6 Energy Blast v.s. No Normal Defense, No Range, 0 END",
@@ -1285,7 +1270,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "15d6 strike v.s. Physical Defense, No Range, 3 END",
       "15d6 strike v.s. Physical Defense, No Range, 3 END"
     ]
   },
@@ -1320,7 +1304,6 @@
       "-7\" Run, 1 END",
       "+7\" Run, 1 END",
       "25d6 Energy Blast v.s. Energy Defense, 2 END",
-      "14d6 Energy Blast v.s. Energy Defense, 2 END",
       "Defensive Strike\t+1/+3\t3d6, 1 END",
       "Dodge\t+0/+5, 1 END"
     ]
@@ -1464,7 +1447,6 @@
       "Biggest Attack",
       "Random Action",
       "5d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, No Knockback, 0 END",
-      "Choke\t-2/+0\t2d6 v.s. No Normal Defense, 2 END",
       "Low Blow\t-1/+1\t2d6 v.s. No Normal Defense, 2 END",
       "Punch\t+0/+2\t6d6, 2 END",
       "Roundhouse\t-2/+1\t8d6, 2 END",
@@ -1638,7 +1620,6 @@
       "Random Action",
       "-30\" Flight, 3 END",
       "+30\" Flight, 3 END",
-      "10d6 strike v.s. Physical Defense, No Range, 2 END",
       "10d6 Telekinesis v.s. Physical Defense, 2 END"
     ]
   },
@@ -1694,8 +1675,7 @@
       "-23\" Flight, 0 END",
       "+23\" Flight, 0 END",
       "3 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
-      "9d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END",
-      "7d6 Energy Blast v.s. Energy Defense, 0 END"
+      "9d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END"
     ]
   },
   {
@@ -1753,7 +1733,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "10d6 strike v.s. Physical Defense, No Range, 2 END",
       "10d6 strike v.s. Physical Defense, No Range, 2 END"
     ]
   },
@@ -1782,10 +1761,10 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
+      "5d6 strike v.s. Physical Defense, No Range, 1 END",
       "Jab\t+1/+3\t12d6, 2 END",
       "Punch\t+0/+2\t14d6, 2 END",
-      "Dodge\t+0/+5, 1 END",
-      "5d6 strike v.s. Physical Defense, No Range, 1 END"
+      "Dodge\t+0/+5, 1 END"
     ]
   },
   {
@@ -1813,10 +1792,10 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
+      "4d6 strike v.s. Physical Defense, No Range, 1 END",
       "Jab\t+1/+3\t11d6, 2 END",
       "Punch\t+0/+2\t13d6, 2 END",
-      "Dodge\t+0/+5, 1 END",
-      "4d6 strike v.s. Physical Defense, No Range, 1 END"
+      "Dodge\t+0/+5, 1 END"
     ]
   },
   {
@@ -1861,7 +1840,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "12d6 strike v.s. Physical Defense, No Range, 3 END",
       "12d6 strike v.s. Physical Defense, No Range, 3 END"
     ]
   },
@@ -2042,7 +2020,6 @@
       "Biggest Attack",
       "Random Action",
       "Jab\t+1/+3\t6 1/2d6, 2 END",
-      "Hook\t-2/+0\t8 1/2d6, 2 END",
       "Cross\t+0/+2\t10 1/2d6, 2 END",
       "4d6+1K Hand to Hand Killing Attack v.s. Resistant Physical Defense, No Knockback, 0 END"
     ]
@@ -2068,7 +2045,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "17 1/2d6 strike v.s. Physical Defense, No Range, 0 END",
       "17 1/2d6 strike v.s. Physical Defense, No Range, 0 END"
     ]
   },
@@ -2095,7 +2071,6 @@
       "Random Action",
       "-30\" Flight, 0 END",
       "+30\" Flight, 0 END",
-      "3 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
       "15d6 \"Gravity Control\" v.s. Physical Defense, 0 END",
       "13d6 \"Flame Blast\" v.s. Energy Defense, No Knockback, 0 END"
     ]
@@ -2121,7 +2096,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "10 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
       "10 1/2d6 strike v.s. Physical Defense, No Range, 2 END"
     ]
   },
@@ -2176,7 +2150,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "14d6 strike v.s. Physical Defense, No Range, 3 END",
       "14d6 strike v.s. Physical Defense, No Range, 3 END"
     ]
   },
@@ -2350,7 +2323,6 @@
       "Offensive Strike\t-2/+1\t12d6, 1 END",
       "Dodge\t+0/+5, 1 END",
       "Choke Hold\t-2/+0\t2d6 v.s. No Normal Defense, 1 END",
-      "12d6 Energy Blast v.s. Physical Defense, 3 END",
       "14d6 Energy Blast v.s. Physical Defense, 1 charges"
     ]
   },
@@ -2376,7 +2348,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "4d6 strike v.s. Physical Defense, No Range, 2 END",
       "Jab\t+1/+3\t8d6, 2 END",
       "Kick\t-2/+1\t12d6, 2 END",
       "Dodge\t+0/+5, 1 END"
@@ -2489,8 +2460,7 @@
       "-33\" Flight: \"Boot Jets\", 0 END",
       "+33\" Flight: \"Boot Jets\", 0 END",
       "3 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
-      "20d6 \"Repulsors\" v.s. Energy Defense, 10 END",
-      "15 1/2d6 \"Uni-beam\" v.s. Energy Defense, No Knockback, 10 END"
+      "20d6 \"Repulsors\" v.s. Energy Defense, 10 END"
     ]
   },
   {
@@ -2519,8 +2489,8 @@
       "Random Action",
       "-9\" Run, 2 END",
       "+9\" Run, 2 END",
-      "15d6 Energy Blast v.s. Energy Defense, 0 END",
-      "7 1/2d6 strike v.s. Physical Defense, No Range, 0 END"
+      "7 1/2d6 strike v.s. Physical Defense, No Range, 0 END",
+      "15d6 Energy Blast v.s. Energy Defense, 0 END"
     ]
   },
   {
@@ -2578,8 +2548,8 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "10d6 Energy Blast v.s. Energy Defense, No Range, 0 END",
-      "5 1/2d6 strike v.s. Physical Defense, No Range, 1 END"
+      "5 1/2d6 strike v.s. Physical Defense, No Range, 1 END",
+      "10d6 Energy Blast v.s. Energy Defense, No Range, 0 END"
     ]
   },
   {
@@ -2630,7 +2600,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "16d6 strike v.s. Physical Defense, No Range, 3 END",
       "16d6 strike v.s. Physical Defense, No Range, 3 END"
     ]
   },
@@ -2659,7 +2628,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "10 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
       "10 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
       "6d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, No Knockback, 2 END"
     ]
@@ -2731,7 +2699,6 @@
       "-45\" Superleap, 15 END",
       "+45\" Superleap, 15 END",
       "20d6 strike v.s. Physical Defense, No Range, 5 END",
-      "20d6 strike v.s. Physical Defense, No Range, 5 END",
       "7d6K Lightning Bolt v.s. Resistant Energy Defense, No Knockback, 10 END",
       "24d6 Hand Attack v.s. Physical Defense, 6 END"
     ]
@@ -2761,7 +2728,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "7 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
       "7 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
       "1d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, No Knockback, 0 END",
       "Jab\t+1/+3\t7 1/2d6, 2 END",
@@ -2829,8 +2795,7 @@
       "-10\" Flight, 2 END",
       "+10\" Flight, 2 END",
       "3d6 strike v.s. Physical Defense, No Range, 1 END",
-      "10d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END",
-      "4d6 Energy Blast v.s. Energy Defense, No Range, No Knockback, 0 END"
+      "10d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END"
     ]
   },
   {
@@ -2858,7 +2823,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "19d6 strike v.s. Physical Defense, No Range, 0 END",
       "23d6 Hand Attack v.s. Physical Defense, 0 END"
     ]
   },
@@ -2890,8 +2854,7 @@
       "-10\" Flight, 2 END",
       "+10\" Flight, 2 END",
       "3 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
-      "12d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END",
-      "4d6 Energy Blast v.s. Energy Defense, No Range, No Knockback, 0 END"
+      "12d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END"
     ]
   },
   {
@@ -2927,9 +2890,7 @@
       "-38\" Flight, 0 END",
       "+38\" Flight, 0 END",
       "2 1/2d6 strike v.s. Physical Defense, No Range, 1 END",
-      "18d6 Energy Blast v.s. Energy Defense, No Knockback, 4 END",
       "18d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END",
-      "13 1/2d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END",
       "30d6 Energy Blast v.s. Energy Defense, No Range, No Knockback, 70 END"
     ]
   },
@@ -3055,7 +3016,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "20d6 strike v.s. Physical Defense, No Range, 5 END",
       "20d6 strike v.s. Physical Defense, No Range, 5 END"
     ]
   },
@@ -3082,7 +3042,6 @@
       "Random Action",
       "-30\" Flight, 0 END",
       "+30\" Flight, 0 END",
-      "2 1/2d6 strike v.s. Physical Defense, No Range, 1 END",
       "20d6 \"Solid Light Ram\" v.s. Physical Defense, 0 END",
       "4d6K Killing Attack v.s. Resistant Physical Defense, No Range Mod, No Knockback, 0 END"
     ]
@@ -3129,7 +3088,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "13d6 strike v.s. Physical Defense, No Range, 3 END",
       "13d6 strike v.s. Physical Defense, No Range, 3 END"
     ]
   },
@@ -3157,7 +3115,6 @@
       "Random Action",
       "-7\" Run, 1 END",
       "+7\" Run, 1 END",
-      "4 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
       "12 1/2d6 \"Hair Whip\" v.s. Physical Defense, No Range, 2 END",
       "2d6 Telekinesis v.s. Physical Defense, 0 END"
     ]
@@ -3212,7 +3169,6 @@
       "Random Action",
       "-7\" Run, 1 END",
       "+7\" Run, 1 END",
-      "17d6 strike v.s. Physical Defense, No Range, 4 END",
       "17d6 strike v.s. Physical Defense, No Range, 4 END"
     ]
   },
@@ -3292,10 +3248,8 @@
       "Random Action",
       "-19\" Flight: \"Anti-Grav Disks\", 8 charges",
       "+19\" Flight: \"Anti-Grav Disks\", 8 charges",
-      "3d6 strike v.s. Physical Defense, No Range, 1 END",
       "13d6 Hand Attack v.s. Physical Defense, 1 END",
-      "18d6 \"Power Blast\" v.s. Energy Defense, 0 END",
-      "13d6 \"Electric Blast\" v.s. Energy Defense, No Knockback, 0 END"
+      "18d6 \"Power Blast\" v.s. Energy Defense, 0 END"
     ]
   },
   {
@@ -3322,7 +3276,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "5d6K \"Whip\" v.s. Resistant Physical Defense, No Range, 0 END",
       "7d6K \"Necro-lash\" v.s. Resistant Physical Defense, No Range, No Knockback, 16 charges",
       "18 1/2d6 \"Nun-chukas\" v.s. Physical Defense, No Range, 2 END"
     ]
@@ -3354,8 +3307,7 @@
       "-15\" Gliding: \"Ice Slides\", 0 END",
       "+15\" Gliding: \"Ice Slides\", 0 END",
       "3d6 strike v.s. Physical Defense, No Range, 1 END",
-      "3d6K \"Super Dense Icicle\" v.s. Resistant Physical Defense, No Knockback, 0 END",
-      "2d6K \"Lots of little Icicles\" v.s. Resistant Physical Defense, 0 END"
+      "3d6K \"Super Dense Icicle\" v.s. Resistant Physical Defense, No Knockback, 0 END"
     ]
   },
   {
@@ -3385,8 +3337,7 @@
       "-33\" Flight, 0 END",
       "+33\" Flight, 0 END",
       "3 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
-      "3d6K Killing Attack v.s. Resistant Physical Defense, No Range Mod, No Knockback, 0 END",
-      "1d6K \"Caltrops\" v.s. Resistant Physical Defense, No Knockback, 4 charges"
+      "3d6K Killing Attack v.s. Resistant Physical Defense, No Range Mod, No Knockback, 0 END"
     ]
   },
   {
@@ -3583,7 +3534,6 @@
       "-7\" Run, 1 END",
       "+7\" Run, 1 END",
       "4d6 strike v.s. Physical Defense, No Range, 2 END",
-      "2d6K Killing Attack v.s. Resistant Physical Defense, No Knockback, 250 charges",
       "4d6K Killing Attack v.s. Resistant Physical Defense, No Knockback, 20 charges"
     ]
   },
@@ -3669,11 +3619,10 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
+      "17d6 strike v.s. Physical Defense, No Range, 4 END",
       "Jab\t+1/+3\t17d6, 8 END",
-      "Throw\t+0/+1\t17d6, 8 END",
       "Punch\t+0/+2\t19d6, 8 END",
-      "Dodge\t+0/+5, 1 END",
-      "17d6 strike v.s. Physical Defense, No Range, 4 END"
+      "Dodge\t+0/+5, 1 END"
     ]
   },
   {
@@ -3720,7 +3669,6 @@
       "Random Action",
       "-25\" Flight, 0 END",
       "+25\" Flight, 0 END",
-      "3d6 strike v.s. Physical Defense, No Range, 1 END",
       "10d6 Energy Blast v.s. Physical Defense, 0 END"
     ]
   },
@@ -3747,7 +3695,6 @@
       "Random Action",
       "-7\" Run, 1 END",
       "+7\" Run, 1 END",
-      "10d6 strike v.s. Physical Defense, No Range, 2 END",
       "10d6 strike v.s. Physical Defense, No Range, 2 END",
       "4d6 Energy Blast v.s. No Normal Defense, Does BODY, 2 END"
     ]
@@ -3806,10 +3753,9 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
+      "8d6 strike v.s. Physical Defense, No Range, 2 END",
       "Jab\t+1/+3\t13d6, 4 END",
-      "Punch\t+0/+2\t10d6, 4 END",
-      "Dodge\t+0/+5, 1 END",
-      "8d6 strike v.s. Physical Defense, No Range, 2 END"
+      "Dodge\t+0/+5, 1 END"
     ]
   },
   {
@@ -4258,10 +4204,10 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
+      "6d6 strike v.s. Physical Defense, No Range, 1 END",
       "Jab\t+1/+3\t13d6, 3 END",
       "Punch\t+0/+2\t15d6, 3 END",
-      "Dodge\t+0/+5, 1 END",
-      "6d6 strike v.s. Physical Defense, No Range, 1 END"
+      "Dodge\t+0/+5, 1 END"
     ]
   },
   {
@@ -4289,10 +4235,10 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
+      "5 1/2d6 strike v.s. Physical Defense, No Range, 1 END",
       "Jab\t+1/+3\t11 1/2d6, 3 END",
       "Punch\t+0/+2\t13 1/2d6, 3 END",
-      "Dodge\t+0/+5, 1 END",
-      "5 1/2d6 strike v.s. Physical Defense, No Range, 1 END"
+      "Dodge\t+0/+5, 1 END"
     ]
   },
   {
@@ -4318,7 +4264,6 @@
       "Random Action",
       "-6\" run, 1 END",
       "+6\" run, 1 END",
-      "2 1/2d6 strike v.s. Physical Defense, No Range, 1 END",
       "6 1/2d6 Energy Blast v.s. Physical Defense, No Range, 0 END",
       "6 1/2d6 Energy Blast v.s. No Normal Defense, 0 END"
     ]
@@ -4348,7 +4293,6 @@
       "Random Action",
       "-60\" Flight, 6 END",
       "+60\" Flight, 6 END",
-      "20d6 strike v.s. Physical Defense, No Range, 5 END",
       "20d6 strike v.s. Physical Defense, No Range, 5 END",
       "8d6+1K Martian Vision v.s. Resistant Energy Defense, No Knockback, 6 END"
     ]
@@ -4447,7 +4391,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "15d6 strike v.s. Physical Defense, No Range, 3 END",
       "15d6 strike v.s. Physical Defense, No Range, 3 END"
     ]
   },
@@ -4506,9 +4449,9 @@
       "Random Action",
       "-75\" Flight, 7 END",
       "+75\" Flight, 7 END",
+      "30d6 strike v.s. Physical Defense, No Range, 0 END",
       "8d6+1K Heat Vision v.s. Resistant Energy Defense, No Knockback, 6 END",
-      "10d6 Energy Blast v.s. Energy Defense, 2 END",
-      "30d6 strike v.s. Physical Defense, No Range, 0 END"
+      "10d6 Energy Blast v.s. Energy Defense, 2 END"
     ]
   },
   {
@@ -4591,7 +4534,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "20d6 strike v.s. Physical Defense, No Range, 5 END",
       "20d6 strike v.s. Physical Defense, No Range, 5 END"
     ]
   },
@@ -4762,7 +4704,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "6d6 strike v.s. Physical Defense, No Range, 1 END",
       "Martial Strike\t+0/+2\t8d6, 1 END",
       "Offense Strike\t-2/+1\t10d6, 1 END"
     ]
@@ -4937,7 +4878,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "17 1/2d6 strike v.s. Physical Defense, No Range, 4 END",
       "17 1/2d6 strike v.s. Physical Defense, No Range, 4 END"
     ]
   },
@@ -5025,7 +4965,6 @@
       "Offensive Strike\t-2/+1\t21d6, 2 END",
       "Dodge\t+0/+5, 1 END",
       "Nerve Strike\t-1/+1\t8d6 v.s. No Normal Defense, 2 END",
-      "Choke Hold\t-2/+0\t8d6 v.s. No Normal Defense, 2 END",
       "Killing Strike\t-2/+0\t3d6+1K, 2 END"
     ]
   },
@@ -5051,7 +4990,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "10 1/2d6 strike v.s. Physical Defense, No Range, 3 END",
       "10 1/2d6 strike v.s. Physical Defense, No Range, 3 END"
     ]
   },
@@ -5112,7 +5050,6 @@
       "-6\" run, 1 END",
       "+6\" run, 1 END",
       "19d6 Energy Blast v.s. Energy Defense, No Knockback, 4 END",
-      "8d6 Energy Blast v.s. Energy Defense, 4 END",
       "Punch\t+0/+2\t5d6, 1 END",
       "Dodge\t+0/+5, 1 END"
     ]
@@ -5200,9 +5137,9 @@
       "Random Action",
       "-75\" Flight, 7 END",
       "+75\" Flight, 7 END",
+      "29d6 strike v.s. Physical Defense, No Range, 0 END",
       "8d6K Heat Vision v.s. Resistant Energy Defense, No Knockback, 6 END",
-      "10d6 Energy Blast v.s. Energy Defense, 2 END",
-      "29d6 strike v.s. Physical Defense, No Range, 0 END"
+      "10d6 Energy Blast v.s. Energy Defense, 2 END"
     ]
   },
   {
@@ -5258,8 +5195,7 @@
       "-6\" run, 1 END",
       "+6\" run, 1 END",
       "4d6 strike v.s. Physical Defense, No Range, 2 END",
-      "9d6 Energy Blast v.s. No Normal Defense, 0 END",
-      "7d6 Energy Blast v.s. No Normal Defense, 0 END"
+      "9d6 Energy Blast v.s. No Normal Defense, 0 END"
     ]
   },
   {
@@ -5401,8 +5337,7 @@
       "Random Action",
       "-6\" run, 1 END",
       "+6\" run, 1 END",
-      "22d6 Telekinesis v.s. Physical Defense, 0 END",
-      "15 1/2d6 Telekinesis v.s. Physical Defense, 0 END"
+      "22d6 Telekinesis v.s. Physical Defense, 0 END"
     ]
   },
   {
@@ -5459,9 +5394,9 @@
       "Random Action",
       "-75\" Flight, 7 END",
       "+75\" Flight, 7 END",
+      "28 1/2d6 strike v.s. Physical Defense, No Range, 7 END",
       "8d6K Heat Vision v.s. Resistant Energy Defense, No Knockback, 6 END",
-      "11d6 Energy Blast v.s. Energy Defense, 2 END",
-      "28 1/2d6 strike v.s. Physical Defense, No Range, 7 END"
+      "11d6 Energy Blast v.s. Energy Defense, 2 END"
     ]
   },
   {
@@ -5493,9 +5428,9 @@
       "Random Action",
       "-80\" Flight, 7 END",
       "+80\" Flight, 7 END",
+      "29d6 strike v.s. Physical Defense, No Range, 7 END",
       "8d6K Heat Vision v.s. Resistant Energy Defense, No Knockback, 6 END",
-      "11d6 Energy Blast v.s. Energy Defense, 2 END",
-      "29d6 strike v.s. Physical Defense, No Range, 7 END"
+      "11d6 Energy Blast v.s. Energy Defense, 2 END"
     ]
   },
   {
@@ -5521,7 +5456,6 @@
       "Random Action",
       "-6\" run, 1 END",
       "+6\" run, 1 END",
-      "6d6 strike v.s. Physical Defense, No Range, 3 END",
       "7d6 Telekinesis v.s. Physical Defense, 0 END"
     ]
   },
@@ -5655,8 +5589,7 @@
       "-75\" Flight, 7 END",
       "+75\" Flight, 7 END",
       "22 1/2d6 strike v.s. Physical Defense, No Range, 11 END",
-      "27d6 Energy Blast v.s. Energy Defense, 0 END",
-      "4d6 Energy Blast v.s. Energy Defense, 0 END"
+      "27d6 Energy Blast v.s. Energy Defense, 0 END"
     ]
   },
   {
@@ -5715,7 +5648,6 @@
       "Random Action",
       "-32\" Flight, 0 END",
       "+32\" Flight, 0 END",
-      "3d6 strike v.s. Physical Defense, No Range, 1 END",
       "15d6 Energy Blast v.s. Physical Defense, 0 END"
     ]
   },
@@ -5778,7 +5710,6 @@
       "-10\" Flight, 2 END",
       "+10\" Flight, 2 END",
       "10d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END",
-      "4d6 Energy Blast v.s. Energy Defense, No Range, No Knockback, 0 END",
       "Def Strike\t+1/+3\t7d6, 1 END",
       "Martial Strike\t+0/+2\t9d6, 1 END",
       "Dodge\t+0/+5, 1 END"
@@ -5836,7 +5767,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "6d6 strike v.s. Physical Defense, No Range, 1 END",
       "6d6 strike v.s. Physical Defense, No Range, 1 END"
     ]
   },
@@ -5893,8 +5823,7 @@
       "+7\" Run, 1 END",
       "Jab\t+1/+3\t12 1/2d6, 2 END",
       "Punch\t+0/+2\t14 1/2d6, 2 END",
-      "22d6 Telekinesis v.s. Physical Defense, 0 END",
-      "15 1/2d6 Telekinesis v.s. Physical Defense, 0 END"
+      "22d6 Telekinesis v.s. Physical Defense, 0 END"
     ]
   },
   {
@@ -6015,7 +5944,6 @@
       "Random Action",
       "-15\" Flight, 0 END",
       "+15\" Flight, 0 END",
-      "6d6 Telekinesis v.s. Physical Defense, 0 END",
       "12d6 Energy Blast v.s. Physical Defense, 0 END"
     ]
   },
@@ -6045,7 +5973,6 @@
       "-20\" Flight, 0 END",
       "+20\" Flight, 0 END",
       "3d6 strike v.s. Physical Defense, No Range, 1 END",
-      "7d6 Ego Blast v.s. Mental Defense, 21 END",
       "8d6 \"Psychic Dagger\" v.s. Mental Defense, 4 END"
     ]
   },
@@ -6076,7 +6003,6 @@
       "-6\" run, 1 END",
       "+6\" run, 1 END",
       "19d6 Energy Blast v.s. Energy Defense, No Knockback, 4 END",
-      "8d6 Energy Blast v.s. Energy Defense, 4 END",
       "Punch\t+0/+2\t5d6, 1 END",
       "Dodge\t+0/+5, 1 END"
     ]
@@ -6107,10 +6033,10 @@
       "Random Action",
       "-20\" Swinging, 0 END",
       "+20\" Swinging, 0 END",
+      "9d6 strike v.s. Physical Defense, No Range, 2 END",
       "Punch\t+0/+2\t11d6, 4 END",
       "Kick\t-2/+1\t13d6, 4 END",
       "Dodge\t+0/+5, 1 END",
-      "9d6 strike v.s. Physical Defense, No Range, 2 END",
       "8d6 Energy Blast v.s. Physical Defense, 0 END"
     ]
   },
@@ -6202,7 +6128,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "5d6 strike v.s. Physical Defense, No Range, 2 END",
       "15d6 Hand Attack v.s. Physical Defense, 2 END"
     ]
   },
@@ -6470,9 +6395,9 @@
       "Random Action",
       "-70\" Flight, 7 END",
       "+70\" Flight, 7 END",
+      "28d6 strike v.s. Physical Defense, No Range, 7 END",
       "7d6K Heat Vision v.s. Resistant Energy Defense, No Knockback, 6 END",
-      "8 1/2d6 Energy Blast v.s. Energy Defense, 2 END",
-      "28d6 strike v.s. Physical Defense, No Range, 7 END"
+      "8 1/2d6 Energy Blast v.s. Energy Defense, 2 END"
     ]
   },
   {
@@ -6593,7 +6518,6 @@
       "Random Action",
       "-7\" Run, 1 END",
       "+7\" Run, 1 END",
-      "3d6 strike v.s. Physical Defense, No Range, 1 END",
       "11d6 \"Hair Whip\" v.s. Physical Defense, No Range, 1 END",
       "2d6 Telekinesis v.s. Physical Defense, 0 END"
     ]
@@ -6626,7 +6550,6 @@
       "-6\" run, 1 END",
       "+6\" run, 1 END",
       "4d6 strike v.s. Physical Defense, No Range, 2 END",
-      "16d6 Energy Blast v.s. Energy Defense, No Range, 0 END",
       "20d6 Energy Blast v.s. Energy Defense, 0 END"
     ]
   },
@@ -6725,7 +6648,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "20d6 strike v.s. Physical Defense, No Range, 5 END",
       "20d6 strike v.s. Physical Defense, No Range, 5 END"
     ]
   },
@@ -6922,8 +6844,7 @@
       "+9\" Run, 2 END",
       "Jab\t+1/+3\t14d6, 3 END",
       "Punch\t+0/+2\t16d6, 3 END",
-      "6d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, 7 END",
-      "6d6K Killing Attack v.s. Resistant Physical Defense, 1 charges, 13 END"
+      "6d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, 7 END"
     ]
   },
   {
@@ -7012,7 +6933,6 @@
       "Biggest Attack",
       "Random Action",
       "10 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
-      "10 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
       "4d6K \"Axe\" v.s. Resistant Physical Defense, No Range, 0 END"
     ]
   },
@@ -7041,10 +6961,10 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
+      "4d6 strike v.s. Physical Defense, No Range, 1 END",
       "Back Kick\t+1/+3\t8d6, 2 END",
       "Low Kick\t+0/+2\t10d6, 2 END",
-      "Side Kick\t-2/+1\t12d6, 2 END",
-      "4d6 strike v.s. Physical Defense, No Range, 1 END"
+      "Side Kick\t-2/+1\t12d6, 2 END"
     ]
   },
   {
@@ -7080,7 +7000,6 @@
       "-45\" Superleap, 15 END",
       "+45\" Superleap, 15 END",
       "20d6 strike v.s. Physical Defense, No Range, 5 END",
-      "20d6 strike v.s. Physical Defense, No Range, 5 END",
       "7d6K \"Lightning Bolt\" v.s. Resistant Energy Defense, No Knockback, 10 END",
       "24d6 Hand Attack v.s. Physical Defense, 6 END"
     ]
@@ -7112,8 +7031,7 @@
       "-60\" Flight, 0 END",
       "+60\" Flight, 0 END",
       "11d6 strike v.s. Physical Defense, No Range, 5 END",
-      "25d6 Energy Blast v.s. Energy Defense, 0 END",
-      "6d6 Energy Blast v.s. Energy Defense, 0 END"
+      "25d6 Energy Blast v.s. Energy Defense, 0 END"
     ]
   },
   {
@@ -7321,7 +7239,6 @@
       "Random Action",
       "-32\" Flight, 0 END",
       "+32\" Flight, 0 END",
-      "3d6 strike v.s. Physical Defense, No Range, 1 END",
       "15d6 Energy Blast v.s. Physical Defense, 0 END"
     ]
   },
@@ -7448,7 +7365,6 @@
       "-20\" Flight, 4 END",
       "+20\" Flight, 4 END",
       "21d6 strike v.s. Physical Defense, No Range, 5 END",
-      "21d6 strike v.s. Physical Defense, No Range, 5 END",
       "20d6 \"Flame Breath\" v.s. Energy Defense, No Knockback, 10 END"
     ]
   },
@@ -7481,7 +7397,6 @@
       "+6\" run, 1 END",
       "3 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
       "18d6 \"Alpha Particle Beam\" v.s. Energy Defense, 9 END",
-      "12d6 \"Electric Blast\" v.s. Energy Defense, No Knockback, 9 END",
       "12d6 \"Rockets\" v.s. Energy Defense, 2 charges",
       "6d6 \"Paralysis Gas Pistol\" v.s. No Normal Defense, No Range, 16 charges"
     ]
@@ -7516,7 +7431,6 @@
       "+9\" Run, 0 END",
       "8d6 \"Freon\" v.s. No Normal Defense, 0 END",
       "6d6 \"Radiation Beam\" v.s. No Normal Defense, Does BODY, 0 END",
-      "11d6 \"Electric Field\" v.s. Energy Defense, No Knockback, 0 END",
       "15d6 \"Flamethrower\" v.s. Energy Defense, No Knockback, 0 END",
       "3d6K \"Knuckle Spikes\" v.s. Resistant Physical Defense, 8 charges",
       "12 1/2d6 Hand Attack v.s. Physical Defense, 4 END"
@@ -7551,11 +7465,9 @@
       "+7\" Run, 1 END",
       "3 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
       "Atemi Strike\t-1/+1\t4d6 v.s. No Normal Defense, 2 END",
-      "Choke\t-2/+0\t4d6 v.s. No Normal Defense, 2 END",
       "Martial Dodge\t+0/+5, 1 END",
       "Flying Kick\t+1/-2\t11 1/2d6, 2 END",
-      "1 1/2d6K Killing Attack v.s. Resistant Physical Defense, 2 charges",
-      "1d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, 1 END"
+      "1 1/2d6K Killing Attack v.s. Resistant Physical Defense, 2 charges"
     ]
   },
   {
@@ -7589,7 +7501,6 @@
       "+40\" Flight, 0 END",
       "11d6 strike v.s. Physical Defense, No Range, 5 END",
       "24d6 Energy Blast v.s. Energy Defense, 0 END",
-      "12d6 Energy Blast v.s. Energy Defense, 6 END",
       "20d6 \"Staff\" v.s. Physical Defense, No Range, 7 END"
     ]
   },
@@ -7624,7 +7535,6 @@
       "Dodge\t+0/+5, 1 END",
       "Punch\t+0/+2\t10d6, 2 END",
       "Kick\t-2/+1\t12d6, 2 END",
-      "4d6 strike v.s. Physical Defense, No Range, 1 END",
       "7d6 \"Spiked Mace\" v.s. Physical Defense, No Range, 1 END",
       "10d6 \"Flame Gun\" v.s. Energy Defense, No Knockback, 16 charges",
       "6d6 \"Tear Gas Gun\" v.s. No Normal Defense, No Range, 8 charges"
@@ -7686,13 +7596,12 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
+      "4 1/2d6 strike v.s. Physical Defense, No Range, 1 END",
       "Jab\t+1/+3\t9 1/2d6, 2 END",
       "Punch\t+0/+2\t11 1/2d6, 2 END",
       "Kick\t-2/+1\t13 1/2d6, 2 END",
       "Nerve Strike\t-1/+1\t4 1/2d6 v.s. No Normal Defense, 2 END",
-      "Choke Hold\t-2/+0\t4 1/2d6 v.s. No Normal Defense, 2 END",
-      "12 1/2d6 Hand Attack v.s. Physical Defense, 16 END",
-      "4 1/2d6 strike v.s. Physical Defense, No Range, 1 END"
+      "12 1/2d6 Hand Attack v.s. Physical Defense, 16 END"
     ]
   },
   {
@@ -7776,12 +7685,10 @@
       "Random Action",
       "-9\" Run, 2 END",
       "+9\" Run, 2 END",
-      "4d6 strike v.s. Physical Defense, No Range, 2 END",
       "Head-Butt\t+1/+0\t6d6, 2 END",
       "Side Kick\t-2/+1\t8d6, 2 END",
       "Dodge\t+0/+5, 1 END",
-      "3d6+1K \"Machete\" v.s. Resistant Physical Defense, No Range, No Knockback, 0 END",
-      "1d6+1K \"Throwing Knives\" v.s. Resistant Physical Defense, No Knockback, 16 charges"
+      "3d6+1K \"Machete\" v.s. Resistant Physical Defense, No Range, No Knockback, 0 END"
     ]
   },
   {
@@ -7807,7 +7714,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "8 1/2d6 strike v.s. Physical Defense, No Range, 4 END",
       "Punch\t+0/+2\t14 1/2d6, 4 END",
       "Kick\t-2/+1\t16 1/2d6, 4 END",
       "Dodge\t+0/+5, 1 END"
@@ -7849,9 +7755,7 @@
       "+30\" Flight: \"Vortex Beam, part II\", 0 END",
       "11d6 \"Ice Blast\" v.s. No Normal Defense, 0 END",
       "20d6 \"Electro-Beam\" v.s. Energy Defense, No Knockback, 0 END",
-      "12d6 \"Flame Blast\" v.s. Energy Defense, No Knockback, 0 END",
       "10d6 \"Disintegrator\" v.s. No Normal Defense, Does BODY, 15 END",
-      "10d6 \"Vortex Beam\" v.s. Physical Defense, 0 END",
       "13d6 \"Impact Beam\" v.s. Physical Defense, 0 END",
       "Jab\t+1/+3\t8d6, 2 END",
       "Punch\t+0/+2\t10d6, 2 END",
@@ -7885,7 +7789,6 @@
       "+9\" Run, 2 END",
       "4d6 strike v.s. Physical Defense, No Range, 2 END",
       "14d6 \"Stun Cannon\" v.s. Energy Defense, No Knockback, 0 END",
-      "8d6 \"Tractor/Presser Beam\" v.s. Energy Defense, 0 END",
       "3d6+1K \"Cutting Laser\" v.s. Resistant Energy Defense, No Knockback, 5 END"
     ]
   },
@@ -7944,7 +7847,6 @@
       "-6\" run, 1 END",
       "+6\" run, 1 END",
       "15d6 \"Electro-Blast\" v.s. Energy Defense, No Knockback, 16 charges",
-      "7d6 \"Flame Blast\" v.s. Energy Defense, No Range, No Knockback, 16 charges",
       "7d6 \"Sonic Blast\" v.s. No Normal Defense, 16 charges",
       "2d6+1K \"Laser\" v.s. Resistant Energy Defense, No Range Mod, No Knockback, 16 charges",
       "6 1/2d6 Hand Attack v.s. Physical Defense, 1 END",
@@ -8067,7 +7969,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "16d6 strike v.s. Physical Defense, No Range, 4 END",
       "18d6 \"Horns\" v.s. Physical Defense, No Range, 4 END"
     ]
   },
@@ -8156,12 +8057,12 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
+      "4 1/2d6 strike v.s. Physical Defense, No Range, 1 END",
       "Jab\t+1/+3\t10 1/2d6, 2 END",
       "Punch\t+0/+2\t12 1/2d6, 2 END",
       "Kick\t-2/+1\t14 1/2d6, 2 END",
       "Dodge\t+0/+5, 1 END",
-      "Kill St\t-2/+0\t2d6+1K, 2 END",
-      "4 1/2d6 strike v.s. Physical Defense, No Range, 1 END"
+      "Kill St\t-2/+0\t2d6+1K, 2 END"
     ]
   },
   {
@@ -8250,7 +8151,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "19d6 strike v.s. Physical Defense, No Range, 5 END",
       "22d6 \"Knuckle Weights\" v.s. Physical Defense, No Range, 5 END"
     ]
   },
@@ -8283,10 +8183,8 @@
       "-23\" Flight, 0 END",
       "+23\" Flight, 0 END",
       "Punch\t+0/+2\t13d6, 5 END",
-      "Throw\t+0/+1\t9d6, 5 END",
       "Choke\t-2/+0\t3d6 v.s. No Normal Defense, 5 END",
-      "16d6 Energy Blast v.s. Energy Defense, 8 END",
-      "4d6 Energy Blast v.s. Energy Defense, 10 END"
+      "16d6 Energy Blast v.s. Energy Defense, 8 END"
     ]
   },
   {
@@ -8311,7 +8209,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "12d6 strike v.s. Physical Defense, No Range, 3 END",
       "16d6 \"Kick\" v.s. Physical Defense, No Range, 3 END"
     ]
   },
@@ -8341,7 +8238,6 @@
       "-9\" Run, 2 END",
       "+9\" Run, 2 END",
       "Aikido Throw\t+0/+1\t4d6, 1 END",
-      "1d6+1K \"Sais\" v.s. Resistant Physical Defense, No Knockback, 16 charges",
       "3d6+1K Hand to Hand Killing Attack v.s. Resistant Physical Defense, 0 END",
       "12d6 Hand Attack v.s. Physical Defense, 1 END"
     ]
@@ -8367,7 +8263,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "6d6 strike v.s. Physical Defense, No Range, 3 END",
       "9d6 Hand Attack v.s. Physical Defense, 3 END"
     ]
   },
@@ -8393,7 +8288,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "6d6 strike v.s. Physical Defense, No Range, 3 END",
       "9d6 Hand Attack v.s. Physical Defense, 3 END"
     ]
   },
@@ -8446,7 +8340,6 @@
       "Random Action",
       "-20\" Flight, 4 END",
       "+20\" Flight, 4 END",
-      "6d6 strike v.s. Physical Defense, No Range, 3 END",
       "9d6 Hand Attack v.s. Physical Defense, 3 END",
       "10d6 Energy Blast v.s. Energy Defense, 2 END",
       "4d6 Energy Blast v.s. Energy Defense, 0 END"
@@ -8502,7 +8395,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "8d6 strike v.s. Physical Defense, No Range, 4 END",
       "11d6 Hand Attack v.s. Physical Defense, 4 END"
     ]
   },
@@ -8580,7 +8472,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "6d6 strike v.s. Physical Defense, No Range, 3 END",
       "9d6 Hand Attack v.s. Physical Defense, 3 END"
     ]
   },
@@ -8681,7 +8572,6 @@
       "Random Action",
       "-7\" Run, 1 END",
       "+7\" Run, 1 END",
-      "3 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
       "Martial Strike\t+0/+2\t9 1/2d6, 2 END",
       "Off Strike\t-2/+1\t11 1/2d6, 2 END",
       "Dodge\t+0/+5, 1 END",
@@ -8712,7 +8602,6 @@
       "Random Action",
       "-7\" Run, 1 END",
       "+7\" Run, 1 END",
-      "4d6 strike v.s. Physical Defense, No Range, 2 END",
       "Martial Strike\t+0/+2\t10d6, 2 END",
       "Off Strike\t-2/+1\t12d6, 2 END",
       "Dodge\t+0/+5, 1 END",
@@ -8804,7 +8693,6 @@
       "Random Action",
       "-27\" Flight, 0 END",
       "+27\" Flight, 0 END",
-      "12d6 Telekinesis v.s. Physical Defense, 0 END",
       "16d6 Energy Blast v.s. Physical Defense, No Range Mod, 0 END"
     ]
   },
@@ -8889,7 +8777,6 @@
       "-9\" Run, 2 END",
       "+9\" Run, 2 END",
       "13d6 strike v.s. Physical Defense, No Range, 3 END",
-      "13d6 strike v.s. Physical Defense, No Range, 3 END",
       "20d6 Energy Blast v.s. Energy Defense, 5 END",
       "7d6+1K Hand to Hand Killing Attack v.s. Resistant Physical Defense, 2 END",
       "22d6 Hand Attack v.s. Physical Defense, 4 END"
@@ -8940,7 +8827,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "10d6 strike v.s. Physical Defense, No Range, 0 END",
       "10d6 strike v.s. Physical Defense, No Range, 0 END"
     ]
   },
@@ -8965,7 +8851,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "8 1/2d6 strike v.s. Physical Defense, No Range, 4 END",
       "12 1/2d6 Hand Attack v.s. Physical Defense, 4 END"
     ]
   },
@@ -9079,7 +8964,6 @@
       "Biggest Attack",
       "Random Action",
       "11d6 strike v.s. Physical Defense, No Range, 3 END",
-      "11d6 strike v.s. Physical Defense, No Range, 3 END",
       "19d6 Hand Attack v.s. Physical Defense, 4 END"
     ]
   },
@@ -9135,7 +9019,6 @@
       "Random Action",
       "-6\" run, 1 END",
       "+6\" run, 1 END",
-      "9 1/2d6 strike v.s. Physical Defense, No Range, 5 END",
       "13 1/2d6 \"Tail Strike\" v.s. Physical Defense, No Range, 5 END",
       "17d6 Energy Blast v.s. Energy Defense, 40 charges"
     ]
@@ -9165,11 +9048,8 @@
       "Random Action",
       "-7\" Run, 1 END",
       "+7\" Run, 1 END",
-      "6d6 strike v.s. Physical Defense, No Range, 3 END",
       "Throw\t+0/+1\t6d6, 3 END",
-      "Choke\t-2/+0\t4d6 v.s. No Normal Defense, 3 END",
-      "4d6 Energy Blast v.s. No Normal Defense, 0 END",
-      "2d6 Energy Blast v.s. No Normal Defense, 0 END"
+      "4d6 Energy Blast v.s. No Normal Defense, 0 END"
     ]
   },
   {
@@ -9224,8 +9104,8 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "15 1/2d6 Hand Attack v.s. Physical Defense, 5 END",
-      "10 1/2d6 strike v.s. Physical Defense, No Range, 2 END"
+      "10 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
+      "15 1/2d6 Hand Attack v.s. Physical Defense, 5 END"
     ]
   },
   {
@@ -9248,7 +9128,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "17d6 strike v.s. Physical Defense, No Range, 4 END",
       "17d6 strike v.s. Physical Defense, No Range, 4 END"
     ]
   },
@@ -9278,10 +9157,8 @@
       "Random Action",
       "-27\" Flight, 2 END",
       "+27\" Flight, 2 END",
-      "15d6 Energy Blast v.s. Physical Defense, 7 END",
       "15d6 Hand Attack v.s. Physical Defense, 2 END",
-      "5 1/2d6K \"Wrist Saws\" v.s. Resistant Physical Defense, No Range, No Knockback, 0 END",
-      "2d6K \"Shuriken\" v.s. Resistant Physical Defense, No Knockback, 16 charges"
+      "5 1/2d6K \"Wrist Saws\" v.s. Resistant Physical Defense, No Range, No Knockback, 0 END"
     ]
   },
   {
@@ -9331,7 +9208,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "9d6 strike v.s. Physical Defense, No Range, 2 END",
       "9d6 strike v.s. Physical Defense, No Range, 2 END"
     ]
   },
@@ -9361,8 +9237,7 @@
       "-10\" Flight, 2 END",
       "+10\" Flight, 2 END",
       "3d6 strike v.s. Physical Defense, No Range, 1 END",
-      "12d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END",
-      "4d6 Energy Blast v.s. Energy Defense, No Range, No Knockback, 0 END"
+      "12d6 Energy Blast v.s. Energy Defense, No Knockback, 0 END"
     ]
   },
   {
@@ -9434,7 +9309,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "4d6 strike v.s. Physical Defense, No Range, 1 END",
       "4d6 strike v.s. Physical Defense, No Range, 1 END"
     ]
   },
@@ -9463,7 +9337,6 @@
       "Random Action",
       "-7\" Run, 1 END",
       "+7\" Run, 1 END",
-      "4d6 strike v.s. Physical Defense, No Range, 2 END",
       "Punch\t+0/+2\t10d6, 2 END",
       "Kick\t-2/+1\t12d6, 2 END",
       "Dodge\t+0/+5, 1 END",
@@ -9493,7 +9366,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "5d6 strike v.s. Physical Defense, No Range, 1 END",
       "5d6 strike v.s. Physical Defense, No Range, 1 END",
       "4d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, 2 END",
       "1d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, 0 END"
@@ -9602,8 +9474,8 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "11 1/2d6 Hand Attack v.s. Physical Defense, 4 END",
       "5 1/2d6 strike v.s. Physical Defense, No Range, 1 END",
+      "11 1/2d6 Hand Attack v.s. Physical Defense, 4 END",
       "3d6K \"Claws\" v.s. Resistant Physical Defense, No Range, No Knockback, 0 END"
     ]
   },
@@ -9637,7 +9509,6 @@
       "-7\" Run, 1 END",
       "+7\" Run, 1 END",
       "12d6 \"TNT\" v.s. Energy Defense, 6 END",
-      "3d6+1K Killing Attack v.s. Resistant Physical Defense, 5 END",
       "3d6+1K \"Acid\" v.s. Resistant Physical Defense, 5 END",
       "Jab\t+1/+3\t4d6, 2 END",
       "Punch\t+0/+2\t6d6, 2 END",
@@ -9666,8 +9537,8 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "3d6K \"Acid Breath\" v.s. Resistant Physical Defense, No Range, No Knockback, 8 charges",
-      "6d6 strike v.s. Physical Defense, No Range, 1 END"
+      "6d6 strike v.s. Physical Defense, No Range, 1 END",
+      "3d6K \"Acid Breath\" v.s. Resistant Physical Defense, No Range, No Knockback, 8 charges"
     ]
   },
   {
@@ -9864,10 +9735,8 @@
       "Random Action",
       "-15\" Flight: \"Flying-bat-thingy\", 3 END",
       "+15\" Flight: \"Flying-bat-thingy\", 3 END",
-      "3d6K \"Pumpkin Bombs\" v.s. Resistant Physical Defense, 16 charges",
       "3d6K \"Throwing Blades\" v.s. Resistant Physical Defense, 16 charges",
       "13d6 \"Plasma Blast\" v.s. Energy Defense, 16 charges",
-      "10d6 \"Rapid-fire Plasma Blast\" v.s. Energy Defense, 64 charges",
       "Jab\t+1/+3\t12 1/2d6, 4 END",
       "Punch\t+0/+2\t14 1/2d6, 4 END",
       "Kick\t-2/+1\t16 1/2d6, 4 END",
@@ -9935,7 +9804,6 @@
       "Random Action",
       "-11\" Run, 2 END",
       "+11\" Run, 2 END",
-      "6 1/2d6 strike v.s. Physical Defense, No Range, 2 END",
       "Jab\t+1/+3\t10 1/2d6, 2 END",
       "Kick\t-2/+1\t14 1/2d6, 2 END",
       "Dodge\t+0/+5, 1 END",
@@ -10002,7 +9870,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "16d6 strike v.s. Physical Defense, No Range, 4 END",
       "22d6 Hand Attack v.s. Physical Defense, 4 END"
     ]
   },
@@ -10132,7 +9999,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "20d6 strike v.s. Physical Defense, No Range, 0 END",
       "40d6 Hand Attack v.s. Physical Defense, 0 END"
     ]
   },
@@ -10265,10 +10131,9 @@
       "Random Action",
       "-25\" Flight, 0 END",
       "+25\" Flight, 0 END",
+      "4d6 strike v.s. Physical Defense, No Range, 1 END",
       "2d6 Energy Blast v.s. No Normal Defense, Does BODY, 0 END",
-      "1 1/2d6K Killing Attack v.s. Resistant Physical Defense, 0 END",
-      "4 1/2d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, No Knockback, 0 END",
-      "4d6 strike v.s. Physical Defense, No Range, 1 END"
+      "4 1/2d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, No Knockback, 0 END"
     ]
   },
   {
@@ -10302,7 +10167,6 @@
       "Random Action",
       "-30\" Flight, 3 END",
       "+30\" Flight, 3 END",
-      "12d6 Energy Blast v.s. Energy Defense, No Range, 0 END",
       "18d6 Energy Blast v.s. Energy Defense, 0 END",
       "8d6K Killing Attack v.s. Resistant Physical Defense, No Range, No Knockback, 6 END",
       "6d6 Energy Blast v.s. No Normal Defense, No Range, 0 END",
@@ -10404,7 +10268,6 @@
       "Random Action",
       "-6\" run, 1 END",
       "+6\" run, 1 END",
-      "8d6 Telekinesis v.s. Physical Defense, 60 END",
       "Jab\t+1/+3\t10 1/2d6, 1 END",
       "Kick\t-2/+1\t14 1/2d6, 1 END",
       "Dodge\t+0/+5, 1 END"
@@ -10456,7 +10319,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "18d6 strike v.s. Physical Defense, No Range, 4 END",
       "18d6 strike v.s. Physical Defense, No Range, 4 END"
     ]
   },
@@ -10484,7 +10346,6 @@
       "Random Attack",
       "Biggest Attack",
       "Random Action",
-      "15d6 strike v.s. Physical Defense, No Range, 3 END",
       "15d6 strike v.s. Physical Defense, No Range, 3 END"
     ]
   },
@@ -10519,7 +10380,6 @@
       "-7\" Run, 1 END",
       "+7\" Run, 1 END",
       "25d6 Energy Blast v.s. Energy Defense, 2 END",
-      "14d6 Energy Blast v.s. Energy Defense, 2 END",
       "Defensive Strike\t+1/+3\t3d6, 1 END",
       "Dodge\t+0/+5, 1 END"
     ]
@@ -10647,7 +10507,6 @@
       "Random Action",
       "-15\" Flight, 0 END",
       "+15\" Flight, 0 END",
-      "6d6 Telekinesis v.s. Physical Defense, 0 END",
       "12d6 Energy Blast v.s. Physical Defense, 0 END",
       "6d6 Ego Blast v.s. Mental Defense, 0 END"
     ]
@@ -10807,8 +10666,7 @@
       "Punch\t+0/+2\t6d6, 1 END",
       "Kick\t-2/+1\t8d6, 1 END",
       "Dodge\t+0/+5, 1 END",
-      "4d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, 0 END",
-      "2d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, 0 END"
+      "4d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, 0 END"
     ]
   },
   {
@@ -10843,7 +10701,6 @@
       "Random Action",
       "-30\" Flight, 3 END",
       "+30\" Flight, 3 END",
-      "12d6 Energy Blast v.s. Energy Defense, No Range, 0 END",
       "18d6 Energy Blast v.s. Energy Defense, 0 END",
       "8d6K Killing Attack v.s. Resistant Physical Defense, No Range, No Knockback, 6 END",
       "6d6 Energy Blast v.s. No Normal Defense, No Range, 0 END",
@@ -11051,7 +10908,6 @@
       "Biggest Attack",
       "Random Action",
       "5d6K Hand to Hand Killing Attack v.s. Resistant Physical Defense, No Knockback, 0 END",
-      "Choke\t-2/+0\t2d6 v.s. No Normal Defense, 2 END",
       "Low Blow\t-1/+1\t2d6 v.s. No Normal Defense, 2 END",
       "Punch\t+0/+2\t6d6, 2 END",
       "Roundhouse\t-2/+1\t8d6, 2 END",
