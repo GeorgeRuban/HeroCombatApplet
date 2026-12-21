@@ -1,0 +1,7 @@
+# Keep LF everywhere (shell scripts, golden fixtures, character files)
+* text=auto eol=lf
+*.zip binary
+*.class binary
+*.gif binary
+*.jpg binary
+*.png binary
