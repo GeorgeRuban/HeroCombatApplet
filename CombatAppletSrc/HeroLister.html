@@ -1,0 +1,28 @@
+<HTML>
+<HEAD><TITLE>Hero Lister</TITLE>
+<SCRIPT LANGUAGE=JavaScript>
+<!-- HIDE
+var name=""
+function animate(){
+    if(document.applets[0].hero.name != name){
+	name=document.applets[0].hero.name
+    	if(name == "Banshee")	document.anim.src="http://www.darkrealms.com/~antcrusher/icons/marvel/Banshee.GIF"
+    	if(name == "Captain America")	document.anim.src="http://www.darkrealms.com/~antcrusher/icons/marvel/Captain_America.GIF"
+    	if(name == "Wolverine")	document.anim.src="http://www.darkrealms.com/~antcrusher/icons/sl/Wolverine.GIF"
+    }
+    setTimeout("animate()", 1000);
+}
+// STOP HIDING-->
+</SCRIPT>
+</HEAD>
+<!--<BODY  onLoad="setTimeout('animate()', 1000)">-->
+<BORY>
+<APPLET CODE="hero/gui/HeroLister.class" WIDTH=550 HEIGHT=300>
+<PARAM NAME="CharactersFile" VALUE="characters.txt">
+<PARAM NAME="Deejay0" VALUE="hulk.html">
+<PARAM NAME="Deejay1" VALUE="hulk.txt">
+</APPLET>
+<IMAGE SRC="1.gif" NAME="anim">
+</BODY>
+</HTML>
+

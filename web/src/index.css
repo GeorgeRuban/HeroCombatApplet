@@ -1,0 +1,88 @@
+:root {
+  --bg: #f6f5f1;
+  --surface: #ffffff;
+  --text: #1d1b22;
+  --muted: #6b6676;
+  --border: #dedbe4;
+  --accent: #b4232a;
+  --side-0: #1f5fbf;
+  --side-1: #c2410c;
+  --side-0-bg: rgba(31, 95, 191, 0.1);
+  --side-1-bg: rgba(194, 65, 12, 0.1);
+  --good: #15803d;
+  --warn: #b45309;
+  --bad: #b91c1c;
+  --mono: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font: 15px/1.45 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15141a;
+    --surface: #1e1d25;
+    --text: #ecebf0;
+    --muted: #9a96a6;
+    --border: #34323e;
+    --accent: #f05a62;
+    --side-0: #6aa2ff;
+    --side-1: #ff8a4c;
+    --side-0-bg: rgba(106, 162, 255, 0.14);
+    --side-1-bg: rgba(255, 138, 76, 0.14);
+    --good: #4ade80;
+    --warn: #fbbf24;
+    --bad: #f87171;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 6px;
+  padding: 0.35rem 0.8rem;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  border-color: var(--muted);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+select,
+input,
+textarea {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}

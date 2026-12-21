@@ -1,0 +1,115 @@
+# HERO Combat Applet — Modernization Plan
+
+_Drafted 2026-12-20._
+
+## Goal
+
+Rewrite the circa-2000 Java applet in `CombatAppletSrc/` as a modern in-browser
+app (React + TypeScript), keeping its behaviour, then continue developing it.
+
+## What exists today (~8,500 lines of Java 1.0/1.1)
+
+| Layer | Files | Role |
+|---|---|---|
+| Model | `hero/Hero.java`, `Characteristic.java`, `Power.java`, `Disadvantage.java` | 14 characteristics, figured stats (PD from STR, SPD from DEX, ...), point-cost validation with hero-favouring rounding |
+| Writeup parsers | `hero/parser/*` (~2,300 lines) | Six formats: Sam Bell text, Deejay HTML, Netscape-Deejay, HTML Hero, Heromaker, Hero Creator |
+| Power recognition | `hero/combat/PowersParser.java` (1,378 lines) | Free text to typed powers: Energy Blast, Killing Attack, Telekinesis, Ego Blast, Sam Bell martial-arts tables, movement, Damage Resistance/Reduction, Armor, skill levels, END cost, charges, dice notation |
+| Combat engine | `Combat`, `CombatHero`, `Attack`, `Damage`, `Move`, `Action`, power subclasses | 1-on-1 fight on a 1D hex line: SPD phase chart, DEX order, OCV/DCV/ECV to-hit, normal and killing damage, knockback/knockdown, stun, recovery, END and exhaustion, range penalties, half-moves, AI action choice, ASCII "comic frame" |
+| GUI | `hero/gui/CombatApplet.java`, `HeroLister.java` | AWT: two hero panels (Select / Combat Stats / Edit / New), Fight Phase / Round / Turn buttons, narration log |
+| Data | `characters.txt` (46 heroes), `characters2.txt` (321) | Sam Bell writeups |
+
+Key point: the engine has no AWT dependency. Narration goes to a `PrintStream`
+and randomness comes from `Math.random()`, so the model, parsers and combat
+code port almost line for line. Only the UI needs a real redesign.
+
+## Technology
+
+- **React + TypeScript + Vite**, static site (no server); can be hosted on
+  GitHub Pages. Character `.txt` files load with `fetch`.
+- **Vitest** for unit and golden tests.
+- **git** for version control (folder is not yet a repository).
+
+## Verification strategy
+
+Java 17 and Node 22 are installed locally.
+
+1. **Golden parse tests.** Compile the original Java and dump
+   `Hero.toString()` and `CombatHero.toString()` for all 367 characters. The
+   TypeScript port must reproduce this output exactly.
+2. **Seeded combat.** Put all dice rolls behind one seedable RNG module so
+   fights are reproducible, then test the engine rules (to-hit, damage,
+   knockback, SPD chart, recovery) directly.
+
+## Phase 1: faithful port — DONE (2026-12-20)
+
+Status: engine ported and verified (all 367 heroes parse identically to the
+Java original; 106 seeded fights narrate identically; 487 tests). React UI in
+`web/` with feature parity. Run with `npm run dev` in `web/`.
+
+Findings while porting:
+- The shipped Java source did not compile (mid-refactor: `Hero.SAMBELL` etc.
+  had moved to `AllParsers`); the golden harness patches a copy.
+- Under modern Java, `Integer.parseInt("+5")` succeeds where Java 1.1 threw,
+  which changes parses; the harness restores 1.1 behaviour.
+- UI differences from the applet: one shared roster for both panels (edits
+  show on both sides); edits are applied with Apply / Save as new rather than
+  on tab switch; a roster picker replaces the two HTML pages; you can add
+  writeups from a local file.
+
+Original steps:
+
+
+1. `git init`; keep `CombatAppletSrc/` as an untouched reference.
+2. Scaffold `web/` (Vite + React + TS + Vitest).
+3. Port the model: `Characteristic`, `Hero`, `Power`, `Disadvantage`.
+4. Port the Sam Bell parser and `PowersParser`.
+5. Write a small Java harness to dump parse output; add golden tests.
+6. Port the combat engine. Narration becomes a list of structured events
+   instead of a text stream, so the UI can render it richly.
+7. Build the React UI with feature parity:
+   - Two hero pickers grouped by team
+   - Tabs per hero: Select (parsed stats with original text), Combat Stats,
+     Edit (live re-parse with error display), New Hero
+   - Strategy picker (Random Action / Random Attack / Biggest Attack /
+     specific action), knockdown toggle, skill-level allocation (OCV / DCV /
+     damage)
+   - Fight Phase / Round / Turn buttons, round/phase display
+   - Narration log plus a graphical hex strip replacing the ASCII frame
+8. Drop "Separate from Page" (a resizable layout makes it unnecessary).
+
+## Phase 2: new development (candidates)
+
+- Port the remaining five parsers (Deejay, NetscapeDeejay, HtmlHero,
+  Heromaker, HeroCreator).
+- Import modern Hero Designer files.
+- Actions the original marks unimplemented: Block, area-effect
+  (`TARGET_HEX`) attacks.
+- 2D hex map with facing.
+- More than two combatants / team fights.
+- Save edited and new heroes locally (browser storage, file export).
+- Parse more powers and disadvantages.
+
+## Known issues in the original (to flag, not silently fix)
+
+- `DefensePower.checkDefense` accepts `defense == 8`, one past the array end.
+- `Damage`: a "+1 pip" remainder adds STUN but never BODY.
+- `CombatHero.actsOnPhase` spaces phases 12/SPD apart from segment 12, which
+  differs from the published Speed Chart for SPD 1, 5, 7, 8, 9, 10, 11
+  (e.g. SPD 5 acts on 2, 5, 7, 10, 12 instead of 3, 5, 8, 10, 12; SPD 1 acts on
+  12, not 7). Documented in `web/src/engine/speed.test.ts`.
+- Spent charges are never restored between fights: `parsedPowers` and
+  `origPowers` are the same objects, so a new fight starts with the charges
+  left over from the last one (and the "used/total" charge display never shows).
+- `Attack.setDistance` is not idempotent when a half move is set, and
+  `Attack.equals` calls it (twice); this can drift OCV range modifiers.
+- In `findActions`, the last attack in the list is never compared when
+  dropping inferior attacks.
+- A hand-to-hand hit draws `*` over the target's letter in the frame.
+- Combat fails to start if one name is a prefix of the other (e.g. "Flash" vs
+  "Flash II"): the letter-finding loop runs off the end of the shorter name.
+- When a writeup has a "1/2 END STR"-style power, the STR strike appears twice
+  in the action list (the modified `strength` is both the built-in punch and a
+  parsed power).
+
+Any deliberate behaviour change will be documented and tested against
+the golden output so it is visible as a change.

@@ -1,0 +1,409 @@
+<HTML>
+<HEAD>
+<TITLE>Hero System Combat Applet</TITLE>
+<META name="description" content="Java applet simulating interactive
+Champions / Hero System Role Playing Game combat between Sam Bell's
+write-ups of popular comic book super heroes. Free. Source code included.">
+
+<META name="keywords" content="Champions, Hero System,
+Superhero, Supers, Superheroes, Super-heroes, Superheros, Super-heros,
+Characters, Comic Book, combat, simulation,
+Roleplaying, Role Playing Game, RPG, Writeups, Interactive, Java applet, 
+free, open source downloadable code">
+<meta http-equiv="pics-label" content='(pics-1.1 "http://www.icra.org/ratingsv02.html" l gen false for "http://geocities.com/george_ruban/CombatApplet.html" r (cz 1 lz 1 nz 1 oz 1 vh 1 vj 1 vr 1) "http://www.rsac.org/ratingsv01.html" l gen false for "http://geocities.com/george_ruban/CombatApplet.html" r (n 0 s 0 v 1 l 0))'>
+</HEAD>
+<BODY BGCOLOR="FFFFFF">
+<!--#geoguide-->
+<H1 ALIGN=CENTER>Hero System Combat Applet</H1>
+
+This is a Java applet providing a limited simulation of superhero combat 
+under the <A HREF="http://www.herogames.com/">Hero System or Champions 
+roleplaying game</A> rules, using <A HREF="#SamBell">Sam Bell</A>'s 
+comic book character writeups. As the SimCity people say,
+this is a toy, rather than a game.
+
+<P>
+
+Please wait a small eternity for the applet to load and read in its
+characters data file. You will then see two scrolling lists of Hero
+System characters, three text windows, and three "Fight"
+buttons. Select a group, then a hero, from each list, and push a
+<STRONG><TT>Fight</TT></STRONG> button. Details of their combat will
+appear in the larger text window at the bottom.  You can use the
+<STRONG><TT>Combat Stats</TT></STRONG> windows to see current
+characteristics and change tactics between button pushes. Read the <A
+HREF=CAInstructions.html>detailed instructions</A> about using this
+and the other buttons. Repeat until satisfied.  Read on below the
+applet for more details.
+
+<P>
+
+<APPLET ARCHIVE="CombatApplet.zip" CODE="hero.gui.CombatApplet.class" 
+	ALT="Hero System Combat Applet" WIDTH=550 HEIGHT=650>
+<PARAM NAME="CharactersFile" VALUE="characters.txt">
+
+<H1 ALIGN=CENTER>This Program Requires a Java-enabled Browser</H1>
+If you are seeing this text, your browser isn't
+Java-enabled. Sorry. If you want to use this page, pick up one of
+<UL>
+<LI> <A HREF="http://home.netscape.com/try/download/">Netscape Navigator</A>
+(most computer platforms)
+<LI> <A HREF="http://www.microsoft.com/ie/download/">Microsoft Internet Explorer</A> 
+(Windows and Macintosh)
+<LI> <A HREF="http://java.sun.com/products/hotjava/">Sun HotJava Browser</A>
+(Windows and Solaris)
+</UL>
+<P>
+
+</APPLET>
+
+<TABLE WIDTH="100%" BGCOLOR="#DDDDDD"><TR><TD>
+<A NAME=SamBell></A>
+<H3>Regarding Sam Bell</H3>
+Sam Bell, who authored all these writeups, passed away January 21, 2000.
+His family have put up a 
+<A HREF="http://www.milongas.com/sam/sam.htm">tribute to him</A>, but
+I think a more eloquent note about him is a shorter letter his brother
+sent me. I put it up on this page, 
+<A HREF=http://geocities.com/george_ruban/SamBell/SamBell.html>Regarding Sam Bell</A>.
+<P>
+I didn't know him myself, we only exchanged a few emails about Champions,
+and how he avoided Java despite working for Sun,
+but I appreciate his writeups, and his permission
+to use them this way. Thanks Sam.
+</TD></TR></TABLE>
+
+<H3>Changes</H3>
+<UL>
+<LI> 0.15 Changed web page text: Sam Bell, CoH, ICRA, guestbook links, counter. 
+No applet changes.
+
+<LI> This is Version 0.14 of the applet, splitting the code into
+packages, and compressing the classes in the zip file, for
+a faster download, now that most browsers can handle that.
+
+<LI> Version 0.13 of the combat applet fixed an MS IE 4.7 Java bug
+with an evil workaround, and allowed split characteristics, A/B style.
+<LI> Version 0.12 of the combat applet added Damage Reduction,
+Telekinesis, and Reduced END Cost on Strength.
+<LI> Version 0.11 added a "groups" list, for easier hero selection,
+automatic combat-stats window switch on combat start, disabling
+'current window' buttons, and movement bug fixes.
+
+</UL>
+
+There are still more deficiencies than you can spread an Energy Blast
+over. Please <A
+HREF="mailto:gruban@geocities.com?Subject=CombatApplet">write me</A>
+with commentary, and tell me what is good, what is bad, what else is
+missing and which I should work on first.  Some suggestions are <A
+HREF="#Improvements">enumerated below</A>.
+
+<P> 
+
+If you have problems loading the applet, write me, and
+if possible, tell me your web browser, operating system, and any
+message that may have appeared in the lowest text window. You may also
+want to just download the following two Zip-compressed files, unzip
+them into the same directory, and open this page,
+<TT>CombatApplet.html</TT>, on your local machine.
+
+<FONT SIZE=-2> It <EM>probably</EM> won't reformat your hard
+disk... <TT>8-)</TT></FONT>
+
+<H4><A HREF="CombatApplet.zip">The Java classes and source code</A>.</H4>
+
+These would also be useful if someone else were interested in writing
+some of the below anticipated improvements, and knew Java. The applet
+is not meant to be a Java tutorial, there are already <A
+HREF=http://mindprod.com/unmain.html>plenty of those on the
+net</A>. I have nothing against extra participation, but I would like
+to keep the latest and greatest definitive version here, so if you
+make changes, please document and <A
+HREF="mailto:gruban@geocities.com?Subject=CombatApplet">send them to
+me</A>.
+
+<A NAME=Improvements></A>
+<H3>Potential Improvements</H3>
+
+<OL>
+
+<H4> <LI>Parse more of the characters' powers.</H4>
+
+ Currently only the following character features matter to the program:
+<TABLE>
+<TR><TH>Characteristics	<TD> STR, DEX, CON, BODY, EGO, PD, ED, SPD, REC, 
+			END, STUN
+<TR><TH>Powers		<TD> Armor, Damage Resistance, Ego Blast, Energy Blast,
+			Flash Defense, Flight, Gliding, Hand (to Hand) Attack,
+	                (Hand or Ranged) Killing Attack, 
+			Mental Defense, Power Defense, Running, Swinging,
+		        Teleport, Telekinesis, Damage Reduction
+<TR><TH>Advantages	<TD> Attack vs Limited Defense,	Attack vs No Normal
+			Defense, Charges, EB vs Physical Defense,
+			NND Does BODY, No Range Modifier, Reduced END Cost,
+			Reduced END Cost on Strength
+<TR><TH>Limitations	<TD> Increased END Cost, Charges,  No Knockback, No Range
+<TR><TH>Skills		<TD> Martial Attacks, Martial Dodge, 
+			Combat Skill Levels (Overall, Combat, Hand-to-Hand,
+			DCV, Weapon Group, OCV with specific Weapon)
+</TABLE>
+
+Other powers, all disadvantages, all perks, and all other skills are
+completely ignored. But at least now the program is good for more than
+just simulating a battle between bricks!  However, there are still a
+<STRONG>lot</STRONG> of features in the Hero System, and it will take
+a lot of hard work to parse even a few of them in, and make them all
+matter.
+
+<H4> <LI>Add an environment for characters to fight in.</H4>
+
+ Currently both characters are assumed to be forever in a featureless
+infinite corridor. There are no items to pick up or be knocked back
+into. It could be worse - before 0.10 the characters were always in
+the same hex! With an environment, Knockback, other items, and
+maneuvering would become more important. The environment could next be
+two dimensional, which would allow for maneuver, and might be more
+interesting to depict graphically; then it could be three dimensional,
+allowing flying characters to use that advantage.
+
+<H4> <LI>Allow for multiple characters.</H4>
+
+ Currently combat is only one on one. This would include the
+option of teams slugging it out, or a complete free-for-all.
+
+<H4> <LI>Add more characters to the list.</H4>
+
+This current character list is based on a list Sam Bell donated to
+the <A HREF="ftp://ftp.cs.pdx.edu/pub/frp/hero/hero.html">PDX FTP Hero
+System Archive</A>. If you are really eager to deal with a larger
+collection, I have a <A HREF="CombatApplet2.html">page using 321 Sam
+Bell characters</A>.  Also, following <A
+HREF="http://www.mactyre.net/scm/deejay/">Jack Wilson</A>'s passing,
+his <A HREF="http://www.mactyre.net/scm/deejay/champs/writeups.html"
+>Champions Write-Up Page</A> is being hosted by <A
+HREF="http://www.mactyre.net/scm/original.html">Shelley Chrystal
+Mactyre</A>.  A <A
+HREF="http://www.mactyre.net/scm/deejay/champs/DeejayApplet.html"
+>copy of this applet</A> resides there, and can read his HTML format.
+
+<BR> There are several other collections of Hero System characters on
+the Internet that I could gather and make my program parse,
+specifically Tim
+Larson's <A
+HREF="http://www.sysabend.org/champions/gnborh/">Great Net
+Book of Real HEROs</A>, and <A
+HREF="http://www.devermore.net/surbrook/index/archive.html">Mike Surbrook's
+Write-ups</A>.  All these collections overlap, but none is a complete
+superset of another.
+
+<H4><LI> Allow users to input their own characters.</H4>
+
+ Right now, there are two ways to change the character mix 
+<OL>
+<LI>Edit/add characters on-line (lost next time the applet reloads).
+<LI>Download the code and files, and change the <A
+HREF=characters.txt>characters file</A> the applet reads in.
+</OL>  
+An improvement would be something like a Java
+version of HeroMaker or Character Creator, 
+limited to the stuff that matters to the applet. It
+might be useful by itself, outside the applet, like 
+<A HREF="http://www.geocities.com/TimesSquare/Lair/9678/">
+Douglas MacDougall's HTML Hero</A>.
+
+<H4><LI> Allow more combat tactics.</H4>
+
+One of the strengths of the Hero combat system is the many options
+allowed to characters in combat. Currently the applet makes heroes
+attack immediately on their phase and dexterity, with the user
+participating by assigning skill levels, and choosing whether to move,
+dodge, or use a specific full power attack.  
+
+The program throws in its two cents by eliminating clearly inferior
+choices - i.e. no movement away farther than the longest attack range,
+no high-END action when a lower-END one has tha same or better effect.
+
+I could add blocking, recovery, limited power use, detailed movement,
+holding whole or half phases etc. These choices could be made
+completely interactively (by the user), and/or I could add more
+intelligence to the program itself. I could even make the full list of
+actions, even "inferior" ones available.
+
+<H4><LI> Improve the applet GUI.</H4>
+
+The screen above is really getting cluttered, and some browsers won't
+show horizontal scroll bars on the attacks list. This is partially
+fixed by the <EM>Separate from Page</EM> button, but something else
+might still be done - I'm open to suggestions.
+
+ One is to let the combat windows for
+the 2 characters pop off the page and float freely, the way the whole
+applet now can - would that be better, or even worse? Should it be an
+option?
+
+<H4><LI> Add more or less detail to the combat comments.</H4>
+
+The applet has reached the point where it is not actually telling
+absolutely every detail of what took place. It could tell more, or
+even less. Similarly, the combat line showing character current
+relative locations could in theory be enhanced (how?) or gotten rid of
+entirely (easy).
+
+</OL>
+
+
+<TABLE BORDER=1 CELLPADDING=5 CELLSPACING=5 BGCOLOR=E0E0FF WIDTH="100%">
+<TR><TH><H2>World Wide Web Tricks</H2></TH></TR>
+
+
+<TR><TD>
+<DL>
+<DT><A HREF="http://us.geocities.yahoo.com/gb/sign?member=george_ruban">Sign My Guest Book</A>
+<DD> Please leave a few comments on how you found my pages.
+Here would be a <EM>great</EM> place to suggest further improvements.
+
+<DT><A HREF="http://us.geocities.yahoo.com/gb/view?member=george_ruban">View My Guest Book</A>
+<DD> See what other people wrote, <A HREF="http://us.geocities.yahoo.com/gb/view?member=george_ruban">recently</A>, or 
+<A HREF="http://geocities.com/george_ruban/geobook.html">before GeoCities changed their guestbook script</A>.
+</DL>
+</TD></TR>
+
+<TR><TD> The following number of visits have been made to this page since
+its creation, in August 1997: 
+<IMG SRC=http://visit.geocities.com/counter.gif WIDTH=70 HEIGHT=21 
+ALT="Combat Applet Hits Counter.">. 
+<small> (Approximation - GeoCities changes its counter script every so often,
+losing previous values. Sigh. Did I mention this was free?) </small>
+</TD></TR>
+
+<TR><TD> You can enter your e-mail address to automatically receive
+e-mail from <A HREF="http://www.netmind.com">URL-Minder</A> when this
+page is updated.  Note, I don't get this address - if you want me to
+know you're interested, 
+<A HREF="http://us.geocities.yahoo.com/gb/sign?member=george_ruban">sign
+my guest book</A> and mention this page.
+
+<CENTER>
+<FORM METHOD="GET" ACTION="http://www.netmind.com/cgi-bin/uncgi/url-mind">
+Your Internet e-mail address:
+<INPUT TYPE=TEXT SIZE=40 NAME="required-email"><br>
+<INPUT TYPE=HIDDEN VALUE="http://www.geocities.com/george_ruban/CombatApplet.html" NAME="url">
+<INPUT TYPE=SUBMIT VALUE=" Press Here to Register ">
+</FORM>
+</CENTER>
+</TD></TR>
+
+
+<TR><TD>
+
+<!-- Start Circle of HEROs Fragment  -->
+<div align=center>
+<center>
+	<table width=340> 
+      <tr>
+		<td ALIGN=right width=112 height=70> 
+          <a HREF="http://www.ringsurf.com/netring?ring=TCOH;id=43;action=prev"><font size="2" face="Arial, Helvetica, sans-serif">[ Back ]</font></a><font size="2" face="Arial, Helvetica, sans-serif"><br>
+          <a HREF="http://www.ringsurf.com/netring?ring=TCOH;id=43;action=sprev1">[ Skip Back ]</a><br>
+          <a HREF="http://www.ringsurf.com/netring?ring=TCOH;id=43;action=prev5">[ Last 5 ]</a><br>
+          <a HREF="http://www.ringsurf.com/netring?ring=TCOH;action=list">[ List ALL ]</a></font></td>
+		<td WIDTH=113 height=70 ALIGN=center> 
+          <img SRC=cohshield.gif WIDTH=124 HEIGHT=70 BORDER=0 ALT="Circle of HEROs Shield">
+        </td>
+		<td WIDTH=113 height=70> 
+          <a HREF="http://www.ringsurf.com/netring?ring=TCOH;id=43;action=next"><font size="2" face="Arial, Helvetica, sans-serif">[ Next ]</font></a><font size="2" face="Arial, Helvetica, sans-serif"><br>
+          <a HREF="http://www.ringsurf.com/netring?ring=TCOH;id=43;action=skip1">[ Skip Next ]</a><br>
+          <a HREF="http://www.ringsurf.com/netring?ring=TCOH;id=43;action=next5">[ Next 5 ]</a><br>
+          <a HREF="http://www.ringsurf.com/netring?ring=TCOH;action=random">[ Random ]</a> 
+          </font> </td>
+		</tr>
+		<tr>
+		  <td COLSPAN="3" ALIGN="CENTER" width="332"> <a href="http://www.ringsurf.com/netring?ring=TCOH;action=home"><font face="Arial, Helvetica, sans-serif" size="2">The 
+                    Circle of HEROs</font></a><font face="Arial, Helvetica, sans-serif" size="2"> 
+                    proudly endorses this website created by <a href="http://geocities.com/george_ruban/">George Ruban</a>!
+          <br>Want to <a HREF="http://www.ringsurf.com/netring?ring=TCOH;action=home">join</a>?</font> 
+		</td>
+		</tr>
+	</table>
+</center>
+</div>
+<!-- End Circle of HEROs Fragment  -->
+
+</TD></TR>
+<TR><TD>
+
+<A HREF=http://www.icra.org/labelv02.html><IMG ALIGN=RIGHT SRC=icra.gif
+ALT="Rated with ICRA" BORDER=0 ALIGN=MIDDLE WIDTH=88
+HEIGHT=31></A>
+<A HREF=http://www.icra.org/>ICRA</A>, the Internet Content Rating Association
+is the apparent successor to <A HREF="http://www.rsac.org">RSACi</A>.
+It maintains a World Wide Web voluntary ratings system.
+This page rates 1 for violence <tt>:-)</tt>.
+
+</TD></TR>
+
+</TABLE>
+
+<P>
+
+<TABLE WIDTH=100% BORDER=1 BGCOLOR=DDFFDD CELLPADDING=5 CELLSPACING=5>
+<TR><TH><H2>Disclaimers</H2></TH></TR>
+<TR><TD>
+
+<STRONG>Java Hero System Combat Applet</STRONG> written by <A
+HREF="http://geocities.com/george_ruban">George
+Ruban</A>, <A HREF="mailto:gruban@geocities.com?Subject=CombatApplet"
+>gruban@geocities.com</A>. You have freedom to reproduce as long as
+you make no profit from the reproduction, notify the author, and give
+this credit.  Please contact the author with any modifications you
+make; contributor credit will be given when modifications are
+accepted.
+
+</TD></TR>
+<TR><TD> 
+
+The <STRONG>Hero System</STRONG> and <STRONG>Champions</STRONG> belong
+to <A HREF="http://www.herogames.com">Hero Games</A>.  Most of the
+characters in the lists belong to either <A
+HREF="http://www.marvel.com">Marvel</A> or <A
+HREF="http://www.dccomics.com">DC</A> comics. All of these are used
+without the owners' permission. This applet is not intended to make a
+profit or be a challenge to any owners' respective ownership or
+trademarks, but rather as a tribute and a work of fan fiction.
+
+</TD></TR>
+<TR><TD>
+
+Character write-ups by <A HREF="#SamBell">Sam Bell</A>.  Permission granted to duplicate and
+transmit, as long as this note is not removed.
+
+</TD></TR>
+<TR><TD>
+
+<A HREF="http://www.geocities.com"><IMG SRC="/pictures/gc_icon.gif"
+BORDER=0 ALIGN=RIGHT ALT="GeoCities Silicon Valley" WIDTH=88 HEIGHT=31></A> 
+This page
+is hosted by <A HREF="http://www.geocities.com">GeoCities</A>, which
+will gladly give you your own <A HREF="/">Free Home Page</A> with up
+to 11 megabytes of storage space as long as you put a similar message
+and an advertising banner on each HTML page.  
+Every so often they pull some annoying tricks,
+like the pop up advertising window which may be hanging about your
+screen now, and my homepage hits counter, which once said I have had more
+visitors than the Empire State Building. But hey, it's free...
+
+</TD></TR>
+</TABLE>
+
+<P ALIGN=CENTER>
+
+
+Return to George Ruban's
+
+<A HREF="http://www.geocities.com/george_ruban/roleplaying.html"
+>Role Playing</A>
+or 
+<A HREF="http://www.geocities.com/george_ruban/">Home Page</A>
+
+</BODY>
+</HTML>

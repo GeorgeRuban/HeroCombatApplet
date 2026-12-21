@@ -1,0 +1,560 @@
+.app {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 2rem;
+}
+
+.muted {
+  color: var(--muted);
+  font-weight: normal;
+}
+
+.error {
+  color: var(--bad);
+  white-space: pre-wrap;
+}
+
+.error.inline {
+  margin-left: 0.5rem;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 0.25rem 0;
+}
+
+.side-0 {
+  --side: var(--side-0);
+  --side-bg: var(--side-0-bg);
+}
+
+.side-1 {
+  --side: var(--side-1);
+  --side-bg: var(--side-1-bg);
+}
+
+/* Masthead */
+.masthead h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 0.02em;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.tagline {
+  margin: 0.1rem 0 0.75rem;
+  color: var(--muted);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.toolbar select {
+  padding: 0.3rem 0.5rem;
+}
+
+.file-button {
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+}
+
+.file-button input {
+  display: none;
+}
+
+/* Hero panels */
+.panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 960px) {
+  .panels {
+    grid-template-columns: 1fr;
+  }
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--side);
+  border-radius: 10px;
+  padding: 0.75rem;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  height: 34rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.35rem;
+  margin-bottom: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.tabs [role='tab'][aria-selected='true'] {
+  background: var(--side-bg);
+  border-color: var(--side);
+  color: var(--side);
+  font-weight: 600;
+}
+
+.tab-action {
+  margin-left: auto;
+}
+
+.select-view {
+  display: grid;
+  grid-template-columns: minmax(9rem, 13rem) 1fr;
+  gap: 0.75rem;
+  min-height: 0;
+  flex: 1;
+}
+
+.pickers {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 0;
+}
+
+.list-picker {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  padding: 2px;
+}
+
+.list-picker [role='option'] {
+  border: 0;
+  border-radius: 4px;
+  text-align: left;
+  padding: 0.12rem 0.45rem;
+  background: transparent;
+  font-size: 0.88rem;
+}
+
+.list-picker [role='option']:hover {
+  background: var(--side-bg);
+}
+
+.list-picker [role='option'][aria-selected='true'] {
+  background: var(--side);
+  color: #fff;
+}
+
+.empty {
+  color: var(--muted);
+  align-self: center;
+  text-align: center;
+}
+
+/* Hero sheet */
+.sheet {
+  overflow: auto;
+  min-height: 0;
+  padding-right: 0.25rem;
+}
+
+.sheet-head h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: var(--side);
+}
+
+.sheet h4 {
+  margin: 0.8rem 0 0.3rem;
+  font-size: 0.95rem;
+}
+
+.chars {
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+
+.chars td {
+  border: 1px solid var(--border);
+  text-align: center;
+  padding: 0.15rem 0.1rem;
+}
+
+.char-value {
+  display: block;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.char-name {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.powers {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.powers li {
+  display: grid;
+  grid-template-columns: 2.2rem 1fr;
+  gap: 0.4rem;
+  padding: 0.15rem 0;
+  border-bottom: 1px dotted var(--border);
+  font-size: 0.88rem;
+}
+
+.cost {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.parsed-form {
+  display: block;
+  font-weight: 600;
+  white-space: pre-wrap;
+}
+
+.parsed .parsed-form::before {
+  content: '⚔ ';
+  color: var(--side);
+}
+
+.parsed .original {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.notes {
+  white-space: pre-wrap;
+  font-size: 0.88rem;
+  margin: 0;
+}
+
+.notes.warn {
+  color: var(--warn);
+  font-family: var(--mono);
+  font-size: 0.8rem;
+}
+
+.copyright {
+  white-space: pre-wrap;
+  color: var(--muted);
+  font-size: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* Combat stats */
+.combat-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  min-height: 0;
+  flex: 1;
+}
+
+.condition,
+.tactics {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-height: 0;
+}
+
+.condition-head {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.condition-head strong {
+  color: var(--side);
+  font-size: 1.1rem;
+}
+
+.status {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.05rem 0.4rem;
+  border-radius: 4px;
+  background: var(--warn);
+  color: #fff;
+}
+
+.status-unconscious,
+.status-dying,
+.status-dead {
+  background: var(--bad);
+}
+
+.meter {
+  display: grid;
+  grid-template-columns: 3rem 1fr 4.5rem;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+}
+
+.meter-label {
+  font-weight: 600;
+}
+
+.meter-track {
+  height: 0.6rem;
+  border-radius: 99px;
+  background: var(--border);
+  overflow: hidden;
+}
+
+.meter-fill {
+  display: block;
+  height: 100%;
+  background: var(--good);
+  transition: width 0.25s;
+}
+
+.meter-fill[data-low='true'] {
+  background: var(--bad);
+}
+
+.meter-value {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.cvs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  font-size: 0.85rem;
+}
+
+.parsed-list {
+  margin: 0.25rem 0 0;
+  padding-left: 1rem;
+  font-size: 0.8rem;
+  overflow: auto;
+  min-height: 0;
+  flex: 1;
+}
+
+.field-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.strategy {
+  width: 100%;
+  font-size: 0.82rem;
+  flex: 1;
+  min-height: 6rem;
+}
+
+.strategy .special {
+  font-style: italic;
+}
+
+.check {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.levels {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+.levels legend {
+  font-weight: 600;
+}
+
+.level-input {
+  width: 3.5rem;
+  padding: 0.1rem 0.3rem;
+}
+
+/* Edit */
+.edit-view {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.edit-view textarea {
+  flex: 1;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  padding: 0.5rem;
+  resize: none;
+  tab-size: 8;
+  white-space: pre;
+}
+
+.edit-view .error {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Fight */
+.fight {
+  margin-top: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.fight-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.6rem;
+}
+
+.turn-label {
+  font-weight: 700;
+  min-width: 11rem;
+}
+
+.log {
+  height: 26rem;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+}
+
+.log.empty {
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+
+.versus {
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.versus span,
+.winner {
+  color: var(--side);
+}
+
+.log-header {
+  margin: 0.7rem 0 0.15rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  padding-top: 0.35rem;
+}
+
+.log-text {
+  white-space: pre-wrap;
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.winner {
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 0.75rem 0 0.25rem;
+}
+
+/* Hex strip: one cell per hex of the 1D battle line */
+.hexstrip {
+  display: flex;
+  gap: 1px;
+  margin: 0.3rem 0 0.2rem;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.hex {
+  flex: 0 0 auto;
+  width: 0.8rem;
+  height: 1rem;
+  display: grid;
+  place-items: center;
+  font-size: 0.7rem;
+  line-height: 1;
+  background: var(--border);
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  opacity: 0.55;
+}
+
+.hex.mid {
+  background: var(--muted);
+}
+
+.hex.move {
+  background: var(--border);
+  color: var(--muted);
+  opacity: 1;
+}
+
+.hex.zap {
+  background: var(--warn);
+  opacity: 0.75;
+}
+
+.hex.hit {
+  background: var(--bad);
+  color: #fff;
+  opacity: 1;
+}
+
+.hex.hero {
+  background: var(--side);
+  color: #fff;
+  font-weight: 800;
+  opacity: 1;
+  width: 1rem;
+}
+
+.credits {
+  margin-top: 1.5rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.credits p {
+  margin: 0.25rem 0;
+}
