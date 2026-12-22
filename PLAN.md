@@ -89,6 +89,27 @@ Original steps:
 - Save edited and new heroes locally (browser storage, file export).
 - Parse more powers and disadvantages.
 
+### Optimal Attack (first version done, 2026-12-21)
+
+A strategy choice alongside Random Attack, Biggest Attack and Random Action
+(`web/src/engine/combat/optimal.ts`). It picks the attack and the split of
+skill levels between OCV, DCV and damage that maximizes expected harm done,
+less expected harm taken from the opponent's best attack before the hero's
+next phase (with the opponent splitting their own levels between OCV and
+damage however hurts the hero most). Harm is the larger share of remaining STUN or BODY a blow
+removes, capped at 1; damage odds are exact, after defenses and damage
+reduction. In seeded test fights it wins about 59% against each of the
+other strategies.
+
+Not yet modelled:
+- Knockback, and the damage it does.
+- Stretch goal 1: the chance the hero's blow leaves the opponent stunned,
+  unconscious or dying, so they lose actions and the hero needn't defend
+  against them.
+- Stretch goal 2: when the hero's ranged attack is relatively better than
+  the opponent's and the hero is faster, half-moving away and shooting, or
+  full-moving away and shooting on alternate phases.
+
 ## Known issues in the original (to flag, not silently fix)
 
 - ~~`DefensePower.checkDefense` accepts `defense == 8`, one past the array end.~~

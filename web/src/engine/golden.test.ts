@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { Combat } from './combat/combat'
-import { CombatHero } from './combat/combatHero'
+import { CombatHero, OPTIMAL_ATTACK } from './combat/combatHero'
 import type { Hero } from './hero'
 import { SamBellParser, toSamBell } from './parser/samBell'
 import { mulberry32, setRandomSource } from './rng'
@@ -65,7 +65,8 @@ describe('Sam Bell parsing matches the Java applet', () => {
     const ch = new CombatHero(h)
     expect(ch.parsedPowers.map((p) => p.toString())).toEqual(g.parsedPowers)
     expect(ch.toString()).toBe(g.combatText)
-    expect(ch.findActions().map((a) => a.toString())).toEqual(g.actions)
+    // Optimal Attack is new: the original had only the other strategies
+    expect(ch.findActions().filter((a) => a !== OPTIMAL_ATTACK).map((a) => a.toString())).toEqual(g.actions)
   })
 })
 

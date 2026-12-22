@@ -101,6 +101,11 @@ export class Combat {
     this.narration.endAction(this.positions())
   }
 
+  /** Whether a hero is still to act in the current segment. */
+  actsLaterThisSegment(h: CombatHero): boolean {
+    return this.heroesThisSegment?.includes(h) ?? false
+  }
+
   /** Both heroes' current hexes. */
   positions(): HexPosition[] {
     return [this.hero1, this.hero2].map((h) => ({

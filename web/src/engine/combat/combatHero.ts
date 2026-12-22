@@ -12,6 +12,7 @@ import {
   ActionPower, AttackPower, DamageReduction, DefensePower, MovementPower, type ParsedPower, SkillLevels,
   DCV as DCV_LEVELS, OCV as OCV_LEVELS,
 } from './powers'
+import { optimalAttack } from './optimal'
 import { identifyPowers } from './powersParser'
 import { phasesFor } from './speedChart'
 import type { Combat } from './combat'
@@ -20,8 +21,10 @@ import type { Combat } from './combat'
 export const RANDOM_ACTION = new Action('Random Action', -1)
 export const RANDOM_ATTACK = new Action('Random Attack', -1)
 export const BIGGEST_ATTACK = new Action('Biggest Attack', -1)
+/** The attack and skill levels with the best expected outcome (see optimal.ts). */
+export const OPTIMAL_ATTACK = new Action('Optimal Attack', -1)
 /** The strategy choices listed ahead of a hero's own actions, in order. */
-export const SPECIAL_ACTIONS = [RANDOM_ATTACK, BIGGEST_ATTACK, RANDOM_ACTION] as const
+export const SPECIAL_ACTIONS = [RANDOM_ATTACK, BIGGEST_ATTACK, OPTIMAL_ATTACK, RANDOM_ACTION] as const
 
 /** Adds an attack to a list of possible actions unless another attack in it
  * is at least as good (Attack.compareTo < 0), removing any attacks the new
@@ -353,7 +356,7 @@ export class CombatHero extends Hero {
     if (choice instanceof Move) choice = this.getMove(choice.direction) ?? RANDOM_ACTION
 
     if (cav.findIndex((el) => choice.equals(el)) < 0) choice = RANDOM_ACTION
-    else if (choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK) {
+    else if (choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK || choice === OPTIMAL_ATTACK) {
       this.action = cav.find((a) => a instanceof Attack) ?? null
       if (this.action == null) choice = RANDOM_ACTION
     }
@@ -370,6 +373,11 @@ export class CombatHero extends Hero {
       if (random() > 0.5) this.useKnockdown = !this.useKnockdown
       this.calculateSkillLevels()
       this.assignRandomSkillLevels(this.freeLevels)
+    } else if (choice === OPTIMAL_ATTACK) {
+      const best = optimalAttack(this, cav)!
+      this.action = best.attack
+      this.calculateSkillLevels()
+      this.assignSkillLevels(best.OCVLevels, best.DCVLevels, best.damageLevels)
     } else if (choice === BIGGEST_ATTACK) {
       for (const a of cav) {
         if (a instanceof Attack && a.damageClass > (this.action as Attack).damageClass) this.action = a
