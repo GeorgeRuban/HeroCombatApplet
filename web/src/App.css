@@ -452,6 +452,12 @@
   min-width: 11rem;
 }
 
+/* Total character points, after each name in the hero list */
+.hero-cost {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
 /* Auto mode controls */
 .auto-controls {
   display: flex;

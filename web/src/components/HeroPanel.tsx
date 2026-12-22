@@ -40,7 +40,7 @@ export function HeroPanel({ arena, side }: { arena: Arena; side: number }) {
               label="Hero"
               items={heroes}
               selected={s.source}
-              render={(h) => h.name}
+              render={(h) => <>{h.name} <span className="hero-cost">({h.cost})</span></>}
               onPick={(h) => arena.selectHero(side, h)}
             />
           </div>

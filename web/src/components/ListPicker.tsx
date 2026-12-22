@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, type ReactNode } from 'react'
 
 /** A scrolling pick list (the applet's java.awt.List). Unlike a native
  * <select size>, it can have nothing selected and every row is clickable. */
@@ -6,7 +6,7 @@ export function ListPicker<T>({ label, items, selected, render, onPick }: {
   label: string
   items: T[]
   selected: T | null
-  render: (item: T) => string
+  render: (item: T) => ReactNode
   onPick: (item: T) => void
 }) {
   const sel = useRef<HTMLButtonElement>(null)
