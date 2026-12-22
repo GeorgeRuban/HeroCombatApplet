@@ -1,0 +1,152 @@
+# Combat code review
+
+_2026-12-21. Notes only: no code was changed. Reviewed at commit `507a084`,
+leaving out `optimal.ts`, which was being changed at the time._
+
+**Rules used:** HERO System 5th Edition, Revised (page numbers below). The
+applet and its characters date from about 2000, before that edition, so some
+differences may be 4th Edition rules rather than mistakes. The ones where that
+seems likely are marked.
+
+**How it was checked:** by reading the code against the rules, and by running a
+separate copy of the engine through 1,496 seeded Random Action fights (up to
+600 actions each) between heroes from both character files. "Confirmed" means
+the behaviour was seen when running the engine; the rest is from reading.
+
+## 1. Bugs, whatever the edition
+
+| # | Problem | Where | Evidence |
+|---|---|---|---|
+| B1 | **Both heroes can "win".** If the attacker drops the opponent and also passes out from overspending END, the log announces both as winner, and the second one stands. It should be a draw. | `Combat.finished` | Confirmed: 4 of 1,496 fights |
+| B2 | **Skill levels carry over into a rematch.** `reinitialize` doesn't clear the assigned levels, so a hero can start the next fight with OCV or DCV left from the last one. | `CombatHero.reinitialize` | Confirmed: after 1,015 of 1,496 fights |
+| B3 | **A hand-picked attack can be silently replaced.** `findActions` drops attacks that another one matches or beats. If the player's chosen attack is dropped (when the distance changes, for example), the hero takes a random action instead. The comparison also ignores range, knockback and charges, so the dropped attack may not really be worse. | `selectAction`, `Attack.compareTo` | Confirmed: all 75 dropped attacks tried were replaced |
+| B4 | **Wrong range penalty for a hand-picked attack made after a half move.** This is the `setDistance` / `equals` issue already in `PLAN.md`; it does affect play. Example: Human Torch at 34 hexes gets -1 instead of -5. | `Attack.equals`, `setDistance` | Confirmed: 6 of 11 cases tried |
+
+## 2. Differences from the rules
+
+### Clear, and small to fix
+
+| # | Rule | What the engine does | Effect |
+|---|---|---|---|
+| R1 | A blow stuns only if its STUN **exceeds** CON (p. 410). | Stuns when STUN equals CON too. | Confirmed: 70 of 1,796 stuns |
+| R2 | A half die does 1 BODY on a **4, 5 or 6** (p. 404). | Only on a 6. | Less BODY and knockback from every attack with a half die |
+| R3 | A roll of 3 always hits (p. 372). | Only 18 is special. | Confirmed: 28 of 31,938 attack rolls |
+| R4 | A stunned character's skill levels switch off (p. 410). | Levels from the last action come back once the hero unstuns. | Confirmed: 159 of 493 recoveries |
+| R5 | STUN spent as END costs 1d6 per 2 END **or fraction** (p. 425). | An odd point costs only a half die. | Slightly cheap |
+| R6 | Equal DEX: roll off each segment (p. 356). | The first hero always goes first. | Favours the left-hand hero |
+| R7 | Penalties start at 5" (p. 373). The table lists "Adjacent", then 2-4", so adjacent appears to count as 1". | Adjacent counts as 0, so every range is one hex short. | No penalty at exactly 5"; the same slip at 9", 17", ... |
+| R8 | Martial maneuvers cost no END of their own (p. 425); STR used with them still does. | Martial Dodge and similar cost 1 END. | Small |
+
+### Need a decision (possibly 4th Edition or a deliberate choice)
+
+| # | Rule | What the engine does |
+|---|---|---|
+| D1 | No OCV penalty found for a half move before attacking (p. 358 and the movement and combat pages searched). | -1 OCV. |
+| D2 | Superheroic: 2 levels add +3 STUN to a normal attack or +1 BODY to a killing attack, up to the attack's normal maximum (p. 406). | 2 levels add a full damage class. That is the *heroic* rule (p. 405-406), without its cap of double the original damage. |
+| D3 | Ordinary skill levels don't work with mental powers (p. 53). | They can add damage to an Ego Attack. They don't add to its hit chance. |
+| D4 | END is 1 per 10 Active Points, minimum 1 (p. 102). Ego Attack and NND cost at least 10 points per die. | When the writeup gives no END, it assumes 5 points per die, so these cost about half what they should, and very small attacks can cost 0. |
+| D5 | Half dice from STR only when it ends in 3, 4, 8 or 9 (p. 403). | STR ending in 2 or 7 adds a pip. None of the 367 heroes has such a STR. |
+
+### Rules not modelled
+
+- **Taking a Recovery as an action** (p. 424). Exhausted heroes keep attacking
+  and can knock themselves out instead. Probably the most valuable addition,
+  and a natural option for the Optimal strategy.
+- **Getting up after knockback or knockdown** costs a half phase (p. 418). A
+  knockback result of exactly 0 should also knock the target down.
+- **Knockback modifiers**: 1d6 less if the target is flying (p. 419), and
+  Knockback Resistance.
+- **Force Field gives no protection.** Confirmed: no Force Field in the
+  character files is recognised. This belongs with the parsing work.
+- Armor Piercing, Penetrating, Autofire, area effect, Block, Haymaker.
+- A knocked-out hero can wake up (pp. 411-412). Ending the fight there is a
+  reasonable choice for a duel.
+
+Also, 37 of the 1,496 fights had no winner after 600 actions. In several, both
+heroes were at or near full STUN, which suggests neither could hurt the other.
+A "stalemate" result would help auto mode.
+
+### Checked and correct
+
+Speed Chart; Post-Segment 12 Recovery; unstunning takes the whole phase and
+restores DCV; half DCV when stunned; 18 always misses; killing attack STUN
+multiplier; resistant defenses against killing attacks; at least 1 STUN per
+BODY taken; Damage Reduction against NND and AVLD; knockback dice, including
+the extra die for killing and martial attacks; knockback damage of 1d6 per 2".
+
+## 3. Simplifications
+
+Best value first.
+
+1. **Stop changing attacks in place.** `setDistance` and `setHalfMove` edit an
+   attack's OCV, and `attack()` adds the damage levels and then takes them off
+   again. Working out the range and half-move penalty when needed, and passing
+   the damage class to `damage()`, removes this bookkeeping and fixes B4.
+2. **Work out OCV, DCV and ECV when read** instead of storing them and calling
+   `calculate...()` at the right moments. Clear the levels in one place, which
+   fixes B2 and R4. One catch: the app picks each hero's next action as soon as
+   the last one ends, so the levels *in use* must be kept apart from the levels
+   *planned*. Today a hero stunned in between has DCV recalculated from the
+   planned ones.
+3. **Merge the repeats in `selectAction`.** Three branches each do the same
+   knockdown coin-flip and random level assignment.
+4. **Separate the ASCII frame from the fight logic.** Drawing it is mixed into
+   `act`, `move` and `attack`. It could be built from the action steps the
+   combat strip already uses, or dropped if the log no longer needs it.
+5. **Shorten `powers.ts`.** Every class has hand-written `clone` and `copy...`
+   methods, and `Attack` repeats most of `AttackPower`'s fields. An attack could
+   refer to its power instead.
+6. **Store damage in whole units** (for example sixths of a die), so the
+   Java-style `f32` rounding isn't needed in combat.
+7. **Small items:** `status()` and `isActive()` repeat the same tests;
+   `TARGET_HEX` is unused; in `spendEndurance` the `spent < over` check can no
+   longer matter now that END never stays below 0.
+
+## 4. The golden tests
+
+The golden fights require the port to match the Java original exactly. Fixing
+a rule, or changing when dice are rolled, breaks that match. Two options:
+
+- **Patch the Java copy too**, as was done for the Speed Chart. Fine for one-line
+  fixes (R1, R2, R3).
+- **Retire the Java comparison for fights** once the rules move on, and record
+  the TypeScript engine's own fights as the reference. Keep the Java comparison
+  for parsing.
+
+Suggested: do the simplifications first, while the Java comparison can still
+prove nothing changed. Then patch the small rule fixes into both. Switch only
+when adding something larger, such as Recovery actions.
+
+`optimal.ts` predicts what the engine does, so R1, R2, R3, R5, R7, D1, D2 and D3
+must be changed there at the same time.
+
+## 5. Parsing code
+
+Worth doing, as a separate and later task. A quick look at `powersParser.ts`
+(847 lines) and a count over both character files found:
+
+- **Good safety net:** all 367 parses are compared with the Java output, so a
+  pure clean-up is low risk.
+- **Clear repetition:** Energy Blast, Telekinesis, Hand Attack, Damage Reduction
+  and charges each hand-code "find this as a whole word", and several functions
+  hand-code "read the number before this point". Shared helpers or regular
+  expressions would replace both. Errors are also used for ordinary "not this
+  kind of power" results.
+- **Dead code:** the "hardened" check in `parseDamageResistance` can never run.
+- **Coverage matters more than tidiness:** 3,319 of 5,956 power lines aren't
+  recognised. Many of those are skills, notes or non-combat powers, but they
+  include Force Field, Density Increase, Growth, and some Armor, Damage
+  Reduction and Damage Resistance lines.
+
+Clean up first with the output unchanged, then add powers, starting with
+Force Field.
+
+## Suggested order
+
+1. Let the Optimal Attack work finish and be committed.
+2. Simplifications 1-3 with behaviour unchanged, then B1-B4 and R4. R4, and
+   perhaps others, will change golden fights, so patch the Java copy as well.
+3. Rule fixes R1-R3, in the engine, `optimal.ts` and the Java copy together.
+4. Decide D1-D5, then the remaining small rule fixes.
+5. Parser clean-up, then Force Field and other defenses.
+6. Recovery as an action.
