@@ -9,8 +9,40 @@
  * are exact: damage dice are worked through as probability distributions,
  * after defenses and damage reduction as CombatHero.takeDamage applies them.
  *
- * Not yet modelled: knockback and its damage, the chance a blow stuns or
- * knocks out the opponent so they lose actions, and moving to keep range.
+ * A choice scores
+ *
+ *   hit x harm - returns x threat - END overspent
+ *
+ * where hit is the chance to hit, harm the expected harm of a hit, and
+ * threat the expected harm from the opponent's best attack against the
+ * hero's DCV. "returns" is how many of those attacks to expect before the
+ * hero's next phase. If the opponent has n actions in that time (not
+ * counting one spent unstunning), then
+ *
+ *   returns = n x (1 - hit x down) - hit x stun
+ *
+ * where down is the chance that a hit leaves the opponent unconscious (STUN
+ * 0 or less) or dying (BODY 0 or less), which ends the fight, and stun the
+ * chance that it stuns them (STUN past defenses at least their CON) without
+ * putting them down, which costs them one action. Both come from the same
+ * exact damage odds as harm. Stunning an opponent who is already stunned
+ * gains nothing, since they unstun on their next action either way, so the
+ * stun term is then left out; so is it when n is 0.
+ *
+ * A knockout thus counts twice, on purpose: as harm done (the full 1) and
+ * as harm the hero is spared. These are different things, not one counted
+ * double.
+ *
+ * Not modelled:
+ * - Knockback and its damage, which can also stun or knock out.
+ * - A stunned opponent's halved DCV. In a duel it only helps the hero's
+ *   next attack when the opponent has no action before it, and trying it
+ *   changed one test fight in 1,200. (An opponent already stunned is handled: their
+ *   current, halved DCV is what the hero aims at.)
+ * - A stun whose lost action falls after the hero's next phase (n is 0).
+ *   The next decision does see it, as one action fewer.
+ * - The opponent's blow stunning the hero.
+ * - Moving to keep range.
  */
 import { f32, int, jround } from '../java'
 import { Attack, TARGET_ECV, rangeMod } from './actions'
@@ -131,9 +163,19 @@ function oddsOf(d: Dist): Odds {
   return o
 }
 
-/** Expected progress towards taking the target out from one hit: the same
- * arithmetic as afterDefenses, with the target's numbers looked up once. */
-function expectedHarm(attack: Attack, damageClass: number, target: CombatHero): number {
+/** What one hit can be expected to do. */
+export interface Blow {
+  /** Expected progress towards taking the target out (see the header). */
+  harm: number
+  /** Chance it leaves the target unconscious or dying. */
+  down: number
+  /** Chance it stuns the target without putting them down. */
+  stun: number
+}
+
+/** The odds for one hit: the same arithmetic as afterDefenses, with the
+ * target's numbers looked up once. */
+export function blowOdds(attack: Attack, damageClass: number, target: CombatHero): Blow {
   const stunLeft = Math.max(target.STUN.value, 1)
   const bodyLeft = Math.max(target.BODY.value, 1)
   const defense = attack.defense
@@ -144,7 +186,12 @@ function expectedHarm(attack: Attack, damageClass: number, target: CombatHero): 
   const stunKept = f32(1 - target.stunReductions[defense])
   const half = f32(0.49)
   const odds = oddsOf(rolled(damageClass, attack.isKilling, attack.isStunOnly))
+  const stunValue = target.STUN.value
+  const bodyValue = target.BODY.value
+  const con = target.CON.value
   let harm = 0
+  let down = 0
+  let stunned = 0
   for (let i = 0; i < odds.p.length; i++) {
     let body = odds.body[i] - bodyDefense
     let stun = odds.stun[i] - stunDefense
@@ -156,8 +203,10 @@ function expectedHarm(attack: Attack, damageClass: number, target: CombatHero): 
     if (stun < body) stun = body
     const share = stun / stunLeft > body / bodyLeft ? stun / stunLeft : body / bodyLeft
     harm += odds.p[i] * (share < 1 ? share : 1)
+    if (stun >= stunValue || body >= bodyValue) down += odds.p[i]
+    else if (stun >= con) stunned += odds.p[i]
   }
-  return harm
+  return { harm, down, stun: stunned }
 }
 
 /** Chance that 3d6 rolls at most n (18 always misses). */
@@ -247,7 +296,7 @@ function threat(hero: CombatHero, x: number, DCV: number, harms: Map<string, num
         : 11 + OCV + levels.free - g - DCV
       const key = `${foe.actionsVector.indexOf(a)}|${g}`
       let h = harms.get(key)
-      if (h == null) harms.set(key, (h = expectedHarm(a, f32(a.damageClass + f32(g / 2)), hero)))
+      if (h == null) harms.set(key, (h = blowOdds(a, f32(a.damageClass + f32(g / 2)), hero).harm))
       const harm = hitChance(toHit) * h
       if (harm > worst) worst = harm
     }
@@ -276,7 +325,7 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
   for (const a of attacks) {
     const levels = levelsFor(hero, a)
     const x = hero.x + (a.halfMove ? a.halfMove.distance * a.halfMove.direction : 0)
-    const harmByDamage = new Map<number, number>()
+    const blowByDamage = new Map<number, Blow>()
     const threatByDCV = new Map<number, number>()
     const cost = exhaustion(hero, a)
     for (let o = 0; o <= levels.free; o++) {
@@ -288,14 +337,20 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
             ? 11 + hero.ECV - foe.ECV
             : 11 + baseCV(hero.DEX.value) + a.OCV + o + levels.OCVOnly - foe.DCV
           const damageClass = f32(a.damageClass + f32(g / 2))
-          let harm = harmByDamage.get(g)
-          if (harm == null) harmByDamage.set(g, (harm = expectedHarm(a, damageClass, foe)))
-          score += hitChance(toHit) * harm
+          let blow = blowByDamage.get(g)
+          if (blow == null) blowByDamage.set(g, (blow = blowOdds(a, damageClass, foe)))
+          const hit = hitChance(toHit)
+          score += hit * blow.harm
           if (foeTurns > 0) {
             const DCV = baseCV(hero.DEX.value) + a.DCV + d + levels.DCVOnly
             let danger = threatByDCV.get(DCV)
             if (danger == null) threatByDCV.set(DCV, (danger = threat(hero, x, DCV, foeHarms)))
-            score -= foeTurns * danger
+            // A blow that puts the opponent down costs them every action. One
+            // that stuns them costs one action, unless they are stunned
+            // already: then they unstun on their next action all the same.
+            let turns = foeTurns * (1 - hit * blow.down)
+            if (!foe.stunned) turns -= hit * blow.stun
+            score -= turns * danger
           }
         } else score += a.damageClass // no opponent yet: biggest dice
         const better = best == null || score > best.score + 1e-9

@@ -3,11 +3,12 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { type Action, Damage } from './combat/actions'
+import { type Action, Attack, Damage } from './combat/actions'
 import { Combat } from './combat/combat'
 import { CombatHero, OPTIMAL_ATTACK, RANDOM_ACTION } from './combat/combatHero'
-import { DEFENSES, ENERGY_DEFENSE, PHYSICAL_DEFENSE } from './combat/defense'
-import { afterDefenses, hitChance, optimalAttack, rolled } from './combat/optimal'
+import { DEFENSES, ENERGY_DEFENSE, PHYSICAL_DEFENSE, perDefense } from './combat/defense'
+import { afterDefenses, blowOdds, hitChance, optimalAttack, rolled } from './combat/optimal'
+import { SkillLevels } from './combat/powers'
 import { SamBellParser } from './parser/samBell'
 import { mulberry32, setRandomSource } from './rng'
 
@@ -69,7 +70,92 @@ describe('defense arithmetic', () => {
   })
 })
 
+/** A hero with no defenses or damage reduction, to keep the sums easy. */
+function undefended(index: number): CombatHero {
+  const h = new CombatHero(heroes[index])
+  h.defenses = perDefense()
+  h.stunReductions = perDefense()
+  h.bodyReductions = perDefense()
+  return h
+}
+
+describe('stun and knockout odds', () => {
+  it('match a case worked by hand', () => {
+    // 1d6 against CON 4, STUN 6, BODY 10: a 6 knocks out, a 4 or 5 stuns
+    const target = undefended(0)
+    target.CON.value = 4
+    target.STUN.value = 6
+    target.BODY.value = 10
+    const blow = blowOdds(new Attack('jab', 1, 0), 1, target)
+    expect(blow.down).toBeCloseTo(1 / 6, 12)
+    expect(blow.stun).toBeCloseTo(2 / 6, 12)
+    expect(blow.harm).toBeCloseTo((1 + 2 + 3 + 4 + 5 + 6) / 36, 12) // the roll over 6 STUN
+  })
+
+  it('match what takeDamage does to a real character', () => {
+    setRandomSource(mulberry32(11))
+    const target = new CombatHero(heroes[0])
+    const attack = new Attack('blast', 12, 0)
+    target.STUN.value = 30 // already hurt, so a knockout is possible
+    const blow = blowOdds(attack, 12, target)
+    const [stun, body] = [target.STUN.value, target.BODY.value]
+    const trials = 20000
+    let down = 0
+    let stunned = 0
+    for (let i = 0; i < trials; i++) {
+      const damage = attack.damage()
+      damage.knockback = 0
+      target.takeDamage(damage)
+      if (!target.isActive()) down++
+      else if (target.stunned) stunned++
+      target.STUN.value = stun
+      target.BODY.value = body
+      target.stunned = false
+    }
+    setRandomSource(Math.random)
+    expect(blow.down).toBeGreaterThan(0.05)
+    expect(blow.stun).toBeGreaterThan(0.05)
+    expect(Math.abs(down / trials - blow.down)).toBeLessThan(0.01)
+    expect(Math.abs(stunned / trials - blow.stun)).toBeLessThan(0.01)
+  })
+})
+
 describe('Optimal Attack', () => {
+  it('spends levels on damage rather than DCV when that may stop the return attack', () => {
+    // The hero punches for 2d6 and has 4 levels: each adds 1/2d6, or 1 DCV.
+    // The opponent gets one 6d6 punch back, enough to flatten the hero.
+    function levelsAgainst(foeSTUN: number, foeCON: number) {
+      const hero = undefended(0)
+      const foe = undefended(1)
+      const punch = (h: CombatHero) => h.actionsVector.find((a): a is Attack => a instanceof Attack && a.original === h.strength)!
+      hero.DEX.value = foe.DEX.value = 18
+      hero.SPD.value = 2 // acts on 6 and 12; the opponent on 4, 8 and 12
+      foe.SPD.value = 3
+      new Combat(hero, foe)
+      const levels = new SkillLevels()
+      levels.value = 4
+      hero.parsedPowers = [levels]
+      foe.parsedPowers = []
+      foe.actionsVector = [punch(foe)]
+      punch(hero).damageClass = 2
+      punch(foe).damageClass = 6
+      hero.STUN.value = 10
+      foe.DCV = -10 // the hero can hardly miss, so OCV is no use
+      foe.BODY.value = 100
+      foe.STUN.value = foeSTUN
+      foe.CON.value = foeCON
+      const best = optimalAttack(hero, [punch(hero)])!
+      return { DCV: best.DCVLevels, damage: best.damageLevels }
+    }
+    // no blow can stun or knock out: better to be hard to hit
+    expect(levelsAgainst(1000, 100)).toEqual({ DCV: 4, damage: 0 })
+    // 4d6 knocks out a STUN 14 opponent more often than not
+    expect(levelsAgainst(14, 100)).toEqual({ DCV: 0, damage: 4 })
+    // 4d6 nearly always stuns a CON 10 opponent, costing them that punch
+    expect(levelsAgainst(1000, 10)).toEqual({ DCV: 0, damage: 4 })
+  })
+
+
   /** Share of fights won by side 0, over many matchups and both sides. */
   function winShare(choice0: Action, choice1: Action): number {
     let wins = 0

@@ -89,7 +89,7 @@ Original steps:
 - Save edited and new heroes locally (browser storage, file export).
 - Parse more powers and disadvantages.
 
-### Optimal Attack (first version done, 2026-12-21)
+### Optimal Attack (first version and stretch goal 1 done, 2026-12-21)
 
 A strategy choice alongside Random Attack, Biggest Attack and Random Action
 (`web/src/engine/combat/optimal.ts`). It picks the attack and the split of
@@ -101,11 +101,22 @@ removes, capped at 1; damage odds are exact, after defenses and damage
 reduction. In seeded test fights it wins about 59% against each of the
 other strategies.
 
+Stretch goal 1 (done): the harm expected from the opponent is scaled down
+by the chance the hero's blow stops it. A blow that leaves the opponent
+unconscious or dying removes all their actions before the hero's next
+phase; one that stuns them (STUN past defenses at least their CON) removes
+one, unless they are already stunned. The chances come from the same exact
+damage odds. Measured over 1,200 seeded fights against the previous
+version, it changed about 1 decision in 200 and the result of 36 fights,
+winning 25 of those and losing 11 (51.2% of fights overall). Against the
+other strategies the win shares are unchanged within the noise of the test.
+
 Not yet modelled:
-- Knockback, and the damage it does.
-- Stretch goal 1: the chance the hero's blow leaves the opponent stunned,
-  unconscious or dying, so they lose actions and the hero needn't defend
-  against them.
+- Knockback, and the damage it does (which can also stun or knock out).
+- A stunned opponent's halved DCV on the hero's following attack, and a
+  stun whose lost action falls after the hero's next phase. Both were
+  tried and between them changed one fight in 1,200, so were left out.
+- The opponent's blow stunning the hero.
 - Stretch goal 2: when the hero's ranged attack is relatively better than
   the opponent's and the hero is faster, half-moving away and shooting, or
   full-moving away and shooting on alternate phases.
