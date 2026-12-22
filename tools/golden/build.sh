@@ -38,6 +38,9 @@ sed -i 's/for(int j=NUMBER_SPECIAL_ACTIONS; j<v.size()-1; ++j)/for(int j=NUMBER_
 grep -q 'j<v.size(); ++j' hero/combat/CombatHero.java || { echo "findActions patch failed" >&2; exit 1; }
 sed -i 's/!(p instanceof MovementPower))$/!(p instanceof MovementPower) \&\& p != strength)/' hero/combat/CombatHero.java
 grep -q 'p != strength)' hero/combat/CombatHero.java || { echo "reinitialize patch failed" >&2; exit 1; }
+# 7. "versus" is abbreviated "vs." in attack descriptions (the original wrote "v.s.")
+sed -i 's/" v\.s\. "/" vs. "/' hero/combat/Attack.java
+[ "$(grep -c '" vs\. "' hero/combat/Attack.java)" = 2 ] || { echo "vs. patch failed" >&2; exit 1; }
 
 javac -nowarn -encoding ISO-8859-1 -d "$BUILD/classes" \
   hero/*.java hero/combat/*.java hero/parser/*.java Golden.java 2>&1 | grep -v '^Note' || true

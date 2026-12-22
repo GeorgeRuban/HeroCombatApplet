@@ -134,14 +134,14 @@ export class Attack extends Action {
       backEnd = substr(actionString, endMartial)
       buf += '\t' + diceString(this.damageClass, this.isKilling)
       if (!this.isMartial || (this.defense !== PHYSICAL_DEFENSE && this.defense !== RESISTANT_PHYSICAL_DEFENSE)) {
-        buf += ' v.s. ' + defenseName(this.defense)
+        buf += ' vs. ' + defenseName(this.defense)
       }
     } else {
       const nameIndex = actionString.indexOf(this.name)
       buf = substr(actionString, 0, nameIndex)
       backEnd = substr(actionString, nameIndex + this.name.length)
       buf += diceString(this.damageClass, this.isKilling)
-      buf += ' ' + this.name + ' v.s. ' + defenseName(this.defense)
+      buf += ' ' + this.name + ' vs. ' + defenseName(this.defense)
     }
     if (this.defense <= ENERGY_DEFENSE && this.isStunOnly) buf += ', STUN Only'
     if (this.defense > ENERGY_DEFENSE && !this.isStunOnly && !this.isKilling) buf += ', Does BODY'

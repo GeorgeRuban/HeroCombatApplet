@@ -45,7 +45,7 @@ export function CombatLog({ combat, sideOf }: { combat: Combat | null; sideOf: (
   return (
     <div className="log" aria-live="polite" ref={box}>
       <p className="versus">
-        <span className={`side-${sideOf(hero1.name)}`}>{hero1.name}</span> versus{' '}
+        <span className={`side-${sideOf(hero1.name)}`}>{hero1.name}</span> vs.{' '}
         <span className={`side-${sideOf(hero2.name)}`}>{hero2.name}</span>
       </p>
       {combat.narration.entries.map((e, i) => {
