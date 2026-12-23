@@ -6,18 +6,30 @@
  * number on every change and React re-renders from it.
  */
 import { Combat } from '../engine/combat/combat'
-import { CombatHero, RANDOM_ACTION, SPECIAL_ACTIONS } from '../engine/combat/combatHero'
-import type { Action } from '../engine/combat/actions'
+import { CombatHero, SPECIAL_ACTIONS } from '../engine/combat/combatHero'
+import { type Action, Attack, Move } from '../engine/combat/actions'
+import { averageDamage, hitChance, toHitRoll } from '../engine/combat/optimal'
 import { Hero } from '../engine/hero'
+import { f32 } from '../engine/java'
 import { actionMs, DEFAULT_SPEED, SPEEDS } from './pacing'
 
 const SOUND_KEY = 'hero-combat-sound'
+const ODDS_KEY = 'hero-combat-odds'
 
-function readSoundSetting(): boolean {
+/** An on/off setting, on unless it was turned off. */
+function readSetting(key: string): boolean {
   try {
-    return localStorage.getItem(SOUND_KEY) !== 'off'
+    return localStorage.getItem(key) !== 'off'
   } catch {
     return true
+  }
+}
+
+function saveSetting(key: string, on: boolean): void {
+  try {
+    localStorage.setItem(key, on ? 'on' : 'off')
+  } catch {
+    // storage unavailable (private mode): just don't remember it
   }
 }
 import { LineReader, SamBellParser, toSamBell } from '../engine/parser/samBell'
@@ -30,15 +42,15 @@ export interface Side {
   /** Roster entry the hero was made from. */
   source: Hero | null
   tab: Tab
-  group: string | null
-  /** Index of the selected strategy in hero.currentActionsVector. */
+  /** Index of the choice (a strategy or an action) in
+   * hero.currentActionsVector; -1 if the chosen action isn't possible now. */
   strategyIndex: number
   editText: string
   editError: string | null
 }
 
 function newSide(): Side {
-  return { hero: null, source: null, tab: 'select', group: null, strategyIndex: -1, editText: '', editError: null }
+  return { hero: null, source: null, tab: 'select', strategyIndex: -1, editText: '', editError: null }
 }
 
 export class Arena {
@@ -68,10 +80,6 @@ export class Arena {
     return [...new Set(this.roster.map((h) => h.group))]
   }
 
-  heroesIn(group: string | null): Hero[] {
-    return this.roster.filter((h) => h.group === group)
-  }
-
   /** Replaces the roster with heroes parsed from Sam Bell text. */
   loadRoster(text: string): void {
     const { heroes, error } = new SamBellParser().readAll(text)
@@ -82,8 +90,6 @@ export class Arena {
     this.combatSides.clear()
     this.message = null
     this.sides = [newSide(), newSide()]
-    const first = this.groups()[0] ?? null
-    this.sides.forEach((s) => (s.group = first))
     this.changed()
   }
 
@@ -94,11 +100,6 @@ export class Arena {
     this.loadError = error ? `Read ${heroes.length} heroes, then: ${error.message}` : null
     this.changed()
     return heroes.length
-  }
-
-  setGroup(side: number, group: string): void {
-    this.sides[side].group = group
-    this.changed()
   }
 
   setTab(side: number, tab: Tab): void {
@@ -115,7 +116,6 @@ export class Arena {
   selectHero(side: number, h: Hero): void {
     const s = this.sides[side]
     s.source = h
-    s.group = h.group
     s.hero = new CombatHero(h)
     s.editText = h.text ?? ''
     s.editError = null
@@ -128,9 +128,10 @@ export class Arena {
     const hero = s.hero
     if (!hero) return
     const actions = hero.findActions()
-    let i = actions.findIndex((a) => hero.actionChoice.equals(a))
-    if (i < 0) i = actions.findIndex((a) => RANDOM_ACTION.equals(a))
-    s.strategyIndex = i
+    const choice = hero.actionChoice
+    // a move is made again at whatever distance suits (see selectAction)
+    const wanted = choice instanceof Move ? hero.getMove(choice.direction) : choice
+    s.strategyIndex = actions.findIndex((a) => wanted?.equals(a))
     hero.selectAction(hero.actionChoice)
   }
 
@@ -139,6 +140,47 @@ export class Arena {
     if (!s.hero) return
     s.strategyIndex = index
     s.hero.selectActionAt(index)
+    this.changed()
+  }
+
+  /** The strategy in charge, or null if the player chooses the actions. */
+  strategy(side: number): Action | null {
+    const choice = this.sides[side].hero?.actionChoice
+    return SPECIAL_ACTIONS.find((a) => a === choice) ?? null
+  }
+
+  /** The player takes over from a strategy, starting from what it had planned. */
+  takeOver(side: number): void {
+    const hero = this.sides[side].hero
+    if (!hero || this.strategy(side) == null) return
+    const planned = hero.currentActionsVector.findIndex((a) => a === hero.action)
+    const index = planned >= 0 ? planned : SPECIAL_ACTIONS.length
+    if (index < hero.currentActionsVector.length) this.chooseStrategy(side, index)
+  }
+
+  /** Chance to hit the other side's hero as things stand, and the average
+   * damage of a hit; null without an opponent. Counts the skill levels the
+   * player assigned, but not those a strategy may assign. */
+  odds(side: number, attack: Attack): { hit: number; STUN: number; BODY: number } | null {
+    const hero = this.sides[side].hero
+    const foe = this.sides[1 - side].hero
+    if (!hero || !foe) return null
+    const levels = hero.levelsFor(attack)
+    const usable = this.strategy(side) == null ? levels.free : 0
+    const OCV = Math.min(hero.OCVLevels, usable)
+    const damage = Math.min(hero.damageLevels, usable - OCV)
+    return {
+      hit: hitChance(toHitRoll(hero, attack, OCV + levels.OCVOnly, foe)),
+      ...averageDamage(attack, f32(attack.damageClass + f32(damage / 2)), foe),
+    }
+  }
+
+  /** Whether to show those odds, remembered between visits. */
+  showOdds: boolean = readSetting(ODDS_KEY)
+
+  toggleOdds(): void {
+    this.showOdds = !this.showOdds
+    saveSetting(ODDS_KEY, this.showOdds)
     this.changed()
   }
 
@@ -242,6 +284,7 @@ export class Arena {
       if (step === 'phase') combat.nextAction()
       else if (step === 'round') combat.nextRound()
       else combat.nextTurn()
+      combat.finished() // announces the result, if that ended it
     }
     this.afterFighting()
   }
@@ -280,15 +323,11 @@ export class Arena {
   }
 
   /** Sound effects on or off, remembered between visits. */
-  soundOn: boolean = readSoundSetting()
+  soundOn: boolean = readSetting(SOUND_KEY)
 
   toggleSound(): void {
     this.soundOn = !this.soundOn
-    try {
-      localStorage.setItem(SOUND_KEY, this.soundOn ? 'on' : 'off')
-    } catch {
-      // storage unavailable (private mode): just don't remember it
-    }
+    saveSetting(SOUND_KEY, this.soundOn)
     this.changed()
   }
 

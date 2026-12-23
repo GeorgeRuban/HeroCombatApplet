@@ -162,6 +162,17 @@ function oddsOf(d: Dist): Odds {
   return o
 }
 
+/** Average STUN and BODY one hit does, after defenses (without knockback). */
+export function averageDamage(attack: Attack, damageClass: number, target: CombatHero): { STUN: number; BODY: number } {
+  const average = { STUN: 0, BODY: 0 }
+  for (const [key, p] of rolled(damageClass, attack.isKilling, attack.isStunOnly)) {
+    const [stun, body] = afterDefenses(target, Math.floor(key / KEY), key % KEY, attack.defense, attack.isKilling)
+    average.STUN += p * stun
+    average.BODY += p * body
+  }
+  return average
+}
+
 /** What one hit can be expected to do. */
 export interface Blow {
   /** Expected progress towards taking the target out (see the header). */
@@ -225,6 +236,14 @@ export function hitChance(toHit: number): number {
 // ---- characters -------------------------------------------------------
 
 const baseCV = (characteristic: number) => jround(f32(characteristic / 3))
+
+/** What a hero needs to roll, or less, on 3d6 to hit with an attack as it is
+ * now aimed, using this many skill levels for OCV (which mental attacks can't use). */
+export function toHitRoll(hero: CombatHero, a: Attack, OCVLevels: number, foe: CombatHero): number {
+  return a.target === TARGET_ECV
+    ? 11 + baseCV(hero.EGO.value) - foe.ECV
+    : 11 + baseCV(hero.DEX.value) + a.OCV + OCVLevels - foe.DCV
+}
 
 /** How many times the opponent can act before the hero's next phase, after
  * the hero acts now (losing one action to unstunning if stunned). */
@@ -312,13 +331,10 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
         const g = levels.free - o - d
         let score = -cost
         if (foe) {
-          const toHit = a.target === TARGET_ECV
-            ? 11 + hero.ECV - foe.ECV
-            : 11 + baseCV(hero.DEX.value) + a.OCV + o + levels.OCVOnly - foe.DCV
           const damageClass = f32(a.damageClass + f32(g / 2))
           let blow = blowByDamage.get(g)
           if (blow == null) blowByDamage.set(g, (blow = blowOdds(a, damageClass, foe)))
-          const hit = hitChance(toHit)
+          const hit = hitChance(toHitRoll(hero, a, o + levels.OCVOnly, foe))
           score += hit * blow.harm
           if (foeTurns > 0) {
             const DCV = baseCV(hero.DEX.value) + a.DCV + d + levels.DCVOnly

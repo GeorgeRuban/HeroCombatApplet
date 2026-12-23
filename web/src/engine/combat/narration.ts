@@ -1,7 +1,8 @@
 /** Collects combat commentary. `text` is byte-for-byte what the original
- * applet printed; `entries` carries the same content in structured form
- * for the UI (headers, prose, and "comic frame" hex strips), plus an
- * 'action' entry per hero action that the combat strip animates. */
+ * applet printed. `entries` is what the UI shows: headers, "comic frame" hex
+ * strips, prose, and an 'action' entry per hero action. An action's facts are
+ * recorded in its entry, which the log sums up and the combat strip animates,
+ * so its prose is only in `text`. */
 
 export interface FrameMarker {
   /** Letter used for the hero in the ASCII frame. */
@@ -28,9 +29,20 @@ export type ActionStep =
   | {
     kind: 'attack'; who: string; target: string; from: number; to: number
     ranged: boolean; hit: boolean; projectile: 'ray' | 'missile'; overshoot: number
+    /** What was needed, or less, on 3d6, and what was rolled. */
+    needs: number; roll: number
+    /** Damage rolled, before defenses, if it hit. */
+    rolled: { STUN: number; BODY: number } | null
   }
-  /** Took damage (from an attack or from knockback / knockdown). */
-  | { kind: 'hit'; who: string; stunned: boolean }
+  /** Took this much damage, after defenses: from an attack, from being knocked
+   * back or down, or from overspending END. */
+  | {
+    kind: 'hit'; who: string; cause: 'attack' | 'knockback' | 'END'; STUN: number; BODY: number
+    /** This blow did enough to stun. */
+    stuns: boolean
+    /** They are stunned now, by this blow or an earlier one. */
+    stunned: boolean
+  }
   /** Knocked down where they stand. */
   | { kind: 'knockdown'; who: string }
   /** Spent the phase recovering from being stunned. */
@@ -42,6 +54,20 @@ export interface ActionEvent {
   round: number
   phase: number
   actor: string
+  /** What was done; null if the phase went on unstunning. */
+  action: {
+    name: string
+    /** A full move, rather than something done after an optional half move. */
+    isMove: boolean
+    /** Damage dice, for an attack. */
+    dice: string | null
+    /** Skill levels used. */
+    levels: { OCV: number; DCV: number; damage: number }
+  } | null
+  /** END spent, how much of it the hero didn't have, and whether this used up the last of it. */
+  END: { spent: number; over: number; exhausted: boolean }
+  /** Charges left after using one, if it uses charges. */
+  charges: number | null
   start: HexPosition[]
   steps: ActionStep[]
   /** Positions afterwards; set when the action ends. */
@@ -60,6 +86,7 @@ export class Narration {
 
   print(s: string): void {
     this.text += s
+    if (this.current) return
     const last = this.entries[this.entries.length - 1]
     if (last && last.kind === 'text') last.text += s
     else this.entries.push({ kind: 'text', text: s })
@@ -74,12 +101,15 @@ export class Narration {
     this.entries.push({ kind: 'header', round, phase })
   }
 
-  /** The action in progress, if any. */
-  private current: ActionEvent | null = null
+  /** The action in progress, if any, for the engine to fill in. */
+  current: ActionEvent | null = null
 
   /** Starts recording a hero's action (adds no text). */
   beginAction(round: number, phase: number, actor: string, positions: HexPosition[]): void {
-    this.current = { kind: 'action', round, phase, actor, start: positions, steps: [], end: positions }
+    this.current = {
+      kind: 'action', round, phase, actor, action: null, END: { spent: 0, over: 0, exhausted: false }, charges: null,
+      start: positions, steps: [], end: positions,
+    }
     this.entries.push(this.current)
   }
 

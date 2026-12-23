@@ -2,7 +2,7 @@
 import { Hero } from '../hero'
 import { IndexOutOfBoundsError, IllegalArgumentError, MAX_INT, charAt, f32, idiv, int, jround } from '../java'
 import { dieRoll, random } from '../rng'
-import { Action, Attack, Damage, Move, TARGET_ECV } from './actions'
+import { Action, Attack, Damage, Move, TARGET_ECV, diceString } from './actions'
 import {
   ENERGY_DEFENSE, FLASH_DEFENSE, NO_NORMAL_DEFENSE, PHYSICAL_DEFENSE, POWER_DEFENSE,
   RESISTANT_PHYSICAL_DEFENSE, isResistant, nonResistant, perDefense,
@@ -428,6 +428,20 @@ export class CombatHero extends Hero {
       DCV: action.DCV + this.DCVLevels + this.DCVOnlyLevels,
     }
 
+    const event = this.commentStream?.current
+    if (event) {
+      event.action = {
+        name: action.name,
+        isMove: action instanceof Move,
+        dice: action instanceof Attack ? diceString(action.damageClass, action.isKilling) : null,
+        levels: {
+          OCV: this.OCVLevels + this.OCVOnlyLevels,
+          DCV: this.DCVLevels + this.DCVOnlyLevels,
+          damage: this.damageLevels,
+        },
+      }
+    }
+
     if (action.halfMove != null) {
       this.comment(`${this.name} half-moves`)
       this.moveBy(action.halfMove)
@@ -482,14 +496,15 @@ export class CombatHero extends Hero {
 
     // 3 always hits, 18 always misses
     const hit = (roll <= toHit || roll === 3) && roll < 18
+    const damage = hit ? attack.damage(this.damageLevels) : null
     this.commentStream?.step({
       kind: 'attack', who: this.name, target: target.name, from: this.x, to: target.x,
       ranged: attack.range > 0, hit, projectile: projectileOf(attack), overshoot: int(attack.damageClass) + 1,
+      needs: toHit, roll, rolled: damage && { STUN: damage.STUN, BODY: damage.BODY },
     })
-    if (hit) {
+    if (damage) {
       this.commentln('; hits!')
       const hitloc = target.x
-      const damage = attack.damage(this.damageLevels)
       if (attack.range > 0 || !this.useKnockdown) damage.direction = this.direction
       this.comment(`${this.name} does ${damage.toString()}; `)
       target.actionBuf = buf
@@ -516,6 +531,7 @@ export class CombatHero extends Hero {
     this.spendEndurance(action.enduranceCost)
     if (action.chargesLeft() > 0) {
       action.spendCharge()
+      if (this.commentStream?.current) this.commentStream.current.charges = action.chargesLeft()
       this.commentln(`${this.name}'s ${action.name} is down to ${action.chargesLeft()} charges.`)
       if (action.chargesLeft() === 0 && this.actionChoice === action) this.actionChoice = RANDOM_ACTION
     }
@@ -526,6 +542,12 @@ export class CombatHero extends Hero {
     if (spent <= 0) return
     this.comment(`${this.name} spends ${spent} END`)
     this.END.value -= spent
+    const event = this.commentStream?.current
+    if (event) {
+      event.END.spent += spent
+      event.END.over += Math.max(0, -this.END.value)
+      if (this.END.value <= 0 && this.END.value + spent > 0) event.END.exhausted = true
+    }
     if (this.END.value <= 0) {
       if (this.END.value + spent > 0) this.comment(`; ${this.name} is exhausted`)
       const over = -this.END.value
@@ -535,14 +557,14 @@ export class CombatHero extends Hero {
         // no defense against this, so undo damage reduction in advance
         damage.STUN = int(f32(damage.STUN / f32(1 - this.stunReductions[damage.defense])) + 0.5)
         damage.BODY = damage.knockback = 0
-        this.takeDamageAfterDefenses(damage)
+        this.takeDamageAfterDefenses(damage, 'END')
       } else this.commentln('.')
       this.END.value = 0 // Sam Bell's requested fix
     } else this.commentln('.')
   }
 
   /** Takes damage before defenses. */
-  takeDamage(damage: Damage): void {
+  takeDamage(damage: Damage, cause: 'attack' | 'knockback' = 'attack'): void {
     damage.BODY -= this.defenses[damage.defense]
     // killing attack vs any resistant defense: the whole defense counts vs STUN
     if (damage.isKilling && isResistant(damage.defense) && this.defenses[damage.defense] > 0) {
@@ -552,11 +574,11 @@ export class CombatHero extends Hero {
     }
     if (damage.BODY < 0) damage.BODY = 0
     if (damage.STUN < damage.BODY) damage.STUN = damage.BODY
-    this.takeDamageAfterDefenses(damage)
+    this.takeDamageAfterDefenses(damage, cause)
   }
 
   /** Takes damage that defenses don't apply to (damage reduction still does). */
-  takeDamageAfterDefenses(damage: Damage): void {
+  takeDamageAfterDefenses(damage: Damage, cause: 'attack' | 'knockback' | 'END' = 'attack'): void {
     const r = (x: number, red: number) => int(f32(f32(x * f32(1 - red)) + f32(0.49)))
     damage.BODY = r(damage.BODY, this.bodyReductions[damage.defense])
     damage.STUN = r(damage.STUN, this.stunReductions[damage.defense])
@@ -572,7 +594,10 @@ export class CombatHero extends Hero {
       this.stunned = true
     }
     this.commentln('.')
-    this.commentStream?.step({ kind: 'hit', who: this.name, stunned: this.stunned })
+    this.commentStream?.step({
+      kind: 'hit', who: this.name, cause, STUN: damage.STUN, BODY: damage.BODY,
+      stuns: damage.STUN > this.CON.value, stunned: this.stunned,
+    })
     if (damage.knockback !== 0) {
       if (damage.direction !== 0) {
         this.comment('The knockback')
@@ -584,7 +609,7 @@ export class CombatHero extends Hero {
       const kb = new Damage(idiv(damage.knockback, 2))
       kb.knockback = 0
       this.comment(` does ${kb.toString()}; `)
-      this.takeDamage(kb)
+      this.takeDamage(kb, 'knockback')
     }
   }
 

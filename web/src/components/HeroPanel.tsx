@@ -1,22 +1,22 @@
 import type { Arena, Tab } from '../app/arena'
 import { CombatStats } from './CombatStats'
+import { HeroPicker } from './HeroPicker'
 import { HeroSheet } from './HeroSheet'
-import { ListPicker } from './ListPicker'
 
 const TABS: { id: Tab; label: string }[] = [
-  { id: 'select', label: 'Select Hero' },
-  { id: 'combat', label: 'Combat Stats' },
-  { id: 'edit', label: 'Edit Hero' },
+  { id: 'select', label: 'Character' },
+  { id: 'combat', label: 'Combat' },
+  { id: 'edit', label: 'Edit' },
 ]
 
 /** One combatant: the applet's HeroLister. */
 export function HeroPanel({ arena, side }: { arena: Arena; side: number }) {
   const s = arena.sides[side]
-  const groups = arena.groups()
-  const heroes = arena.heroesIn(s.group)
 
   return (
     <section className={`panel side-${side}`} aria-label={`Combatant ${side + 1}`}>
+      <HeroPicker groups={arena.groups()} roster={arena.roster} selected={s.source} onPick={(h) => arena.selectHero(side, h)} />
+
       <div className="tabs" role="tablist">
         {TABS.map((t) => (
           <button
@@ -33,19 +33,7 @@ export function HeroPanel({ arena, side }: { arena: Arena; side: number }) {
       </div>
 
       {s.tab === 'select' && (
-        <div className="select-view">
-          <div className="pickers">
-            <ListPicker label="Group" items={groups} selected={s.group} render={(g) => g} onPick={(g) => arena.setGroup(side, g)} />
-            <ListPicker
-              label="Hero"
-              items={heroes}
-              selected={s.source}
-              render={(h) => <>{h.name} <span className="hero-cost">({h.cost})</span></>}
-              onPick={(h) => arena.selectHero(side, h)}
-            />
-          </div>
-          {s.hero ? <HeroSheet hero={s.hero} /> : <p className="empty">Pick a group, then a hero.</p>}
-        </div>
+        s.hero ? <HeroSheet hero={s.hero} /> : <p className="empty">Choose a hero to see their character sheet.</p>
       )}
 
       {s.tab === 'combat' && s.hero && <CombatStats arena={arena} side={side} />}
