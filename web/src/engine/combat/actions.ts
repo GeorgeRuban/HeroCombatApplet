@@ -14,7 +14,8 @@ export class Action {
   original: ActionPower | null = null
   enduranceCost: number
   DCV = 0
-  OCV = 0
+  /** OCV modifier before any half move or range penalty: see OCV. */
+  baseOCV = 0
   isMartial = false
   /** Half move made before the action, if any (costs -1 OCV). */
   halfMove: Move | null = null
@@ -22,6 +23,11 @@ export class Action {
   constructor(name: string, enduranceCost = 1) {
     this.name = name
     this.enduranceCost = enduranceCost
+  }
+
+  /** OCV modifier as things stand. */
+  get OCV(): number {
+    return this.baseOCV - (this.halfMove != null ? 1 : 0)
   }
 
   spendCharge(): void {
@@ -33,28 +39,12 @@ export class Action {
     return this.original != null ? this.original.charges : -1
   }
 
-  setHalfMove(halfMove: Move | null): void {
-    if (this.halfMove != null) ++this.OCV
-    if (halfMove != null) this.OCV--
-    this.halfMove = halfMove
-  }
-
-  copy(orig: Action): void {
-    this.name = orig.name
-    this.original = orig.original
-    this.enduranceCost = orig.enduranceCost
-    this.DCV = orig.DCV
-    this.OCV = orig.OCV
-    this.isMartial = orig.isMartial
-    this.halfMove = orig.halfMove
-  }
-
   equals(o: unknown): boolean {
     if (!(o instanceof Action)) return false
     return this.name === o.name
       && this.enduranceCost === o.enduranceCost
       && this.DCV === o.DCV
-      && this.OCV + (this.halfMove != null ? 1 : 0) === o.OCV + (o.halfMove != null ? 1 : 0)
+      && this.baseOCV === o.baseOCV
       && this.isMartial === o.isMartial
   }
 
@@ -76,8 +66,6 @@ export class Action {
 /** To-hit targets. */
 export const TARGET_DCV = 0
 export const TARGET_ECV = 1
-/** Area effect: not yet implemented. */
-export const TARGET_HEX = 2
 
 /** Damage dice text for a damage class, e.g. "8 1/2d6" or "2d6+1K". */
 export function diceString(dice: number, isKilling = false): string {
@@ -112,7 +100,7 @@ export class Attack extends Action {
   noKnockback = false
   /** Max range in hexes; MAX_INT for line of sight. */
   range = 0
-  /** Distance the attack is being used at. */
+  /** Distance the attack is being used at, after any half move. */
   distance = 0
   noRangeMod = false
   defense: Defense = PHYSICAL_DEFENSE
@@ -151,25 +139,22 @@ export class Attack extends Action {
     return buf + backEnd
   }
 
-  /** Sets the OCV range penalty for a target at this distance before any
-   * half move. Throws if out of range. */
-  setDistance(distance: number): void {
-    if (this.halfMove != null) distance -= this.halfMove.distance
+  override get OCV(): number {
+    return super.OCV + (this.noRangeMod ? 0 : rangeMod(this.distance))
+  }
+
+  /** Aims at a target this far away, after a half move if one is needed.
+   * Throws if out of range. */
+  aim(distance: number, halfMove: Move | null): void {
+    if (halfMove != null) distance -= halfMove.distance
     if (distance > this.range) throw new IllegalArgumentError(`range ${distance} > maximum ${this.range}`)
-    if (this.noRangeMod) return
-    this.OCV += rangeMod(distance)
-    this.OCV -= rangeMod(this.distance)
+    this.halfMove = halfMove
     this.distance = distance
   }
 
-  /** The OCV modifier without the current range penalty and half move. */
-  baseOCV(): number {
-    return this.OCV - (this.noRangeMod ? 0 : rangeMod(this.distance)) + (this.halfMove != null ? 1 : 0)
-  }
-
-  /** Rolls damage for a successful hit. */
-  damage(): Damage {
-    const d = new Damage(this.damageClass, this.defense, this.isKilling)
+  /** Rolls damage for a successful hit; each skill level used for damage adds 1/2 die. */
+  damage(levels = 0): Damage {
+    const d = new Damage(f32(this.damageClass + f32(levels / 2)), this.defense, this.isKilling)
     if (this.isStunOnly) d.BODY = d.knockback = 0
     else if (this.noKnockback) d.knockback = 0
     else if (this.isMartial) {
@@ -192,16 +177,9 @@ export class Attack extends Action {
     return 0
   }
 
-  /** Whether this is the same attack, whatever distance each is set for. (The
-   * original compared them by changing this one's distance and back, which
-   * left the wrong range penalty when there was a half move.) */
+  /** Whether this is the same attack, whatever distance each is aimed at. */
   override equals(o: unknown): boolean {
-    if (!(o instanceof Attack)) return false
-    return this.name === o.name
-      && this.enduranceCost === o.enduranceCost
-      && this.DCV === o.DCV
-      && this.baseOCV() === o.baseOCV()
-      && this.isMartial === o.isMartial
+    return o instanceof Attack && super.equals(o)
       && this.damageClass === o.damageClass
       && this.isKilling === o.isKilling
       && this.isStunOnly === o.isStunOnly
@@ -238,10 +216,6 @@ export class Move extends Action {
     if (this.DCV >= m.DCV && this.enduranceCost <= m.enduranceCost) return 1
     if (this.DCV <= m.DCV && this.enduranceCost >= m.enduranceCost) return -1
     return 0
-  }
-
-  override setHalfMove(halfMove: Move | null): void {
-    if (halfMove != null) throw new IllegalArgumentError(`${this.toString()}: move can't have preceding halfMove.`)
   }
 
   override equals(o: unknown): boolean {

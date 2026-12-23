@@ -41,11 +41,10 @@ describe('a rematch', () => {
   it("starts without the last fight's levels in OCV and DCV, but keeps them planned", () => {
     const { hero } = duel()
     const { OCV, DCV } = hero
-    hero.hasActed = true
-    hero.assignSkillLevels(0, 0, 0)
+    hero.stance = { OCV: 2, actionDCV: 0, levelDCV: 3 }
     hero.OCVLevels = 2
     hero.DCVLevels = 3
-    expect([hero.calculateOCV(), hero.calculateDCV()]).toEqual([OCV + 2, DCV + 3])
+    expect([hero.OCV, hero.DCV]).toEqual([OCV + 2, DCV + 3])
     hero.reinitialize()
     expect([hero.OCV, hero.DCV]).toEqual([OCV, DCV])
     expect([hero.OCVLevels, hero.DCVLevels]).toEqual([2, 3])
@@ -99,7 +98,7 @@ describe('movement', () => {
     jets.charges = 1
     hero.parsedPowers = [jets, run]
     foe.x = hero.x + hero.direction * 500 // too far for anything but a move
-    hero.actionsVector = hero.actionsVector.map((a) => (a instanceof Move ? hero.getMove(a.direction) : a))
+    hero.actionsVector = hero.actionsVector.map((a) => (a instanceof Move ? hero.getMove(a.direction)! : a))
     const move = () => hero.findActions().find((a) => a instanceof Move)?.name
     expect(move()).toBe('Jets')
     jets.charges = 0

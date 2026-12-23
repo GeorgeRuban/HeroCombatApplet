@@ -13,6 +13,8 @@ export class ParsedPower extends Power {
   enduranceCost = 0
   /** Charges remaining, -1 if the power doesn't use charges. */
   charges = -1
+  /** Charges at the start of a fight. */
+  fullCharges = -1
 
   shortForm(): string {
     let buf = `${this.name}`
@@ -24,19 +26,6 @@ export class ParsedPower extends Power {
   /** Parsed form, then the original text in braces on the next line. */
   override toString(): string {
     return `${this.cost}${this.multipowerSlot}\t${this.shortForm()}\n\t{${this.text}}`
-  }
-
-  override clone(): ParsedPower {
-    const p = new ParsedPower()
-    p.copyParsed(this)
-    return p
-  }
-
-  copyParsed(p: ParsedPower): void {
-    this.copyPower(p)
-    this.name = p.name
-    this.enduranceCost = p.enduranceCost
-    this.charges = p.charges
   }
 }
 
@@ -51,34 +40,20 @@ export class ActionPower extends ParsedPower {
   }
 
   getAction(): Action {
-    return this.baseAction()
+    return this.setUp(new Action(this.name as string, this.enduranceCost))
   }
 
-  /** ActionPower.getAction(), callable non-virtually like Java's super.getAction(). */
-  protected baseAction(): Action {
-    const a = new Action(this.name as string, this.enduranceCost)
+  /** Fills in what every action takes from its power. */
+  protected setUp<T extends Action>(a: T): T {
     a.original = this
     a.isMartial = this.isMartial
-    a.OCV = this.OCV
+    a.baseOCV = this.OCV
     a.DCV = this.DCV
     return a
   }
 
   override shortForm(): string {
     return this.getAction().toString()
-  }
-
-  override clone(): ActionPower {
-    const p = new ActionPower()
-    p.copyActionPower(this)
-    return p
-  }
-
-  copyActionPower(p: ActionPower): void {
-    this.copyParsed(p)
-    this.OCV = p.OCV
-    this.DCV = p.DCV
-    this.isMartial = p.isMartial
   }
 }
 
@@ -99,34 +74,9 @@ export class AttackPower extends ActionPower {
   }
 
   override getAction(): Action {
-    const a = new Attack(this.name as string, this.damageClass, this.enduranceCost)
-    a.copy(this.baseAction())
-    a.defense = this.defense
-    a.target = this.target
-    a.isKilling = this.isKilling
-    a.isStunOnly = this.isStunOnly
-    a.range = this.range
-    a.noRangeMod = this.noRangeMod
-    a.noKnockback = this.noKnockback
-    return a
-  }
-
-  override clone(): AttackPower {
-    const p = new AttackPower(this.name)
-    p.copyAttackPower(this)
-    return p
-  }
-
-  copyAttackPower(p: AttackPower): void {
-    this.copyActionPower(p)
-    this.damageClass = p.damageClass
-    this.defense = p.defense
-    this.target = p.target
-    this.isKilling = p.isKilling
-    this.isStunOnly = p.isStunOnly
-    this.range = p.range
-    this.noRangeMod = p.noRangeMod
-    this.noKnockback = p.noKnockback
+    const { damageClass, defense, target, isKilling, isStunOnly, range, noRangeMod, noKnockback } = this
+    const a = this.setUp(new Attack(this.name as string, damageClass, this.enduranceCost))
+    return Object.assign(a, { defense, target, isKilling, isStunOnly, range, noRangeMod, noKnockback })
   }
 }
 
@@ -148,8 +98,7 @@ export class MovementPower extends ActionPower {
   }
 
   private makeMove(distance: number, direction: number): Move {
-    const m = new Move(this.name as string, distance, direction)
-    m.copy(this.baseAction())
+    const m = this.setUp(new Move(this.name as string, distance, direction))
     // END in proportion to the distance moved (float math, Java rounding)
     m.enduranceCost = jround(f32(f32(m.distance / this.distance) * this.enduranceCost))
     return m
@@ -164,13 +113,6 @@ export class MovementPower extends ActionPower {
     const half = idiv(this.distance + 1, 2)
     if (distance > half) distance = half
     return this.makeMove(distance, direction)
-  }
-
-  override clone(): MovementPower {
-    const m = new MovementPower(this.name as string)
-    m.copyActionPower(this)
-    m.distance = this.distance
-    return m
   }
 }
 
@@ -198,14 +140,6 @@ export class DefensePower extends ParsedPower {
       }
     }
     return buf
-  }
-
-  override clone(): DefensePower {
-    const p = new DefensePower(this.name)
-    p.copyParsed(this)
-    p.defenses = [...this.defenses]
-    p.hardened = [...this.hardened]
-    return p
   }
 
   equals(p: DefensePower): boolean {
@@ -240,14 +174,6 @@ export class DamageReduction extends ParsedPower {
     }
     if (this.bodyOnly) buf += ', Only vs Body'
     return buf
-  }
-
-  override clone(): DamageReduction {
-    const p = new DamageReduction(this.name as string)
-    p.copyParsed(this)
-    p.reductions = [...this.reductions]
-    p.bodyOnly = this.bodyOnly
-    return p
   }
 }
 
@@ -311,15 +237,5 @@ export class SkillLevels extends ParsedPower {
     buf += 'levels'
     if (this.with != null) buf += ` w/${this.with}`
     return buf
-  }
-
-  override clone(): SkillLevels {
-    const sl = new SkillLevels()
-    sl.copyParsed(this)
-    sl.value = this.value
-    sl.type = this.type
-    sl.with = this.with
-    sl.firstWord = this.firstWord
-    return sl
   }
 }

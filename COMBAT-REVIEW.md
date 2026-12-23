@@ -15,8 +15,8 @@ the behaviour was seen when running the engine; the rest is from reading.
 
 ## 1. Bugs, whatever the edition
 
-**All four fixed 2026-12-22** (tests in `web/src/engine/combatFixes.test.ts`; no
-golden fight was affected). The table describes the code before the fixes.
+**All four, and B5, fixed 2026-12-22** (tests in
+`web/src/engine/combatFixes.test.ts`). The table describes the code before the fixes.
 
 - B1: the fight is now a draw.
 - B2: assigned levels are kept as a plan, so a player can still set them before a
@@ -26,6 +26,10 @@ golden fight was affected). The table describes the code before the fixes.
   Still open: attacks that another one beats aren't *listed*, and the comparison
   still ignores knockback and charges.
 - B4: comparing attacks no longer changes them.
+- B5 (found while fixing the others): once a hero's fastest movement ran out of
+  charges, no movement was offered at all, and the fight crashed if nothing else
+  was possible. The next fastest is now used. This changed one golden fight, so
+  the Java copy has the same patch.
 
 | # | Problem | Where | Evidence |
 |---|---|---|---|
@@ -88,7 +92,9 @@ the extra die for killing and martial attacks; knockback damage of 1d6 per 2".
 
 ## 3. Simplifications
 
-Best value first.
+**1, 2, 3, 5 and 7 done 2026-12-22**: 1,983 lines down to 1,801, at the same
+speed, with 611,175 recorded actions across every strategy unchanged. 4 and 6
+are still open; 6 has little to gain. The list describes the code before.
 
 1. **Stop changing attacks in place.** `setDistance` and `setHalfMove` edit an
    attack's OCV, and `attack()` adds the damage levels and then takes them off
@@ -155,10 +161,9 @@ Force Field.
 
 ## Suggested order
 
-1. Let the Optimal Attack work finish and be committed.
-2. ~~B1-B4.~~ Done. Then simplifications 1-3 with behaviour unchanged, then R4,
-   which will probably change golden fights, so patch the Java copy as well.
-3. Rule fixes R1-R3, in the engine, `optimal.ts` and the Java copy together.
+1. ~~Let the Optimal Attack work finish and be committed.~~ Done.
+2. ~~B1-B5 and simplifications 1, 2, 3, 5 and 7.~~ Done.
+3. Rule fixes R1-R4, in the engine, `optimal.ts` and the Java copy together.
 4. Decide D1-D5, then the remaining small rule fixes.
 5. Parser clean-up, then Force Field and other defenses.
 6. Recovery as an action.

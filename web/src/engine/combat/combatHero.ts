@@ -70,9 +70,6 @@ export class CombatHero extends Hero {
   original: Hero
   /** Punch, Haymaker...: STR as an attack power. */
   strength!: AttackPower
-  DCV = 0
-  ECV = 0
-  OCV = 0
   /** Total defenses by type (see defense.ts). */
   defenses: number[] = perDefense()
   stunReductions: number[] = perDefense()
@@ -85,9 +82,10 @@ export class CombatHero extends Hero {
   /** Levels usable with the current action, not yet assigned. */
   freeLevels = 0
   stunned = false
-  /** Whether the hero has acted in this fight. Until then `action` and the
-   * skill levels are only plans, and don't count towards OCV and DCV. */
-  hasActed = false
+  /** What the last action taken adds to OCV, and to DCV from the action
+   * itself and from skill levels. (`action` and the level fields may already
+   * hold plans for the next one.) */
+  stance = { OCV: 0, actionDCV: 0, levelDCV: 0 }
   /** Hex position on the 1D battle line. */
   x = 0
   /** +1 facing right, -1 left, 0 unset. */
@@ -97,7 +95,7 @@ export class CombatHero extends Hero {
   /** Direct hand-to-hand knockback straight down. */
   useKnockdown = false
   /** Every action the hero could ever take (specials first). */
-  actionsVector: (Action | null)[] = []
+  actionsVector: Action[] = []
   /** Actions possible right now. */
   currentActionsVector: Action[] = []
   /** Action being / last taken. */
@@ -109,8 +107,6 @@ export class CombatHero extends Hero {
   target: CombatHero | null = null
   /** Only parsed powers matter in combat. */
   parsedPowers: ParsedPower[] = []
-  /** Unspent copies of parsedPowers, index for index: the charges a new fight starts with. */
-  origPowers: ParsedPower[] = []
 
   actionBuf = new CharBuf()
   actionBuf0 = 0
@@ -135,16 +131,13 @@ export class CombatHero extends Hero {
     })
     if (!buf.endsWith('\n')) buf += '\n'
     buf += `OCV: ${this.OCV}\tDCV: ${this.DCV}\tECV: ${this.ECV}\t${this.status()}\n`
-    this.parsedPowers.forEach((p, i) => {
+    for (const p of this.parsedPowers) {
       buf += p.shortForm() + '\n'
-      if (p.charges >= 0) {
-        const orig = this.origPowers[i]
-        if (p.charges !== orig.charges) {
-          const at = buf.lastIndexOf(' charges')
-          buf = buf.substring(0, at) + `/${orig.charges}` + buf.substring(at)
-        }
+      if (p.charges >= 0 && p.charges !== p.fullCharges) {
+        const at = buf.lastIndexOf(' charges')
+        buf = buf.substring(0, at) + `/${p.fullCharges}` + buf.substring(at)
       }
-    })
+    }
     return buf
   }
 
@@ -152,7 +145,7 @@ export class CombatHero extends Hero {
   reinitialize(): void {
     this.copy(this.original)
     // restore charges in place: actions, strength and moves refer to these power objects
-    this.parsedPowers.forEach((p, i) => (p.charges = this.origPowers[i].charges))
+    for (const p of this.parsedPowers) p.charges = p.fullCharges
     this.target = null
     this.actionsVector = [...SPECIAL_ACTIONS, this.strength.getAction()]
     for (const p of this.parsedPowers) {
@@ -161,16 +154,12 @@ export class CombatHero extends Hero {
         this.actionsVector.push(p.getAction())
       }
     }
-    this.actionsVector.splice(SPECIAL_ACTIONS.length, 0, this.getMove(1))
-    this.actionsVector.splice(SPECIAL_ACTIONS.length, 0, this.getMove(-1))
+    this.actionsVector.splice(SPECIAL_ACTIONS.length, 0, this.getMove(-1)!, this.getMove(1)!)
     this.currentActionsVector = []
     this.stunned = false
-    this.hasActed = false
+    this.stance = { OCV: 0, actionDCV: 0, levelDCV: 0 }
     this.x = 0
     this.action = null
-    this.calculateOCV()
-    this.calculateDCV()
-    this.calculateECV()
     this.calculateDefenses()
     this.calculateRange()
     this.findActions()
@@ -227,9 +216,7 @@ export class CombatHero extends Hero {
       let a = this.actionsVector[i]
       // out of charges for the fastest movement: use the next fastest
       if (a instanceof Move && a.chargesLeft() === 0) a = this.getMove(a.direction) ?? a
-      if (a == null) {
-        console.error(`null action, i=${i}/${this.actionsVector.length}`)
-      } else if (i < SPECIAL_ACTIONS.length) {
+      if (i < SPECIAL_ACTIONS.length) {
         v.push(a)
       } else if (a.chargesLeft() === 0) {
         continue
@@ -245,21 +232,14 @@ export class CombatHero extends Hero {
         }
       } else if (!(a instanceof Attack)) {
         // probably a dodge: close in with the half move while at it
-        a.setHalfMove(halfMove)
+        a.halfMove = halfMove
         v.push(a)
       } else {
-        let at: Attack | null = a
-        if (at.range >= distance) {
-          at.setHalfMove(null)
-          at.setDistance(distance)
-        } else if (at.range + halfMove!.distance >= distance) {
-          at.setHalfMove(halfMove)
-          at.setDistance(distance)
-        } else at = null
-        if (at != null) {
-          addUndominated(v, at)
-          if (this.actionChoice.equals(at)) chosen = at
-        }
+        if (a.range >= distance) a.aim(distance, null)
+        else if (a.range + halfMove!.distance >= distance) a.aim(distance, halfMove)
+        else continue
+        addUndominated(v, a)
+        if (this.actionChoice.equals(a)) chosen = a
       }
     }
     // the player's own choice stays available even if another attack beats it
@@ -294,45 +274,31 @@ export class CombatHero extends Hero {
     return move
   }
 
-  calculateDCV(): number {
-    this.DCV = jround(f32(this.DEX.value / 3))
-    if (this.hasActed) {
-      if (this.action != null) this.DCV += this.action.DCV
-      this.DCV += this.DCVLevels + this.DCVOnlyLevels
-    }
-    if (this.stunned) this.DCV = idiv(this.DCV + 1, 2)
-    return this.DCV
+  get DCV(): number {
+    const DCV = jround(f32(this.DEX.value / 3)) + this.stance.actionDCV + this.stance.levelDCV
+    return this.stunned ? idiv(DCV + 1, 2) : DCV
   }
 
-  calculateOCV(): number {
-    if (this.stunned) this.OCV = 0
-    else {
-      this.OCV = jround(f32(this.DEX.value / 3))
-      if (this.hasActed) {
-        if (this.action != null) this.OCV += this.action.OCV
-        this.OCV += this.OCVLevels + this.OCVOnlyLevels
-      }
-    }
-    return this.OCV
+  get OCV(): number {
+    return this.stunned ? 0 : jround(f32(this.DEX.value / 3)) + this.stance.OCV
   }
 
-  calculateECV(): number {
-    this.ECV = jround(f32(this.EGO.value / 3))
-    if (this.stunned) this.ECV = idiv(this.ECV + 1, 2)
-    return this.ECV
+  get ECV(): number {
+    const ECV = jround(f32(this.EGO.value / 3))
+    return this.stunned ? idiv(ECV + 1, 2) : ECV
   }
 
-  /** Sets free/OCV-only/DCV-only levels usable with the current action. */
-  calculateSkillLevels(): number {
-    this.DCVOnlyLevels = this.OCVOnlyLevels = this.freeLevels = 0
+  /** The skill levels usable with an action. */
+  levelsFor(action: Action): { free: number; OCVOnly: number; DCVOnly: number } {
+    const levels = { free: 0, OCVOnly: 0, DCVOnly: 0 }
     for (const p of this.parsedPowers) {
-      if (p instanceof SkillLevels && p.applyAction(this.action!)) {
-        if (p.type === DCV_LEVELS) this.DCVOnlyLevels += p.value
-        else if (p.type === OCV_LEVELS) this.OCVOnlyLevels += p.value
-        else this.freeLevels += p.value
+      if (p instanceof SkillLevels && p.applyAction(action)) {
+        if (p.type === DCV_LEVELS) levels.DCVOnly += p.value
+        else if (p.type === OCV_LEVELS) levels.OCVOnly += p.value
+        else levels.free += p.value
       }
     }
-    return this.freeLevels
+    return levels
   }
 
   /** Assigns free levels; on invalid input assigns them randomly and returns false. */
@@ -375,43 +341,36 @@ export class CombatHero extends Hero {
     // use the listed attack: after a rematch, the choice is a copy from the last fight
     if (current instanceof Attack) this.actionChoice = choice = current
 
-    if (current == null) choice = RANDOM_ACTION
-    else if (choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK || choice === OPTIMAL_ATTACK) {
-      this.action = cav.find((a) => a instanceof Attack) ?? null
-      if (this.action == null) choice = RANDOM_ACTION
-    }
+    const attacks = cav.filter((a) => a instanceof Attack)
+    const usesAttack = choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK || choice === OPTIMAL_ATTACK
+    if (current == null || (usesAttack && attacks.length === 0)) choice = RANDOM_ACTION
 
-    if (choice === RANDOM_ACTION) {
-      this.action = cav[SPECIAL_ACTIONS.length + int(random() * (cav.length - SPECIAL_ACTIONS.length))]
-      if (random() > 0.5) this.useKnockdown = !this.useKnockdown
-      this.calculateSkillLevels()
-      this.assignRandomSkillLevels(this.freeLevels)
-    } else if (choice === RANDOM_ATTACK) {
-      do {
-        this.action = cav[int(random() * cav.length)]
-      } while (!(this.action instanceof Attack))
-      if (random() > 0.5) this.useKnockdown = !this.useKnockdown
-      this.calculateSkillLevels()
-      this.assignRandomSkillLevels(this.freeLevels)
-    } else if (choice === OPTIMAL_ATTACK) {
-      const best = optimalAttack(this, cav)!
-      this.action = best.attack
-      this.calculateSkillLevels()
+    if (choice === OPTIMAL_ATTACK) {
+      const best = optimalAttack(this, attacks)!
+      this.setAction(best.attack)
       this.assignSkillLevels(best.OCVLevels, best.DCVLevels, best.damageLevels)
-    } else if (choice === BIGGEST_ATTACK) {
-      for (const a of cav) {
-        if (a instanceof Attack && a.damageClass > (this.action as Attack).damageClass) this.action = a
-      }
+    } else if (choice === RANDOM_ACTION || choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK) {
+      const from = choice === RANDOM_ATTACK ? attacks : cav.slice(SPECIAL_ACTIONS.length)
+      this.setAction(choice === BIGGEST_ATTACK
+        ? attacks.reduce((best, a) => (a.damageClass > best.damageClass ? a : best))
+        : from[int(random() * from.length)])
       if (random() > 0.5) this.useKnockdown = !this.useKnockdown
-      this.calculateSkillLevels()
       this.assignRandomSkillLevels(this.freeLevels)
     } else {
       // a specific, currently legal action: keep the old level assignment if possible
-      this.action = choice
-      this.calculateSkillLevels()
+      this.setAction(choice)
       this.assignSkillLevels(this.OCVLevels, this.DCVLevels, this.damageLevels)
     }
     return this.action!
+  }
+
+  /** Plans an action, and finds the skill levels usable with it. */
+  private setAction(action: Action): void {
+    this.action = action
+    const levels = this.levelsFor(action)
+    this.freeLevels = levels.free
+    this.OCVOnlyLevels = levels.OCVOnly
+    this.DCVOnlyLevels = levels.DCVOnly
   }
 
   private markers() {
@@ -445,8 +404,7 @@ export class CombatHero extends Hero {
     if (this.stunned) {
       this.stunned = false
       this.action = null
-      this.calculateDCV()
-      this.calculateECV()
+      this.stance.actionDCV = 0
       this.commentln(`${this.name} unstuns.`)
       this.commentStream?.step({ kind: 'unstun', who: this.name })
       this.frame()
@@ -465,10 +423,11 @@ export class CombatHero extends Hero {
       this.commentln(`${this.name} uses ${this.DCVLevels + this.DCVOnlyLevels} skill levels for DCV, `
         + `${this.OCVLevels + this.OCVOnlyLevels} for OCV, ${this.damageLevels} for Damage.`)
     }
-    this.hasActed = true
-    this.calculateDCV()
-    this.calculateECV()
-    this.calculateOCV()
+    this.stance = {
+      OCV: action.OCV + this.OCVLevels + this.OCVOnlyLevels,
+      actionDCV: action.DCV,
+      levelDCV: this.DCVLevels + this.DCVOnlyLevels,
+    }
 
     if (action.halfMove != null) {
       this.comment(`${this.name} half-moves`)
@@ -531,11 +490,7 @@ export class CombatHero extends Hero {
     if (hit) {
       this.commentln('; hits!')
       const hitloc = target.x
-      // damage levels: +1/2 die each (a "cheap hack" in the original)
-      attack.damageClass = f32(attack.damageClass + f32(this.damageLevels / 2))
-      const damage = attack.damage()
-      attack.damageClass = f32(attack.damageClass - f32(this.damageLevels / 2))
-
+      const damage = attack.damage(this.damageLevels)
       if (attack.range > 0 || !this.useKnockdown) damage.direction = this.direction
       this.comment(`${this.name} does ${damage.toString()}; `)
       target.actionBuf = buf
@@ -574,8 +529,7 @@ export class CombatHero extends Hero {
     this.END.value -= spent
     if (this.END.value <= 0) {
       if (this.END.value + spent > 0) this.comment(`; ${this.name} is exhausted`)
-      let over = -this.END.value
-      if (spent < over) over = spent
+      const over = -this.END.value
       if (over > 0) {
         this.comment(`; ${this.name} overspends ${over} END; `)
         const damage = new Damage(f32(over / 2))
@@ -617,8 +571,6 @@ export class CombatHero extends Hero {
     if (damage.STUN >= this.CON.value) {
       this.comment(`; ${this.name} is stunned`)
       this.stunned = true
-      this.calculateDCV()
-      this.calculateECV()
     }
     this.commentln('.')
     this.commentStream?.step({ kind: 'hit', who: this.name, stunned: this.stunned })
@@ -648,19 +600,11 @@ export class CombatHero extends Hero {
 
   /** False if dying, unconscious or dead (with commentary). */
   isActive(): boolean {
-    if (this.BODY.value <= -this.original.BODY.value) {
-      this.commentln(`${this.name} is dead; BODY ${this.BODY.value}.`)
-      return false
-    }
-    if (this.BODY.value <= 0) {
-      this.commentln(`${this.name} is dying; BODY ${this.BODY.value}.`)
-      return false
-    }
-    if (this.STUN.value <= 0) {
-      this.commentln(`${this.name} is unconscious; STUN ${this.STUN.value}.`)
-      return false
-    }
-    return true
+    const status = this.status()
+    if (status === '' || status === 'stunned') return true
+    const cause = status === 'unconscious' ? this.STUN : this.BODY
+    this.commentln(`${this.name} is ${status}; ${cause.name} ${cause.value}.`)
+    return false
   }
 
   /** Whether this hero acts in a segment (1-12), from the SPD chart. */

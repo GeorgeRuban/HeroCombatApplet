@@ -48,7 +48,6 @@ import { f32, int, jround } from '../java'
 import { Attack, TARGET_ECV, rangeMod } from './actions'
 import { type Defense, isResistant, nonResistant } from './defense'
 import type { CombatHero } from './combatHero'
-import { DCV as DCV_LEVELS, OCV as OCV_LEVELS, SkillLevels } from './powers'
 import { phasesFor } from './speedChart'
 
 export interface Choice {
@@ -225,21 +224,6 @@ export function hitChance(toHit: number): number {
 
 // ---- characters -------------------------------------------------------
 
-/** Skill levels usable with an action, as CombatHero.calculateSkillLevels counts them. */
-function levelsFor(hero: CombatHero, attack: Attack): { free: number; OCVOnly: number; DCVOnly: number } {
-  let free = 0
-  let OCVOnly = 0
-  let DCVOnly = 0
-  for (const p of hero.parsedPowers) {
-    if (p instanceof SkillLevels && p.applyAction(attack)) {
-      if (p.type === DCV_LEVELS) DCVOnly += p.value
-      else if (p.type === OCV_LEVELS) OCVOnly += p.value
-      else free += p.value
-    }
-  }
-  return { free, OCVOnly, DCVOnly }
-}
-
 const baseCV = (characteristic: number) => jround(f32(characteristic / 3))
 
 /** How many times the opponent can act before the hero's next phase, after
@@ -281,8 +265,8 @@ function threat(hero: CombatHero, x: number, DCV: number, harms: Map<string, num
       moving = true
       shotDistance = distance - halfMove
     }
-    const levels = levelsFor(foe, a)
-    const OCV = baseCV(foe.DEX.value) + a.baseOCV() + (a.noRangeMod ? 0 : rangeMod(Math.max(shotDistance, 0)))
+    const levels = foe.levelsFor(a)
+    const OCV = baseCV(foe.DEX.value) + a.baseOCV + (a.noRangeMod ? 0 : rangeMod(Math.max(shotDistance, 0)))
       - (moving ? 1 : 0) + levels.OCVOnly
     // g levels to damage, the rest to OCV (which mental attacks can't use)
     for (let g = 0; g <= levels.free; g++) {
@@ -318,7 +302,7 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
   // the opponent's harm to the hero per attack, worked out once
   const foeHarms = new Map<string, number>()
   for (const a of attacks) {
-    const levels = levelsFor(hero, a)
+    const levels = hero.levelsFor(a)
     const x = hero.x + (a.halfMove ? a.halfMove.distance * a.halfMove.direction : 0)
     const blowByDamage = new Map<number, Blow>()
     const threatByDCV = new Map<number, number>()

@@ -21,7 +21,6 @@ export interface PowerHost extends Hero {
   strength: AttackPower
   calculateStrength(): AttackPower
   parsedPowers: ParsedPower[]
-  origPowers: ParsedPower[]
 }
 
 function catchIAE<T>(fn: () => T, onError: () => T): T {
@@ -189,7 +188,11 @@ export function parseMartialArt(p: Power, strength: AttackPower): ActionPower | 
         return undefined
       }
       const ap = new ActionPower()
-      ap.copyActionPower(ma)
+      ap.copyPower(p)
+      ap.name = ma.name
+      ap.OCV = ma.OCV
+      ap.DCV = ma.DCV
+      ap.isMartial = true
       return ap
     })
     return parsed === undefined ? ma : parsed
@@ -420,7 +423,6 @@ export function parseAttackPower(ap: AttackPower, p: Power): void {
 export function identifyPowers(hero: PowerHost): void {
   hero.calculateStrength()
   hero.parsedPowers = []
-  hero.origPowers = []
   let run: MovementPower | null = null
   let swim: MovementPower | null = null
   for (const p of hero.powers) {
@@ -447,7 +449,7 @@ export function identifyPowers(hero: PowerHost): void {
       } else pp.name = name
     }
     hero.parsedPowers.push(pp)
-    hero.origPowers.push(pp.clone())
+    pp.fullCharges = pp.charges
     if (pp instanceof MovementPower) {
       const lc = pp.name!.toLowerCase()
       if (lc.indexOf('run') >= 0) run = pp
@@ -457,12 +459,10 @@ export function identifyPowers(hero: PowerHost): void {
   if (run == null) {
     run = new MovementPower('run', 6)
     hero.parsedPowers.push(run)
-    hero.origPowers.push(run.clone())
   }
   if (swim == null) {
     swim = new MovementPower('swim', 2)
     hero.parsedPowers.push(swim)
-    hero.origPowers.push(swim.clone())
   }
 }
 
