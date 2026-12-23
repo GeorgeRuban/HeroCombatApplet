@@ -57,6 +57,7 @@ export function CombatLog({ combat, sideOf }: { combat: Combat | null; sideOf: (
       {combat.victor && (
         <p className={`winner side-${sideOf(combat.victor.name)}`}>{combat.victor.name} wins!</p>
       )}
+      {combat.draw && <p className="winner">It's a draw!</p>}
     </div>
   )
 }

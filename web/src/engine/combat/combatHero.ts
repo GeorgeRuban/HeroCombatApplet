@@ -85,6 +85,9 @@ export class CombatHero extends Hero {
   /** Levels usable with the current action, not yet assigned. */
   freeLevels = 0
   stunned = false
+  /** Whether the hero has acted in this fight. Until then `action` and the
+   * skill levels are only plans, and don't count towards OCV and DCV. */
+  hasActed = false
   /** Hex position on the 1D battle line. */
   x = 0
   /** +1 facing right, -1 left, 0 unset. */
@@ -162,6 +165,7 @@ export class CombatHero extends Hero {
     this.actionsVector.splice(SPECIAL_ACTIONS.length, 0, this.getMove(-1))
     this.currentActionsVector = []
     this.stunned = false
+    this.hasActed = false
     this.x = 0
     this.action = null
     this.calculateOCV()
@@ -217,9 +221,12 @@ export class CombatHero extends Hero {
     v.length = 0
     const distance = this.target == null ? 0 : Math.abs(this.x - this.target.x) - 1
     const halfMove = this.getHalfMove(this.direction)
+    let chosen: Attack | null = null
 
     for (let i = 0; i < this.actionsVector.length; ++i) {
-      const a = this.actionsVector[i]
+      let a = this.actionsVector[i]
+      // out of charges for the fastest movement: use the next fastest
+      if (a instanceof Move && a.chargesLeft() === 0) a = this.getMove(a.direction) ?? a
       if (a == null) {
         console.error(`null action, i=${i}/${this.actionsVector.length}`)
       } else if (i < SPECIAL_ACTIONS.length) {
@@ -249,9 +256,14 @@ export class CombatHero extends Hero {
           at.setHalfMove(halfMove)
           at.setDistance(distance)
         } else at = null
-        if (at != null) addUndominated(v, at)
+        if (at != null) {
+          addUndominated(v, at)
+          if (this.actionChoice.equals(at)) chosen = at
+        }
       }
     }
+    // the player's own choice stays available even if another attack beats it
+    if (chosen != null && !v.includes(chosen)) v.push(chosen)
     return v
   }
 
@@ -284,8 +296,10 @@ export class CombatHero extends Hero {
 
   calculateDCV(): number {
     this.DCV = jround(f32(this.DEX.value / 3))
-    if (this.action != null) this.DCV += this.action.DCV
-    this.DCV += this.DCVLevels + this.DCVOnlyLevels
+    if (this.hasActed) {
+      if (this.action != null) this.DCV += this.action.DCV
+      this.DCV += this.DCVLevels + this.DCVOnlyLevels
+    }
     if (this.stunned) this.DCV = idiv(this.DCV + 1, 2)
     return this.DCV
   }
@@ -294,8 +308,10 @@ export class CombatHero extends Hero {
     if (this.stunned) this.OCV = 0
     else {
       this.OCV = jround(f32(this.DEX.value / 3))
-      if (this.action != null) this.OCV += this.action.OCV
-      this.OCV += this.OCVLevels + this.OCVOnlyLevels
+      if (this.hasActed) {
+        if (this.action != null) this.OCV += this.action.OCV
+        this.OCV += this.OCVLevels + this.OCVOnlyLevels
+      }
     }
     return this.OCV
   }
@@ -355,7 +371,11 @@ export class CombatHero extends Hero {
 
     if (choice instanceof Move) choice = this.getMove(choice.direction) ?? RANDOM_ACTION
 
-    if (cav.findIndex((el) => choice.equals(el)) < 0) choice = RANDOM_ACTION
+    const current = cav.find((el) => choice.equals(el))
+    // use the listed attack: after a rematch, the choice is a copy from the last fight
+    if (current instanceof Attack) this.actionChoice = choice = current
+
+    if (current == null) choice = RANDOM_ACTION
     else if (choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK || choice === OPTIMAL_ATTACK) {
       this.action = cav.find((a) => a instanceof Attack) ?? null
       if (this.action == null) choice = RANDOM_ACTION
@@ -445,6 +465,7 @@ export class CombatHero extends Hero {
       this.commentln(`${this.name} uses ${this.DCVLevels + this.DCVOnlyLevels} skill levels for DCV, `
         + `${this.OCVLevels + this.OCVOnlyLevels} for OCV, ${this.damageLevels} for Damage.`)
     }
+    this.hasActed = true
     this.calculateDCV()
     this.calculateECV()
     this.calculateOCV()

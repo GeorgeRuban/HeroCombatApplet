@@ -138,8 +138,11 @@ Not yet modelled:
   left over from the last one (and the "used/total" charge display never shows).~~
   Fixed: `origPowers` holds unspent clones, and `reinitialize` restores charges
   from them (`web/src/engine/charges.test.ts`).
-- `Attack.setDistance` is not idempotent when a half move is set, and
-  `Attack.equals` calls it (twice); this can drift OCV range modifiers.
+- ~~`Attack.setDistance` is not idempotent when a half move is set, and
+  `Attack.equals` calls it (twice); this can drift OCV range modifiers.~~
+  Fixed: `equals` compares attacks without changing them. This and three other
+  bugs fixed at the same time (double winners, skill levels carried into a
+  rematch, chosen attacks replaced) are described in `COMBAT-REVIEW.md`.
 - ~~In `findActions`, the last attack in the list is never compared when
   dropping inferior attacks.~~
   Fixed: every attack is compared, and the block is simplified to `addUndominated`;

@@ -242,11 +242,6 @@ function levelsFor(hero: CombatHero, attack: Attack): { free: number; OCVOnly: n
 
 const baseCV = (characteristic: number) => jround(f32(characteristic / 3))
 
-/** An attack's OCV modifier without its current range penalty and half move. */
-function baseOCV(a: Attack): number {
-  return a.OCV - (a.noRangeMod ? 0 : rangeMod(a.distance)) + (a.halfMove != null ? 1 : 0)
-}
-
 /** How many times the opponent can act before the hero's next phase, after
  * the hero acts now (losing one action to unstunning if stunned). */
 export function opponentActions(hero: CombatHero): number {
@@ -287,7 +282,7 @@ function threat(hero: CombatHero, x: number, DCV: number, harms: Map<string, num
       shotDistance = distance - halfMove
     }
     const levels = levelsFor(foe, a)
-    const OCV = baseCV(foe.DEX.value) + baseOCV(a) + (a.noRangeMod ? 0 : rangeMod(Math.max(shotDistance, 0)))
+    const OCV = baseCV(foe.DEX.value) + a.baseOCV() + (a.noRangeMod ? 0 : rangeMod(Math.max(shotDistance, 0)))
       - (moving ? 1 : 0) + levels.OCVOnly
     // g levels to damage, the rest to OCV (which mental attacks can't use)
     for (let g = 0; g <= levels.free; g++) {

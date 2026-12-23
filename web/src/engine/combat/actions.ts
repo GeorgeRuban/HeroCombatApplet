@@ -151,9 +151,8 @@ export class Attack extends Action {
     return buf + backEnd
   }
 
-  /** Applies the OCV range penalty for a distance (after any half move).
-   * Throws if out of range. Note: not idempotent with a half move set —
-   * kept as in the original. */
+  /** Sets the OCV range penalty for a target at this distance before any
+   * half move. Throws if out of range. */
   setDistance(distance: number): void {
     if (this.halfMove != null) distance -= this.halfMove.distance
     if (distance > this.range) throw new IllegalArgumentError(`range ${distance} > maximum ${this.range}`)
@@ -161,6 +160,11 @@ export class Attack extends Action {
     this.OCV += rangeMod(distance)
     this.OCV -= rangeMod(this.distance)
     this.distance = distance
+  }
+
+  /** The OCV modifier without the current range penalty and half move. */
+  baseOCV(): number {
+    return this.OCV - (this.noRangeMod ? 0 : rangeMod(this.distance)) + (this.halfMove != null ? 1 : 0)
   }
 
   /** Rolls damage for a successful hit. */
@@ -188,22 +192,24 @@ export class Attack extends Action {
     return 0
   }
 
+  /** Whether this is the same attack, whatever distance each is set for. (The
+   * original compared them by changing this one's distance and back, which
+   * left the wrong range penalty when there was a half move.) */
   override equals(o: unknown): boolean {
     if (!(o instanceof Attack)) return false
-    let b = this.isKilling === o.isKilling
+    return this.name === o.name
+      && this.enduranceCost === o.enduranceCost
+      && this.DCV === o.DCV
+      && this.baseOCV() === o.baseOCV()
+      && this.isMartial === o.isMartial
+      && this.damageClass === o.damageClass
+      && this.isKilling === o.isKilling
       && this.isStunOnly === o.isStunOnly
       && this.noKnockback === o.noKnockback
       && this.range === o.range
       && this.noRangeMod === o.noRangeMod
       && this.defense === o.defense
       && this.target === o.target
-    if (b) {
-      const temp = this.distance
-      this.setDistance(o.distance)
-      b = super.equals(o) && this.damageClass === o.damageClass
-      this.setDistance(temp)
-    }
-    return b
   }
 }
 

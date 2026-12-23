@@ -28,6 +28,8 @@ export class Combat {
   hero2: CombatHero
   victor: CombatHero | null = null
   vanquished: CombatHero | null = null
+  /** Both heroes went down in the same action, so nobody won. */
+  draw = false
   narration: Narration
   /** Segment 1-12; combat starts on 12. */
   phase = 12
@@ -64,20 +66,22 @@ export class Combat {
     return h === this.hero1 || h === this.hero2
   }
 
-  /** True once someone is down (announces the winner the first time). */
+  /** True once someone is down (announces the result the first time). An
+   * attacker can knock themselves out overspending END on the blow that fells
+   * the opponent: that is a draw. (The original declared both the winner.) */
   finished(): boolean {
-    if (this.victor != null && this.vanquished != null) return true
-    if (!this.hero2.isActive()) {
-      this.victor = this.hero1
-      this.vanquished = this.hero2
+    if (this.victor != null || this.draw) return true
+    const down2 = !this.hero2.isActive()
+    const down1 = !this.hero1.isActive()
+    if (down1 && down2) {
+      this.draw = true
+      this.narration.println("It's a draw!")
+    } else if (down1 || down2) {
+      this.victor = down2 ? this.hero1 : this.hero2
+      this.vanquished = down2 ? this.hero2 : this.hero1
       this.narration.println(`${this.victor.name} wins!`)
     }
-    if (!this.hero1.isActive()) {
-      this.victor = this.hero2
-      this.vanquished = this.hero1
-      this.narration.println(`${this.victor.name} wins!`)
-    }
-    return this.victor != null && this.vanquished != null
+    return down1 || down2
   }
 
   /** Runs the next single character action. */

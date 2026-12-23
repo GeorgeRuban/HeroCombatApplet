@@ -15,6 +15,18 @@ the behaviour was seen when running the engine; the rest is from reading.
 
 ## 1. Bugs, whatever the edition
 
+**All four fixed 2026-12-22** (tests in `web/src/engine/combatFixes.test.ts`; no
+golden fight was affected). The table describes the code before the fixes.
+
+- B1: the fight is now a draw.
+- B2: assigned levels are kept as a plan, so a player can still set them before a
+  fight, but don't count towards OCV or DCV until the hero has acted.
+- B3: the player's chosen attack stays available while it is in range and has
+  charges. A rematch now also uses the current copy of it, not the last fight's.
+  Still open: attacks that another one beats aren't *listed*, and the comparison
+  still ignores knockback and charges.
+- B4: comparing attacks no longer changes them.
+
 | # | Problem | Where | Evidence |
 |---|---|---|---|
 | B1 | **Both heroes can "win".** If the attacker drops the opponent and also passes out from overspending END, the log announces both as winner, and the second one stands. It should be a draw. | `Combat.finished` | Confirmed: 4 of 1,496 fights |
@@ -81,10 +93,10 @@ Best value first.
 1. **Stop changing attacks in place.** `setDistance` and `setHalfMove` edit an
    attack's OCV, and `attack()` adds the damage levels and then takes them off
    again. Working out the range and half-move penalty when needed, and passing
-   the damage class to `damage()`, removes this bookkeeping and fixes B4.
+   the damage class to `damage()`, removes this bookkeeping.
 2. **Work out OCV, DCV and ECV when read** instead of storing them and calling
    `calculate...()` at the right moments. Clear the levels in one place, which
-   fixes B2 and R4. One catch: the app picks each hero's next action as soon as
+   fixes R4. One catch: the app picks each hero's next action as soon as
    the last one ends, so the levels *in use* must be kept apart from the levels
    *planned*. Today a hero stunned in between has DCV recalculated from the
    planned ones.
@@ -144,8 +156,8 @@ Force Field.
 ## Suggested order
 
 1. Let the Optimal Attack work finish and be committed.
-2. Simplifications 1-3 with behaviour unchanged, then B1-B4 and R4. R4, and
-   perhaps others, will change golden fights, so patch the Java copy as well.
+2. ~~B1-B4.~~ Done. Then simplifications 1-3 with behaviour unchanged, then R4,
+   which will probably change golden fights, so patch the Java copy as well.
 3. Rule fixes R1-R3, in the engine, `optimal.ts` and the Java copy together.
 4. Decide D1-D5, then the remaining small rule fixes.
 5. Parser clean-up, then Force Field and other defenses.

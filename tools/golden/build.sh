@@ -15,6 +15,9 @@
 #     list, not all but the last (only the loop bound changes).
 #  6. CombatHero.reinitialize doesn't add the STR strike twice when a
 #     "1/2 END STR" power makes it one of the parsed powers.
+#  7. "versus" is abbreviated "vs." in attack descriptions.
+#  8. CombatHero.findActions replaces a move that has run out of charges with
+#     the next fastest one, instead of offering no move.
 set -e
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 BUILD="$ROOT/golden-build"
@@ -41,6 +44,9 @@ grep -q 'p != strength)' hero/combat/CombatHero.java || { echo "reinitialize pat
 # 7. "versus" is abbreviated "vs." in attack descriptions (the original wrote "v.s.")
 sed -i 's/" v\.s\. "/" vs. "/' hero/combat/Attack.java
 [ "$(grep -c '" vs\. "' hero/combat/Attack.java)" = 2 ] || { echo "vs. patch failed" >&2; exit 1; }
+# 8. a move out of charges gives way to the next fastest
+perl -0pi -e 's/(public Vector findActions\(\).*?Action a = \(Action\)actionsVector\.elementAt\(i\);)/$1\n          if(a instanceof Move && a.chargesLeft() == 0) { Move next = getMove(((Move)a).direction); if(next != null) a = next; }/s' hero/combat/CombatHero.java
+grep -q 'Move next = getMove' hero/combat/CombatHero.java || { echo "out-of-charges move patch failed" >&2; exit 1; }
 
 javac -nowarn -encoding ISO-8859-1 -d "$BUILD/classes" \
   hero/*.java hero/combat/*.java hero/parser/*.java Golden.java 2>&1 | grep -v '^Note' || true
