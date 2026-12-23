@@ -98,18 +98,31 @@ less expected harm taken from the opponent's best attack before the hero's
 next phase (with the opponent splitting their own levels between OCV and
 damage however hurts the hero most). Harm is the larger share of remaining STUN or BODY a blow
 removes, capped at 1; damage odds are exact, after defenses and damage
-reduction. In seeded test fights it wins about 59% against each of the
-other strategies.
+reduction.
+
+Share of fights it wins (`npm run benchmark` in `web/`, 2026-12-22; 50% would
+be no benefit, margins are twice the standard error):
+
+| Pairs of heroes | vs. Random Attack | vs. Biggest Attack | vs. Random Action |
+|---|---|---|---|
+| Even, one high DEF and one high DCV | 82% ±2 | 69% ±3 | 84% ±2 |
+| Even, similar DEF and DCV | 73% ±2 | 63% ±3 | 77% ±2 |
+| Identical heroes | 75% ±3 | 66% ±3 | 78% ±3 |
+
+An earlier figure of 59% came from random pairs, most of them so lopsided that
+the same hero wins whatever the strategy. A separate test showed that the extra
+benefit when strengths are opposite comes from how skill levels are split, not
+from the choice of attack.
 
 Stretch goal 1 (done): the harm expected from the opponent is scaled down
 by the chance the hero's blow stops it. A blow that leaves the opponent
 unconscious or dying removes all their actions before the hero's next
 phase; one that stuns them (more STUN past defenses than their CON) removes
 one, unless they are already stunned. The chances come from the same exact
-damage odds. Measured over 1,200 seeded fights against the previous
-version, it changed about 1 decision in 200 and the result of 36 fights,
-winning 25 of those and losing 11 (51.2% of fights overall). Against the
-other strategies the win shares are unchanged within the noise of the test.
+damage odds. Against the version before it (`npm run benchmark -- --against
+507a084`), the current one wins 51% ±1 of fights between even pairs with
+opposite strengths, 53% ±2 with similar strengths and 57% ±2 between
+identical heroes. (That includes the small updates for the rule fixes R1-R3.)
 
 Not yet modelled:
 - Knockback, and the damage it does (which can also stun or knock out).
