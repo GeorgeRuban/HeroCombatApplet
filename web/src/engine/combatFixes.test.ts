@@ -41,7 +41,7 @@ describe('a rematch', () => {
   it("starts without the last fight's levels in OCV and DCV, but keeps them planned", () => {
     const { hero } = duel()
     const { OCV, DCV } = hero
-    hero.stance = { OCV: 2, actionDCV: 0, levelDCV: 3 }
+    hero.stance = { OCV: 2, DCV: 3 }
     hero.OCVLevels = 2
     hero.DCVLevels = 3
     expect([hero.OCV, hero.DCV]).toEqual([OCV + 2, DCV + 3])

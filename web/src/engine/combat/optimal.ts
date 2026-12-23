@@ -23,7 +23,7 @@
  *
  * where down is the chance that a hit leaves the opponent unconscious (STUN
  * 0 or less) or dying (BODY 0 or less), which ends the fight, and stun the
- * chance that it stuns them (STUN past defenses at least their CON) without
+ * chance that it stuns them (more STUN past defenses than their CON) without
  * putting them down, which costs them one action. Both come from the same
  * exact damage odds as harm. Stunning an opponent who is already stunned
  * gains nothing, since they unstun on their next action either way, so the
@@ -77,7 +77,7 @@ function convolve(a: Dist, outcomes: [number, number][], p: number): Dist {
 }
 
 const WHOLE_DIE: [number, number][] = [1, 2, 3, 4, 5, 6].map((d) => [d, d === 6 ? 2 : d > 1 ? 1 : 0])
-const HALF_DIE: [number, number][] = [1, 2, 3, 4, 5, 6].map((d) => [int((d + 1) / 2), d === 6 ? 1 : 0])
+const HALF_DIE: [number, number][] = [1, 2, 3, 4, 5, 6].map((d) => [int((d + 1) / 2), d >= 4 ? 1 : 0])
 /** Killing STUN multiplier: 1d6-1, minimum 1. */
 const STUN_MULTIPLIER: [number, number][] = [[1, 2 / 6], [2, 1 / 6], [3, 1 / 6], [4, 1 / 6], [5, 1 / 6]]
 
@@ -203,12 +203,12 @@ export function blowOdds(attack: Attack, damageClass: number, target: CombatHero
     const share = stun / stunLeft > body / bodyLeft ? stun / stunLeft : body / bodyLeft
     harm += odds.p[i] * (share < 1 ? share : 1)
     if (stun >= stunValue || body >= bodyValue) down += odds.p[i]
-    else if (stun >= con) stunned += odds.p[i]
+    else if (stun > con) stunned += odds.p[i]
   }
   return { harm, down, stun: stunned }
 }
 
-/** Chance that 3d6 rolls at most n (18 always misses). */
+/** Chance that 3d6 rolls at most n (3 always hits, 18 always misses). */
 const CDF_3D6: number[] = (() => {
   const counts = new Array<number>(19).fill(0)
   for (let a = 1; a <= 6; a++) for (let b = 1; b <= 6; b++) for (let c = 1; c <= 6; c++) counts[a + b + c]++
@@ -219,7 +219,7 @@ const CDF_3D6: number[] = (() => {
 })()
 
 export function hitChance(toHit: number): number {
-  return CDF_3D6[Math.max(0, Math.min(17, toHit))]
+  return CDF_3D6[Math.max(3, Math.min(17, toHit))]
 }
 
 // ---- characters -------------------------------------------------------

@@ -38,7 +38,7 @@ describe('damage odds', () => {
 
   it('give 3d6 hit chances', () => {
     expect(hitChance(10)).toBeCloseTo(0.5, 12)
-    expect(hitChance(3)).toBeCloseTo(1 / 216, 12)
+    expect(hitChance(-5)).toBeCloseTo(1 / 216, 12) // 3 always hits
     expect(hitChance(25)).toBeCloseTo(215 / 216, 12) // 18 always misses
   })
 })
@@ -81,9 +81,9 @@ function undefended(index: number): CombatHero {
 
 describe('stun and knockout odds', () => {
   it('match a case worked by hand', () => {
-    // 1d6 against CON 4, STUN 6, BODY 10: a 6 knocks out, a 4 or 5 stuns
+    // 1d6 against CON 3, STUN 6, BODY 10: a 6 knocks out, a 4 or 5 stuns
     const target = undefended(0)
-    target.CON.value = 4
+    target.CON.value = 3
     target.STUN.value = 6
     target.BODY.value = 10
     const blow = blowOdds(new Attack('jab', 1, 0), 1, target)
@@ -140,7 +140,7 @@ describe('Optimal Attack', () => {
       punch(hero).damageClass = 2
       punch(foe).damageClass = 6
       hero.STUN.value = 10
-      foe.stance.actionDCV = -16 // DCV -10: the hero can hardly miss, so OCV is no use
+      foe.stance.DCV = -16 // DCV -10: the hero can hardly miss, so OCV is no use
       foe.BODY.value = 100
       foe.STUN.value = foeSTUN
       foe.CON.value = foeCON

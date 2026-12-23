@@ -18,6 +18,9 @@
 #  7. "versus" is abbreviated "vs." in attack descriptions.
 #  8. CombatHero.findActions replaces a move that has run out of charges with
 #     the next fastest one, instead of offering no move.
+#  9. Rules (5th Edition Revised): a blow stuns only if its STUN exceeds CON;
+#     a half die does 1 BODY on 4-6; a roll of 3 always hits; skill levels
+#     are off after unstunning.
 set -e
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 BUILD="$ROOT/golden-build"
@@ -47,6 +50,15 @@ sed -i 's/" v\.s\. "/" vs. "/' hero/combat/Attack.java
 # 8. a move out of charges gives way to the next fastest
 perl -0pi -e 's/(public Vector findActions\(\).*?Action a = \(Action\)actionsVector\.elementAt\(i\);)/$1\n          if(a instanceof Move && a.chargesLeft() == 0) { Move next = getMove(((Move)a).direction); if(next != null) a = next; }/s' hero/combat/CombatHero.java
 grep -q 'Move next = getMove' hero/combat/CombatHero.java || { echo "out-of-charges move patch failed" >&2; exit 1; }
+# 9. rule fixes
+sed -i -e 's/if(damage\.STUN >= CON\.value)/if(damage.STUN > CON.value)/' \
+  -e 's/if(roll <= toHit \&\& roll < 18)/if((roll <= toHit || roll == 3) \&\& roll < 18)/' hero/combat/CombatHero.java
+perl -0pi -e 's/(stunned = false;\s*action = null;)(\s*calculateDCV)/$1 DCVLevels = DCVOnlyLevels = 0;$2/' hero/combat/CombatHero.java
+perl -0pi -e 's/if\(die == 6\) BODY \+= 1;/if(die >= 4) BODY += 1;/' hero/combat/Damage.java
+for p in 'damage.STUN > CON.value' 'roll == 3' 'DCVLevels = DCVOnlyLevels = 0'; do
+  grep -qF "$p" hero/combat/CombatHero.java || { echo "rule patch failed: $p" >&2; exit 1; }
+done
+grep -qF 'die >= 4' hero/combat/Damage.java || { echo "rule patch failed: half die" >&2; exit 1; }
 
 javac -nowarn -encoding ISO-8859-1 -d "$BUILD/classes" \
   hero/*.java hero/combat/*.java hero/parser/*.java Golden.java 2>&1 | grep -v '^Note' || true

@@ -104,7 +104,7 @@ other strategies.
 Stretch goal 1 (done): the harm expected from the opponent is scaled down
 by the chance the hero's blow stops it. A blow that leaves the opponent
 unconscious or dying removes all their actions before the hero's next
-phase; one that stuns them (STUN past defenses at least their CON) removes
+phase; one that stuns them (more STUN past defenses than their CON) removes
 one, unless they are already stunned. The chances come from the same exact
 damage odds. Measured over 1,200 seeded fights against the previous
 version, it changed about 1 decision in 200 and the result of 36 fights,

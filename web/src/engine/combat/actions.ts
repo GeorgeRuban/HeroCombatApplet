@@ -260,7 +260,7 @@ export class Damage {
     if (remainder >= 0.5) {
       const die = dieRoll()
       this.STUN += idiv(die + 1, 2)
-      if (die === 6) this.BODY += 1
+      if (die >= 4) this.BODY += 1
     } else if (remainder > 0.33) {
       // Known quirk: a +1 pip adds STUN but never BODY.
       this.STUN += 1

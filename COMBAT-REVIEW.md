@@ -42,6 +42,12 @@ the behaviour was seen when running the engine; the rest is from reading.
 
 ### Clear, and small to fix
 
+**R1-R4 fixed 2026-12-22** in the engine, `optimal.ts` and the Java copy (tests
+in `web/src/engine/rules.test.ts`); 46 of the 106 golden fights changed, 3 of
+them with a different winner. R5-R8 are still open. The table describes the code
+before the fixes. One simplification remains in R4: levels switch off when the
+hero unstuns, while the rule says at the end of the segment they were stunned in.
+
 | # | Rule | What the engine does | Effect |
 |---|---|---|---|
 | R1 | A blow stuns only if its STUN **exceeds** CON (p. 410). | Stuns when STUN equals CON too. | Confirmed: 70 of 1,796 stuns |
@@ -135,7 +141,7 @@ Suggested: do the simplifications first, while the Java comparison can still
 prove nothing changed. Then patch the small rule fixes into both. Switch only
 when adding something larger, such as Recovery actions.
 
-`optimal.ts` predicts what the engine does, so R1, R2, R3, R5, R7, D1, D2 and D3
+`optimal.ts` predicts what the engine does, so R5, R7, D1, D2 and D3
 must be changed there at the same time.
 
 ## 5. Parsing code
@@ -163,7 +169,8 @@ Force Field.
 
 1. ~~Let the Optimal Attack work finish and be committed.~~ Done.
 2. ~~B1-B5 and simplifications 1, 2, 3, 5 and 7.~~ Done.
-3. Rule fixes R1-R4, in the engine, `optimal.ts` and the Java copy together.
+3. ~~Rule fixes R1-R4, in the engine, `optimal.ts` and the Java copy together.~~
+   Done.
 4. Decide D1-D5, then the remaining small rule fixes.
 5. Parser clean-up, then Force Field and other defenses.
 6. Recovery as an action.

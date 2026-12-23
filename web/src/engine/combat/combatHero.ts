@@ -82,10 +82,10 @@ export class CombatHero extends Hero {
   /** Levels usable with the current action, not yet assigned. */
   freeLevels = 0
   stunned = false
-  /** What the last action taken adds to OCV, and to DCV from the action
-   * itself and from skill levels. (`action` and the level fields may already
-   * hold plans for the next one.) */
-  stance = { OCV: 0, actionDCV: 0, levelDCV: 0 }
+  /** What the last action taken, and the skill levels used with it, add to
+   * OCV and DCV. (`action` and the level fields may already hold plans for
+   * the next one.) */
+  stance = { OCV: 0, DCV: 0 }
   /** Hex position on the 1D battle line. */
   x = 0
   /** +1 facing right, -1 left, 0 unset. */
@@ -157,7 +157,7 @@ export class CombatHero extends Hero {
     this.actionsVector.splice(SPECIAL_ACTIONS.length, 0, this.getMove(-1)!, this.getMove(1)!)
     this.currentActionsVector = []
     this.stunned = false
-    this.stance = { OCV: 0, actionDCV: 0, levelDCV: 0 }
+    this.stance = { OCV: 0, DCV: 0 }
     this.x = 0
     this.action = null
     this.calculateDefenses()
@@ -275,7 +275,7 @@ export class CombatHero extends Hero {
   }
 
   get DCV(): number {
-    const DCV = jround(f32(this.DEX.value / 3)) + this.stance.actionDCV + this.stance.levelDCV
+    const DCV = jround(f32(this.DEX.value / 3)) + this.stance.DCV
     return this.stunned ? idiv(DCV + 1, 2) : DCV
   }
 
@@ -404,7 +404,7 @@ export class CombatHero extends Hero {
     if (this.stunned) {
       this.stunned = false
       this.action = null
-      this.stance.actionDCV = 0
+      this.stance = { OCV: 0, DCV: 0 } // being stunned switched skill levels off
       this.commentln(`${this.name} unstuns.`)
       this.commentStream?.step({ kind: 'unstun', who: this.name })
       this.frame()
@@ -425,8 +425,7 @@ export class CombatHero extends Hero {
     }
     this.stance = {
       OCV: action.OCV + this.OCVLevels + this.OCVOnlyLevels,
-      actionDCV: action.DCV,
-      levelDCV: this.DCVLevels + this.DCVOnlyLevels,
+      DCV: action.DCV + this.DCVLevels + this.DCVOnlyLevels,
     }
 
     if (action.halfMove != null) {
@@ -481,8 +480,8 @@ export class CombatHero extends Hero {
     if (this.direction === -1) for (let i = this.x - 1; i > target.x; --i) buf.setCharAt(i + this.actionBuf0, '-')
     else for (let i = this.x + 1; i < target.x; ++i) buf.setCharAt(i + this.actionBuf0, '-')
 
-    // 18 always misses
-    const hit = roll <= toHit && roll < 18
+    // 3 always hits, 18 always misses
+    const hit = (roll <= toHit || roll === 3) && roll < 18
     this.commentStream?.step({
       kind: 'attack', who: this.name, target: target.name, from: this.x, to: target.x,
       ranged: attack.range > 0, hit, projectile: projectileOf(attack), overshoot: int(attack.damageClass) + 1,
@@ -568,7 +567,7 @@ export class CombatHero extends Hero {
     this.BODY.value -= damage.BODY
     this.comment(`${this.name} takes ${damage.toString()}`)
 
-    if (damage.STUN >= this.CON.value) {
+    if (damage.STUN > this.CON.value) {
       this.comment(`; ${this.name} is stunned`)
       this.stunned = true
     }
