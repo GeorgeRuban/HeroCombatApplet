@@ -84,8 +84,10 @@ const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce
 /** The fight as it stands, with the latest action animated: moves and
  * knockback slide, rays and missiles fly (stopping at the target on a hit,
  * flying on past on a miss), and whoever is hit flashes. */
-export function CombatStrip({ combat, sideOf, speed, sound }: {
+export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
   combat: Combat | null
+  /** Shown until there is a fight. */
+  waiting: string
   sideOf: (name: string) => number
   /** Animation speed: 1 is normal, 2 twice as fast. */
   speed: number
@@ -240,7 +242,7 @@ export function CombatStrip({ combat, sideOf, speed, sound }: {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [event])
 
-  if (!combat) return <div className="strip empty" aria-hidden="true" />
+  if (!combat) return <div className="strip empty">{waiting}</div>
   const cameraStyle = { '--lo': lo, '--span': width, '--camera-ms': `${CAMERA_MS / speed}ms` } as CSSProperties
   return (
     <div className="strip" ref={track} role="img" style={cameraStyle}

@@ -13,7 +13,7 @@ function Meter({ label, value, max }: { label: string; value: number; max: numbe
   )
 }
 
-/** The "Combat" view: current condition, next action and skill levels. */
+/** A fighter's current condition, next action and skill levels. */
 export function CombatStats({ arena, side }: { arena: Arena; side: number }) {
   const hero = arena.sides[side].hero!
   const o = hero.original

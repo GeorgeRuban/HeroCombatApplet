@@ -57,3 +57,28 @@ test('average damage matches actual hits, damage levels included', () => {
   expect(-target.STUN.value / hits).toBeCloseTo(shown.STUN, 0)
   expect(-target.BODY.value / hits).toBeCloseTo(shown.BODY, 0)
 })
+
+test('the first side starts on the left, even against a higher DEX', () => {
+  const arena = new Arena()
+  arena.loadRoster(roster)
+  const pick = (side: number, name: string) => arena.selectHero(side, arena.roster.find((h) => h.name === name)!)
+  pick(0, 'Captain America')
+  pick(1, 'Spiderman')
+  arena.fight('phase')
+  const action = arena.combat!.narration.lastAction()!
+  expect(action.actor).toBe('Spiderman') // the higher DEX still acts first
+  expect(action.start.find((p) => p.name === 'Captain America')!.x).toBe(0)
+  expect(action.start.find((p) => p.name === 'Spiderman')!.x).toBe(1)
+})
+
+test('changing one hero after a fight readies the other for the next', () => {
+  const arena = new Arena()
+  arena.loadRoster(roster)
+  const pick = (side: number, name: string) => arena.selectHero(side, arena.roster.find((h) => h.name === name)!)
+  pick(0, 'Captain America')
+  pick(1, 'Thor')
+  arena.fight('turn')
+  pick(1, 'Hawkeye')
+  const hero = arena.sides[0].hero!
+  expect([hero.STUN.value, hero.END.value, hero.x, hero.target]).toEqual([40, 46, 0, null])
+})

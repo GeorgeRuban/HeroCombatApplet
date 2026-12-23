@@ -24,6 +24,7 @@ export default function App() {
   const [dataset, setDataset] = useState(DATASETS[0].file)
   const [loading, setLoading] = useState(true)
   const [fetchError, setFetchError] = useState<string | null>(null)
+  const [shown, setShown] = useState(0)
 
   useEffect(() => {
     let live = true
@@ -41,16 +42,21 @@ export default function App() {
     arena.appendRoster(text)
   }
 
-  const combat = arena.combat
+  const combat = arena.fightInView
+  const [a, b] = arena.sides.map((s) => s.hero)
   const sideOf = (name: string) => arena.sideOf(name)
   const fight = (step: FightStep) => arena.fight(step)
+  const waiting = a && b ? `Ready: ${a.name} vs. ${b.name}` : a || b ? 'Choose an opponent' : 'Choose two fighters'
 
   return (
     <div className="app">
       <header className="masthead">
-        <h1>HERO Combat</h1>
-        <p className="tagline">Champions characters fight it out under HERO System rules. A toy, not a game.</p>
+        <div>
+          <h1>HERO Combat</h1>
+          <p className="tagline">Champions characters fight it out under HERO System rules. A toy, not a game.</p>
+        </div>
         <div className="toolbar">
+          {loading && <span className="muted">Loading heroes…</span>}
           <select value={dataset} onChange={(e) => {
             setLoading(true)
             setDataset(e.target.value)
@@ -61,53 +67,66 @@ export default function App() {
             Add writeups from file…
             <input type="file" accept=".txt,text/plain" onChange={(e) => e.target.files?.[0] && addFile(e.target.files[0])} />
           </label>
-          {loading && <span className="muted">Loading heroes…</span>}
-          {!loading && <span className="muted">{arena.roster.length} heroes</span>}
         </div>
         {(fetchError || arena.loadError) && <p className="error">{fetchError ?? arena.loadError}</p>}
       </header>
 
-      <main className="panels">
-        <HeroPanel arena={arena} side={0} />
-        <HeroPanel arena={arena} side={1} />
-      </main>
-
-      <section className="fight" aria-label="Combat">
-        <div className="fight-bar">
-          <span className="turn-label">
-            {combat ? `Round ${combat.round}, segment ${combat.phase}` : 'Select 2 characters'}
-          </span>
-          <button className="primary" onClick={() => fight('phase')}>Fight Phase</button>
-          <button className="primary" onClick={() => fight('round')}>Fight Round</button>
-          <button className="primary" onClick={() => fight('turn')}>Fight Turn</button>
-          <div className="auto-controls">
+      <main>
+        <section className="card fight" aria-label="Fight">
+          <div className="fight-bar">
             <button className="primary auto-button" aria-pressed={arena.auto} onClick={() => arena.toggleAuto()}>
               {arena.auto ? '❚❚ Pause' : '▶ Auto'}
             </button>
-            <label htmlFor="speed">Speed</label>
-            <span className="speed-end" aria-hidden="true">slow</span>
-            <input
-              id="speed"
-              type="range"
-              min={0}
-              max={SPEEDS.length - 1}
-              step={1}
-              value={arena.speedIndex}
-              aria-valuetext={`${arena.speed}×`}
-              onChange={(e) => arena.setSpeedIndex(Number(e.target.value))}
-            />
-            <span className="speed-end" aria-hidden="true">fast</span>
-            <output htmlFor="speed">{arena.speed}×</output>
-            <button className="sound-button" aria-pressed={arena.soundOn} onClick={() => arena.toggleSound()}
-              title={arena.soundOn ? 'Turn sound off' : 'Turn sound on'}>
-              {arena.soundOn ? '🔊 Sound' : '🔇 Muted'}
-            </button>
+            <div className="steps" role="group" aria-label="Fight one step at a time">
+              <span className="muted">Step</span>
+              <button onClick={() => fight('phase')} title="One hero's action">Phase</button>
+              <button onClick={() => fight('round')} title="Through segment 12">Round</button>
+              <button onClick={() => fight('turn')} title="Five rounds">Turn</button>
+            </div>
+            <strong className="turn-label" aria-live="polite">
+              {!combat ? '' : combat.victor ? `${combat.victor.name} wins!` : combat.draw ? 'It’s a draw!'
+                : `Round ${combat.round}, segment ${combat.phase}`}
+            </strong>
+            {arena.message && <span className="error" role="alert">{arena.message}</span>}
+            <div className="playback">
+              <label htmlFor="speed">Speed</label>
+              <input
+                id="speed"
+                type="range"
+                min={0}
+                max={SPEEDS.length - 1}
+                step={1}
+                value={arena.speedIndex}
+                aria-valuetext={`${arena.speed}×`}
+                onChange={(e) => arena.setSpeedIndex(Number(e.target.value))}
+              />
+              <output htmlFor="speed">{arena.speed}×</output>
+              <button aria-pressed={arena.soundOn} onClick={() => arena.toggleSound()}
+                title={arena.soundOn ? 'Turn sound off' : 'Turn sound on'}>
+                {arena.soundOn ? '🔊 Sound' : '🔇 Muted'}
+              </button>
+            </div>
           </div>
-          {arena.message && <span className="error inline">{arena.message}</span>}
+          <CombatStrip combat={combat} waiting={waiting} sideOf={sideOf} speed={arena.speed} sound={arena.soundOn} />
+        </section>
+
+        {/* on a phone the fighters take turns in one panel's space */}
+        <div className="fighter-switch" role="group" aria-label="Fighter shown">
+          {[a, b].map((hero, side) => (
+            <button key={side} className={`side-${side}`} aria-pressed={shown === side} onClick={() => setShown(side)}>
+              {hero?.name ?? `Fighter ${side + 1}`}
+            </button>
+          ))}
         </div>
-        <CombatStrip combat={combat} sideOf={sideOf} speed={arena.speed} sound={arena.soundOn} />
-        <CombatLog combat={combat} sideOf={sideOf} />
-      </section>
+        <div className="panels" data-shown={shown}>
+          <HeroPanel arena={arena} side={0} />
+          <HeroPanel arena={arena} side={1} />
+        </div>
+
+        <section className="card" aria-label="Log">
+          <CombatLog combat={arena.combat} sideOf={sideOf} />
+        </section>
+      </main>
 
       <footer className="credits">
         <p>

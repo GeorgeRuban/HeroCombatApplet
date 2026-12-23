@@ -93,8 +93,8 @@ export function ActionPicker({ arena, side }: { arena: Arena; side: number }) {
           <thead>
             <tr>
               <th>Action</th>
-              <th>Damage</th>
-              <th><abbr title="Added to OCV and DCV, including any range or half-move penalty">OCV/DCV</abbr></th>
+              <th className="wide-only">Damage</th>
+              <th className="wide-only"><abbr title="Added to OCV and DCV, including any range or half-move penalty">OCV/DCV</abbr></th>
               <th>END</th>
               {showOdds && <>
                 <th><abbr title={`Chance to hit, ${levelsUsed}`}>To hit</abbr></th>
@@ -110,24 +110,25 @@ export function ActionPicker({ arena, side }: { arena: Arena; side: number }) {
             {rows.map(({ action: a, index }) => {
               const odds = showOdds && a instanceof Attack ? arena.odds(side, a) : null
               const note = notes(a)
+              const dice = a instanceof Attack ? diceString(a.damageClass, a.isKilling) : ''
+              const CV = a.OCV !== 0 || a.DCV !== 0 ? `${signed(a.OCV)}/${signed(a.DCV)}` : ''
+              const defense = a instanceof Attack ? DEFENSE_SHORT[a.defense] : ''
               const name = a instanceof Move ? moveName(a, hero.direction) : a.name
               return (
                 <tr key={index} data-on={index === s.strategyIndex} title={plain(a)}
                   onClick={() => arena.chooseStrategy(side, index)}>
                   <td>
                     <button aria-pressed={index === s.strategyIndex}>{name}</button>
+                    <span className="note phone-only">{[`${dice} ${defense}`.trim(), CV].filter(Boolean).join(', ')}</span>
                     {note && <span className="note">{note}</span>}
                   </td>
-                  <td>
-                    {a instanceof Attack && <>
-                      {diceString(a.damageClass, a.isKilling)}{' '}
-                      <abbr title={defenseName(a.defense)}>{DEFENSE_SHORT[a.defense]}</abbr>
-                    </>}
+                  <td className="wide-only">
+                    {a instanceof Attack && <>{dice} <abbr title={defenseName(a.defense)}>{defense}</abbr></>}
                   </td>
-                  <td>
+                  <td className="wide-only">
                     {a instanceof Attack && a.target === TARGET_ECV
                       ? <abbr title="Uses ECV instead of OCV and DCV">ECV</abbr>
-                      : a.OCV !== 0 || a.DCV !== 0 ? `${signed(a.OCV)}/${signed(a.DCV)}` : ''}
+                      : CV}
                   </td>
                   <td>{cost(a)}</td>
                   {showOdds && <>

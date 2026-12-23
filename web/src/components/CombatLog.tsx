@@ -32,9 +32,9 @@ export function CombatLog({ combat, sideOf }: { combat: Combat | null; sideOf: (
   }, [combat, size])
 
   if (!combat) {
-    return <div className="log empty">Pick a hero on each side, then press a Fight button.</div>
+    return <div className="log empty">What happens in the fight is written here.</div>
   }
-  const { hero1, hero2 } = combat
+  const [first, second] = [combat.hero1, combat.hero2].sort((a, b) => sideOf(a.name) - sideOf(b.name))
   // one header per segment, even when both heroes act in it
   const headers = combat.narration.entries.filter((e) => e.kind === 'header')
   const repeats = new Set(headers.filter((h, i) => h.round === headers[i - 1]?.round && h.phase === headers[i - 1]?.phase))
@@ -42,8 +42,8 @@ export function CombatLog({ combat, sideOf }: { combat: Combat | null; sideOf: (
   return (
     <div className="log" aria-live="polite" ref={box}>
       <p className="versus">
-        <span className={`side-${sideOf(hero1.name)}`}>{hero1.name}</span> vs.{' '}
-        <span className={`side-${sideOf(hero2.name)}`}>{hero2.name}</span>
+        <span className={`side-${sideOf(first.name)}`}>{first.name}</span> vs.{' '}
+        <span className={`side-${sideOf(second.name)}`}>{second.name}</span>
       </p>
       {entries.map((e, i) => {
         if (e.kind === 'header') return <h5 key={i} className="log-header">Round {e.round}, segment {e.phase}</h5>

@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import type { Hero } from '../engine/hero'
+import { useDismiss } from './dismiss'
 
 /** Picks a hero from the whole roster: a button showing the current one, which
  * opens a list grouped by team, with a search box for hero or team names. */
@@ -42,14 +43,7 @@ export function HeroPicker({ groups, roster, selected, onPick }: {
     activeRow.current?.scrollIntoView({ block: 'nearest' })
   }, [active, open, query])
 
-  useEffect(() => {
-    if (!open) return
-    const outside = (e: PointerEvent) => {
-      if (!root.current?.contains(e.target as Node)) setOpen(false)
-    }
-    document.addEventListener('pointerdown', outside)
-    return () => document.removeEventListener('pointerdown', outside)
-  }, [open])
+  useDismiss(root, open, () => setOpen(false))
 
   return (
     <div className="hero-picker" ref={root} onBlur={(e) => {

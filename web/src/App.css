@@ -14,10 +14,6 @@
   white-space: pre-wrap;
 }
 
-.error.inline {
-  margin-left: 0.5rem;
-}
-
 .hint {
   color: var(--muted);
   font-size: 0.85rem;
@@ -35,9 +31,24 @@
 }
 
 /* Masthead */
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.9rem;
+}
+
+.masthead .error {
+  flex-basis: 100%;
+  margin: 0;
+}
+
 .masthead h1 {
   margin: 0;
-  font-size: 2rem;
+  font-size: 1.6rem;
+  line-height: 1.2;
   letter-spacing: 0.02em;
   font-weight: 800;
   text-transform: uppercase;
@@ -45,16 +56,16 @@
 }
 
 .tagline {
-  margin: 0.1rem 0 0.75rem;
+  margin: 0;
   color: var(--muted);
+  font-size: 0.88rem;
 }
 
 .toolbar {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
+  gap: 0.5rem;
   align-items: center;
-  margin-bottom: 1rem;
 }
 
 .toolbar select {
@@ -72,53 +83,122 @@
   display: none;
 }
 
-/* Hero panels */
-.panels {
+main {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
 }
 
-@media (max-width: 960px) {
-  .panels {
-    grid-template-columns: 1fr;
-  }
-}
-
+.card,
 .panel {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-top: 4px solid var(--side);
   border-radius: 10px;
   padding: 0.75rem;
-  min-width: 0;
+}
+
+/* Hero panels */
+.panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.panel {
+  border-top: 4px solid var(--side);
   display: flex;
   flex-direction: column;
   height: 39rem;
 }
 
-.tabs {
-  display: flex;
-  gap: 0.35rem;
-  margin-bottom: 0.6rem;
-  flex-wrap: wrap;
+.panel.vacant {
+  height: auto;
+  min-height: 12rem;
 }
 
-.tabs [role='tab'][aria-selected='true'] {
+.panel-head {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.view-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 0.6rem;
+}
+
+.view-switch button {
+  padding: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.view-switch button:first-child {
+  border-radius: 6px 0 0 6px;
+}
+
+.view-switch button:last-child {
+  border-radius: 0 6px 6px 0;
+  margin-left: -1px;
+}
+
+.view-switch [aria-pressed='true'] {
+  position: relative;
   background: var(--side-bg);
   border-color: var(--side);
   color: var(--side);
   font-weight: 600;
 }
 
-.tab-action {
-  margin-left: auto;
+.view-head {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.fighter-switch,
+.actions .note.phone-only {
+  display: none;
+}
+
+/* The "more" menu */
+.menu {
+  position: relative;
+}
+
+.menu-button {
+  height: 100%;
+  font-weight: 700;
+}
+
+.menu-popup {
+  position: absolute;
+  z-index: 10;
+  inset: calc(100% + 4px) 0 auto auto;
+  display: grid;
+  padding: 0.3rem;
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+}
+
+.menu-popup button {
+  border: 0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.menu-popup button:hover,
+.menu-popup button:focus-visible {
+  background: var(--side-bg);
 }
 
 /* Hero picker */
 .hero-picker {
   position: relative;
-  margin-bottom: 0.6rem;
+  flex: 1;
+  min-width: 0;
 }
 
 .hero-button {
@@ -191,7 +271,7 @@
 
 .empty {
   color: var(--muted);
-  align-self: center;
+  margin: auto;
   text-align: center;
 }
 
@@ -546,35 +626,16 @@ abbr[title] {
 }
 
 /* Fight */
-.fight {
-  margin-top: 1rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 0.75rem;
-}
-
 .fight-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.5rem 1rem;
   align-items: center;
   margin-bottom: 0.6rem;
 }
 
-.turn-label {
-  font-weight: 700;
-  min-width: 11rem;
-}
-
-/* Auto mode controls */
-.auto-controls {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  margin-left: auto;
-  color: var(--muted);
-  font-size: 0.9rem;
+.auto-button {
+  min-width: 6.5rem;
 }
 
 /* running: looks pressed in */
@@ -584,15 +645,24 @@ abbr[title] {
   box-shadow: inset 0 2px 4px rgb(0 0 0 / 0.35);
 }
 
-.auto-controls input[type='range'] {
+.steps,
+.playback {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.playback {
+  margin-left: auto;
+  color: var(--muted);
+}
+
+.playback input {
   width: 7rem;
 }
 
-.speed-end {
-  font-size: 0.75rem;
-}
-
-.auto-controls output {
+.playback output {
   min-width: 2.6rem;
   font-variant-numeric: tabular-nums;
 }
@@ -637,7 +707,6 @@ abbr[title] {
   position: relative;
   container-type: inline-size;
   height: 8rem;
-  margin-bottom: 0.6rem;
   border: 1px solid var(--border);
   border-radius: 6px;
   background: var(--bg);
@@ -645,7 +714,9 @@ abbr[title] {
 }
 
 .strip.empty {
-  height: 1.2rem;
+  display: grid;
+  place-items: center;
+  margin: 0;
 }
 
 /* Sizes scale with the hexes: --hex is one hex's width (the strip's width
@@ -810,14 +881,13 @@ abbr[title] {
 }
 
 .log {
-  height: 26rem;
+  height: 24rem;
   overflow: auto;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  padding: 0.5rem 0.75rem;
 }
 
 .log.empty {
+  height: 6rem;
+  margin: 0;
   display: grid;
   place-items: center;
   color: var(--muted);
@@ -919,5 +989,86 @@ abbr[title] {
 @media (prefers-reduced-motion: reduce) {
   .strip {
     transition: none;
+  }
+}
+
+/* Phones and small tablets: one fighter at a time, and the page scrolls
+   rather than the parts of it. */
+@media (max-width: 860px) {
+  .app {
+    padding: 0.75rem 0.6rem 1.5rem;
+  }
+
+  main {
+    gap: 0.7rem;
+  }
+
+  .fighter-switch {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.4rem;
+  }
+
+  .fighter-switch button {
+    padding: 0.5rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .fighter-switch [aria-pressed='true'] {
+    background: var(--side-bg);
+    border-color: var(--side);
+    color: var(--side);
+    font-weight: 600;
+  }
+
+  .panels {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .panels[data-shown='0'] > .side-1,
+  .panels[data-shown='1'] > .side-0 {
+    display: none;
+  }
+
+  .panel {
+    height: auto;
+    min-height: 12rem;
+  }
+
+  .edit-view textarea {
+    flex: none;
+    height: 60vh;
+  }
+}
+
+@media (max-width: 520px) {
+  .actions .note.phone-only {
+    display: block;
+  }
+
+  .wide-only,
+  .tagline {
+    display: none;
+  }
+
+  .fight-bar {
+    gap: 0.5rem;
+  }
+
+  .playback {
+    width: 100%;
+    margin: 0;
+  }
+
+  .playback input {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .stepper button {
+    width: 2.1rem;
+    padding: 0.3rem 0;
   }
 }

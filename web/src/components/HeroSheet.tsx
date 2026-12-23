@@ -11,7 +11,7 @@ function understood(hero: CombatHero): (ParsedPower | null)[] {
   })
 }
 
-/** The "Select Hero" view: the parsed writeup. */
+/** The character sheet: the parsed writeup. */
 export function HeroSheet({ hero }: { hero: CombatHero }) {
   const h = hero.original
   const parsed = understood(hero)

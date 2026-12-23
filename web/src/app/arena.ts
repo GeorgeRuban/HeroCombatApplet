@@ -34,14 +34,16 @@ function saveSetting(key: string, on: boolean): void {
 }
 import { LineReader, SamBellParser, toSamBell } from '../engine/parser/samBell'
 
-export type Tab = 'select' | 'combat' | 'edit'
+/** What a fighter's panel shows: the sheet until a fight starts, unless the
+ * user switches. */
+export type View = 'combat' | 'sheet' | 'edit'
 export type FightStep = 'phase' | 'round' | 'turn'
 
 export interface Side {
   hero: CombatHero | null
   /** Roster entry the hero was made from. */
   source: Hero | null
-  tab: Tab
+  view: View
   /** Index of the choice (a strategy or an action) in
    * hero.currentActionsVector; -1 if the chosen action isn't possible now. */
   strategyIndex: number
@@ -50,7 +52,7 @@ export interface Side {
 }
 
 function newSide(): Side {
-  return { hero: null, source: null, tab: 'select', strategyIndex: -1, editText: '', editError: null }
+  return { hero: null, source: null, view: 'sheet', strategyIndex: -1, editText: '', editError: null }
 }
 
 export class Arena {
@@ -102,13 +104,13 @@ export class Arena {
     return heroes.length
   }
 
-  setTab(side: number, tab: Tab): void {
+  setView(side: number, view: View): void {
     const s = this.sides[side]
-    if (tab === 'edit' && s.tab !== 'edit') {
+    if (view === 'edit' && s.view !== 'edit') {
       s.editText = s.hero?.text ?? ''
       s.editError = null
     }
-    s.tab = tab
+    s.view = view
     this.changed()
   }
 
@@ -116,10 +118,19 @@ export class Arena {
   selectHero(side: number, h: Hero): void {
     const s = this.sides[side]
     s.source = h
+    s.view = 'sheet'
+    this.message = null
     s.hero = new CombatHero(h)
     s.editText = h.text ?? ''
     s.editError = null
     this.refreshCombatOptions(s)
+    // the other hero's fight is over too: back to full strength for the next
+    const other = this.sides[1 - side]
+    if (other.hero?.target) {
+      other.hero.reinitialize()
+      other.hero.direction = 0
+      this.refreshCombatOptions(other)
+    }
     this.changed()
   }
 
@@ -220,6 +231,7 @@ export class Arena {
     if (text.trim().length === 0) {
       s.editText = s.hero?.text ?? ''
       s.editError = null
+      s.view = 'sheet'
       this.changed()
       return true
     }
@@ -248,7 +260,7 @@ export class Arena {
     h.text = toSamBell(h)
     this.roster.push(h)
     this.selectHero(side, h)
-    this.setTab(side, 'edit')
+    this.setView(side, 'edit')
   }
 
   /** The fight between the two selected heroes, starting a new one when
@@ -261,13 +273,24 @@ export class Arena {
     }
     this.message = null
     if (!this.combat || this.combat.finished() || !this.combat.includes(a.hero) || !this.combat.includes(b.hero)) {
-      a.tab = b.tab = 'combat'
+      a.view = b.view = 'combat'
       a.hero.reinitialize()
       b.hero.reinitialize()
       this.combat = new Combat(a.hero, b.hero)
+      // the engine puts the higher DEX on the left; here the first side always is
+      a.hero.x = 0
+      a.hero.direction = 1
+      b.hero.x = 1
+      b.hero.direction = -1
       this.combatSides = new Map([[a.hero.name, 0], [b.hero.name, 1]])
     }
     return this.combat
+  }
+
+  /** The fight, unless a hero has been changed since it started. */
+  get fightInView(): Combat | null {
+    const [a, b] = this.sides
+    return this.combat && a.hero && b.hero && this.combat.includes(a.hero) && this.combat.includes(b.hero) ? this.combat : null
   }
 
   private afterFighting(): void {
