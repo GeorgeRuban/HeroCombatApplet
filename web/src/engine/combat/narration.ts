@@ -36,6 +36,8 @@ export type ActionStep =
     ranged: boolean; hit: boolean; projectile: 'ray' | 'missile'; overshoot: number
     /** What was needed, or less, on 3d6, and what was rolled. */
     needs: number; roll: number
+    /** The target hadn't noticed the attacker: half DCV. */
+    surprise: boolean
     /** Damage rolled, before defenses, if it hit. */
     rolled: { STUN: number; BODY: number } | null
   }

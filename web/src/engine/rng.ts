@@ -32,3 +32,8 @@ export function mulberry32(seed: number): RandomSource {
 export function dieRoll(): number {
   return Math.trunc(random() * 6) + 1
 }
+
+/** 3d6. */
+export function attackRoll(): number {
+  return dieRoll() + dieRoll() + dieRoll()
+}

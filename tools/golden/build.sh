@@ -33,6 +33,8 @@
 #     say so leave their victim lying down, at half DCV until they get up,
 #     which takes a half phase. Breakfall (Breakfall.java) can prevent the
 #     fall and its damage, or save the half phase.
+# 15. Random Attack and Biggest Attack close in when nothing is in reach,
+#     instead of acting at random.
 set -e
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 BUILD="$ROOT/golden-build"
@@ -273,6 +275,14 @@ CombatHero.java@if(attack.targetFalls) target.fall();@1
 CombatHero.java@setKnockback(@3
 CombatHero.java@The landing does@1
 EOF
+
+# 15. close in when no attack reaches
+perl -0pi -e '
+  s|(selectAction\(Action choice\)\s*\{\s*actionChoice = choice;)|$1\n      boolean closeIn = false;|;
+  s|if\(action == null\) choice = RANDOM_ACTION;|if(action == null) { choice = RANDOM_ACTION; closeIn = true; }|;
+  s|(- NUMBER_SPECIAL_ACTIONS\)\)\);)|$1\n          for(int i=0; closeIn && i<currentActionsVector.size(); ++i)\n              if(currentActionsVector.elementAt(i) instanceof Move && ((Move)currentActionsVector.elementAt(i)).direction == direction)\n                  action = (Action)currentActionsVector.elementAt(i);|;
+' hero/combat/CombatHero.java
+[ "$(grep -c closeIn hero/combat/CombatHero.java)" = 3 ] || { echo "close in patch failed" >&2; exit 1; }
 
 javac -nowarn -encoding ISO-8859-1 -d "$BUILD/classes" \
   hero/*.java hero/combat/*.java hero/parser/*.java Golden.java 2>&1 | grep -v '^Note' || true

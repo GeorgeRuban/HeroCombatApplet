@@ -74,6 +74,10 @@
  * worth a better chance to hit them next time, but only if they don't act
  * first, since they get up at the start of their phase.
  *
+ * Surprise. An opponent who hasn't noticed the hero has half DCV against an
+ * attack made now from beyond where they would notice them, so shooting from
+ * a distance can beat closing in.
+ *
  * Not modelled:
  * - The opponent dodging or blocking (though a DCV they already have from
  *   a Dodge is what the hero aims at), and Block, which the engine lacks.
@@ -299,7 +303,7 @@ const baseCV = (characteristic: number) => jround(f32(characteristic / 3))
 export function toHitRoll(hero: CombatHero, a: Attack, OCVLevels: number, foe: CombatHero): number {
   return a.target === TARGET_ECV
     ? 11 + baseCV(hero.EGO.value) - foe.ECV
-    : 11 + baseCV(hero.DEX.value) + a.OCV + OCVLevels - foe.DCV
+    : 11 + baseCV(hero.DEX.value) + a.OCV + OCVLevels - foe.DCVFrom(a.distance)
 }
 
 /** How many times the opponent can act before the hero's next phase, after
@@ -310,9 +314,11 @@ export function opponentActions(hero: CombatHero, later = false): number {
   const combat = hero.combat
   if (!combat) return 1
   const now = combat.phase
+  // a free action before the first segment: the hero's next phase is in it
+  const opening = combat.opening === hero
   const ours = phasesFor(hero.SPD.value)
-  const coming = [0, 12, 24].flatMap((turn) => ours.map((s) => s + turn)).filter((s) => s > now)
-  const from = later ? coming[0] : now
+  const coming = [0, 12, 24].flatMap((turn) => ours.map((s) => s + turn)).filter((s) => (opening ? s >= now : s > now))
+  const from = later ? coming[0] : opening ? now - 1 : now
   const to = later ? coming[1] : coming[0]
   // on a shared segment the higher DEX (hero1) goes first
   const theyGoFirst = combat.hero1 === target
@@ -471,6 +477,7 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
   const futures = new Map<number, Choice | null>()
   const laterTurns = opponentActions(hero, true)
   // an opponent lying down gets up if they act before the hero's next phase
+  // (and has noticed the hero by then)
   const laterDCV = foe.DCVIf(foe.prone && foeTurns === 0)
   /** The hero's best attack at their next phase, from this far away. */
   function future(distance: number, foeDCV = laterDCV): Choice | null {
@@ -501,7 +508,8 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
       const halfMove = a.range >= distance ? 0 : Math.min(heroHalf, distance)
       if (a.range + halfMove < distance) return
       const OCV = a.baseOCV + (a.noRangeMod ? 0 : rangeMod(distance - halfMove))
-      for (let o = 0; o <= heroLevels[i].free; o++) most = Math.max(most!, harmDone(i, OCV, o, heroLevels[i].free - o, foe.DCV))
+      const DCV = foe.DCVFrom(distance - halfMove)
+      for (let o = 0; o <= heroLevels[i].free; o++) most = Math.max(most!, harmDone(i, OCV, o, heroLevels[i].free - o, DCV))
     })
     standingCache.set(distance, most)
     return most
@@ -511,7 +519,7 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
    * follow. `now` is for the choice in hand, rather than a look ahead: only
    * then do the hero's END, the opponent's being stunned, and what the next
    * phase is worth count, and only the attacks listed are tried. */
-  function bestAttack(distance: number, n: number, now: boolean, foeDCV: number): Choice | null {
+  function bestAttack(distance: number, n: number, now: boolean, laterDCV = 0): Choice | null {
     // no half move now if the hero has just spent half the phase getting up
     const half = now && hero.halfPhase ? 0 : heroHalf
     let best: Choice | null = null
@@ -530,6 +538,7 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
         const move = !now || halfMove === 0 ? null
           : halfMove > 0 ? hero.getHalfMove(hero.direction) : hero.getHalfMove(-hero.direction, -halfMove)
         const END = a.enduranceCost + (move?.enduranceCost ?? 0)
+        const foeDCV = now ? foe.DCVFrom(gap) : laterDCV
         const cost = now ? exhaustion(hero, END) : 0
         for (let o = 0; o <= levels.free; o++) {
           for (let d = 0; d <= levels.free - o; d++) {
@@ -567,7 +576,7 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
   }
 
   const distance = Math.abs(hero.x - foe.x) - 1
-  let best = bestAttack(distance, foeTurns, true, foe.DCV)
+  let best = bestAttack(distance, foeTurns, true)
   // Full moves, with every free level in DCV. Stopping places worth trying:
   // as far as possible, the farthest at each range penalty, and just beyond
   // the reach of each of the opponent's attacks, now or after they close in.

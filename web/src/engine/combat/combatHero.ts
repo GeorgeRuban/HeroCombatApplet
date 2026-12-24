@@ -1,7 +1,7 @@
 /** A character in combat. Port of hero/combat/CombatHero.java. */
 import { Hero } from '../hero'
 import { IndexOutOfBoundsError, IllegalArgumentError, MAX_INT, charAt, f32, idiv, int, jround } from '../java'
-import { dieRoll, random } from '../rng'
+import { attackRoll, random } from '../rng'
 import { Action, Attack, Damage, Move, TARGET_ECV, diceString } from './actions'
 import {
   ENERGY_DEFENSE, FLASH_DEFENSE, NO_NORMAL_DEFENSE, PHYSICAL_DEFENSE, POWER_DEFENSE,
@@ -65,10 +65,6 @@ function projectileOf(attack: Attack): 'ray' | 'missile' {
   return d === PHYSICAL_DEFENSE || d === RESISTANT_PHYSICAL_DEFENSE || d === NO_NORMAL_DEFENSE ? 'missile' : 'ray'
 }
 
-export function attackRoll(): number {
-  return dieRoll() + dieRoll() + dieRoll()
-}
-
 export class CombatHero extends Hero {
   /** The hero as written up. */
   written: Hero
@@ -94,6 +90,9 @@ export class CombatHero extends Hero {
   prone = false
   /** Spent half of this phase getting up, so can't also half-move and act. */
   private gotUp = false
+  /** Until they have noticed the opponent, the farthest off they would notice
+   * them (see perception.ts). An attack from beyond that is a surprise. */
+  noticesWithin = Infinity
   /** What the last action taken, and the skill levels used with it, add to
    * OCV and DCV. (`action` and the level fields may already hold plans for
    * the next one.) */
@@ -179,6 +178,7 @@ export class CombatHero extends Hero {
     this.currentActionsVector = []
     this.stunned = false
     this.prone = this.gotUp = false
+    this.noticesWithin = Infinity
     this.stance = { OCV: 0, DCV: 0 }
     this.x = 0
     this.action = null
@@ -308,13 +308,18 @@ export class CombatHero extends Hero {
   }
 
   get DCV(): number {
-    return this.DCVIf(this.prone)
+    return this.DCVFrom(this.target == null ? 0 : Math.abs(this.x - this.target.x) - 1)
   }
 
-  /** DCV if they were, or weren't, lying down. It is halved only once. */
-  DCVIf(prone: boolean): number {
+  /** DCV against an attack from this many hexes away: halved if it is a surprise (p. 380). */
+  DCVFrom(distance: number): number {
+    return this.DCVIf(this.prone, distance > this.noticesWithin)
+  }
+
+  /** DCV if they were, or weren't, lying down or surprised. It is halved only once. */
+  DCVIf(prone: boolean, surprised = false): number {
     const DCV = Math.max(0, jround(f32(this.DEX.value / 3)) - sizePenalty(this.growth) + this.stance.DCV)
-    return this.stunned || prone ? idiv(DCV + 1, 2) : DCV
+    return this.stunned || prone || surprised ? idiv(DCV + 1, 2) : DCV
   }
 
   get OCV(): number {
@@ -381,7 +386,9 @@ export class CombatHero extends Hero {
 
     const attacks = cav.filter((a) => a instanceof Attack)
     const usesAttack = choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK
-    if (current == null || (usesAttack && attacks.length === 0)) choice = RANDOM_ACTION
+    // nothing in reach: close in, if possible
+    const closeIn = current != null && usesAttack && attacks.length === 0
+    if (current == null || closeIn) choice = RANDOM_ACTION
     // Optimal Attack may dodge or move instead, or back off before attacking
     const best = choice === OPTIMAL_ATTACK ? optimalAttack(this, cav) : null
     if (choice === OPTIMAL_ATTACK && best == null) choice = RANDOM_ACTION
@@ -400,6 +407,8 @@ export class CombatHero extends Hero {
       this.setAction(choice === BIGGEST_ATTACK
         ? attacks.reduce((best, a) => (a.damageClass > best.damageClass ? a : best))
         : from[int(random() * from.length)])
+      const towards = closeIn && cav.find((a) => a instanceof Move && a.direction === this.direction)
+      if (towards) this.setAction(towards)
       if (random() > 0.5) this.useKnockdown = !this.useKnockdown
       this.assignRandomSkillLevels(this.freeLevels)
     } else {
@@ -539,6 +548,8 @@ export class CombatHero extends Hero {
 
   attack(attack: Attack, target: CombatHero): void {
     const toHit = attack.target === TARGET_ECV ? 11 + this.ECV - target.ECV : 11 + this.OCV - target.DCV
+    const surprise = attack.target !== TARGET_ECV && Math.abs(this.x - target.x) - 1 > target.noticesWithin
+    if (surprise) this.commentln(`${target.name} is surprised.`)
     this.comment(`${this.name} needs ${toHit}- to hit ${target.name}; `)
     const roll = attackRoll()
     this.comment(`rolls ${roll}`)
@@ -552,7 +563,7 @@ export class CombatHero extends Hero {
     this.commentStream?.step({
       kind: 'attack', who: this.name, target: target.name, from: this.x, to: target.x,
       ranged: attack.isRanged, hit, projectile: projectileOf(attack), overshoot: int(attack.damageClass) + 1,
-      needs: toHit, roll, rolled: damage && { STUN: damage.STUN, BODY: damage.BODY },
+      needs: toHit, roll, surprise, rolled: damage && { STUN: damage.STUN, BODY: damage.BODY },
     })
     if (damage) {
       this.commentln('; hits!')

@@ -4,6 +4,7 @@
  *   npm run benchmark -- --against HEAD     against optimal.ts as of a commit instead
  *   npm run benchmark -- --fights 40        more fights per pair and side (default 20,
  *                                           or 10 with --against, which is slower)
+ *   npm run benchmark -- --apart           start fights by perception, not side by side
  *   npm run benchmark -- --pick             choose the pairs again (see below)
  *
  * It uses the pairs of heroes saved in pairs.json, because random pairs are
@@ -39,7 +40,7 @@ const EARLIER = 'Earlier Optimal'
 
 // ---- fighting (in the worker threads) -----------------------------------
 
-async function fighter(bundle) {
+async function fighter(bundle, apart) {
   const e = await import(pathToFileURL(bundle).href)
   const heroes = e.readRoster(readFileSync(ROSTER, 'latin1'))
 
@@ -58,6 +59,7 @@ async function fighter(bundle) {
     e.setRandomSource(e.mulberry32(seed))
     // take turns at being named first, which settles who acts first at equal DEX
     const combat = seed % 2 === 0 ? new e.Combat(a, b) : new e.Combat(b, a)
+    if (apart) combat.meet()
     combat.run(MAX_ACTIONS)
     return combat.draw ? 0.5 : combat.victor === a ? 1 : combat.victor === b ? 0 : null
   }
@@ -97,14 +99,14 @@ async function fighter(bundle) {
 }
 
 if (!isMainThread) {
-  const f = await fighter(workerData.bundle)
+  const f = await fighter(workerData.bundle, workerData.apart)
   parentPort.on('message', ({ id, task, job }) => parentPort.postMessage({ id, result: f[task](job) }))
 }
 
 /** Runs jobs on every core but one; results come back in the jobs' order. */
-function pool(bundle) {
+function pool(bundle, apart) {
   const workers = Array.from({ length: Math.max(1, availableParallelism() - 1) },
-    () => new Worker(fileURLToPath(import.meta.url), { workerData: { bundle } }))
+    () => new Worker(fileURLToPath(import.meta.url), { workerData: { bundle, apart } }))
   return {
     run: (task, jobs) => new Promise((resolve, reject) => {
       const results = []
@@ -259,7 +261,7 @@ async function benchmark(bundle, workers, fights, against) {
 
 if (isMainThread) {
   const { values } = parseArgs({
-    options: { against: { type: 'string' }, fights: { type: 'string' }, pick: { type: 'boolean' } },
+    options: { against: { type: 'string' }, fights: { type: 'string' }, pick: { type: 'boolean' }, apart: { type: 'boolean' } },
   })
   const fights = Number(values.fights ?? (values.against ? 10 : 20))
   if (!Number.isInteger(fights) || fights < 1 || fights > 1000) throw new Error('--fights must be from 1 to 1000')
@@ -267,7 +269,7 @@ if (isMainThread) {
   let workers
   try {
     const bundle = await bundleEngine(dir, values.against)
-    workers = pool(bundle)
+    workers = pool(bundle, values.apart)
     if (values.pick) await pick(bundle, workers)
     await benchmark(bundle, workers, fights, values.against)
   } finally {

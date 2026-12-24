@@ -10,6 +10,7 @@ const roster = readFileSync(new URL('../../public/data/characters.txt', import.m
 test('the odds shown match the fight', () => {
   const arena = new Arena()
   arena.loadRoster(roster)
+  arena.startApart = false
   const pick = (side: number, name: string) => arena.selectHero(side, arena.roster.find((h) => h.name === name)!)
   pick(0, 'Captain America') // the higher DEX, so acts first
   pick(1, 'Hawkeye')
@@ -25,6 +26,7 @@ test('the odds shown match the fight', () => {
 test('taking over from a strategy starts with the action it had planned', () => {
   const arena = new Arena()
   arena.loadRoster(roster)
+  arena.startApart = false
   arena.selectHero(0, arena.roster[0])
   const planned = arena.sides[0].hero!.action
   arena.takeOver(0)
@@ -37,6 +39,7 @@ test('taking over from a strategy starts with the action it had planned', () => 
 test('average damage matches actual hits, damage levels included', () => {
   const arena = new Arena()
   arena.loadRoster(roster)
+  arena.startApart = false
   const pick = (side: number, name: string) => arena.selectHero(side, arena.roster.find((h) => h.name === name)!)
   pick(0, 'Captain America')
   pick(1, 'Hawkeye')
@@ -61,6 +64,7 @@ test('average damage matches actual hits, damage levels included', () => {
 test('the first side starts on the left, even against a higher DEX', () => {
   const arena = new Arena()
   arena.loadRoster(roster)
+  arena.startApart = false
   const pick = (side: number, name: string) => arena.selectHero(side, arena.roster.find((h) => h.name === name)!)
   pick(0, 'Captain America')
   pick(1, 'Spiderman')
@@ -74,6 +78,7 @@ test('the first side starts on the left, even against a higher DEX', () => {
 test('changing one hero after a fight readies the other for the next', () => {
   const arena = new Arena()
   arena.loadRoster(roster)
+  arena.startApart = false
   const pick = (side: number, name: string) => arena.selectHero(side, arena.roster.find((h) => h.name === name)!)
   pick(0, 'Captain America')
   pick(1, 'Thor')
@@ -81,4 +86,15 @@ test('changing one hero after a fight readies the other for the next', () => {
   pick(1, 'Hawkeye')
   const hero = arena.sides[0].hero!
   expect([hero.STUN.value, hero.END.value, hero.x, hero.target]).toEqual([40, 46, 0, null])
+})
+
+test('starting by perception, the first step only shows where they stand', () => {
+  const arena = new Arena()
+  arena.loadRoster(roster)
+  arena.selectHero(0, arena.roster[0])
+  arena.selectHero(1, arena.roster[1])
+  arena.fight('phase')
+  expect(arena.combat!.narration.lastAction()).toBeNull()
+  arena.fight('phase')
+  expect(arena.combat!.narration.lastAction()).not.toBeNull()
 })

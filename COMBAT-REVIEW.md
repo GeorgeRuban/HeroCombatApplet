@@ -85,6 +85,20 @@ hero unstuns, while the rule says at the end of the segment they were stunned in
   one's feet when thrown (p. 400), attacking from the ground, and the "+v/5"
   damage of Throws and Slams. Optimal Attack doesn't foresee being knocked
   back, or what getting up costs the opponent.
+- **Noticing the opponent, and surprise.** Stage 1 done 2026-12-23
+  (`perception.ts`, `Combat.meet`; not in the Java copy, whose fights start
+  side by side). Each hero rolls Perception (9 + INT/5), less what the other
+  makes a Stealth roll by (p. 353). Just making it notices them 4" away,
+  doubling per 2 points, up to 64": our own reading of the Range Modifier, as
+  the rules give no encounter distances. The fight starts at the longer
+  distance, and that hero gets one free action. The target is Surprised, at
+  half DCV (p. 380), if attacked from beyond where they would notice. The
+  double STUN for being Surprised out of combat is left out on purpose.
+  In 3,600 random pairings, 41% opened with a surprise attack, mostly ranged;
+  hand-to-hand heroes mostly spend the free action closing in. Heroes with a
+  ranged attack beat those without 62% of the time, up from 56% side by side.
+  Stage 2: bonuses to Perception, telescopic senses, and Danger Sense.
+  Stage 3: Invisibility and Darkness.
 - **Falling from a height.**
 - **Knockback modifiers**: 1d6 less if the target is flying (p. 419), and
   Knockback Resistance.

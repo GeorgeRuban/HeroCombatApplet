@@ -60,6 +60,7 @@ export function ActionSummary({ event }: { event: ActionEvent }) {
         {action.isMove && move
           ? ` uses ${action.name}, ${distance(move)} to hex ${move.to}`
           : `${move ? ` half-moves ${distance(move)} to hex ${move.to} and` : ''} uses ${action.name}`}
+        {attack?.surprise && ` on the surprised ${attack.target}`}
         {details && <span className="muted"> ({details})</span>}
         {attack ? `: needs ${attack.needs}-, rolls ${attack.roll}, ${attack.hit ? 'hits!' : 'misses.'}` : '.'}
         {falls.some((f) => f.who === actor) && ` ${actor} ends up lying down.`}

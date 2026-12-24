@@ -2,6 +2,7 @@
 import { isSpace } from '../java'
 import { CombatHero } from './combatHero'
 import { type HexPosition, Narration } from './narration'
+import { look, UNNOTICED } from './perception'
 
 /** Picks the letter of each name that marks the hero in the action frames
  * (CombatHero.idOffset): the first letter where the names differ. If one name
@@ -36,6 +37,8 @@ export class Combat {
   round = 1
   /** Heroes still to act this segment; null before the first action. */
   private heroesThisSegment: CombatHero[] | null = null
+  /** Whoever noticed the other first, until they have taken their free action. */
+  opening: CombatHero | null = null
 
   constructor(a: CombatHero, b: CombatHero, narration = new Narration()) {
     this.narration = narration
@@ -60,6 +63,30 @@ export class Combat {
     hero1.direction = 1
     hero2.direction = -1
     setFrameLetters(hero1, hero2)
+  }
+
+  /** Starts the fight apart, instead of side by side: as far away as the
+   * first of the two to notice the other does so. They get a free action
+   * before the usual order begins, and surprise the other if they attack from
+   * farther off than the other would notice them. */
+  meet(): void {
+    const { hero1, hero2 } = this
+    const [see1, see2] = [look(hero1, hero2), look(hero2, hero1)]
+    const [first, second, sees, seen] = see1.distance >= see2.distance
+      ? [hero1, hero2, see1, see2] : [hero2, hero1, see2, see1]
+    const gap = Math.max(0, sees.distance)
+    const [left, right] = hero1.direction > 0 ? [hero1, hero2] : [hero2, hero1]
+    right.x = left.x + gap + 1
+    if (sees.distance === seen.distance) {
+      this.narration.println(sees.distance === UNNOTICED
+        ? `${first.name} (${sees.rolls}) and ${second.name} (${seen.rolls}) run into each other.`
+        : `${first.name} (${sees.rolls}) and ${second.name} (${seen.rolls}) notice each other ${gap}" apart.`)
+      return
+    }
+    this.opening = first
+    second.noticesWithin = seen.distance
+    this.narration.println(`${first.name} (${sees.rolls}) notices ${second.name} from ${gap}" away, and gets a free action. `
+      + `${second.name} (${seen.rolls}) ${seen.distance === UNNOTICED ? 'has no idea' : `would notice ${first.name} within ${seen.distance}"`}.`)
   }
 
   includes(h: CombatHero): boolean {
@@ -87,6 +114,13 @@ export class Combat {
   /** Runs the next single character action. */
   nextAction(): void {
     if (this.finished()) return
+    if (this.opening) {
+      this.perform(this.opening)
+      this.opening = null
+      this.hero1.noticesWithin = this.hero2.noticesWithin = Infinity
+      this.heroesThisSegment = [this.hero1, this.hero2]
+      return
+    }
     if (this.heroesThisSegment == null) this.heroesThisSegment = [this.hero1, this.hero2]
     while (this.heroesThisSegment.length === 0) {
       if (++this.phase > 12) {
@@ -98,8 +132,11 @@ export class Combat {
       if (this.hero1.actsOnPhase(this.phase)) this.heroesThisSegment.push(this.hero1)
       if (this.hero2.actsOnPhase(this.phase)) this.heroesThisSegment.push(this.hero2)
     }
+    this.perform(this.heroesThisSegment.shift()!)
+  }
+
+  private perform(actor: CombatHero): void {
     this.narration.header(this.round, this.phase)
-    const actor = this.heroesThisSegment.shift()!
     this.narration.beginAction(this.round, this.phase, actor.name, this.positions())
     actor.act()
     this.narration.endAction(this.positions())

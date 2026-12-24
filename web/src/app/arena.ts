@@ -15,6 +15,9 @@ import { actionMs, DEFAULT_SPEED, SPEEDS } from './pacing'
 
 const SOUND_KEY = 'hero-combat-sound'
 const ODDS_KEY = 'hero-combat-odds'
+const APART_KEY = 'hero-combat-start-apart'
+/** How long auto mode shows where the heroes start, at 1x. */
+const MEETING_MS = 1500
 
 /** An on/off setting, on unless it was turned off. */
 function readSetting(key: string): boolean {
@@ -263,6 +266,16 @@ export class Arena {
     this.setView(side, 'edit')
   }
 
+  /** Start fights at whatever distance the heroes notice each other, rather
+   * than side by side. Remembered between visits. */
+  startApart: boolean = readSetting(APART_KEY)
+
+  setStartApart(on: boolean): void {
+    this.startApart = on
+    saveSetting(APART_KEY, on)
+    this.changed()
+  }
+
   /** The fight between the two selected heroes, starting a new one when
    * needed (none yet, the last one is over, or a hero was changed). */
   private currentCombat(): Combat | null {
@@ -283,6 +296,7 @@ export class Arena {
       b.hero.x = 1
       b.hero.direction = -1
       this.combatSides = new Map([[a.hero.name, 0], [b.hero.name, 1]])
+      if (this.startApart) this.combat.meet()
     }
     return this.combat
   }
@@ -302,9 +316,13 @@ export class Arena {
   /** CombatApplet's Fight buttons (these stop auto mode). */
   fight(step: FightStep): void {
     this.stopAuto()
+    const before = this.combat
     const combat = this.currentCombat()
     if (combat) {
-      if (step === 'phase') combat.nextAction()
+      // the first step only shows where they start, so a player can choose
+      // an action to suit the distance
+      if (step === 'phase' && combat !== before && this.startApart) { /* no action yet */ }
+      else if (step === 'phase') combat.nextAction()
       else if (step === 'round') combat.nextRound()
       else combat.nextTurn()
       combat.finished() // announces the result, if that ended it
@@ -328,12 +346,17 @@ export class Arena {
   }
 
   startAuto(): void {
-    if (!this.currentCombat()) {
+    const before = this.combat
+    const combat = this.currentCombat()
+    if (!combat) {
       this.changed()
       return
     }
     this.auto = true
-    this.autoStep()
+    if (combat !== before && this.startApart) {
+      this.afterFighting()
+      this.autoTimer = setTimeout(this.autoStep, MEETING_MS / this.speed)
+    } else this.autoStep()
   }
 
   stopAuto(): void {

@@ -146,6 +146,11 @@ Breakfall to prevent it, the shares above became 82/70/86, 71/62/78 and
 75/66/84. Optimal Attack weighs maneuvers that make someone fall, but not
 knockback.
 
+Starting apart (2026-12-23): `npm run benchmark -- --apart` starts fights by
+perception instead of side by side. The shares are then 81/70/85, 68/65/77
+and 75/69/84. Random Attack and Biggest Attack now close in when nothing is
+in reach, instead of acting at random.
+
 Dodge (2026-12-23): every hero can now Dodge (+3 DCV, 1 END; 5th Edition
 Revised p. 386 and 425), unless their martial arts give a better one (about
 a third have one at +5). The original had only the martial ones. The Java

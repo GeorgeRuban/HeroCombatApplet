@@ -634,6 +634,11 @@ abbr[title] {
   margin-bottom: 0.6rem;
 }
 
+.start-choice {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
 .auto-button {
   min-width: 6.5rem;
 }

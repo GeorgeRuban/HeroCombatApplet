@@ -87,6 +87,13 @@ export default function App() {
               {!combat ? '' : combat.victor ? `${combat.victor.name} wins!` : combat.draw ? 'It’s a draw!'
                 : `Round ${combat.round}, segment ${combat.phase}`}
             </strong>
+            <label className="start-choice" title="How the next fight starts">
+              Start{' '}
+              <select value={arena.startApart ? 'perception' : 'adjacent'} onChange={(e) => arena.setStartApart(e.target.value === 'perception')}>
+                <option value="perception">By perception</option>
+                <option value="adjacent">Adjacent</option>
+              </select>
+            </label>
             {arena.message && <span className="error" role="alert">{arena.message}</span>}
             <div className="playback">
               <label htmlFor="speed">Speed</label>
