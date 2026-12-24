@@ -89,7 +89,7 @@ Original steps:
 - Save edited and new heroes locally (browser storage, file export).
 - Parse more powers and disadvantages.
 
-### Optimal Attack (first version and stretch goal 1 done, 2026-12-21)
+### Optimal Attack (first version and both stretch goals done, 2026-12-23)
 
 A strategy choice alongside Random Attack, Biggest Attack and Random Action
 (`web/src/engine/combat/optimal.ts`). It picks the attack and the split of
@@ -100,14 +100,14 @@ damage however hurts the hero most). Harm is the larger share of remaining STUN 
 removes, capped at 1; damage odds are exact, after defenses and damage
 reduction.
 
-Share of fights it wins (`npm run benchmark` in `web/`, 2026-12-22; 50% would
+Share of fights it wins (`npm run benchmark` in `web/`, 2026-12-23; 50% would
 be no benefit, margins are twice the standard error):
 
 | Pairs of heroes | vs. Random Attack | vs. Biggest Attack | vs. Random Action |
 |---|---|---|---|
-| Even, one high DEF and one high DCV | 82% ±2 | 69% ±3 | 84% ±2 |
-| Even, similar DEF and DCV | 73% ±2 | 63% ±3 | 77% ±2 |
-| Identical heroes | 75% ±3 | 66% ±3 | 78% ±3 |
+| Even, one high DEF and one high DCV | 83% ±2 | 71% ±3 | 85% ±2 |
+| Even, similar DEF and DCV | 74% ±2 | 63% ±3 | 79% ±2 |
+| Identical heroes | 76% ±2 | 67% ±3 | 82% ±2 |
 
 An earlier figure of 59% came from random pairs, most of them so lopsided that
 the same hero wins whatever the strategy. A separate test showed that the extra
@@ -124,15 +124,36 @@ damage odds. Against the version before it (`npm run benchmark -- --against
 opposite strengths, 53% ±2 with similar strengths and 57% ±2 between
 identical heroes. (That includes the small updates for the rule fixes R1-R3.)
 
+Stretch goal 2 (done): the hero may half-move away before attacking, or
+make a full move (away or towards) instead of attacking, so as to shoot
+from where the opponent can't reach. The opponent is assumed to close in
+and attack as soon as they can, and each choice is credited with the hero's
+best attack at their next phase from where that leaves the two. Backing
+off must keep at least half the harm the hero could do by standing, and a
+full move away must lead to a better attack than staying would: without
+those rules, heroes who were losing ran for ever, or shot from where they
+could hardly hit, and about 230 fights in 36,000 that had been wins never
+ended. With nothing in reach, Optimal Attack now closes in rather than
+acting at random. Against the version before it (`npm run benchmark --
+--against e1bbb67`), it wins 52% ±2 of fights in each of the three groups
+(measured after the half-move penalty below was dropped);
+against the other strategies it gains 1 to 3 points (the table above; it
+was 82/69/84, 73/63/77 and 75/66/78). Decisions take about 2 to 4 ms, at
+worst about 30.
+
+A half move before an action no longer costs -1 OCV (2026-12-23): the
+original charged it, but 5th Edition Revised has no such penalty (item D1 in
+`COMBAT-REVIEW.md`). The engine, `optimal.ts` and the golden build's Java copy
+all changed.
+
 Not yet modelled:
 - Knockback, and the damage it does (which can also stun or knock out).
 - A stunned opponent's halved DCV on the hero's following attack, and a
   stun whose lost action falls after the hero's next phase. Both were
   tried and between them changed one fight in 1,200, so were left out.
 - The opponent's blow stunning the hero.
-- Stretch goal 2: when the hero's ranged attack is relatively better than
-  the opponent's and the hero is faster, half-moving away and shooting, or
-  full-moving away and shooting on alternate phases.
+- Opponents who don't close in (who back off too, dodge, or move at
+  random), looking more than one phase ahead, and recovery.
 
 ## Known issues in the original (to flag, not silently fix)
 

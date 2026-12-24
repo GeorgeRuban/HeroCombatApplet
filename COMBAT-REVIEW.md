@@ -57,13 +57,13 @@ hero unstuns, while the rule says at the end of the segment they were stunned in
 | R5 | STUN spent as END costs 1d6 per 2 END **or fraction** (p. 425). | An odd point costs only a half die. | Slightly cheap |
 | R6 | Equal DEX: roll off each segment (p. 356). | The first hero always goes first. | Favours the left-hand hero |
 | R7 | Penalties start at 5" (p. 373). The table lists "Adjacent", then 2-4", so adjacent appears to count as 1". | Adjacent counts as 0, so every range is one hex short. | No penalty at exactly 5"; the same slip at 9", 17", ... |
-| R8 | Martial maneuvers cost no END of their own (p. 425); STR used with them still does. | Martial Dodge and similar cost 1 END. | Small |
+| R8 | Martial maneuvers cost no END of their own (p. 425); STR used with them still does. | Martial Dodge and similar cost 1 END. | Small. **Checked again 2026-12-23 and left as is for now.** The 1 END rule itself is right for ordinary maneuvers ("Block, Dodge, or firing a weapon", p. 425), but the engine has no ordinary Dodge: the only Dodges it offers are martial ones, which should cost 0. Martial attacks are already right (they cost only the END for the STR used). A fix would change how martial maneuvers without damage get their END cost, with the same patch to the Java copy and new golden fights. |
 
 ### Need a decision (possibly 4th Edition or a deliberate choice)
 
 | # | Rule | What the engine does |
 |---|---|---|
-| D1 | No OCV penalty found for a half move before attacking (p. 358 and the movement and combat pages searched). | -1 OCV. |
+| D1 | No OCV penalty found for a half move before attacking (p. 358 and the movement and combat pages searched). | -1 OCV. **Decided 2026-12-23: follow the rules.** The penalty is gone from the engine, `optimal.ts` and the Java copy. |
 | D2 | Superheroic: 2 levels add +3 STUN to a normal attack or +1 BODY to a killing attack, up to the attack's normal maximum (p. 406). | 2 levels add a full damage class. That is the *heroic* rule (p. 405-406), without its cap of double the original damage. |
 | D3 | Ordinary skill levels don't work with mental powers (p. 53). | They can add damage to an Ego Attack. They don't add to its hit chance. |
 | D4 | END is 1 per 10 Active Points, minimum 1 (p. 102). Ego Attack and NND cost at least 10 points per die. | When the writeup gives no END, it assumes 5 points per die, so these cost about half what they should, and very small attacks can cost 0. |

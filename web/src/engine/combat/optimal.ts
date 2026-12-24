@@ -1,7 +1,8 @@
 /**
  * "Optimal Attack": picks the attack and skill-level split (OCV, DCV,
  * damage) that does the most expected harm to the opponent, less the harm
- * the hero can expect from the opponent before acting again.
+ * the hero can expect from the opponent before acting again. It may back
+ * off first, or move instead of attacking, to shoot from out of reach.
  *
  * Harm is measured as progress towards taking a character out: the larger
  * of the share of their remaining STUN and of their remaining BODY that a
@@ -33,6 +34,32 @@
  * as harm the hero is spared. These are different things, not one counted
  * double.
  *
+ * Movement. The opponent is taken to come at the hero as hard as they can:
+ * if no attack of theirs reaches (its range plus a half move), they spend
+ * actions on full moves towards the hero until one does, and attack with
+ * the rest. So from far enough away, n above is smaller, or nothing. To
+ * use that, the hero may also:
+ * - make a half move away before attacking (at any range penalty for the
+ *   longer shot). Distances tried: the longest, the shortest that puts each of
+ *   the opponent's attacks out of reach, and the longest at each range
+ *   penalty.
+ * - make a full move, away or towards, instead of attacking. Stopping
+ *   places tried: as far as possible, the farthest at each range penalty,
+ *   and just beyond each of the opponent's attacks' reach, now or after
+ *   they have closed in. With no attack possible this is all there is, so
+ *   the hero closes in.
+ * To compare choices that leave the two different distances apart, each
+ * score has added to it the score of the hero's best attack at their next
+ * phase, from where the opponent's reply is expected to leave them.
+ *
+ * Backing off is held to two rules, since by score alone a hero who is
+ * losing would run for ever, or shoot from where they can hardly hit:
+ * - it must leave at least half (KEEP) the harm the hero could expect to
+ *   do by holding their ground. A full move gives up a whole attack, so
+ *   the attack that follows must do at least as much as one made now.
+ * - a full move away must lead to a better attack next phase than staying
+ *   would, and one worth more than it costs.
+ *
  * Not modelled:
  * - Knockback and its damage, which can also stun or knock out.
  * - A stunned opponent's halved DCV. In a duel it only helps the hero's
@@ -42,21 +69,30 @@
  * - A stun whose lost action falls after the hero's next phase (n is 0).
  *   The next decision does see it, as one action fewer.
  * - The opponent's blow stunning the hero.
- * - Moving to keep range.
+ * - Opponents who don't come at the hero: one who backs off too, or
+ *   dodges, or moves at random leaves the hero's forecast wrong.
+ * - More than one phase ahead, and what STUN and END either recovers.
  */
-import { f32, int, jround } from '../java'
-import { Attack, TARGET_ECV, rangeMod } from './actions'
+import { f32, idiv, int, jround } from '../java'
+import { Attack, Move, TARGET_ECV, rangeMod } from './actions'
 import { type Defense, isResistant, nonResistant } from './defense'
 import type { CombatHero } from './combatHero'
+import { MovementPower } from './powers'
 import { phasesFor } from './speedChart'
 
 export interface Choice {
-  attack: Attack
+  /** The attack to make, or null to make a full move instead. */
+  attack: Attack | null
+  /** The full move to make; or with an attack, a half move away to make
+   * first (null if there is none: a half move towards is the attack's own). */
+  move: Move | null
   OCVLevels: number
   DCVLevels: number
   damageLevels: number
   /** Expected harm done, less expected harm taken (see above). */
   score: number
+  /** Expected harm done by the attack itself. */
+  harm: number
 }
 
 // ---- dice -------------------------------------------------------------
@@ -246,111 +282,287 @@ export function toHitRoll(hero: CombatHero, a: Attack, OCVLevels: number, foe: C
 }
 
 /** How many times the opponent can act before the hero's next phase, after
- * the hero acts now (losing one action to unstunning if stunned). */
-export function opponentActions(hero: CombatHero): number {
+ * the hero acts now (losing one action to unstunning if stunned). With
+ * `later`, the same count between the hero's next phase and the one after. */
+export function opponentActions(hero: CombatHero, later = false): number {
   const target = hero.target!
   const combat = hero.combat
   if (!combat) return 1
   const now = combat.phase
   const ours = phasesFor(hero.SPD.value)
-  const next = ours.find((s) => s > now) ?? ours[0] + 12
+  const coming = [0, 12, 24].flatMap((turn) => ours.map((s) => s + turn)).filter((s) => s > now)
+  const from = later ? coming[0] : now
+  const to = later ? coming[1] : coming[0]
   // on a shared segment the higher DEX (hero1) goes first
   const theyGoFirst = combat.hero1 === target
-  let n = combat.actsLaterThisSegment(target) ? 1 : 0
+  let n = !later && combat.actsLaterThisSegment(target) ? 1 : 0
   for (const s of phasesFor(target.SPD.value)) {
-    for (const seg of [s, s + 12]) {
-      if (seg > now && (seg < next || (seg === next && theyGoFirst))) n++
+    for (const seg of [s, s + 12, s + 24]) {
+      const after = seg > from || (later && seg === from && !theyGoFirst)
+      if (after && (seg < to || (seg === to && theyGoFirst))) n++
     }
   }
-  if (target.stunned && n > 0) n--
+  if (!later && target.stunned && n > 0) n--
   return n
 }
 
-/** The most harm the opponent can expect to do with one of their attacks,
- * against the hero at this hex and DCV, splitting their usable skill levels
- * between OCV and damage however suits them best. (Levels they might keep
- * for DCV don't change the harm they do, so aren't considered.) */
-function threat(hero: CombatHero, x: number, DCV: number, harms: Map<string, number>): number {
-  const foe = hero.target!
-  const distance = Math.abs(x - foe.x) - 1
-  const halfMove = foe.getHalfMove(foe.direction)?.distance ?? 0
-  let worst = 0
-  for (const a of foe.actionsVector) {
-    if (!(a instanceof Attack) || a.chargesLeft() === 0) continue
-    let moving = false
-    let shotDistance = distance
-    if (a.range < distance) {
-      if (a.range + halfMove < distance) continue
-      moving = true
-      shotDistance = distance - halfMove
-    }
-    const levels = foe.levelsFor(a)
-    const OCV = baseCV(foe.DEX.value) + a.baseOCV + (a.noRangeMod ? 0 : rangeMod(Math.max(shotDistance, 0)))
-      - (moving ? 1 : 0) + levels.OCVOnly
-    // g levels to damage, the rest to OCV (which mental attacks can't use)
-    for (let g = 0; g <= levels.free; g++) {
-      const toHit = a.target === TARGET_ECV
-        ? 11 + baseCV(foe.EGO.value) - hero.ECV
-        : 11 + OCV + levels.free - g - DCV
-      const key = `${foe.actionsVector.indexOf(a)}|${g}`
-      let h = harms.get(key)
-      if (h == null) harms.set(key, (h = blowOdds(a, f32(a.damageClass + f32(g / 2)), hero).harm))
-      const harm = hitChance(toHit) * h
-      if (harm > worst) worst = harm
-    }
+/** The farthest a hero can go in a full or half move. */
+function farthest(hero: CombatHero, half: boolean): number {
+  let distance = 0
+  for (const p of hero.parsedPowers) {
+    if (p instanceof MovementPower && p.charges !== 0) distance = Math.max(distance, half ? idiv(p.distance + 1, 2) : p.distance)
   }
-  return worst
+  return distance
 }
 
 /** Expected STUN lost to overspending END, as a share of the hero's STUN. */
-function exhaustion(hero: CombatHero, a: Attack): number {
-  const cost = a.enduranceCost + (a.halfMove?.enduranceCost ?? 0)
+function exhaustion(hero: CombatHero, cost: number): number {
   const over = Math.min(cost, cost - hero.END.value)
   if (over <= 0) return 0
   // spendEndurance: over/2 normal dice of STUN, about 1.75 STUN per point overspent
   return Math.min(1, (1.75 * over) / Math.max(hero.STUN.value, 1))
 }
 
-/** The best attack among the actions possible now, and how to spend skill levels with it. */
+/** One way the opponent can come at the hero: full moves to get an attack
+ * within reach, then that attack each action. */
+interface Reply {
+  /** Full moves needed first. */
+  moves: number
+  /** Expected harm from each attack after that. */
+  harm: number
+  /** Hexes between the two once the first attack is made. */
+  after: number
+}
+
+/** The expected harm from the opponent's best reply over n actions, given the
+ * chances that the hero's blow puts them down or stuns them first. A blow
+ * that puts the opponent down costs them every action. One that stuns them
+ * costs one action. */
+function danger(replies: Reply[], n: number, down: number, stun: number): number {
+  let worst = 0
+  for (const r of replies) {
+    const harm = ((n - r.moves) * (1 - down) - stun) * r.harm
+    if (harm > worst) worst = harm
+  }
+  return worst
+}
+
+/** Backing off must leave the hero at least this share of the harm they
+ * could expect to do by holding their ground. */
+const KEEP = 0.5
+
+/** The best action among those possible now, and how to spend skill levels with it. */
 export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Choice | null {
+  const listed = actions.filter((a): a is Attack => a instanceof Attack)
+  if (!hero.target) {
+    // no opponent yet: biggest dice
+    let best: Choice | null = null
+    for (const a of listed) {
+      const score = a.damageClass - exhaustion(hero, a.enduranceCost)
+      if (best == null || score > best.score || (score === best.score && a.enduranceCost < best.attack!.enduranceCost)) {
+        best = { attack: a, move: null, OCVLevels: 0, DCVLevels: 0, damageLevels: hero.levelsFor(a).free, score, harm: 0 }
+      }
+    }
+    return best
+  }
   const foe = hero.target
-  const attacks = actions.filter((a): a is Attack => a instanceof Attack)
-  if (attacks.length === 0) return null
-  const foeTurns = foe ? opponentActions(hero) : 0
-  let best: Choice | null = null
-  // the opponent's harm to the hero per attack, worked out once
-  const foeHarms = new Map<string, number>()
-  for (const a of attacks) {
-    const levels = hero.levelsFor(a)
-    const x = hero.x + (a.halfMove ? a.halfMove.distance * a.halfMove.direction : 0)
-    const blowByDamage = new Map<number, Blow>()
-    const threatByDCV = new Map<number, number>()
-    const cost = exhaustion(hero, a)
-    for (let o = 0; o <= levels.free; o++) {
-      for (let d = 0; d <= levels.free - o; d++) {
-        const g = levels.free - o - d
-        let score = -cost
-        if (foe) {
-          const damageClass = f32(a.damageClass + f32(g / 2))
-          let blow = blowByDamage.get(g)
-          if (blow == null) blowByDamage.set(g, (blow = blowOdds(a, damageClass, foe)))
-          const hit = hitChance(toHitRoll(hero, a, o + levels.OCVOnly, foe))
-          score += hit * blow.harm
-          if (foeTurns > 0) {
-            const DCV = baseCV(hero.DEX.value) + a.DCV + d + levels.DCVOnly
-            let danger = threatByDCV.get(DCV)
-            if (danger == null) threatByDCV.set(DCV, (danger = threat(hero, x, DCV, foeHarms)))
-            // A blow that puts the opponent down costs them every action. One
-            // that stuns them costs one action, unless they are stunned
-            // already: then they unstun on their next action all the same.
-            let turns = foeTurns * (1 - hit * blow.down)
-            if (!foe.stunned) turns -= hit * blow.stun
-            score -= turns * danger
+  const usable = (h: CombatHero) => h.actionsVector.filter((a): a is Attack => a instanceof Attack && a.chargesLeft() !== 0)
+  const heroAttacks = usable(hero)
+  const foeAttacks = usable(foe)
+  const heroLevels = heroAttacks.map((a) => hero.levelsFor(a))
+  const foeLevels = foeAttacks.map((a) => foe.levelsFor(a))
+  const heroCV = baseCV(hero.DEX.value)
+  const heroHalf = farthest(hero, true)
+  const foeHalf = farthest(foe, true)
+  const foeFull = farthest(foe, false)
+  const foeTurns = opponentActions(hero)
+
+  // the opponent's harm to the hero per attack and damage levels, worked out once
+  const foeHarms = new Map<number, number>()
+  const replyCache = new Map<number, Reply[]>()
+  /** How the opponent can come at the hero from this many hexes away, splitting
+   * their usable skill levels between OCV and damage however suits them best.
+   * (Levels they might keep for DCV don't change the harm they do, so aren't
+   * considered.) */
+  function replies(distance: number, DCV: number): Reply[] {
+    const cacheKey = distance * 1024 + DCV + 512
+    let out = replyCache.get(cacheKey)
+    if (out) return out
+    replyCache.set(cacheKey, (out = []))
+    foeAttacks.forEach((a, i) => {
+      const short = distance - a.range - foeHalf
+      if (short > 0 && foeFull === 0) return
+      const moves = short > 0 ? Math.ceil(short / foeFull) : 0
+      const from = Math.max(0, distance - moves * foeFull)
+      const halfMove = a.range < from ? Math.min(foeHalf, from) : 0
+      const levels = foeLevels[i]
+      const OCV = baseCV(foe.DEX.value) + a.baseOCV + (a.noRangeMod ? 0 : rangeMod(from - halfMove)) + levels.OCVOnly
+      let worst = 0
+      // g levels to damage, the rest to OCV (which mental attacks can't use)
+      for (let g = 0; g <= levels.free; g++) {
+        const toHit = a.target === TARGET_ECV
+          ? 11 + baseCV(foe.EGO.value) - hero.ECV
+          : 11 + OCV + levels.free - g - DCV
+        let h = foeHarms.get(i * 64 + g)
+        if (h == null) foeHarms.set(i * 64 + g, (h = blowOdds(a, f32(a.damageClass + f32(g / 2)), hero).harm))
+        const harm = hitChance(toHit) * h
+        if (harm > worst) worst = harm
+      }
+      out!.push({ moves, harm: worst, after: from - halfMove })
+    })
+    return out
+  }
+
+  /** Hexes between the two at the hero's next phase, if the opponent spends
+   * n actions on the reply that hurts most (or, if none can hurt yet, on
+   * the one soonest in reach). */
+  function gapAfter(options: Reply[], distance: number, n: number): number {
+    let best: Reply | null = null
+    let most = -1
+    for (const r of options) {
+      const harm = Math.max(0, n - r.moves) * r.harm
+      if (harm > most || (harm === most && r.moves < best!.moves)) {
+        best = r
+        most = harm
+      }
+    }
+    if (best == null || n === 0) return distance
+    return n > best.moves ? best.after : Math.max(0, distance - n * foeFull)
+  }
+
+  const retreatCache = new Map<number, number[]>()
+  /** Half moves away worth trying: the longest, the shortest that puts each
+   * of the opponent's attacks out of reach, and the longest at each range penalty. */
+  function retreats(distance: number): number[] {
+    let out = retreatCache.get(distance)
+    if (!out) {
+      const tries = new Set([heroHalf])
+      for (const a of foeAttacks) tries.add(a.range + foeHalf + 1 - distance)
+      for (const edge of [4, 8, 16, 32, 64]) tries.add(edge - distance)
+      retreatCache.set(distance, (out = [...tries].filter((h) => h >= 1 && h <= heroHalf)))
+    }
+    return out
+  }
+
+  const blows = new Map<number, Blow>()
+  const futures = new Map<number, Choice | null>()
+  const laterTurns = opponentActions(hero, true)
+  /** The hero's best attack at their next phase, from this far away. */
+  function future(distance: number): Choice | null {
+    let choice = futures.get(distance)
+    if (choice === undefined) futures.set(distance, (choice = bestAttack(distance, laterTurns, false)))
+    return choice
+  }
+
+  /** What an attack does to the opponent on average: the chance to hit times the harm. */
+  function harmDone(i: number, OCV: number, o: number, g: number): number {
+    const a = heroAttacks[i]
+    let blow = blows.get(i * 64 + g)
+    if (blow == null) blows.set(i * 64 + g, (blow = blowOdds(a, f32(a.damageClass + f32(g / 2)), foe)))
+    const hit = hitChance(a.target === TARGET_ECV
+      ? 11 + baseCV(hero.EGO.value) - foe.ECV
+      : 11 + heroCV + OCV + o + heroLevels[i].OCVOnly - foe.DCV)
+    return hit * blow.harm
+  }
+
+  const standingCache = new Map<number, number>()
+  /** The most harm the hero can expect to do from this far away without backing off. */
+  function standing(distance: number): number {
+    let most = standingCache.get(distance)
+    if (most != null) return most
+    most = 0
+    heroAttacks.forEach((a, i) => {
+      const halfMove = a.range >= distance ? 0 : Math.min(heroHalf, distance)
+      if (a.range + halfMove < distance) return
+      const OCV = a.baseOCV + (a.noRangeMod ? 0 : rangeMod(distance - halfMove))
+      for (let o = 0; o <= heroLevels[i].free; o++) most = Math.max(most!, harmDone(i, OCV, o, heroLevels[i].free - o))
+    })
+    standingCache.set(distance, most)
+    return most
+  }
+
+  /** The best attack from this many hexes away, with n opponent's actions to
+   * follow. `now` is for the choice in hand, rather than a look ahead: only
+   * then do the hero's END, the opponent's being stunned, and what the next
+   * phase is worth count, and only the attacks listed are tried. */
+  function bestAttack(distance: number, n: number, now: boolean): Choice | null {
+    let best: Choice | null = null
+    let bestEND = 0
+    heroAttacks.forEach((a, i) => {
+      if (now && !listed.includes(a)) return
+      // half moves: none if in range (or some away); else as far towards as possible
+      let halfMoves: number[]
+      if (a.range >= distance) halfMoves = [0, ...retreats(distance).filter((h) => distance + h <= a.range).map((h) => -h)]
+      else if (a.range + heroHalf >= distance) halfMoves = [Math.min(heroHalf, distance)]
+      else return
+      const levels = heroLevels[i]
+      for (const halfMove of halfMoves) {
+        const gap = distance - halfMove
+        const OCV = a.baseOCV + (a.noRangeMod ? 0 : rangeMod(gap))
+        const move = !now || halfMove === 0 ? null
+          : halfMove > 0 ? hero.getHalfMove(hero.direction) : hero.getHalfMove(-hero.direction, -halfMove)
+        const END = a.enduranceCost + (move?.enduranceCost ?? 0)
+        const cost = now ? exhaustion(hero, END) : 0
+        for (let o = 0; o <= levels.free; o++) {
+          for (let d = 0; d <= levels.free - o; d++) {
+            const g = levels.free - o - d
+            const harm = harmDone(i, OCV, o, g)
+            if (halfMove < 0 && harm < KEEP * standing(distance)) continue
+            const blow = blows.get(i * 64 + g)!
+            const hit = harm > 0 ? harm / blow.harm : 0
+            let score = harm - cost
+            let gapNext = gap
+            if (n > 0) {
+              const options = replies(gap, heroCV + a.DCV + d + levels.DCVOnly)
+              // stunning an opponent already stunned gains nothing: they
+              // unstun on their next action all the same
+              score -= danger(options, n, hit * blow.down, now && foe.stunned ? 0 : hit * blow.stun)
+              gapNext = gapAfter(options, gap, n)
+            }
+            if (now) score += future(gapNext)?.score ?? 0
+            const better = best == null || score > best.score + 1e-9
+              || (Math.abs(score - best.score) <= 1e-9 && END < bestEND)
+            if (better) {
+              best = { attack: a, move: halfMove < 0 ? move : null, OCVLevels: o, DCVLevels: d, damageLevels: g, score, harm }
+              bestEND = END
+            }
           }
-        } else score += a.damageClass // no opponent yet: biggest dice
-        const better = best == null || score > best.score + 1e-9
-          || (Math.abs(score - best.score) <= 1e-9 && a.enduranceCost < best.attack.enduranceCost)
-        if (better) best = { attack: a, OCVLevels: o, DCVLevels: d, damageLevels: g, score }
+        }
+      }
+    })
+    return best
+  }
+
+  const distance = Math.abs(hero.x - foe.x) - 1
+  let best = bestAttack(distance, foeTurns, true)
+  // Full moves, with every free level in DCV. Stopping places worth trying:
+  // as far as possible, the farthest at each range penalty, and just beyond
+  // the reach of each of the opponent's attacks, now or after they close in.
+  const full = farthest(hero, false)
+  const ways = new Set(actions.filter((m): m is Move => m instanceof Move).map((m) => m.direction))
+  if (full > 0 && ways.size > 0) {
+    const gaps = new Set([Math.max(0, distance - full), distance + full, 4, 8, 16, 32, 64])
+    for (const a of foeAttacks) {
+      for (let k = 0; k <= foeTurns; k++) gaps.add(a.range + foeHalf + 1 + k * foeFull)
+    }
+    for (const gap of gaps) {
+      const away = gap > distance
+      const direction = away ? -hero.direction : hero.direction
+      // as findActions has it, never back off beyond the longest attack
+      if (gap === distance || Math.abs(gap - distance) > full || (away && gap > hero.range) || !ways.has(direction)) continue
+      const m = hero.getMove(direction, Math.abs(gap - distance))
+      if (m == null) continue
+      const levels = hero.levelsFor(m)
+      const options = replies(gap, heroCV + m.DCV + levels.free + levels.DCVOnly)
+      const then = future(foeTurns > 0 ? gapAfter(options, gap, foeTurns) : gap)
+      const next = then?.score ?? 0
+      // Back off only to a better place to attack from, never just to get
+      // away; and since that takes two phases for one attack, only if that
+      // attack does twice the share of harm that must be kept.
+      if (away && (next <= Math.max(0, future(distance)?.score ?? 0) || then!.harm < 2 * KEEP * standing(distance))) continue
+      const score = next - exhaustion(hero, m.enduranceCost) - (foeTurns > 0 ? danger(options, foeTurns, 0, 0) : 0)
+      if (best == null || score > best.score + 1e-9) {
+        best = { attack: null, move: m, OCVLevels: 0, DCVLevels: levels.free, damageLevels: 0, score, harm: 0 }
       }
     }
   }

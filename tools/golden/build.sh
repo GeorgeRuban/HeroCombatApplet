@@ -21,6 +21,7 @@
 #  9. Rules (5th Edition Revised): a blow stuns only if its STUN exceeds CON;
 #     a half die does 1 BODY on 4-6; a roll of 3 always hits; skill levels
 #     are off after unstunning.
+# 10. Rules: a half move before an action costs no OCV (the original charged -1).
 set -e
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 BUILD="$ROOT/golden-build"
@@ -59,6 +60,10 @@ for p in 'damage.STUN > CON.value' 'roll == 3' 'DCVLevels = DCVOnlyLevels = 0'; 
   grep -qF "$p" hero/combat/CombatHero.java || { echo "rule patch failed: $p" >&2; exit 1; }
 done
 grep -qF 'die >= 4' hero/combat/Damage.java || { echo "rule patch failed: half die" >&2; exit 1; }
+# 10. no OCV penalty for a half move
+sed -i -e '/if(this\.halfMove != null) ++OCV;/d' -e '/if(halfMove != null) OCV --;/d' \
+  -e 's/ + (halfMove != null ? 1 : 0)//' -e 's/ + (a\.halfMove != null ? 1 : 0)//' hero/combat/Action.java
+if grep -qE 'OCV --|\+\+OCV|halfMove != null \? 1' hero/combat/Action.java; then echo "half move patch failed" >&2; exit 1; fi
 
 javac -nowarn -encoding ISO-8859-1 -d "$BUILD/classes" \
   hero/*.java hero/combat/*.java hero/parser/*.java Golden.java 2>&1 | grep -v '^Note' || true

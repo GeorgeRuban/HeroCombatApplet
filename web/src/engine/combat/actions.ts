@@ -14,10 +14,11 @@ export class Action {
   original: ActionPower | null = null
   enduranceCost: number
   DCV = 0
-  /** OCV modifier before any half move or range penalty: see OCV. */
+  /** OCV modifier before any range penalty: see OCV. */
   baseOCV = 0
   isMartial = false
-  /** Half move made before the action, if any (costs -1 OCV). */
+  /** Half move made before the action, if any. (The original charged -1 OCV
+   * for one; the rules don't.) */
   halfMove: Move | null = null
 
   constructor(name: string, enduranceCost = 1) {
@@ -27,7 +28,7 @@ export class Action {
 
   /** OCV modifier as things stand. */
   get OCV(): number {
-    return this.baseOCV - (this.halfMove != null ? 1 : 0)
+    return this.baseOCV
   }
 
   spendCharge(): void {
@@ -143,10 +144,10 @@ export class Attack extends Action {
     return super.OCV + (this.noRangeMod ? 0 : rangeMod(this.distance))
   }
 
-  /** Aims at a target this far away, after a half move if one is needed.
-   * Throws if out of range. */
-  aim(distance: number, halfMove: Move | null): void {
-    if (halfMove != null) distance -= halfMove.distance
+  /** Aims at a target this far away, after a half move if one is needed (or
+   * one away from the target, if `retreating`). Throws if out of range. */
+  aim(distance: number, halfMove: Move | null, retreating = false): void {
+    if (halfMove != null) distance += retreating ? halfMove.distance : -halfMove.distance
     if (distance > this.range) throw new IllegalArgumentError(`range ${distance} > maximum ${this.range}`)
     this.halfMove = halfMove
     this.distance = distance

@@ -247,23 +247,26 @@ export class CombatHero extends Hero {
     return v
   }
 
-  /** Best full move towards (+direction) or away; null if already adjacent. */
-  getMove(direction: number): Move | null {
-    return this.bestMove(direction, false)
+  /** Best full move towards (+direction) or away, no farther than `limit`;
+   * null if already adjacent. */
+  getMove(direction: number, limit = MAX_INT): Move | null {
+    return this.bestMove(direction, false, limit)
   }
 
-  getHalfMove(direction: number): Move | null {
-    return this.bestMove(direction, true)
+  /** Best half move, likewise. */
+  getHalfMove(direction: number, limit = MAX_INT): Move | null {
+    return this.bestMove(direction, true, limit)
   }
 
-  protected bestMove(direction: number, halfMove: boolean): Move | null {
+  protected bestMove(direction: number, halfMove: boolean, limit = MAX_INT): Move | null {
     if (direction === 0) return null
     let distance: number
     if (direction === this.direction && this.target != null) {
       // only need to get adjacent
       distance = Math.abs(this.target.x - this.x) - 1
       if (distance <= 0) return null
-    } else distance = MAX_INT
+      distance = Math.min(distance, limit)
+    } else distance = limit
 
     let move: Move | null = null
     for (const p of this.parsedPowers) {
@@ -342,12 +345,19 @@ export class CombatHero extends Hero {
     if (current instanceof Attack) this.actionChoice = choice = current
 
     const attacks = cav.filter((a) => a instanceof Attack)
-    const usesAttack = choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK || choice === OPTIMAL_ATTACK
+    const usesAttack = choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK
     if (current == null || (usesAttack && attacks.length === 0)) choice = RANDOM_ACTION
+    // Optimal Attack may move instead, or back off before attacking
+    const best = choice === OPTIMAL_ATTACK ? optimalAttack(this, cav) : null
+    if (choice === OPTIMAL_ATTACK && best == null) choice = RANDOM_ACTION
 
-    if (choice === OPTIMAL_ATTACK) {
-      const best = optimalAttack(this, attacks)!
-      this.setAction(best.attack)
+    if (best != null) {
+      if (best.attack != null && this.target != null) {
+        const distance = Math.abs(this.x - this.target.x) - 1
+        if (best.move != null) best.attack.aim(distance, best.move, true)
+        else best.attack.aim(distance, best.attack.range >= distance ? null : this.getHalfMove(this.direction))
+      }
+      this.setAction(best.attack ?? best.move!)
       this.assignSkillLevels(best.OCVLevels, best.DCVLevels, best.damageLevels)
     } else if (choice === RANDOM_ACTION || choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK) {
       const from = choice === RANDOM_ATTACK ? attacks : cav.slice(SPECIAL_ACTIONS.length)

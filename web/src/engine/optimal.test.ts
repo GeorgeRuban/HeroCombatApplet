@@ -8,7 +8,7 @@ import { Combat } from './combat/combat'
 import { CombatHero, OPTIMAL_ATTACK, RANDOM_ACTION } from './combat/combatHero'
 import { DEFENSES, ENERGY_DEFENSE, PHYSICAL_DEFENSE, perDefense } from './combat/defense'
 import { afterDefenses, blowOdds, hitChance, optimalAttack, rolled } from './combat/optimal'
-import { SkillLevels } from './combat/powers'
+import { AttackPower, MovementPower, SkillLevels } from './combat/powers'
 import { SamBellParser } from './parser/samBell'
 import { mulberry32, setRandomSource } from './rng'
 
@@ -155,6 +155,48 @@ describe('Optimal Attack', () => {
     expect(levelsAgainst(1000, 10)).toEqual({ DCV: 0, damage: 4 })
   })
 
+  describe('against an opponent who can only punch', () => {
+    /** A hero with a 6d6 blast who flies, next to (or `gap` hexes from) one who runs and punches for 6d6. */
+    function duel(flight: number, run: number, gap = 0) {
+      const hero = undefended(0)
+      const foe = undefended(1)
+      hero.DEX.value = foe.DEX.value = 18
+      hero.SPD.value = 2 // acts on 6 and 12; the opponent on 4, 8 and 12
+      foe.SPD.value = 3
+      const combat = new Combat(hero, foe) // the hero at hex 0, facing right
+      foe.x = gap + 1
+      const blast = Object.assign(new AttackPower('blast'), { damageClass: 6, range: 30, defense: ENERGY_DEFENSE })
+      hero.parsedPowers = [new MovementPower('Flight', flight)]
+      hero.actionsVector = [...hero.actionsVector.filter((a) => !(a instanceof Attack)), blast.getAction()]
+      hero.calculateRange()
+      foe.parsedPowers = [new MovementPower('Run', run)]
+      foe.actionsVector = foe.actionsVector.filter((a) => !(a instanceof Attack) || a.original === foe.strength)
+      foe.actionsVector.forEach((a) => a instanceof Attack && (a.damageClass = 6))
+      hero.actionChoice = OPTIMAL_ATTACK
+      hero.act()
+      return { hero, combat }
+    }
+
+    it('backs just out of reach before shooting, if faster', () => {
+      // the opponent half-moves 3 hexes, so 4 is far enough, and costs no range penalty
+      const { hero, combat } = duel(20, 6)
+      expect(hero.x).toBe(-4)
+      expect(combat.narration.text).toContain('blast')
+    })
+
+    it('holds its ground if the opponent is as fast', () => {
+      const { hero, combat } = duel(20, 20)
+      expect(hero.x).toBe(0)
+      expect(combat.narration.text).toContain('needs')
+    })
+
+    it('comes in from long range, but not within reach', () => {
+      // from 12 hexes to 4: no range penalty from there, and the opponent half-moves only 3
+      const { hero, combat } = duel(20, 6, 12)
+      expect(hero.x).toBe(8)
+      expect(combat.narration.text).not.toContain('needs')
+    })
+  })
 
   /** Share of fights won by side 0, over many matchups and both sides. */
   function winShare(choice0: Action, choice1: Action): number {
