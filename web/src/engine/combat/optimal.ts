@@ -84,6 +84,7 @@
  *   dodges, or moves at random leaves the hero's forecast wrong.
  * - More than one phase ahead, and what STUN and END either recovers.
  */
+import { sizePenalty } from './growth'
 import { f32, idiv, int, jround } from '../java'
 import { Action, Attack, Move, TARGET_ECV, rangeMod } from './actions'
 import { type Defense, isResistant, nonResistant } from './defense'
@@ -399,6 +400,7 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
    * (Levels they might keep for DCV don't change the harm they do, so aren't
    * considered.) */
   function replies(distance: number, DCV: number): Reply[] {
+    DCV = Math.max(0, DCV - sizePenalty(hero.growth))
     const cacheKey = distance * 1024 + DCV + 512
     let out = replyCache.get(cacheKey)
     if (out) return out

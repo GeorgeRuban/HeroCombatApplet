@@ -64,6 +64,10 @@ function MiniBar({ label, value, max }: { label: string; value: number; max: num
   )
 }
 
+/** How much larger to draw someone with Growth. Their true size (15 levels is
+ * 32 hexes tall) wouldn't fit, so it's only a hint: up to 1.7 times. */
+const growScale = (levels: number) => 1 + 0.7 * Math.min(1, levels / 15)
+
 const BODY_LINES = (
   <>
     <path d="M12 10.5 L12 22" />
@@ -223,6 +227,15 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
           // hand to hand: lunge at the target and back
           const dir = Math.sign(s.to - s.from) || 1
           sfx(() => sounds.swing(ms, pan(s.from)))
+          const arm = shot.current
+          if (arm && Math.abs(s.to - s.from) > 1) {
+            // a giant reaches out to them instead
+            arm.className = `shot reach side-${sideOf(s.who)}`
+            arm.style.setProperty('--s', String(s.from))
+            await play(arm, [{ '--e': s.from, opacity: 1 }, { '--e': s.to, opacity: 1 }], ms * 0.6, 'forwards')
+            void play(arm, [{ '--e': s.to, opacity: 1 }, { '--e': s.from, opacity: 0 }], ms * 0.4, 'forwards')
+            continue
+          }
           await play(el, [{ transform: 'translateX(0)' }, { transform: `translateX(${dir * 70}%)` }, { transform: 'translateX(0)' }], ms)
         } else if (s.kind === 'hit') {
           land(s.who)
@@ -275,7 +288,7 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
         <div key={h.name} data-hero={h.name} data-x={h.x}
           // the name trails away from the opponent, so adjacent names don't overlap
           className={`token side-${sideOf(h.name)} ${look.status} ${h.x <= heroes[1 - i].x ? 'name-left' : 'name-right'}`}
-          style={{ '--x': h.x } as CSSProperties}>
+          style={{ '--x': h.x, '--grow': growScale(h.growth) } as CSSProperties}>
           <div className="token-label">
             <span className="token-name">{h.name}</span>
             <MiniBar label="STUN" value={look.STUN} max={h.original.STUN.value} />

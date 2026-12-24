@@ -214,6 +214,7 @@ export class SkillLevels extends ParsedPower {
     if (a == null) return false
     if (this.with != null) {
       if (this.with.toLowerCase() === 'multipower') return a.multipowerSlot !== ''
+      if (this.with === 'HTH') return a instanceof AttackPower ? a.range === 0 : true
       if (this.firstWord == null) this.firstWord = new StringTokenizer(this.with).nextToken()
       return a.toString().indexOf(this.firstWord) >= 0
     }
@@ -221,6 +222,7 @@ export class SkillLevels extends ParsedPower {
       case OVERALL:
       case DCV:
       case COMBAT:
+      case OCV:
         return true
       case HAND_TO_HAND:
       case MELEE:
@@ -228,7 +230,6 @@ export class SkillLevels extends ParsedPower {
       case RANGED:
         return a instanceof AttackPower ? a.range > 0 : false
       case WEAPON:
-      case OCV:
         throw new Error(`No w/ specified with type: ${this.type}`)
     }
   }

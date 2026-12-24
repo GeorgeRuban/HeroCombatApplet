@@ -101,6 +101,8 @@ export class Attack extends Action {
   noKnockback = false
   /** Max range in hexes; MAX_INT for line of sight. */
   range = 0
+  /** The range is only a grown hero's long reach: still hand to hand. */
+  isReach = false
   /** Distance the attack is being used at, after any half move. */
   distance = 0
   noRangeMod = false
@@ -134,10 +136,15 @@ export class Attack extends Action {
     }
     if (this.defense <= ENERGY_DEFENSE && this.isStunOnly) buf += ', STUN Only'
     if (this.defense > ENERGY_DEFENSE && !this.isStunOnly && !this.isKilling) buf += ', Does BODY'
-    if (this.range <= 0 && !this.isMartial && !this.noRangeMod && !this.name.startsWith('Hand')) buf += ', No Range'
+    if (this.isReach) buf += `, ${this.range}" Reach`
+    else if (this.range <= 0 && !this.isMartial && !this.noRangeMod && !this.name.startsWith('Hand')) buf += ', No Range'
     else if (this.noRangeMod && this.range > 0 && this.target !== TARGET_ECV) buf += ', No Range Mod'
     if (this.noKnockback) buf += ', No Knockback'
     return buf + backEnd
+  }
+
+  get isRanged(): boolean {
+    return this.range > 0 && !this.isReach
   }
 
   override get OCV(): number {

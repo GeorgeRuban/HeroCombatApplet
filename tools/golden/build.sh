@@ -26,6 +26,9 @@
 #     martial Dodge at least as good.
 # 12. Force Field is recognised (ForceField.java): it protects while up, costs
 #     its END each phase, and drops while its owner is stunned or can't pay.
+# 13. Growth is recognised (Growth.java): heroes who can grow fight at full
+#     size, with its STR, BODY, STUN, reach, knockback and DCV changes. DCV
+#     can't go below 0.
 set -e
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 BUILD="$ROOT/golden-build"
@@ -36,7 +39,7 @@ mkdir -p "$BUILD/src" "$BUILD/classes" "$OUT"
 cp -r "$ROOT/CombatAppletSrc/hero" "$BUILD/src/"
 find "$BUILD/src" -name '*.class' -delete
 cp "$ROOT/tools/golden/Rng.java" "$ROOT/tools/golden/J11.java" "$BUILD/src/hero/"
-cp "$ROOT/tools/golden/SpeedChart.java" "$ROOT/tools/golden/ForceField.java" "$BUILD/src/hero/combat/"
+cp "$ROOT/tools/golden/SpeedChart.java" "$ROOT/tools/golden/ForceField.java" "$ROOT/tools/golden/Growth.java" "$BUILD/src/hero/combat/"
 cp "$ROOT/tools/golden/Golden.java" "$BUILD/src/"
 
 cd "$BUILD/src"
@@ -107,6 +110,45 @@ grep -q 'ForceField.parse' hero/combat/PowersParser.java || { echo "force field 
 for p in 'ForceField)parsedPowers.elementAt(i)).up) continue' '.up = true;' '    keepForceFieldUp();' 'if(stunned) setForceField(false)' 'void setForceField'; do
   grep -qF "$p" hero/combat/CombatHero.java || { echo "force field patch failed: $p" >&2; exit 1; }
 done
+
+# 13. Growth
+perl -0pi -e '
+  s|ParsedPower pp = \(ParsedPower\) parseMartialArt\(p, hero\.strength\);|ParsedPower pp = Growth.parse(p, hero.written);\n      if(pp == null) pp = (ParsedPower) parseMartialArt(p, hero.strength);|;
+  s|(      if\(pp != null\)\{\n)(\s*// look for "name")|$1          if(hero.original != hero.written) Growth.applyStrength(pp, hero.strength, hero.STR.value);\n$2|;
+' hero/combat/PowersParser.java
+perl -0pi -e '
+  s|if\(with\.equalsIgnoreCase\("Multipower"\)\)|if(with.equals("HTH")) return !(a instanceof AttackPower) \|\| ((AttackPower)a).range == 0;\n      $&|;
+  s|(    case COMBAT:\n)(      return true;)|$1    case OCV:\n$2|;
+  s|    case WEAPON:\n    case OCV:\n      throw|    case WEAPON:\n      throw|;
+' hero/combat/SkillLevels.java
+perl -0pi -e '
+  s|  public int range;|$&\n  public boolean isReach = false;|;
+  s|    if\(range <= 0 && !isMartial|    if(isReach) buf.append(", " + range + "\\" Reach");\n    else if(range <= 0 && !isMartial|;
+' hero/combat/Attack.java
+perl -0pi -e '
+  s|    original = h;|    written = h;\n    original = Growth.grown(h);\n    growth = Growth.levels(h, false);|;
+  s|  public CombatHero\(Hero h\)|  Hero written;\n  int growth;\n$&|;
+  s|\n    \{ boolean has = false;|\n    Growth.giveReach(this);$&|;
+  s|DCV = Math\.round\(DEX\.value / 3\.0f\);|DCV = Math.round(DEX.value / 3.0f) - Growth.sizePenalty(growth);|;
+  s|    if\(stunned\) DCV = \(DCV \+ 1\) / 2;|    if(DCV < 0) DCV = 0;\n$&|;
+  s/if\(attack\.range > 0( \|\| !useKnockdown)?\)/if(attack.range > 0 && !attack.isReach$1)/g;
+  s|(public void takeDamage\(Damage damage\)\s*\{\n)|$1    damage.knockback = Math.max(0, damage.knockback - growth);\n|;
+' hero/combat/CombatHero.java
+while IFS='@' read -r file text count; do
+  [ "$(grep -cF "$text" "hero/combat/$file")" = "$count" ] || { echo "growth patch failed: $text" >&2; exit 1; }
+done <<'EOF'
+PowersParser.java@Growth.parse(p, hero.written)@1
+PowersParser.java@Growth.applyStrength@1
+SkillLevels.java@with.equals("HTH")@1
+SkillLevels.java@case OCV:@2
+Attack.java@if(isReach)@1
+CombatHero.java@Growth.grown(h)@1
+CombatHero.java@Growth.giveReach(this)@1
+CombatHero.java@Growth.sizePenalty(growth)@1
+CombatHero.java@if(DCV < 0) DCV = 0;@1
+CombatHero.java@!attack.isReach@2
+CombatHero.java@damage.knockback - growth@1
+EOF
 
 javac -nowarn -encoding ISO-8859-1 -d "$BUILD/classes" \
   hero/*.java hero/combat/*.java hero/parser/*.java Golden.java 2>&1 | grep -v '^Note' || true

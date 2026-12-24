@@ -5,7 +5,7 @@ import type { Power } from '../engine/hero'
 /** Pairs each written power with what the combat engine understood of it. */
 function understood(hero: CombatHero): (ParsedPower | null)[] {
   const unused = [...hero.parsedPowers]
-  return hero.original.powers.map((p: Power) => {
+  return hero.written.powers.map((p: Power) => {
     const i = unused.findIndex((pp) => pp.text === p.text && pp.cost === p.cost)
     return i < 0 ? null : unused.splice(i, 1)[0]
   })
@@ -13,7 +13,7 @@ function understood(hero: CombatHero): (ParsedPower | null)[] {
 
 /** The character sheet: the parsed writeup. */
 export function HeroSheet({ hero }: { hero: CombatHero }) {
-  const h = hero.original
+  const h = hero.written
   const parsed = understood(hero)
   return (
     <div className="sheet">

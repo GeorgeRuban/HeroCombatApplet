@@ -706,7 +706,8 @@ abbr[title] {
     --span var(--camera-ms, 500ms) ease-in-out;
   position: relative;
   container-type: inline-size;
-  height: 8rem;
+  /* room for a giant's name and bars */
+  height: 9rem;
   border: 1px solid var(--border);
   border-radius: 6px;
   background: var(--bg);
@@ -762,10 +763,14 @@ abbr[title] {
   pointer-events: none;
 }
 
+.token {
+  --size: calc(var(--figure-h) * var(--grow, 1));
+}
+
 .figure {
   display: block;
-  width: calc(var(--figure-h) * 2 / 3);
-  height: var(--figure-h);
+  width: calc(var(--size) * 2 / 3);
+  height: var(--size);
   color: var(--side);
   filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.25));
   overflow: visible;
@@ -855,7 +860,7 @@ abbr[title] {
 .token.dead .figure {
   color: var(--muted);
   rotate: 90deg;
-  translate: 0 calc(var(--figure-h) * 0.3);
+  translate: 0 calc(var(--size) * 0.3);
 }
 
 .shot {
@@ -866,7 +871,8 @@ abbr[title] {
   pointer-events: none;
 }
 
-.shot.ray {
+.shot.ray,
+.shot.reach {
   left: calc((min(var(--s), var(--e)) - var(--lo) + 0.5) * 100% / var(--span));
   width: calc(max(var(--e) - var(--s), var(--s) - var(--e)) * 100% / var(--span));
   height: max(2px, var(--hex) * 0.16);
@@ -874,6 +880,12 @@ abbr[title] {
   border-radius: 99px;
   background: linear-gradient(90deg, #fff6, var(--side), #fff6);
   box-shadow: 0 0 6px 1px var(--side);
+}
+
+/* a giant's arm, rather than a beam */
+.shot.reach {
+  background: var(--side);
+  box-shadow: none;
 }
 
 .shot.missile {

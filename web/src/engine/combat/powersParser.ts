@@ -7,6 +7,7 @@ import {
   isLetter, isRuntime, isSpace, jround, parseFloat32, parseInt32, stristr, substr, trim,
 } from '../java'
 import { TARGET_ECV } from './actions'
+import { applyGrownStrength, parseGrowth } from './growth'
 import {
   ENERGY_DEFENSE, FLASH_DEFENSE, MENTAL_DEFENSE, NO_NORMAL_DEFENSE, PHYSICAL_DEFENSE, POWER_DEFENSE,
   type Defense, RESISTANT_ENERGY_DEFENSE, RESISTANT_PHYSICAL_DEFENSE, resistant,
@@ -21,6 +22,9 @@ export interface PowerHost extends Hero {
   strength: AttackPower
   calculateStrength(): AttackPower
   parsedPowers: ParsedPower[]
+  /** As written, and at full size (the same, unless they have Growth). */
+  written: Hero
+  original: Hero
 }
 
 function catchIAE<T>(fn: () => T, onError: () => T): T {
@@ -426,7 +430,8 @@ export function identifyPowers(hero: PowerHost): void {
   let run: MovementPower | null = null
   let swim: MovementPower | null = null
   for (const p of hero.powers) {
-    const pp: ParsedPower | null = parseMartialArt(p, hero.strength)
+    const pp: ParsedPower | null = parseGrowth(p, hero.written)
+      ?? parseMartialArt(p, hero.strength)
       ?? parseMovementPower(p, hero)
       ?? parseEnergyBlast(p)
       ?? parseKillingAttack(p)
@@ -441,6 +446,7 @@ export function identifyPowers(hero: PowerHost): void {
       ?? parseStrength(p, hero.strength)
       ?? parseTelekinesis(p)
     if (pp == null) continue
+    if (hero.original !== hero.written) applyGrownStrength(pp, hero.strength, hero.STR.value)
 
     const name = parseName(p.text)
     if (name != null) {

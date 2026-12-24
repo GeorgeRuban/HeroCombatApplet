@@ -7,6 +7,7 @@ import {
   ENERGY_DEFENSE, FLASH_DEFENSE, NO_NORMAL_DEFENSE, PHYSICAL_DEFENSE, POWER_DEFENSE,
   RESISTANT_PHYSICAL_DEFENSE, isResistant, nonResistant, perDefense,
 } from './defense'
+import { grown, growthLevels, reachOf, sizePenalty } from './growth'
 import type { Narration } from './narration'
 import {
   ActionPower, AttackPower, DamageReduction, DefensePower, ForceField, MovementPower, type ParsedPower, SkillLevels,
@@ -69,8 +70,12 @@ export function attackRoll(): number {
 }
 
 export class CombatHero extends Hero {
-  /** Starting values: combat damages the copy, not this. */
+  /** The hero as written up. */
+  written: Hero
+  /** Starting values (at full size, with Growth): combat damages the copy, not this. */
   original: Hero
+  /** Levels of Growth. */
+  growth: number
   /** Punch, Haymaker...: STR as an attack power. */
   strength!: AttackPower
   /** Total defenses by type (see defense.ts). */
@@ -118,8 +123,10 @@ export class CombatHero extends Hero {
 
   constructor(h: Hero) {
     super()
-    this.original = h
-    this.copy(h)
+    this.written = h
+    this.original = grown(h)
+    this.growth = growthLevels(h)
+    this.copy(this.original)
     identifyPowers(this)
     this.reinitialize()
   }
@@ -156,6 +163,10 @@ export class CombatHero extends Hero {
       if (p instanceof ActionPower && !(p instanceof MovementPower) && p !== this.strength) {
         this.actionsVector.push(p.getAction())
       }
+    }
+    const reach = reachOf(this.growth)
+    if (reach > 0) {
+      for (const a of this.actionsVector) if (a instanceof Attack && a.range === 0) Object.assign(a, { range: reach, isReach: true })
     }
     // everyone can Dodge, though a martial artist's own Dodge is better
     const own = this.actionsVector.slice(SPECIAL_ACTIONS.length)
@@ -286,7 +297,7 @@ export class CombatHero extends Hero {
   }
 
   get DCV(): number {
-    const DCV = jround(f32(this.DEX.value / 3)) + this.stance.DCV
+    const DCV = Math.max(0, jround(f32(this.DEX.value / 3)) - sizePenalty(this.growth) + this.stance.DCV)
     return this.stunned ? idiv(DCV + 1, 2) : DCV
   }
 
@@ -522,13 +533,13 @@ export class CombatHero extends Hero {
     const damage = hit ? attack.damage(this.damageLevels) : null
     this.commentStream?.step({
       kind: 'attack', who: this.name, target: target.name, from: this.x, to: target.x,
-      ranged: attack.range > 0, hit, projectile: projectileOf(attack), overshoot: int(attack.damageClass) + 1,
+      ranged: attack.isRanged, hit, projectile: projectileOf(attack), overshoot: int(attack.damageClass) + 1,
       needs: toHit, roll, rolled: damage && { STUN: damage.STUN, BODY: damage.BODY },
     })
     if (damage) {
       this.commentln('; hits!')
       const hitloc = target.x
-      if (attack.range > 0 || !this.useKnockdown) damage.direction = this.direction
+      if (attack.isRanged || !this.useKnockdown) damage.direction = this.direction
       this.comment(`${this.name} does ${damage.toString()}; `)
       target.actionBuf = buf
       target.actionBuf0 = this.actionBuf0
@@ -537,7 +548,7 @@ export class CombatHero extends Hero {
       buf.setCharAt(hitloc + this.actionBuf0, '*')
     } else {
       this.commentln('; misses.')
-      if (attack.range > 0) {
+      if (attack.isRanged) {
         // show the shot flying on past
         if (this.direction === -1) {
           const to = Math.max(0, this.actionBuf0 + target.x - int(attack.damageClass) - 1)
@@ -614,6 +625,7 @@ export class CombatHero extends Hero {
 
   /** Takes damage before defenses. */
   takeDamage(damage: Damage, cause: 'attack' | 'knockback' = 'attack'): void {
+    damage.knockback = Math.max(0, damage.knockback - this.growth)
     damage.BODY -= this.defenses[damage.defense]
     // killing attack vs any resistant defense: the whole defense counts vs STUN
     if (damage.isKilling && isResistant(damage.defense) && this.defenses[damage.defense] > 0) {
