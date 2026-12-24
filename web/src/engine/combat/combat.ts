@@ -2,7 +2,7 @@
 import { isSpace } from '../java'
 import { CombatHero } from './combatHero'
 import { type HexPosition, Narration } from './narration'
-import { look, UNNOTICED } from './perception'
+import { look, senseDanger, UNNOTICED } from './perception'
 
 /** Picks the letter of each name that marks the hero in the action frames
  * (CombatHero.idOffset): the first letter where the names differ. If one name
@@ -68,7 +68,8 @@ export class Combat {
   /** Starts the fight apart, instead of side by side: as far away as the
    * first of the two to notice the other does so. They get a free action
    * before the usual order begins, and surprise the other if they attack from
-   * farther off than the other would notice them. */
+   * farther off than the other would notice them, and no Danger Sense warns
+   * them. */
   meet(): void {
     const { hero1, hero2 } = this
     const [see1, see2] = [look(hero1, hero2), look(hero2, hero1)]
@@ -84,9 +85,11 @@ export class Combat {
       return
     }
     this.opening = first
-    second.noticesWithin = seen.distance
+    const danger = senseDanger(second, seen.hidden)
+    if (!danger?.success) second.noticesWithin = seen.distance
     this.narration.println(`${first.name} (${sees.rolls}) notices ${second.name} from ${gap}" away, and gets a free action. `
-      + `${second.name} (${seen.rolls}) ${seen.distance === UNNOTICED ? 'has no idea' : `would notice ${first.name} within ${seen.distance}"`}.`)
+      + `${second.name} (${seen.rolls}) ${seen.distance === UNNOTICED ? 'has no idea' : `would notice ${first.name} within ${seen.distance}"`}.`
+      + (danger ? ` ${second.name}'s Danger Sense (${danger.rolls}) ${danger.success ? 'warns them, so they can\'t be surprised' : 'fails'}.` : ''))
   }
 
   includes(h: CombatHero): boolean {

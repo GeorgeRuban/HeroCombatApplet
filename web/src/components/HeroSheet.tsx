@@ -1,5 +1,6 @@
 import type { CombatHero } from '../engine/combat/combatHero'
-import type { ParsedPower } from '../engine/combat/powers'
+import { describeSenses } from '../engine/combat/perception'
+import { type ParsedPower, SkillLevels } from '../engine/combat/powers'
 import type { Power } from '../engine/hero'
 
 /** Pairs each written power with what the combat engine understood of it. */
@@ -46,12 +47,15 @@ export function HeroSheet({ hero }: { hero: CombatHero }) {
       </h4>
       <ul className="powers">
         {h.powers.map((p, i) => {
-          const pp = parsed[i]
+          const senses = describeSenses(p.text, h)
+          // "+4 w/Per Rolls" also reads as skill levels, but not ones for combat
+          const combat = senses && parsed[i] instanceof SkillLevels ? null : parsed[i]?.shortForm()
+          const form = [combat, senses].filter(Boolean).join('; ')
           return (
-            <li key={i} className={pp ? 'parsed' : 'unparsed'}>
+            <li key={i} className={form ? 'parsed' : 'unparsed'}>
               <span className="cost">{p.cost}{p.multipowerSlot}</span>
               <span>
-                {pp && <span className="parsed-form" title="As the combat engine understands it">{pp.shortForm()}</span>}
+                {form && <span className="parsed-form" title="As the combat engine understands it">{form}</span>}
                 <span className="original">{p.text}</span>
               </span>
             </li>

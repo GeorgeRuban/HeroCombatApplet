@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { afterEach, expect, it } from 'vitest'
 import { Combat } from './combat/combat'
 import { BIGGEST_ATTACK, CombatHero, OPTIMAL_ATTACK } from './combat/combatHero'
-import { noticedAt, stealthOf, UNNOTICED } from './combat/perception'
+import { look, noticedAt, senseDanger, sensesOf, UNNOTICED } from './combat/perception'
 import { SamBellParser } from './parser/samBell'
 import { mulberry32, setRandomSource } from './rng'
 
@@ -13,12 +13,39 @@ const hero = (name: string) => new CombatHero(heroes.find((h) => h.name === name
 afterEach(() => setRandomSource(Math.random))
 
 it('notices someone 4" away if the roll is just made, and twice as far per 2 points', () => {
-  expect([-1, 0, 1, 2, 5, 6, 20].map(noticedAt)).toEqual([UNNOTICED, 4, 4, 8, 16, 32, 64])
+  expect([-1, 0, 1, 2, 5, 6, 20].map((madeBy) => noticedAt(madeBy))).toEqual([UNNOTICED, 4, 4, 8, 16, 32, 64])
 })
 
 it('reads Stealth from the skill list', () => {
-  expect(stealthOf(hero('Judomaster'))).toBe(15)
-  expect(stealthOf(hero('Thor'))).toBe(0)
+  expect(sensesOf(hero('Judomaster')).stealth).toBe(15)
+  expect(sensesOf(hero('Thor')).stealth).toBe(0)
+  expect(sensesOf(hero('Wolverine')).stealth).toBe(19) // 16-, +3 w/Shadowing, Stealth, Tracking
+})
+
+it('reads Perception bonuses, telescopic senses and Danger Sense, however they are written', () => {
+  const none = { sight: 0, hearing: 0, farSight: 0, farHearing: 0, stealth: 0, dangerSense: 0 }
+  expect(sensesOf(hero('Black Panther'))).toMatchObject({ sight: 6, hearing: 3 })
+  expect(sensesOf(hero('Wolverine'))).toMatchObject({ sight: 4, hearing: 8 })
+  expect(sensesOf(hero('Golden Age Superman'))).toMatchObject({ farSight: 20, farHearing: 14 })
+  expect(sensesOf(hero('Iron Man'))).toMatchObject({ farSight: 20 }) // "x1000"
+  expect(sensesOf(hero('Dr Doom'))).toMatchObject({ farSight: 6 })
+  expect(sensesOf(hero('Dream Girl')).dangerSense).toBe(17)
+  // only underwater, only against darkness, only for detecting magic
+  for (const name of ['Attuma', 'Crimson Dynamo', 'Dr Fate']) expect(sensesOf(hero(name))).toMatchObject({ ...none, stealth: expect.any(Number) as number })
+})
+
+it('telescopic senses reach farther, but only if the roll succeeds', () => {
+  expect(noticedAt(0, 4)).toBe(16)
+  expect(noticedAt(-1, 20)).toBe(UNNOTICED)
+  setRandomSource(() => 0.5) // every die is 4
+  expect(look(hero('Dr Doom'), hero('Thor')).rolls).toContain('telescopic sight +6')
+})
+
+it('Danger Sense can fail, and Stealth hampers it', () => {
+  setRandomSource(() => 0.5) // rolls 12
+  expect(senseDanger(hero('Dream Girl'), 0)!.success).toBe(true)
+  expect(senseDanger(hero('Dream Girl'), 6)!.success).toBe(false)
+  expect(senseDanger(hero('Thor'), 0)).toBeNull()
 })
 
 it('someone attacked before they notice is at half DCV, but not from closer', () => {

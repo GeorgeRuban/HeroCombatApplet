@@ -97,7 +97,12 @@ hero unstuns, while the rule says at the end of the segment they were stunned in
   In 3,600 random pairings, 41% opened with a surprise attack, mostly ranged;
   hand-to-hand heroes mostly spend the free action closing in. Heroes with a
   ranged attack beat those without 62% of the time, up from 56% side by side.
-  Stage 2: bonuses to Perception, telescopic senses, and Danger Sense.
+  Stage 2, also done 2026-12-23: bonuses to Perception for sight, hearing or
+  both (21 heroes; the better of the two senses counts), telescopic senses
+  (21), which extend the distance but can't mend a failed roll, and Danger
+  Sense (11), whose roll, less what Stealth was made by, prevents surprise but
+  not the free action. Left out: bonuses for smell, for a Detect, or only
+  underwater or in darkness; Combat Sense and Lightning Reflexes.
   Stage 3: Invisibility and Darkness.
 - **Falling from a height.**
 - **Knockback modifiers**: 1d6 less if the target is flying (p. 419), and
