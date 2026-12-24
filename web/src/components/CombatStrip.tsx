@@ -64,16 +64,27 @@ function MiniBar({ label, value, max }: { label: string; value: number; max: num
   )
 }
 
-/** A hero in a fighting stance, facing right (1) or left (-1), drawn in the side's colour. */
-function Figure({ facing }: { facing: number }) {
+const BODY_LINES = (
+  <>
+    <path d="M12 10.5 L12 22" />
+    <path d="M12 22 L6.5 34 M12 22 L17.5 34" />
+    <path d="M12 13.5 L6 19.5 M12 13.5 L21 12.5" />
+  </>
+)
+
+/** A hero in a fighting stance, facing right (1) or left (-1), drawn in the
+ * side's colour, with a faint outline while a Force Field protects them. */
+function Figure({ facing, shielded }: { facing: number; shielded: boolean }) {
   return (
     <svg className="figure" viewBox="0 0 24 36" aria-hidden="true"
       style={{ transform: facing < 0 ? 'scaleX(-1)' : undefined }}>
+      <g className="force-field" data-up={shielded} stroke="currentColor" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" fill="none">
+        <circle cx="12" cy="5" r="2.6" />
+        {BODY_LINES}
+      </g>
       <circle cx="12" cy="5" r="4.2" fill="currentColor" />
       <g stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" fill="none">
-        <path d="M12 10.5 L12 22" />
-        <path d="M12 22 L6.5 34 M12 22 L17.5 34" />
-        <path d="M12 13.5 L6 19.5 M12 13.5 L21 12.5" />
+        {BODY_LINES}
       </g>
     </svg>
   )
@@ -121,7 +132,7 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
   }
   const shown = (h: CombatHero) => {
     const before = held.has(h.name) ? event?.start.find((p) => p.name === h.name) : undefined
-    return before ?? { status: h.status(), STUN: h.STUN.value, BODY: h.BODY.value, END: h.END.value }
+    return before ?? { status: h.status(), STUN: h.STUN.value, BODY: h.BODY.value, END: h.END.value, shielded: h.shielded }
   }
 
   // Keep each name-and-bars label inside the strip: near an edge it would
@@ -271,7 +282,7 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
             <MiniBar label="BODY" value={look.BODY} max={h.original.BODY.value} />
             <MiniBar label="END" value={look.END} max={h.original.END.value} />
           </div>
-          <Figure facing={h.direction} />
+          <Figure facing={h.direction} shielded={look.shielded} />
         </div>
         )
       })}

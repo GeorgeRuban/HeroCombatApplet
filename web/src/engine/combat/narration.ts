@@ -19,6 +19,8 @@ export interface HexPosition {
   STUN: number
   BODY: number
   END: number
+  /** Protected by a Force Field. */
+  shielded: boolean
 }
 
 /** One animatable thing that happened during an action, in order. */

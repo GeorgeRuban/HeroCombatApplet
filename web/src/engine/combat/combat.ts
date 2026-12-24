@@ -119,6 +119,7 @@ export class Combat {
       STUN: h.STUN.value,
       BODY: h.BODY.value,
       END: h.END.value,
+      shielded: h.shielded,
     }))
   }
 

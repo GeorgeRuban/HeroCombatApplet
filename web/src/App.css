@@ -768,6 +768,17 @@ abbr[title] {
   height: var(--figure-h);
   color: var(--side);
   filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.25));
+  overflow: visible;
+}
+
+/* a halo around the figure, fading in and out as the field goes up and down */
+.force-field {
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.force-field[data-up='true'] {
+  opacity: 0.35;
 }
 
 .token-label {

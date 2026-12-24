@@ -590,6 +590,11 @@ export class CombatHero extends Hero {
     return this.parsedPowers.filter((p) => p instanceof ForceField)
   }
 
+  /** Whether a Force Field is up. (It fails if they are knocked out, too.) */
+  get shielded(): boolean {
+    return ['', 'stunned'].includes(this.status()) && this.forceFields().some((f) => f.up)
+  }
+
   private setForceField(up: boolean): void {
     for (const f of this.forceFields()) {
       if (f.up === up) continue
