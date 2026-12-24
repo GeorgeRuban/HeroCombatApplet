@@ -99,6 +99,9 @@ export class Attack extends Action {
   isKilling = false
   isStunOnly = false
   noKnockback = false
+  /** A maneuver that leaves the target, or the attacker, lying down. */
+  targetFalls = false
+  selfFalls = false
   /** Max range in hexes; MAX_INT for line of sight. */
   range = 0
   /** The range is only a grown hero's long reach: still hand to hand. */
@@ -140,6 +143,8 @@ export class Attack extends Action {
     else if (this.range <= 0 && !this.isMartial && !this.noRangeMod && !this.name.startsWith('Hand')) buf += ', No Range'
     else if (this.noRangeMod && this.range > 0 && this.target !== TARGET_ECV) buf += ', No Range Mod'
     if (this.noKnockback) buf += ', No Knockback'
+    if (this.targetFalls) buf += ', Target Falls'
+    if (this.selfFalls) buf += ', You Fall'
     return buf + backEnd
   }
 
@@ -163,12 +168,9 @@ export class Attack extends Action {
   /** Rolls damage for a successful hit; each skill level used for damage adds 1/2 die. */
   damage(levels = 0): Damage {
     const d = new Damage(f32(this.damageClass + f32(levels / 2)), this.defense, this.isKilling)
-    if (this.isStunOnly) d.BODY = d.knockback = 0
-    else if (this.noKnockback) d.knockback = 0
-    else if (this.isMartial) {
-      d.knockback -= dieRoll()
-      if (d.knockback < 0) d.knockback = 0
-    }
+    if (this.isStunOnly) d.BODY = 0
+    if (this.isStunOnly || this.noKnockback) d.setKnockback(-1)
+    else if (this.isMartial) d.setKnockback(d.knockback - dieRoll())
     return d
   }
 
@@ -179,9 +181,11 @@ export class Attack extends Action {
     if (this.isKilling !== a.isKilling) return 0
     if (this.isStunOnly !== a.isStunOnly) return 0
     if (this.OCV >= a.OCV && this.DCV >= a.DCV && this.damageClass >= a.damageClass
-      && this.enduranceCost <= a.enduranceCost) return 1
+      && this.enduranceCost <= a.enduranceCost
+      && this.targetFalls >= a.targetFalls && this.selfFalls <= a.selfFalls) return 1
     if (this.OCV <= a.OCV && this.DCV <= a.DCV && this.damageClass <= a.damageClass
-      && this.enduranceCost >= a.enduranceCost) return -1
+      && this.enduranceCost >= a.enduranceCost
+      && this.targetFalls <= a.targetFalls && this.selfFalls >= a.selfFalls) return -1
     return 0
   }
 
@@ -192,6 +196,8 @@ export class Attack extends Action {
       && this.isKilling === o.isKilling
       && this.isStunOnly === o.isStunOnly
       && this.noKnockback === o.noKnockback
+      && this.targetFalls === o.targetFalls
+      && this.selfFalls === o.selfFalls
       && this.range === o.range
       && this.noRangeMod === o.noRangeMod
       && this.defense === o.defense
@@ -242,6 +248,8 @@ export class Damage {
   isKilling: boolean
   /** Hexes knocked back. */
   knockback = 0
+  /** The knockback came to exactly 0: knocked down on the spot. */
+  knocksDown = false
   /** +1 right, -1 left, 0 straight down (knockdown). */
   direction = 0
 
@@ -279,9 +287,15 @@ export class Damage {
       if (stunX === 0) stunX = 1
       this.STUN = this.BODY * stunX
     }
-    this.knockback = this.BODY - dieRoll() - dieRoll()
-    if (isKilling) this.knockback -= dieRoll()
-    if (this.knockback < 0) this.knockback = 0
+    let knockback = this.BODY - dieRoll() - dieRoll()
+    if (isKilling) knockback -= dieRoll()
+    this.setKnockback(knockback)
+  }
+
+  /** Sets the knockback from its roll: 0 knocks down, and less does nothing. */
+  setKnockback(rolled: number): void {
+    this.knockback = Math.max(0, rolled)
+    this.knocksDown = rolled === 0
   }
 
   toString(): string {

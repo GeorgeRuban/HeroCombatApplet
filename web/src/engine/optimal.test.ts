@@ -55,7 +55,7 @@ describe('defense arithmetic', () => {
         const defense = DEFENSES[i % DEFENSES.length]
         const killing = i % 3 === 0
         const damage = new Damage(2 + (i % 15), defense, killing)
-        damage.knockback = 0
+        damage.setKnockback(-1)
         const expected = afterDefenses(target, damage.STUN, damage.BODY, defense, killing)
         const stun = target.STUN.value
         const body = target.BODY.value
@@ -104,7 +104,7 @@ describe('stun and knockout odds', () => {
     let stunned = 0
     for (let i = 0; i < trials; i++) {
       const damage = attack.damage()
-      damage.knockback = 0
+      damage.setKnockback(-1)
       target.takeDamage(damage)
       if (!target.isActive()) down++
       else if (target.stunned) stunned++

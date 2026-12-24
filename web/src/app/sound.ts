@@ -165,6 +165,16 @@ export const sounds = {
   knockdown(pan: number) {
     tone('sine', 90, 35, 0.35, pan, 0.7)
   },
+  /** Tumbling to land on one's feet: a light roll, and a tap. */
+  breakfall(ms: number, pan: number) {
+    const s = sec(ms)
+    hiss('lowpass', 500, 1100, s * 0.7, pan, 0.35)
+    tone('sine', 220, 150, 0.08, pan, 0.25, s * 0.75)
+  },
+  /** Getting up: a short scuff. */
+  stand(ms: number, pan: number) {
+    hiss('lowpass', 400, 900, sec(ms) * 0.6, pan, 0.25)
+  },
   /** Dodging: two quick, light swishes, one to each side. */
   dodge(ms: number, pan: number) {
     const s = sec(ms)

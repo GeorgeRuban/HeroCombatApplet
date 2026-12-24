@@ -29,6 +29,10 @@
 # 13. Growth is recognised (Growth.java): heroes who can grow fight at full
 #     size, with its STR, BODY, STUN, reach, knockback and DCV changes. DCV
 #     can't go below 0.
+# 14. Being prone: knockback, a knockback roll of exactly 0, and maneuvers that
+#     say so leave their victim lying down, at half DCV until they get up,
+#     which takes a half phase. Breakfall (Breakfall.java) can prevent the
+#     fall and its damage, or save the half phase.
 set -e
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 BUILD="$ROOT/golden-build"
@@ -39,7 +43,8 @@ mkdir -p "$BUILD/src" "$BUILD/classes" "$OUT"
 cp -r "$ROOT/CombatAppletSrc/hero" "$BUILD/src/"
 find "$BUILD/src" -name '*.class' -delete
 cp "$ROOT/tools/golden/Rng.java" "$ROOT/tools/golden/J11.java" "$BUILD/src/hero/"
-cp "$ROOT/tools/golden/SpeedChart.java" "$ROOT/tools/golden/ForceField.java" "$ROOT/tools/golden/Growth.java" "$BUILD/src/hero/combat/"
+cp "$ROOT/tools/golden/SpeedChart.java" "$ROOT/tools/golden/ForceField.java" "$ROOT/tools/golden/Growth.java" \
+  "$ROOT/tools/golden/Breakfall.java" "$BUILD/src/hero/combat/"
 cp "$ROOT/tools/golden/Golden.java" "$BUILD/src/"
 
 cd "$BUILD/src"
@@ -148,6 +153,125 @@ CombatHero.java@Growth.sizePenalty(growth)@1
 CombatHero.java@if(DCV < 0) DCV = 0;@1
 CombatHero.java@!attack.isReach@2
 CombatHero.java@damage.knockback - growth@1
+EOF
+
+# 14. Being prone, and Breakfall
+perl -0pi -e '
+  s|  public int knockback;|$&\n  public boolean knocksDown;\n  public void setKnockback(int rolled) { knockback = Math.max(0, rolled); knocksDown = rolled == 0; }|;
+  s|    if\(knockback < 0\) knockback = 0;|    setKnockback(knockback);|;
+' hero/combat/Damage.java
+perl -0pi -e '
+  s|  public int range;|$&\n  public boolean targetFalls, selfFalls;|;
+  s|    if\(isStunOnly\) d\.BODY = d\.knockback = 0;.*?    return d;|    if(isStunOnly) d.BODY = 0;\n    if(isStunOnly \|\| noKnockback) d.setKnockback(-1);\n    else if(isMartial) d.setKnockback(d.knockback - Damage.dieRoll());\n    return d;|s;
+  s|(buf\.append\(", No Knockback"\);)|$1\n    if(targetFalls) buf.append(", Target Falls");\n    if(selfFalls) buf.append(", You Fall");|;
+  s|(&& enduranceCost <= a\.enduranceCost)\) return 1;|$1\n           && (targetFalls \|\| !a.targetFalls) && (!selfFalls \|\| a.selfFalls)) return 1;|;
+  s|(&& enduranceCost >= a\.enduranceCost)\) return -1;|$1\n           && (!targetFalls \|\| a.targetFalls) && (selfFalls \|\| !a.selfFalls)) return -1;|;
+  s|(&& noKnockback == a\.noKnockback)|$1 && targetFalls == a.targetFalls && selfFalls == a.selfFalls|;
+' hero/combat/Attack.java
+perl -0pi -e '
+  s|    public int range;|$&\n    public boolean targetFalls, selfFalls;|;
+  s|(        a\.range = range;)|$1\n        a.targetFalls = targetFalls;\n        a.selfFalls = selfFalls;|;
+  s|(        range = p\.range;)|$1\n        targetFalls = p.targetFalls;\n        selfFalls = p.selfFalls;|;
+' hero/combat/AttackPower.java
+perl -0pi -e '
+  s|(while\(tok\.hasMoreTokens\(\)\) rest\.append\(tok\.nextToken\(" \\t\\n"\) \+ . .\);)|$1\n      ma.targetFalls = p.text.matches("(?is).*(target falls\|both fall\|throw).*");\n      ma.selfFalls = p.text.matches("(?is).*(you fall\|both fall).*");|;
+  s|(if\(pp == null\) pp = \(ParsedPower\) parseTelekinesis\(p\);)|$1\n      if(pp == null) pp = Breakfall.parse(p, hero);|;
+' hero/combat/PowersParser.java
+perl -0pi -e '
+  s|  public CombatHero\(Hero h\)|  boolean prone, gotUp;\n$&|;
+  s|(    stunned = false;\n)(    x = 0;)|$1    prone = gotUp = false;\n$2|;
+  s|if\(stunned\) DCV = \(DCV \+ 1\) / 2;|if(stunned \|\| prone) DCV = (DCV + 1) / 2;|;
+  s|return getMove\(direction, false\);|return getMove(direction, prone \|\| gotUp);|;
+  s|return getMove\(direction, true\);|return prone \|\| gotUp ? null : getMove(direction, true);|;
+  s|a instanceof Move && a\.chargesLeft\(\) == 0\)|a instanceof Move && (a.chargesLeft() == 0 \|\| prone \|\| gotUp))|;
+  s|if\(halfMove != null && halfMove\.distance < distance\)|if(prone \|\| gotUp ? distance > 0 : halfMove != null && halfMove.distance < distance)|;
+  s|else if\(at\.range \+ halfMove|else if(halfMove != null && at.range + halfMove|;
+  s|    keepForceFieldUp\(\);\n|$&    if(prone) getUp();\n|;
+  s|(      attack\(\(Attack\)action, target\);)|      { attack((Attack)action, target); if(((Attack)action).selfFalls) fall(); }|;
+  s|(    payForUse\(action\);\n)(    commentln\(actionBuf)|$1    gotUp = false;\n$2|;
+  s|(      target\.takeDamage\(damage\);\n)|$1      if(attack.targetFalls) target.fall();\n|;
+  s|damage\.BODY = damage\.knockback = 0;|damage.BODY = 0; damage.setKnockback(-1);|;
+  s|    damage\.knockback = Math\.max\(0, damage\.knockback - growth\);|    if(growth > 0 && (damage.knockback > 0 \|\| damage.knocksDown)) damage.setKnockback(damage.knockback - growth);|;
+  s|    if\(damage\.knockback != 0\)\n    \{.*?        takeDamage\(kbDamage\);\n    \}\n|    if(damage.knocksDown && !prone)
+    {
+      commentln(name + " is knocked down.");
+      if(!landsOnFeet(0)) fall();
+    }
+    if(damage.knockback != 0)
+    {
+      if(damage.direction != 0) { comment("The knockback"); move(damage.knockback, damage.direction); }
+      else comment("The knockdown");
+      commentln(".");
+      if(!landsOnFeet(damage.knockback))
+      {
+        Damage kbDamage = new Damage(damage.knockback / 2);
+        kbDamage.setKnockback(-1);
+        comment("The landing does " + kbDamage + "; ");
+        takeDamage(kbDamage);
+        fall();
+      }
+    }
+|s;
+  s|  void setForceField\(boolean up\)|  /** 1 if a Breakfall roll succeeds, 0 if it fails, -1 without the skill. */
+  int rollBreakfall(int penalty)
+  {
+    int best = 0;
+    for(int i=0; i<parsedPowers.size(); ++i)
+      if(parsedPowers.elementAt(i) instanceof Breakfall) best = Math.max(best, ((Breakfall)parsedPowers.elementAt(i)).roll);
+    if(best == 0) return -1;
+    int needs = best - penalty, roll = attackRoll();
+    commentln(name + " needs " + needs + "- to breakfall; rolls " + roll + ".");
+    return roll <= needs ? 1 : 0;
+  }
+
+  boolean landsOnFeet(int distance)
+  {
+    if(!status().equals("") \|\| rollBreakfall(distance / 2) != 1) return false;
+    prone = false;
+    calculateDCV();
+    return true;
+  }
+
+  void fall()
+  {
+    if(prone) return;
+    prone = true;
+    calculateDCV();
+    commentln(name + " is prone.");
+  }
+
+  void getUp()
+  {
+    gotUp = rollBreakfall(0) != 1;
+    prone = false;
+    calculateDCV();
+    commentln(name + " gets up" + (gotUp ? ", taking a half phase" : "") + ".");
+  }
+
+$&|;
+' hero/combat/CombatHero.java
+while IFS='@' read -r file text count; do
+  [ "$(grep -cF "$text" "hero/combat/$file")" = "$count" ] || { echo "prone patch failed: $text" >&2; exit 1; }
+done <<'EOF'
+Damage.java@setKnockback(@2
+Attack.java@d.setKnockback(@2
+Attack.java@targetFalls@5
+AttackPower.java@targetFalls@3
+PowersParser.java@ma.targetFalls@1
+PowersParser.java@Breakfall.parse@1
+CombatHero.java@prone = gotUp = false;@1
+CombatHero.java@if(stunned || prone)@1
+CombatHero.java@getMove(direction, prone || gotUp)@1
+CombatHero.java@prone || gotUp ? null@1
+CombatHero.java@a.chargesLeft() == 0 || prone || gotUp@1
+CombatHero.java@prone || gotUp ? distance > 0@1
+CombatHero.java@halfMove != null && at.range@1
+CombatHero.java@if(prone) getUp();@1
+CombatHero.java@.selfFalls) fall();@1
+CombatHero.java@    gotUp = false;@1
+CombatHero.java@if(attack.targetFalls) target.fall();@1
+CombatHero.java@setKnockback(@3
+CombatHero.java@The landing does@1
 EOF
 
 javac -nowarn -encoding ISO-8859-1 -d "$BUILD/classes" \

@@ -13,7 +13,7 @@ import {
   type Defense, RESISTANT_ENERGY_DEFENSE, RESISTANT_PHYSICAL_DEFENSE, resistant,
 } from './defense'
 import {
-  ActionPower, AttackPower, DamageReduction, DefensePower, ForceField, MovementPower, type ParsedPower, SkillLevels,
+  ActionPower, AttackPower, Breakfall, DamageReduction, DefensePower, ForceField, MovementPower, type ParsedPower, SkillLevels,
   COMBAT, DCV, HAND_TO_HAND, OCV, OVERALL, type SkillLevelType, WEAPON,
 } from './powers'
 
@@ -164,6 +164,8 @@ export function parseMartialArt(p: Power, strength: AttackPower): ActionPower | 
       } else throw e
     }
     while (tok.hasMoreTokens()) rest += tok.nextToken(' \t\n') + ' '
+    ma.targetFalls = /target falls|both fall|throw/i.test(p.text)
+    ma.selfFalls = /you fall|both fall/i.test(p.text)
 
     ma.copyPower(p)
     const parsed = catchIAE<ActionPower | null | undefined>(() => {
@@ -422,6 +424,12 @@ export function parseAttackPower(ap: AttackPower, p: Power): void {
   ap.enduranceCost = parseEnduranceCost(p.text, ap.charges >= 0 ? 0 : int((ap.damageClass + 0.499) / 2.0))
 }
 
+/** "Acrobatics, Breakfall, Stealth 14-". The roll is 9 + DEX/5 if not given. */
+export function parseBreakfall(p: Power, hero: Hero): Breakfall | null {
+  const m = /brea(?:k ?)?fall(?:.*?(\d+)-)?/i.exec(p.text) // one is spelled "Breafall"
+  return m && new Breakfall(p, m[1] ? parseInt32(m[1]) : 9 + jround(f32(hero.DEX.value / 5)))
+}
+
 /** Pulls the powers the combat engine understands out of hero.powers into
  * hero.parsedPowers, adding default Run 6" and Swim 2" if absent. */
 export function identifyPowers(hero: PowerHost): void {
@@ -445,6 +453,7 @@ export function identifyPowers(hero: PowerHost): void {
       ?? parseHandAttack(p, hero.strength)
       ?? parseStrength(p, hero.strength)
       ?? parseTelekinesis(p)
+      ?? parseBreakfall(p, hero)
     if (pp == null) continue
     if (hero.original !== hero.written) applyGrownStrength(pp, hero.strength, hero.STR.value)
 

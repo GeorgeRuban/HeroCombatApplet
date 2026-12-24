@@ -74,23 +74,18 @@ hero unstuns, while the rule says at the end of the segment they were stunned in
 - **Taking a Recovery as an action** (p. 424). Exhausted heroes keep attacking
   and can knock themselves out instead. Probably the most valuable addition,
   and a natural option for the Optimal strategy.
-- **Falling and being prone.** Nobody is ever left lying down: a knockdown only
-  does its damage, and "Target Falls" and "You Fall" in a maneuver are ignored.
-  To model:
-  - A prone target is at half DCV (p. 381). Standing up takes a half phase and
-    no END (p. 382), or none with a Breakfall roll (p. 51).
-  - Knockback and knockdown leave the target prone, and so does a knockback
-    result of exactly 0 (p. 418).
-  - "Target Falls" maneuvers (Throw, Legsweep, Slam, Take Down) leave the
-    target prone if they hit. With "You Fall" the attacker ends up prone too.
-  - Related, and also ignored: the "+v/5" damage of maneuvers such as Slam.
-
-  Noticed 2026-12-23: Hercules' Jab isn't listed as an action, because without
-  its falls Take Down looks identical (+2/+1, 20d6, 5 END), and of two equal
-  attacks only the later is kept. Slam is hidden for the same reason: Take Down
-  seems to beat it. Modelling falls changes fights, so it needs the same patch
-  to the Java copy (or its retirement, section 4), and `optimal.ts` must weigh
-  falls too. The comparison of attacks must also take them into account.
+- ~~**Being prone.**~~ Done 2026-12-23, in the engine, `optimal.ts` and the Java
+  copy. Knockback leaves its victim prone, and so does a roll of exactly 0
+  (p. 418). "Target Falls" maneuvers and Throws do too if they hit; "You Fall"
+  ones put the attacker down, hit or miss. A prone hero is at half DCV (p. 381)
+  until their next phase, when getting up takes half of it (p. 382).
+  Breakfall (95 heroes) prevents a fall from knockback, and its damage, at -1
+  per 2" (p. 421), unless the blow stunned them; and it can save the half
+  phase. Not modelled: Breakfall halving a Throw's damage, Acrobatics to keep
+  one's feet when thrown (p. 400), attacking from the ground, and the "+v/5"
+  damage of Throws and Slams. Optimal Attack doesn't foresee being knocked
+  back, or what getting up costs the opponent.
+- **Falling from a height.**
 - **Knockback modifiers**: 1d6 less if the target is flying (p. 419), and
   Knockback Resistance.
 - ~~**Force Field gives no protection.**~~ Done 2026-12-23, for 25 heroes, in
@@ -201,4 +196,4 @@ Clean up first with the output unchanged, then add powers.
 5. Parser clean-up, then other powers. (Force Field and Growth are done.) Next: extra STR
    and plain OCV levels.
 6. Recovery as an action.
-7. Falling and being prone.
+7. ~~Being prone.~~ Done.

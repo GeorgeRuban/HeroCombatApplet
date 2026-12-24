@@ -1,3 +1,4 @@
+import { isDown } from '../engine/combat/narration'
 import type { Arena } from '../app/arena'
 import { ActionPicker } from './ActionPicker'
 import { SkillLevels } from './SkillLevels'
@@ -28,6 +29,7 @@ export function CombatStats({ arena, side }: { arena: Arena; side: number }) {
       </div>
       <div className="cvs">
         {status && <span className={`status status-${status}`}>{status}</span>}
+        {hero.prone && !isDown(status) && <span className="status" title="Half DCV until they get up">prone</span>}
         <span>OCV <b>{hero.OCV}</b></span>
         <span>DCV <b>{hero.DCV}</b></span>
         <span>ECV <b>{hero.ECV}</b></span>

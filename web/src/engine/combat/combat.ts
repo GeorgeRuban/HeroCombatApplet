@@ -120,6 +120,7 @@ export class Combat {
       BODY: h.BODY.value,
       END: h.END.value,
       shielded: h.shielded,
+      prone: h.prone,
     }))
   }
 

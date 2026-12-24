@@ -1,7 +1,7 @@
 import { useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 import type { Combat } from '../engine/combat/combat'
 import type { CombatHero } from '../engine/combat/combatHero'
-import { type ActionEvent, type ActionStep, type HexPosition, isDown } from '../engine/combat/narration'
+import type { ActionEvent, ActionStep, HexPosition } from '../engine/combat/narration'
 import { stepMs } from '../app/pacing'
 import { sounds } from '../app/sound'
 
@@ -131,12 +131,12 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
   const [landed, setLanded] = useState<{ event: ActionEvent | null; names: string[] }>({ event: null, names: [] })
   const held = new Set<string>()
   if (event && animates) {
-    for (const s of event.steps) if (s.kind === 'hit' || s.kind === 'knockdown') held.add(s.who)
+    for (const s of event.steps) if (['hit', 'knockdown', 'fall', 'stand'].includes(s.kind) && 'who' in s) held.add(s.who)
     if (landed.event === event) landed.names.forEach((n) => held.delete(n))
   }
   const shown = (h: CombatHero) => {
     const before = held.has(h.name) ? event?.start.find((p) => p.name === h.name) : undefined
-    return before ?? { status: h.status(), STUN: h.STUN.value, BODY: h.BODY.value, END: h.END.value, shielded: h.shielded }
+    return before ?? { status: h.status(), STUN: h.STUN.value, BODY: h.BODY.value, END: h.END.value, shielded: h.shielded, prone: h.prone }
   }
 
   // Keep each name-and-bars label inside the strip: near an edge it would
@@ -245,12 +245,20 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
             { opacity: 1, filter: 'brightness(1)' }, { opacity: 0.2, filter: 'brightness(2.2)' },
             { opacity: 1, filter: 'brightness(1)' },
           ], ms)
-        } else if (s.kind === 'knockdown') {
+        } else if (s.kind === 'knockdown' || s.kind === 'fall') {
+          // they fall as they are drawn prone, and stay there
           land(s.who)
           sfx(() => sounds.knockdown(pan(at(s.who))))
-          // someone out of the fight is already lying down, and stays there
-          const down = isDown(event!.end.find((p) => p.name === s.who)?.status ?? '')
-          await play(el, down ? [] : [{ transform: 'rotate(0)' }, { transform: 'rotate(80deg)' }, { transform: 'rotate(0)' }], ms)
+          await play(el, [], ms)
+        } else if (s.kind === 'breakfall') {
+          if (!s.success || event!.end.find((p) => p.name === s.who)?.prone) continue
+          // a somersault onto their feet
+          sfx(() => sounds.breakfall(ms, pan(at(s.who))))
+          await play(el, [{ transform: 'rotate(0)' }, { transform: 'translateY(-30%) rotate(180deg)' }, { transform: 'rotate(360deg)' }], ms)
+        } else if (s.kind === 'stand') {
+          land(s.who)
+          sfx(() => sounds.stand(ms, pan(at(s.who))))
+          await play(el, [], ms)
         } else if (s.kind === 'dodge') {
           sfx(() => sounds.dodge(ms, pan(at(s.who))))
           await play(el, ['0) rotate(0', '-25%) rotate(-14deg', '20%) rotate(11deg', '0) rotate(0']
@@ -278,7 +286,7 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
   const cameraStyle = { '--lo': lo, '--span': width, '--camera-ms': `${CAMERA_MS / speed}ms` } as CSSProperties
   return (
     <div className="strip" ref={track} role="img" style={cameraStyle}
-      aria-label={heroes.map((h) => `${h.name} at hex ${h.x}${h.status() ? `, ${h.status()}` : ''}`).join('; ')}>
+      aria-label={heroes.map((h) => `${h.name} at hex ${h.x}${h.status() ? `, ${h.status()}` : ''}${h.prone ? ', prone' : ''}`).join('; ')}>
       <div className="strip-hexes"
         style={{ '--from': cellsFrom, '--count': cellCount, gridTemplateColumns: `repeat(${cellCount}, 1fr)` } as CSSProperties}>
         {Array.from({ length: cellCount }, (_, i) => <span key={cellsFrom + i} className={cellsFrom + i === 0 ? 'cell origin' : 'cell'} />)}
@@ -289,7 +297,7 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
         return (
         <div key={h.name} data-hero={h.name} data-x={h.x}
           // the name trails away from the opponent, so adjacent names don't overlap
-          className={`token side-${sideOf(h.name)} ${look.status} ${h.x <= heroes[1 - i].x ? 'name-left' : 'name-right'}`}
+          className={`token side-${sideOf(h.name)} ${look.status}${look.prone ? ' prone' : ''} ${h.x <= heroes[1 - i].x ? 'name-left' : 'name-right'}`}
           style={{ '--x': h.x, '--grow': growScale(h.growth) } as CSSProperties}>
           <div className="token-label">
             <span className="token-name">{h.name}</span>

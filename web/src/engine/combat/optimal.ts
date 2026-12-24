@@ -69,10 +69,16 @@
  * actions after the hero's next phase than after this one: otherwise a
  * hero who is losing would dodge for ever.
  *
+ * Being prone. A maneuver that ends with the hero lying down is judged with
+ * their DCV halved until their next phase. One that puts the opponent down is
+ * worth a better chance to hit them next time, but only if they don't act
+ * first, since they get up at the start of their phase.
+ *
  * Not modelled:
  * - The opponent dodging or blocking (though a DCV they already have from
  *   a Dodge is what the hero aims at), and Block, which the engine lacks.
- * - Knockback and its damage, which can also stun or knock out.
+ * - Knockback and its damage, which can also stun or knock out, and usually
+ *   leaves the opponent prone; nor the half phase that getting up costs them.
  * - A stunned opponent's halved DCV. In a duel it only helps the hero's
  *   next attack when the opponent has no action before it, and trying it
  *   changed one test fight in 1,200. (An opponent already stunned is handled: their
@@ -399,8 +405,9 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
    * their usable skill levels between OCV and damage however suits them best.
    * (Levels they might keep for DCV don't change the harm they do, so aren't
    * considered.) */
-  function replies(distance: number, DCV: number): Reply[] {
+  function replies(distance: number, DCV: number, prone = false): Reply[] {
     DCV = Math.max(0, DCV - sizePenalty(hero.growth))
+    if (prone) DCV = idiv(DCV + 1, 2)
     const cacheKey = distance * 1024 + DCV + 512
     let out = replyCache.get(cacheKey)
     if (out) return out
@@ -463,21 +470,24 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
   const blows = new Map<number, Blow>()
   const futures = new Map<number, Choice | null>()
   const laterTurns = opponentActions(hero, true)
+  // an opponent lying down gets up if they act before the hero's next phase
+  const laterDCV = foe.DCVIf(foe.prone && foeTurns === 0)
   /** The hero's best attack at their next phase, from this far away. */
-  function future(distance: number): Choice | null {
-    let choice = futures.get(distance)
-    if (choice === undefined) futures.set(distance, (choice = bestAttack(distance, laterTurns, false)))
+  function future(distance: number, foeDCV = laterDCV): Choice | null {
+    const key = distance * 256 + foeDCV
+    let choice = futures.get(key)
+    if (choice === undefined) futures.set(key, (choice = bestAttack(distance, laterTurns, false, foeDCV)))
     return choice
   }
 
   /** What an attack does to the opponent on average: the chance to hit times the harm. */
-  function harmDone(i: number, OCV: number, o: number, g: number): number {
+  function harmDone(i: number, OCV: number, o: number, g: number, foeDCV: number): number {
     const a = heroAttacks[i]
     let blow = blows.get(i * 64 + g)
     if (blow == null) blows.set(i * 64 + g, (blow = blowOdds(a, f32(a.damageClass + f32(g / 2)), foe)))
     const hit = hitChance(a.target === TARGET_ECV
       ? 11 + baseCV(hero.EGO.value) - foe.ECV
-      : 11 + heroCV + OCV + o + heroLevels[i].OCVOnly - foe.DCV)
+      : 11 + heroCV + OCV + o + heroLevels[i].OCVOnly - foeDCV)
     return hit * blow.harm
   }
 
@@ -491,7 +501,7 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
       const halfMove = a.range >= distance ? 0 : Math.min(heroHalf, distance)
       if (a.range + halfMove < distance) return
       const OCV = a.baseOCV + (a.noRangeMod ? 0 : rangeMod(distance - halfMove))
-      for (let o = 0; o <= heroLevels[i].free; o++) most = Math.max(most!, harmDone(i, OCV, o, heroLevels[i].free - o))
+      for (let o = 0; o <= heroLevels[i].free; o++) most = Math.max(most!, harmDone(i, OCV, o, heroLevels[i].free - o, foe.DCV))
     })
     standingCache.set(distance, most)
     return most
@@ -501,15 +511,17 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
    * follow. `now` is for the choice in hand, rather than a look ahead: only
    * then do the hero's END, the opponent's being stunned, and what the next
    * phase is worth count, and only the attacks listed are tried. */
-  function bestAttack(distance: number, n: number, now: boolean): Choice | null {
+  function bestAttack(distance: number, n: number, now: boolean, foeDCV: number): Choice | null {
+    // no half move now if the hero has just spent half the phase getting up
+    const half = now && hero.halfPhase ? 0 : heroHalf
     let best: Choice | null = null
     let bestEND = 0
     heroAttacks.forEach((a, i) => {
       if (now && !listed.includes(a)) return
       // half moves: none if in range (or some away); else as far towards as possible
       let halfMoves: number[]
-      if (a.range >= distance) halfMoves = [0, ...retreats(distance).filter((h) => distance + h <= a.range).map((h) => -h)]
-      else if (a.range + heroHalf >= distance) halfMoves = [Math.min(heroHalf, distance)]
+      if (a.range >= distance) halfMoves = [0, ...(half === 0 ? [] : retreats(distance)).filter((h) => distance + h <= a.range).map((h) => -h)]
+      else if (a.range + half >= distance) halfMoves = [Math.min(half, distance)]
       else return
       const levels = heroLevels[i]
       for (const halfMove of halfMoves) {
@@ -522,20 +534,25 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
         for (let o = 0; o <= levels.free; o++) {
           for (let d = 0; d <= levels.free - o; d++) {
             const g = levels.free - o - d
-            const harm = harmDone(i, OCV, o, g)
+            const harm = harmDone(i, OCV, o, g, foeDCV)
             if (halfMove < 0 && harm < KEEP * standing(distance)) continue
             const blow = blows.get(i * 64 + g)!
             const hit = harm > 0 ? harm / blow.harm : 0
             let score = harm - cost
             let gapNext = gap
             if (n > 0) {
-              const options = replies(gap, heroCV + a.DCV + d + levels.DCVOnly)
+              const options = replies(gap, heroCV + a.DCV + d + levels.DCVOnly, a.selfFalls)
               // stunning an opponent already stunned gains nothing: they
               // unstun on their next action all the same
               score -= danger(options, n, hit * blow.down, now && foe.stunned ? 0 : hit * blow.stun)
               gapNext = gapAfter(options, gap, n)
             }
-            if (now) score += future(gapNext)?.score ?? 0
+            if (now) {
+              const next = future(gapNext)?.score ?? 0
+              score += next
+              // an opponent who falls and can't act first is an easier target next time
+              if (a.targetFalls && n === 0) score += hit * ((future(gapNext, foe.DCVIf(true))?.score ?? 0) - next)
+            }
             const better = best == null || score > best.score + 1e-9
               || (Math.abs(score - best.score) <= 1e-9 && END < bestEND)
             if (better) {
@@ -550,11 +567,11 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
   }
 
   const distance = Math.abs(hero.x - foe.x) - 1
-  let best = bestAttack(distance, foeTurns, true)
+  let best = bestAttack(distance, foeTurns, true, foe.DCV)
   // Full moves, with every free level in DCV. Stopping places worth trying:
   // as far as possible, the farthest at each range penalty, and just beyond
   // the reach of each of the opponent's attacks, now or after they close in.
-  const full = farthest(hero, false)
+  const full = farthest(hero, hero.halfPhase)
   const ways = new Set(actions.filter((m): m is Move => m instanceof Move).map((m) => m.direction))
   if (full > 0 && ways.size > 0) {
     const gaps = new Set([Math.max(0, distance - full), distance + full, 4, 8, 16, 32, 64])

@@ -28,9 +28,12 @@ function weight(s: ActionStep): number {
     case 'hit':
       return 0.8
     case 'knockdown':
+    case 'fall':
+    case 'breakfall':
       return 0.6
     case 'dodge':
     case 'unstun':
+    case 'stand':
       return 0.5
   }
 }

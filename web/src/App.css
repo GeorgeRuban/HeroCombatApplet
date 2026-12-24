@@ -862,12 +862,18 @@ abbr[title] {
   filter: drop-shadow(0 0 3px var(--warn));
 }
 
+.token.prone .figure,
+.token.unconscious .figure,
+.token.dying .figure,
+.token.dead .figure {
+  rotate: 90deg;
+  translate: 0 calc(var(--size) * 0.3);
+}
+
 .token.unconscious .figure,
 .token.dying .figure,
 .token.dead .figure {
   color: var(--muted);
-  rotate: 90deg;
-  translate: 0 calc(var(--size) * 0.3);
 }
 
 .shot {

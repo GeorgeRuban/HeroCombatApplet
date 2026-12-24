@@ -141,6 +141,11 @@ against the other strategies it gained 1 to 3 points (to 83/71/85, 74/63/79
 and 76/67/82, from 82/69/84, 73/63/77 and 75/66/78). Decisions take about 2 to 4 ms, at
 worst about 30.
 
+Being prone (2026-12-23): with knockback now leaving heroes on the ground, and
+Breakfall to prevent it, the shares above became 82/70/86, 71/62/78 and
+75/66/84. Optimal Attack weighs maneuvers that make someone fall, but not
+knockback.
+
 Dodge (2026-12-23): every hero can now Dodge (+3 DCV, 1 END; 5th Edition
 Revised p. 386 and 425), unless their martial arts give a better one (about
 a third have one at +5). The original had only the martial ones. The Java

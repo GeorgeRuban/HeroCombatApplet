@@ -21,6 +21,8 @@ export interface HexPosition {
   END: number
   /** Protected by a Force Field. */
   shielded: boolean
+  /** Lying on the ground. */
+  prone: boolean
 }
 
 /** One animatable thing that happened during an action, in order. */
@@ -50,6 +52,13 @@ export type ActionStep =
   }
   /** Knocked down where they stand. */
   | { kind: 'knockdown'; who: string }
+  /** Fell where they stand: to a knockback roll of 0, or in a maneuver. */
+  | { kind: 'fall'; who: string; cause: 'knockback' | 'maneuver' }
+  /** Tried to land on their feet when knocked back or down. */
+  | { kind: 'breakfall'; who: string; needs: number; roll: number; success: boolean }
+  /** Got up, which takes half a phase unless a Breakfall roll (if they can
+   * try one) succeeds. */
+  | { kind: 'stand'; who: string; breakfall: { needs: number; roll: number; success: boolean } | null }
   /** Took up a Dodge, harder to hit until their next phase. */
   | { kind: 'dodge'; who: string }
   /** Spent the phase recovering from being stunned. */

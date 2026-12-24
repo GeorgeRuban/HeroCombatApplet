@@ -10,7 +10,7 @@ import {
 import { grown, growthLevels, reachOf, sizePenalty } from './growth'
 import { type Narration, isDown } from './narration'
 import {
-  ActionPower, AttackPower, DamageReduction, DefensePower, ForceField, MovementPower, type ParsedPower, SkillLevels,
+  ActionPower, AttackPower, Breakfall, DamageReduction, DefensePower, ForceField, MovementPower, type ParsedPower, SkillLevels,
   DCV as DCV_LEVELS, OCV as OCV_LEVELS,
 } from './powers'
 import { optimalAttack } from './optimal'
@@ -90,6 +90,10 @@ export class CombatHero extends Hero {
   /** Levels usable with the current action, not yet assigned. */
   freeLevels = 0
   stunned = false
+  /** Lying on the ground: at half DCV until they get up in their next phase. */
+  prone = false
+  /** Spent half of this phase getting up, so can't also half-move and act. */
+  private gotUp = false
   /** What the last action taken, and the skill levels used with it, add to
    * OCV and DCV. (`action` and the level fields may already hold plans for
    * the next one.) */
@@ -174,6 +178,7 @@ export class CombatHero extends Hero {
     this.actionsVector.splice(SPECIAL_ACTIONS.length, 0, this.getMove(-1)!, this.getMove(1)!)
     this.currentActionsVector = []
     this.stunned = false
+    this.prone = this.gotUp = false
     this.stance = { OCV: 0, DCV: 0 }
     this.x = 0
     this.action = null
@@ -234,7 +239,7 @@ export class CombatHero extends Hero {
     for (let i = 0; i < this.actionsVector.length; ++i) {
       let a = this.actionsVector[i]
       // out of charges for the fastest movement: use the next fastest
-      if (a instanceof Move && a.chargesLeft() === 0) a = this.getMove(a.direction) ?? a
+      if (a instanceof Move && (a.chargesLeft() === 0 || this.halfPhase)) a = this.getMove(a.direction) ?? a
       if (i < SPECIAL_ACTIONS.length) {
         v.push(a)
       } else if (a.chargesLeft() === 0) {
@@ -242,7 +247,7 @@ export class CombatHero extends Hero {
       } else if (a instanceof Move) {
         if (a.direction === this.direction) {
           // towards the target
-          if (halfMove != null && halfMove.distance < distance) v.push(this.getMove(this.direction)!)
+          if (this.halfPhase ? distance > 0 : halfMove != null && halfMove.distance < distance) v.push(this.getMove(this.direction)!)
         } else if (distance + a.distance <= this.range) {
           // away, but never beyond our longest attack
           v.push(a)
@@ -255,7 +260,7 @@ export class CombatHero extends Hero {
         v.push(a)
       } else {
         if (a.range >= distance) a.aim(distance, null)
-        else if (a.range + halfMove!.distance >= distance) a.aim(distance, halfMove)
+        else if (halfMove != null && a.range + halfMove.distance >= distance) a.aim(distance, halfMove)
         else continue
         addUndominated(v, a)
         if (this.actionChoice.equals(a)) chosen = a
@@ -266,15 +271,21 @@ export class CombatHero extends Hero {
     return v
   }
 
-  /** Best full move towards (+direction) or away, no farther than `limit`;
-   * null if already adjacent. */
-  getMove(direction: number, limit = MAX_INT): Move | null {
-    return this.bestMove(direction, false, limit)
+  /** Whether getting up leaves only half a phase to act in. Someone still
+   * lying down might make a Breakfall roll and have it all, but can't plan on it. */
+  get halfPhase(): boolean {
+    return this.prone || this.gotUp
   }
 
-  /** Best half move, likewise. */
+  /** Best full move towards (+direction) or away, no farther than `limit`;
+   * null if already adjacent. Only a half move if getting up took the rest. */
+  getMove(direction: number, limit = MAX_INT): Move | null {
+    return this.bestMove(direction, this.halfPhase, limit)
+  }
+
+  /** Best half move to go with an action, likewise; null if there's no time for one. */
   getHalfMove(direction: number, limit = MAX_INT): Move | null {
-    return this.bestMove(direction, true, limit)
+    return this.halfPhase ? null : this.bestMove(direction, true, limit)
   }
 
   protected bestMove(direction: number, halfMove: boolean, limit = MAX_INT): Move | null {
@@ -297,8 +308,13 @@ export class CombatHero extends Hero {
   }
 
   get DCV(): number {
+    return this.DCVIf(this.prone)
+  }
+
+  /** DCV if they were, or weren't, lying down. It is halved only once. */
+  DCVIf(prone: boolean): number {
     const DCV = Math.max(0, jround(f32(this.DEX.value / 3)) - sizePenalty(this.growth) + this.stance.DCV)
-    return this.stunned ? idiv(DCV + 1, 2) : DCV
+    return this.stunned || prone ? idiv(DCV + 1, 2) : DCV
   }
 
   get OCV(): number {
@@ -441,6 +457,7 @@ export class CombatHero extends Hero {
       return
     }
     this.keepForceFieldUp()
+    if (this.prone) this.getUp()
     this.findActions()
     this.selectAction(this.actionChoice)
     const action = this.action!
@@ -481,6 +498,7 @@ export class CombatHero extends Hero {
     if (action instanceof Attack) this.attack(action, target)
     else if (/dodge/i.test(action.name)) this.commentStream?.step({ kind: 'dodge', who: this.name })
     this.payForUse(action)
+    this.gotUp = false
     this.frame()
   }
 
@@ -544,6 +562,7 @@ export class CombatHero extends Hero {
       target.actionBuf = buf
       target.actionBuf0 = this.actionBuf0
       target.takeDamage(damage)
+      if (attack.targetFalls) target.fallInManeuver()
       this.actionBuf0 = target.actionBuf0
       buf.setCharAt(hitloc + this.actionBuf0, '*')
     } else {
@@ -559,6 +578,13 @@ export class CombatHero extends Hero {
         }
       }
     }
+    if (attack.selfFalls) this.fallInManeuver()
+  }
+
+  /** Thrown or tripped. (Breakfall doesn't prevent it.) */
+  private fallInManeuver(): void {
+    if (!this.prone) this.commentStream?.step({ kind: 'fall', who: this.name, cause: 'maneuver' })
+    this.fall()
   }
 
   payForUse(action: Action): void {
@@ -569,6 +595,43 @@ export class CombatHero extends Hero {
       this.commentln(`${this.name}'s ${action.name} is down to ${action.chargesLeft()} charges.`)
       if (action.chargesLeft() === 0 && this.actionChoice === action) this.actionChoice = RANDOM_ACTION
     }
+  }
+
+  /** The best Breakfall roll, 0 without the skill. */
+  get breakfall(): number {
+    return Math.max(0, ...this.parsedPowers.map((p) => (p instanceof Breakfall ? p.roll : 0)))
+  }
+
+  /** Rolls Breakfall, with commentary; null if they don't have it. */
+  private rollBreakfall(penalty: number): { needs: number; roll: number; success: boolean } | null {
+    if (this.breakfall === 0) return null
+    const needs = this.breakfall - penalty
+    const roll = attackRoll()
+    this.commentln(`${this.name} needs ${needs}- to breakfall; rolls ${roll}.`)
+    return { needs, roll, success: roll <= needs }
+  }
+
+  /** Whether they keep their feet when knocked back this far, or down. They
+   * can't try if the blow stunned them or put them out. */
+  private landsOnFeet(distance: number): boolean {
+    const tried = this.status() === '' ? this.rollBreakfall(idiv(distance, 2)) : null
+    if (tried) this.commentStream?.step({ kind: 'breakfall', who: this.name, ...tried })
+    if (tried?.success) this.prone = false
+    return tried?.success ?? false
+  }
+
+  private fall(): void {
+    if (this.prone) return
+    this.prone = true
+    this.commentln(`${this.name} is prone.`)
+  }
+
+  private getUp(): void {
+    const breakfall = this.rollBreakfall(0)
+    this.prone = false
+    this.gotUp = !breakfall?.success
+    this.commentln(`${this.name} gets up${this.gotUp ? ', taking a half phase' : ''}.`)
+    this.commentStream?.step({ kind: 'stand', who: this.name, breakfall })
   }
 
   /** Spends END; overspending causes STUN damage. */
@@ -590,7 +653,8 @@ export class CombatHero extends Hero {
         const damage = new Damage(f32(over / 2))
         // no defense against this, so undo damage reduction in advance
         damage.STUN = int(f32(damage.STUN / f32(1 - this.stunReductions[damage.defense])) + 0.5)
-        damage.BODY = damage.knockback = 0
+        damage.BODY = 0
+        damage.setKnockback(-1)
         this.takeDamageAfterDefenses(damage, 'END')
       } else this.commentln('.')
       this.END.value = 0 // Sam Bell's requested fix
@@ -625,7 +689,7 @@ export class CombatHero extends Hero {
 
   /** Takes damage before defenses. */
   takeDamage(damage: Damage, cause: 'attack' | 'knockback' = 'attack'): void {
-    damage.knockback = Math.max(0, damage.knockback - this.growth)
+    if (this.growth > 0 && (damage.knockback > 0 || damage.knocksDown)) damage.setKnockback(damage.knockback - this.growth)
     damage.BODY -= this.defenses[damage.defense]
     // killing attack vs any resistant defense: the whole defense counts vs STUN
     if (damage.isKilling && isResistant(damage.defense) && this.defenses[damage.defense] > 0) {
@@ -660,18 +724,29 @@ export class CombatHero extends Hero {
       stuns: damage.STUN > this.CON.value, stunned: this.stunned,
       dropsField: this.stunned && this.forceFields().some((f) => f.up),
     })
+    if (damage.knocksDown && !this.prone) {
+      this.commentln(`${this.name} is knocked down.`)
+      if (!this.landsOnFeet(0)) {
+        this.commentStream?.step({ kind: 'fall', who: this.name, cause: 'knockback' })
+        this.fall()
+      }
+    }
     if (damage.knockback !== 0) {
       if (damage.direction !== 0) {
         this.comment('The knockback')
         this.move(damage.knockback, damage.direction, null)
       } else {
         this.comment('The knockdown')
-        this.commentStream?.step({ kind: 'knockdown', who: this.name })
       }
-      const kb = new Damage(idiv(damage.knockback, 2))
-      kb.knockback = 0
-      this.comment(` does ${kb.toString()}; `)
-      this.takeDamage(kb, 'knockback')
+      this.commentln('.')
+      if (!this.landsOnFeet(damage.knockback)) {
+        if (damage.direction === 0) this.commentStream?.step({ kind: 'knockdown', who: this.name })
+        const kb = new Damage(idiv(damage.knockback, 2))
+        kb.setKnockback(-1)
+        this.comment(`The landing does ${kb.toString()}; `)
+        this.takeDamage(kb, 'knockback')
+        this.fall()
+      }
     }
     if (this.stunned) this.setForceField(false)
   }

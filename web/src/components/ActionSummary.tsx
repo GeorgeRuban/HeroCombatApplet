@@ -15,7 +15,8 @@ const distance = (s: { from: number; to: number }) => `${Math.abs(s.to - s.from)
  * damage if they hit, and one if they ran out of END. */
 export function ActionSummary({ event }: { event: ActionEvent }) {
   const { actor, action, steps, END, charges } = event
-  if (!action) return <p className="log-text">{actor} recovers from being stunned.</p>
+  const stillProne = event.end.find((p) => p.name === actor)?.prone
+  if (!action) return <p className="log-text">{actor} recovers from being stunned{stillProne && ', still lying down'}.</p>
 
   const all = <K extends Kind>(kind: K) => steps.filter((s): s is Step<K> & ActionStep => s.kind === kind)
   const [move] = all('move')
@@ -24,6 +25,9 @@ export function ActionSummary({ event }: { event: ActionEvent }) {
   const blow = hits.find((h) => h.cause === 'attack')
   const landing = hits.find((h) => h.cause === 'knockback')
   const [thrown] = all('knockback')
+  const [stand] = all('stand')
+  const [tumble] = all('breakfall')
+  const falls = all('fall')
   const strain = hits.filter((h) => h.cause === 'END')
 
   /** "; unconscious at STUN -28", if this action put them out of the fight. */
@@ -32,6 +36,8 @@ export function ActionSummary({ event }: { event: ActionEvent }) {
     if (!now || !isDown(now.status)) return ''
     return `; ${now.status} at ${now.status === 'unconscious' ? `STUN ${now.STUN}` : `BODY ${now.BODY}`}`
   }
+
+  const fell = falls.find((f) => f.who === blow?.who)
 
   const { OCV, DCV, damage } = action.levels
   const levels = [OCV > 0 && `+${OCV} OCV`, DCV > 0 && `+${DCV} DCV`, damage > 0 && `+${damage} damage`].filter(Boolean)
@@ -42,26 +48,38 @@ export function ActionSummary({ event }: { event: ActionEvent }) {
     charges != null && `${charges} charge${charges === 1 ? '' : 's'} left`,
   ].filter(Boolean).join(', ')
 
+  const breakfall = ({ needs, roll }: { needs: number; roll: number }) => ` (Breakfall ${needs}-, rolls ${roll})`
+
   return (
     <>
       <p className="log-text">
         {actor}
+        {stand && ` ${stand.breakfall?.success ? 'springs' : 'gets'} up`}
+        {stand?.breakfall && <span className="muted">{breakfall(stand.breakfall)}</span>}
+        {stand && (move && !action.isMove ? ',' : ' and')}
         {action.isMove && move
           ? ` uses ${action.name}, ${distance(move)} to hex ${move.to}`
           : `${move ? ` half-moves ${distance(move)} to hex ${move.to} and` : ''} uses ${action.name}`}
         {details && <span className="muted"> ({details})</span>}
         {attack ? `: needs ${attack.needs}-, rolls ${attack.roll}, ${attack.hit ? 'hits!' : 'misses.'}` : '.'}
+        {falls.some((f) => f.who === actor) && ` ${actor} ends up lying down.`}
       </p>
       {blow && (
         <p className="log-text log-damage">
           {blow.who} takes {amount(blow)}
           {attack?.rolled && <span className="muted"> (rolled {amount(attack.rolled)})</span>}
           {blow.stuns && ' and is stunned'}
+          {(thrown || landing || tumble || fell?.cause === 'knockback')
+            && `; knocked ${thrown ? `back ${distance(thrown)} to hex ${thrown.to}` : 'down'}`}
           {landing && <>
-            ; knocked {thrown ? `back ${distance(thrown)} to hex ${thrown.to}` : 'down'}
             {landing.STUN > 0 && ` for ${amount(landing)}`}
             {landing.stuns && !blow.stuns && ', and is stunned'}
           </>}
+          {tumble && <>
+            {tumble.success && (fell ? ', without harm' : ', but lands on their feet')}
+            <span className="muted">{breakfall(tumble)}</span>
+          </>}
+          {fell?.cause === 'maneuver' && '; ends up lying down'}
           {(blow.dropsField || landing?.dropsField) && '; Force Field drops'}
           {downed(blow.who)}
           .

@@ -35,6 +35,8 @@ function notes(a: Action): string {
     if (a.defense <= ENERGY_DEFENSE && a.isStunOnly) list.push('STUN only')
     if (a.defense > ENERGY_DEFENSE && !a.isStunOnly && !a.isKilling) list.push('does BODY')
     if (a.noKnockback) list.push('no knockback')
+    if (a.targetFalls) list.push(a.selfFalls ? 'both fall' : 'target falls')
+    else if (a.selfFalls) list.push('you fall')
   }
   return list.join(', ')
 }

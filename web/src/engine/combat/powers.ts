@@ -65,6 +65,8 @@ export class AttackPower extends ActionPower {
   isKilling = false
   isStunOnly = false
   noKnockback = false
+  targetFalls = false
+  selfFalls = false
   range = 0
   noRangeMod = false
 
@@ -74,9 +76,9 @@ export class AttackPower extends ActionPower {
   }
 
   override getAction(): Action {
-    const { damageClass, defense, target, isKilling, isStunOnly, range, noRangeMod, noKnockback } = this
+    const { damageClass, defense, target, isKilling, isStunOnly, range, noRangeMod, noKnockback, targetFalls, selfFalls } = this
     const a = this.setUp(new Attack(this.name as string, damageClass, this.enduranceCost))
-    return Object.assign(a, { defense, target, isKilling, isStunOnly, range, noRangeMod, noKnockback })
+    return Object.assign(a, { defense, target, isKilling, isStunOnly, range, noRangeMod, noKnockback, targetFalls, selfFalls })
   }
 }
 
@@ -113,6 +115,22 @@ export class MovementPower extends ActionPower {
     const half = idiv(this.distance + 1, 2)
     if (distance > half) distance = half
     return this.makeMove(distance, direction)
+  }
+}
+
+/** Breakfall: land on your feet, or get up without losing time, on this roll or less. */
+export class Breakfall extends ParsedPower {
+  readonly roll: number
+
+  constructor(p: Power, roll: number) {
+    super()
+    this.copyPower(p)
+    this.name = 'Breakfall'
+    this.roll = roll
+  }
+
+  override shortForm(): string {
+    return `Breakfall ${this.roll}-`
   }
 }
 

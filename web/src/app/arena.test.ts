@@ -51,7 +51,7 @@ test('average damage matches actual hits, damage levels included', () => {
   target.STUN.value = target.BODY.value = 0
   for (let i = 0; i < hits; i++) {
     const damage = attack.damage(4)
-    damage.knockback = 0
+    damage.setKnockback(-1)
     target.takeDamage(damage)
   }
   expect(-target.STUN.value / hits).toBeCloseTo(shown.STUN, 0)
