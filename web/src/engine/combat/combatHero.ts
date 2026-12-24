@@ -9,7 +9,7 @@ import {
 } from './defense'
 import type { Narration } from './narration'
 import {
-  ActionPower, AttackPower, DamageReduction, DefensePower, MovementPower, type ParsedPower, SkillLevels,
+  ActionPower, AttackPower, DamageReduction, DefensePower, ForceField, MovementPower, type ParsedPower, SkillLevels,
   DCV as DCV_LEVELS, OCV as OCV_LEVELS,
 } from './powers'
 import { optimalAttack } from './optimal'
@@ -166,6 +166,7 @@ export class CombatHero extends Hero {
     this.stance = { OCV: 0, DCV: 0 }
     this.x = 0
     this.action = null
+    for (const f of this.forceFields()) f.up = true
     this.calculateDefenses()
     this.calculateRange()
     this.findActions()
@@ -192,6 +193,7 @@ export class CombatHero extends Hero {
     this.defenses[PHYSICAL_DEFENSE] = this.PD.value
     this.defenses[ENERGY_DEFENSE] = this.ED.value
     for (const p of this.parsedPowers) {
+      if (p instanceof ForceField && !p.up) continue
       if (p instanceof DefensePower) {
         for (let j = 0; j < this.defenses.length; ++j) this.defenses[j] += p.defenses[j]
       } else if (p instanceof DamageReduction) {
@@ -427,6 +429,7 @@ export class CombatHero extends Hero {
       this.frame()
       return
     }
+    this.keepForceFieldUp()
     this.findActions()
     this.selectAction(this.actionChoice)
     const action = this.action!
@@ -583,6 +586,27 @@ export class CombatHero extends Hero {
     } else this.commentln('.')
   }
 
+  private forceFields(): ForceField[] {
+    return this.parsedPowers.filter((p) => p instanceof ForceField)
+  }
+
+  private setForceField(up: boolean): void {
+    for (const f of this.forceFields()) {
+      if (f.up === up) continue
+      f.up = up
+      this.commentln(`${this.name}'s ${f.name} ${up ? 'is back up' : 'drops'}.`)
+    }
+    this.calculateDefenses()
+  }
+
+  /** Pays this phase's END for any Force Field, or lets it drop. */
+  private keepForceFieldUp(): void {
+    const cost = this.forceFields().reduce((sum, f) => sum + f.enduranceCost, 0)
+    const canPay = this.END.value >= cost
+    this.setForceField(canPay)
+    if (canPay) this.spendEndurance(cost)
+  }
+
   /** Takes damage before defenses. */
   takeDamage(damage: Damage, cause: 'attack' | 'knockback' = 'attack'): void {
     damage.BODY -= this.defenses[damage.defense]
@@ -617,6 +641,7 @@ export class CombatHero extends Hero {
     this.commentStream?.step({
       kind: 'hit', who: this.name, cause, STUN: damage.STUN, BODY: damage.BODY,
       stuns: damage.STUN > this.CON.value, stunned: this.stunned,
+      dropsField: this.stunned && this.forceFields().some((f) => f.up),
     })
     if (damage.knockback !== 0) {
       if (damage.direction !== 0) {
@@ -631,6 +656,7 @@ export class CombatHero extends Hero {
       this.comment(` does ${kb.toString()}; `)
       this.takeDamage(kb, 'knockback')
     }
+    if (this.stunned) this.setForceField(false)
   }
 
   /** "", "stunned", "unconscious", "dying" or "dead". */

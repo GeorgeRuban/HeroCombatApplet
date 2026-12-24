@@ -55,6 +55,7 @@ export function ActionSummary({ event }: { event: ActionEvent }) {
             {landing.STUN > 0 && ` for ${amount(landing)}`}
             {landing.stuns && !blow.stuns && ', and is stunned'}
           </>}
+          {(blow.dropsField || landing?.dropsField) && '; Force Field drops'}
           .
         </p>
       )}

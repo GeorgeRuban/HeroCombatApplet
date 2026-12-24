@@ -93,8 +93,11 @@ hero unstuns, while the rule says at the end of the segment they were stunned in
   falls too. The comparison of attacks must also take them into account.
 - **Knockback modifiers**: 1d6 less if the target is flying (p. 419), and
   Knockback Resistance.
-- **Force Field gives no protection.** Confirmed: no Force Field in the
-  character files is recognised. This belongs with the parsing work.
+- ~~**Force Field gives no protection.**~~ Done 2026-12-23, for 25 heroes, in
+  the engine and the Java copy. It is up whenever its END can be paid each
+  phase, and drops while its owner is stunned (p. 410). Not counted: protection
+  "Only vs" some attacks, and "+35/35" slots, which share a multipower with the
+  hero's attacks. Optimal Attack doesn't foresee a field dropping.
 - Armor Piercing, Penetrating, Autofire, area effect, Block, Haymaker.
 - A knocked-out hero can wake up (pp. 411-412). Ending the fight there is a
   reasonable choice for a duel.
@@ -174,11 +177,10 @@ Worth doing, as a separate and later task. A quick look at `powersParser.ts`
 - **Dead code:** the "hardened" check in `parseDamageResistance` can never run.
 - **Coverage matters more than tidiness:** 3,319 of 5,956 power lines aren't
   recognised. Many of those are skills, notes or non-combat powers, but they
-  include Force Field, Density Increase, Growth, and some Armor, Damage
+  include Density Increase, Growth, and some Armor, Damage
   Reduction and Damage Resistance lines.
 
-Clean up first with the output unchanged, then add powers, starting with
-Force Field.
+Clean up first with the output unchanged, then add powers.
 
 ## Suggested order
 
@@ -187,6 +189,7 @@ Force Field.
 3. ~~Rule fixes R1-R4, in the engine, `optimal.ts` and the Java copy together.~~
    Done.
 4. Decide D1-D5, then the remaining small rule fixes.
-5. Parser clean-up, then Force Field and other defenses.
+5. Parser clean-up, then other powers. (Force Field is done.) Next: extra STR
+   and plain OCV levels.
 6. Recovery as an action.
 7. Falling and being prone.

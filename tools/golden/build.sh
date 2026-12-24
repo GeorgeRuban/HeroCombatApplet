@@ -24,6 +24,8 @@
 # 10. Rules: a half move before an action costs no OCV (the original charged -1).
 # 11. Rules: every character can Dodge (+3 DCV, 1 END), unless they have a
 #     martial Dodge at least as good.
+# 12. Force Field is recognised (ForceField.java): it protects while up, costs
+#     its END each phase, and drops while its owner is stunned or can't pay.
 set -e
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 BUILD="$ROOT/golden-build"
@@ -34,7 +36,7 @@ mkdir -p "$BUILD/src" "$BUILD/classes" "$OUT"
 cp -r "$ROOT/CombatAppletSrc/hero" "$BUILD/src/"
 find "$BUILD/src" -name '*.class' -delete
 cp "$ROOT/tools/golden/Rng.java" "$ROOT/tools/golden/J11.java" "$BUILD/src/hero/"
-cp "$ROOT/tools/golden/SpeedChart.java" "$BUILD/src/hero/combat/"
+cp "$ROOT/tools/golden/SpeedChart.java" "$ROOT/tools/golden/ForceField.java" "$BUILD/src/hero/combat/"
 cp "$ROOT/tools/golden/Golden.java" "$BUILD/src/"
 
 cd "$BUILD/src"
@@ -69,6 +71,42 @@ if grep -qE 'OCV --|\+\+OCV|halfMove != null \? 1' hero/combat/Action.java; then
 # 11. everyone can Dodge
 perl -0pi -e 's|(\n\s*// have to insert moves here)|\n    { boolean has = false;\n      for(int i=NUMBER_SPECIAL_ACTIONS; i<actionsVector.size(); ++i) { Action a = (Action)actionsVector.elementAt(i); if(!(a instanceof Attack) \&\& a.DCV >= 3) has = true; }\n      if(!has) { ActionPower d = new ActionPower(); d.name = "Dodge"; d.DCV = 3; d.enduranceCost = 1; actionsVector.addElement(d.getAction()); } }$1|' hero/combat/CombatHero.java
 grep -q 'd.name = "Dodge"' hero/combat/CombatHero.java || { echo "dodge patch failed" >&2; exit 1; }
+
+# 12. Force Field
+sed -i 's|^\( *\)if(pp == null) pp = (ParsedPower) parseArmor(p);|&\n\1if(pp == null) pp = ForceField.parse(p);|' hero/combat/PowersParser.java
+perl -0pi -e '
+  s|if\(parsedPowers\.elementAt\(i\) instanceof DefensePower\)|if(parsedPowers.elementAt(i) instanceof ForceField \&\& !((ForceField)parsedPowers.elementAt(i)).up) continue;\n      $&|;
+  s|(    )calculateDefenses\(\);\s*calculateRange\(\);|$1for(int i=0; i<parsedPowers.size(); ++i) if(parsedPowers.elementAt(i) instanceof ForceField) ((ForceField)parsedPowers.elementAt(i)).up = true;\n$&|;
+  s|    findActions\(\);\n    selectAction\(actionChoice\);|    keepForceFieldUp();\n$&|;
+  s|(        takeDamage\(kbDamage\);\n    \}\n)|$1    if(stunned) setForceField(false);\n|;
+  s|(  /\*\* The hero is hit with some damage before defenses\. \*/)|  void setForceField(boolean up)
+  {
+    for(int i=0; i<parsedPowers.size(); ++i)
+    {
+      if(!(parsedPowers.elementAt(i) instanceof ForceField)) continue;
+      ForceField f = (ForceField)parsedPowers.elementAt(i);
+      if(f.up == up) continue;
+      f.up = up;
+      commentln(name + "\x27s " + f.name + (up ? " is back up." : " drops."));
+    }
+    calculateDefenses();
+  }
+
+  void keepForceFieldUp()
+  {
+    int cost = 0;
+    for(int i=0; i<parsedPowers.size(); ++i)
+      if(parsedPowers.elementAt(i) instanceof ForceField) cost += ((ForceField)parsedPowers.elementAt(i)).enduranceCost;
+    boolean canPay = END.value >= cost;
+    setForceField(canPay);
+    if(canPay) spendEndurance(cost);
+  }
+
+$1|' hero/combat/CombatHero.java
+grep -q 'ForceField.parse' hero/combat/PowersParser.java || { echo "force field parser patch failed" >&2; exit 1; }
+for p in 'ForceField)parsedPowers.elementAt(i)).up) continue' '.up = true;' '    keepForceFieldUp();' 'if(stunned) setForceField(false)' 'void setForceField'; do
+  grep -qF "$p" hero/combat/CombatHero.java || { echo "force field patch failed: $p" >&2; exit 1; }
+done
 
 javac -nowarn -encoding ISO-8859-1 -d "$BUILD/classes" \
   hero/*.java hero/combat/*.java hero/parser/*.java Golden.java 2>&1 | grep -v '^Note' || true

@@ -43,6 +43,8 @@ export type ActionStep =
     stuns: boolean
     /** They are stunned now, by this blow or an earlier one. */
     stunned: boolean
+    /** Being stunned made their Force Field drop. */
+    dropsField: boolean
   }
   /** Knocked down where they stand. */
   | { kind: 'knockdown'; who: string }

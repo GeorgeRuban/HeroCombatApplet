@@ -150,6 +150,16 @@ export class DefensePower extends ParsedPower {
   }
 }
 
+/** A defense that has to be kept up: it costs END each phase, and drops when
+ * the hero is stunned. */
+export class ForceField extends DefensePower {
+  up = true
+
+  override shortForm(): string {
+    return super.shortForm() + (this.enduranceCost > 0 ? `, ${this.enduranceCost} END` : '')
+  }
+}
+
 export class DamageReduction extends ParsedPower {
   /** Fraction (float) of damage removed, per defense type. */
   reductions: number[] = perDefense()

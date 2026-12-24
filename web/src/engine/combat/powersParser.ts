@@ -12,7 +12,7 @@ import {
   type Defense, RESISTANT_ENERGY_DEFENSE, RESISTANT_PHYSICAL_DEFENSE, resistant,
 } from './defense'
 import {
-  ActionPower, AttackPower, DamageReduction, DefensePower, MovementPower, type ParsedPower, SkillLevels,
+  ActionPower, AttackPower, DamageReduction, DefensePower, ForceField, MovementPower, type ParsedPower, SkillLevels,
   COMBAT, DCV, HAND_TO_HAND, OCV, OVERALL, type SkillLevelType, WEAPON,
 } from './powers'
 
@@ -432,6 +432,7 @@ export function identifyPowers(hero: PowerHost): void {
       ?? parseKillingAttack(p)
       ?? parseEgoBlast(p)
       ?? parseArmor(p)
+      ?? parseForceField(p)
       ?? parseDamageResistance(p, hero)
       ?? parseDefensePower(p)
       ?? parseDamageReduction(p)
@@ -620,6 +621,36 @@ export function parseArmor(p: Power): DefensePower | null {
   a.defenses[RESISTANT_PHYSICAL_DEFENSE] = a.defenses[PHYSICAL_DEFENSE]
   a.defenses[RESISTANT_ENERGY_DEFENSE] = a.defenses[ENERGY_DEFENSE]
   return a
+}
+
+/** Force Field: "30/30 Forcefield, 0 End". Protection that is "Only vs" some
+ * attacks isn't counted. Nor is a "+35/35 Forcefield": it adds to another one
+ * by sharing a multipower with the hero's attacks. */
+export function parseForceField(p: Power): ForceField | null {
+  const m = /^(\d+)\/(\d+) +force ?field/i.exec(p.text)
+  if (!m) return null
+  let [pd, ed] = [Number(m[1]), Number(m[2])]
+  const f = new ForceField('Force Field', p)
+  if (!catchIAE(() => {
+    // leaving out optional extras: "30/30 Force Field 0 End, +15/15 [3]"
+    f.enduranceCost = parseEnduranceCost(p.text.split(', +')[0], idiv(pd + ed + 4, 10))
+    return true
+  }, () => false)) return null
+
+  if (/only vs/i.test(p.text)) {
+    const both = /(\d+)\/(\d+) only vs/i.exec(p.text) // "60/60 Force Field, 30/30 Only vs Metallic"
+    const one = /(\d+) ?pts of the (pd|ed) is only vs/i.exec(p.text)
+    if (both) {
+      pd -= Number(both[1])
+      ed -= Number(both[2])
+    } else if (one) {
+      if (one[2].toLowerCase() === 'pd') pd -= Number(one[1])
+      else ed -= Number(one[1])
+    } else return null
+  }
+  f.defenses[PHYSICAL_DEFENSE] = f.defenses[RESISTANT_PHYSICAL_DEFENSE] = pd
+  f.defenses[ENERGY_DEFENSE] = f.defenses[RESISTANT_ENERGY_DEFENSE] = ed
+  return f
 }
 
 /** Reads PD/ED values from the text before `length`. Throws IllegalArgumentError. */
