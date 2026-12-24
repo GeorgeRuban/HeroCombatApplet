@@ -50,7 +50,8 @@ export function CombatLog({ combat, sideOf }: { combat: Combat | null; sideOf: (
         if (e.kind === 'frame') return <HexStrip key={i} frame={e.frame} markers={e.markers} sideOf={sideOf} />
         if (e.kind === 'action') return <ActionSummary key={i} event={e} />
         // the result has its own line below
-        return <p key={i} className="log-text">{e.text.replace(/(^|\n)(.* wins!|It's a draw!)\n$/, '').replace(/\n$/, '')}</p>
+        const text = e.text.replace(/(^|\n)(.* wins!|It's a draw!)\n$/, '').replace(/\n$/, '')
+        return text && <p key={i} className="log-text">{text}</p>
       })}
       {combat.victor && (
         <p className={`winner side-${sideOf(combat.victor.name)}`}>{combat.victor.name} wins!</p>

@@ -5,7 +5,7 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { Combat } from './combat/combat'
 import { CombatHero } from './combat/combatHero'
-import type { ActionEvent } from './combat/narration'
+import { type ActionEvent, isDown } from './combat/narration'
 import { SamBellParser } from './parser/samBell'
 import { mulberry32, setRandomSource } from './rng'
 
@@ -54,6 +54,12 @@ describe('action events', () => {
         else expect(next?.kind === 'hit' && next.who === s.target).toBe(false)
       })
     }
+  })
+
+  it('show a hit on anyone who goes down, for the log to report it with', () => {
+    const downs = events.flatMap((e) => e.end.filter((p) => isDown(p.status)).map((p) => ({ e, p })))
+    expect(downs.length).toBeGreaterThan(10)
+    for (const { e, p } of downs) expect(e.steps.some((s) => s.kind === 'hit' && s.who === p.name)).toBe(true)
   })
 
   it('show a Dodge whenever one is used, and only then', () => {

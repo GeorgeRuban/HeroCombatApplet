@@ -8,7 +8,7 @@ import {
   RESISTANT_PHYSICAL_DEFENSE, isResistant, nonResistant, perDefense,
 } from './defense'
 import { grown, growthLevels, reachOf, sizePenalty } from './growth'
-import type { Narration } from './narration'
+import { type Narration, isDown } from './narration'
 import {
   ActionPower, AttackPower, DamageReduction, DefensePower, ForceField, MovementPower, type ParsedPower, SkillLevels,
   DCV as DCV_LEVELS, OCV as OCV_LEVELS,
@@ -603,7 +603,7 @@ export class CombatHero extends Hero {
 
   /** Whether a Force Field is up. (It fails if they are knocked out, too.) */
   get shielded(): boolean {
-    return ['', 'stunned'].includes(this.status()) && this.forceFields().some((f) => f.up)
+    return !isDown(this.status()) && this.forceFields().some((f) => f.up)
   }
 
   private setForceField(up: boolean): void {
@@ -688,9 +688,9 @@ export class CombatHero extends Hero {
   /** False if dying, unconscious or dead (with commentary). */
   isActive(): boolean {
     const status = this.status()
-    if (status === '' || status === 'stunned') return true
+    if (!isDown(status)) return true
     const cause = status === 'unconscious' ? this.STUN : this.BODY
-    this.commentln(`${this.name} is ${status}; ${cause.name} ${cause.value}.`)
+    this.commentStream?.printlnTextOnly(`${this.name} is ${status}; ${cause.name} ${cause.value}.`)
     return false
   }
 

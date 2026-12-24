@@ -776,6 +776,13 @@ abbr[title] {
   overflow: visible;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  /* fall over, rather than suddenly lie there */
+  .figure {
+    transition: rotate 0.25s ease-in, translate 0.25s ease-in;
+  }
+}
+
 /* a halo around the figure, fading in and out as the field goes up and down */
 .force-field {
   opacity: 0;

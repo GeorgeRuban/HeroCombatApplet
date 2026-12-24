@@ -81,6 +81,9 @@ export interface ActionEvent {
   end: HexPosition[]
 }
 
+/** Whether a status means out of the fight. */
+export const isDown = (status: string) => status !== '' && status !== 'stunned'
+
 export type NarrationEntry =
   | { kind: 'header'; round: number; phase: number }
   | { kind: 'text'; text: string }
@@ -97,6 +100,11 @@ export class Narration {
     const last = this.entries[this.entries.length - 1]
     if (last && last.kind === 'text') last.text += s
     else this.entries.push({ kind: 'text', text: s })
+  }
+
+  /** Adds a line to `text` only: the log sums it up from the action itself. */
+  printlnTextOnly(s: string): void {
+    this.text += s + '\n'
   }
 
   println(s: string): void {

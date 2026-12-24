@@ -1,7 +1,7 @@
 import { useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 import type { Combat } from '../engine/combat/combat'
 import type { CombatHero } from '../engine/combat/combatHero'
-import type { ActionEvent, ActionStep, HexPosition } from '../engine/combat/narration'
+import { type ActionEvent, type ActionStep, type HexPosition, isDown } from '../engine/combat/narration'
 import { stepMs } from '../app/pacing'
 import { sounds } from '../app/sound'
 
@@ -248,7 +248,9 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
         } else if (s.kind === 'knockdown') {
           land(s.who)
           sfx(() => sounds.knockdown(pan(at(s.who))))
-          await play(el, [{ transform: 'rotate(0)' }, { transform: 'rotate(80deg)' }, { transform: 'rotate(0)' }], ms)
+          // someone out of the fight is already lying down, and stays there
+          const down = isDown(event!.end.find((p) => p.name === s.who)?.status ?? '')
+          await play(el, down ? [] : [{ transform: 'rotate(0)' }, { transform: 'rotate(80deg)' }, { transform: 'rotate(0)' }], ms)
         } else if (s.kind === 'dodge') {
           sfx(() => sounds.dodge(ms, pan(at(s.who))))
           await play(el, ['0) rotate(0', '-25%) rotate(-14deg', '20%) rotate(11deg', '0) rotate(0']
