@@ -69,17 +69,77 @@ function hiss(filter: BiquadFilterType, from: number, to: number, seconds: numbe
   src.stop(start + seconds + 0.05)
 }
 
+/** Rushing air that swells and fades as it passes from one side to another. */
+function whoosh(from: number, to: number, seconds: number, panFrom: number, panTo: number, peak: number) {
+  const a = audio()
+  if (!a || !noise) return
+  const start = a.ctx.currentTime
+  const src = a.ctx.createBufferSource()
+  src.buffer = noise
+  src.loop = true
+  const f = a.ctx.createBiquadFilter()
+  f.type = 'bandpass'
+  f.Q.value = 1.5
+  f.frequency.setValueAtTime(from, start)
+  f.frequency.exponentialRampToValueAtTime(to, start + seconds)
+  const panner = a.ctx.createStereoPanner()
+  panner.pan.setValueAtTime(panFrom, start)
+  panner.pan.linearRampToValueAtTime(panTo, start + seconds)
+  const gain = a.ctx.createGain()
+  gain.gain.setValueAtTime(0, start)
+  gain.gain.linearRampToValueAtTime(peak, start + seconds * 0.45)
+  gain.gain.linearRampToValueAtTime(0, start + seconds)
+  src.connect(f).connect(gain).connect(panner).connect(a.out)
+  src.start(start)
+  src.stop(start + seconds + 0.05)
+}
+
+/** Feet tapping along the ground: about eight steps a second. */
+function footsteps(seconds: number, panFrom: number, panTo: number) {
+  const steps = Math.max(2, Math.round(seconds * 8))
+  for (let i = 0; i < steps; i++) {
+    const pan = panFrom + ((panTo - panFrom) * i) / (steps - 1)
+    const at = (seconds * i) / steps
+    // left and right feet sound a little different
+    tone('sine', i % 2 ? 170 : 200, 80, 0.06, pan, 0.13, at)
+    hiss('bandpass', i % 2 ? 1500 : 1900, 900, 0.035, pan, 0.16, at)
+  }
+}
+
 const sec = (ms: number) => Math.max(0.05, ms / 1000)
 
 export const sounds = {
-  /** Running, flying or leaping: a soft rush of air. */
-  move(ms: number, pan: number) {
-    hiss('bandpass', 300, 1200, sec(ms), pan, 0.25)
+  /** Moving `by` a movement power, more quietly than any attack. */
+  move(by: string, ms: number, panFrom: number, panTo: number) {
+    const s = sec(ms)
+    switch (by) {
+      case 'Flight':
+      case 'Gliding':
+        whoosh(350, 1300, s, panFrom, panTo, by === 'Flight' ? 0.3 : 0.18)
+        break
+      case 'Swinging': // down through the arc and up again, after a twang of the line
+        tone('triangle', 500, 900, 0.08, panFrom, 0.1)
+        whoosh(1100, 400, s, panFrom, panTo, 0.25)
+        break
+      case 'Superleap': // a spring up, and a light landing
+        tone('sine', 140, 420, s * 0.5, panFrom, 0.08)
+        whoosh(400, 900, s, panFrom, panTo, 0.12)
+        tone('sine', 120, 60, 0.1, panTo, 0.15, s * 0.95)
+        break
+      case 'Teleport': // a shimmer out, and in again
+        tone('sine', 500, 2000, s * 0.45, panFrom, 0.08)
+        tone('sine', 2000, 500, s * 0.45, panTo, 0.08, s * 0.5)
+        break
+      default:
+        footsteps(s, panFrom, panTo)
+    }
   },
-  /** Thrown back: a heavier rush, and a thud on landing. */
-  knockback(ms: number, pan: number) {
-    hiss('bandpass', 900, 250, sec(ms), pan, 0.4)
-    tone('sine', 110, 40, 0.3, pan, 0.6, sec(ms) * 0.9)
+  /** Thrown back: a falling rush of air, and a thump on landing. */
+  knockback(ms: number, panFrom: number, panTo: number) {
+    const s = sec(ms)
+    whoosh(1000, 250, s, panFrom, panTo, 0.35)
+    tone('sine', 110, 40, 0.3, panTo, 0.65, s * 0.95)
+    hiss('lowpass', 700, 150, 0.12, panTo, 0.4, s * 0.95)
   },
   /** An energy ray: a falling electric zap. */
   ray(ms: number, pan: number) {
@@ -93,7 +153,7 @@ export const sounds = {
   },
   /** A punch or kick: a quick swish. */
   swing(ms: number, pan: number) {
-    hiss('bandpass', 700, 3000, Math.min(0.25, sec(ms) * 0.6), pan, 0.35)
+    hiss('bandpass', 700, 3000, Math.min(0.25, sec(ms) * 0.6), pan, 0.8)
   },
   /** Taking damage: a hard impact, deeper and longer if it stuns. */
   hit(pan: number, stunned: boolean) {

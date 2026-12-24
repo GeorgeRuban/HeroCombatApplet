@@ -193,7 +193,9 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
         const ms = stepMs(s, speed)
         const el = 'who' in s ? tokens.get(s.who) : undefined
         if (s.kind === 'move' || s.kind === 'knockback') {
-          sfx(() => sounds[s.kind](ms, pan((s.from + s.to) / 2)))
+          sfx(() => s.kind === 'move'
+            ? sounds.move(s.by, ms, pan(s.from), pan(s.to))
+            : sounds.knockback(ms, pan(s.from), pan(s.to)))
           await play(el, [{ '--x': s.from }, { '--x': s.to }], ms, 'forwards')
         } else if (s.kind === 'attack' && s.ranged) {
           const sh = shot.current

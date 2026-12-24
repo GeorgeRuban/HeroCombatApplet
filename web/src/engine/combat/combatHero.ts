@@ -464,12 +464,13 @@ export class CombatHero extends Hero {
 
   /** Makes a Move, with commentary. */
   moveBy(m: Move): void {
-    this.move(m.distance, m.direction)
+    this.move(m.distance, m.direction, m.name)
     this.commentln('.')
   }
 
-  /** Moves, drawing the path into the frame. */
-  move(distance: number, direction: number, cause: 'move' | 'knockback' = 'move'): void {
+  /** Moves, drawing the path into the frame. `by` names the power used; null
+   * if knocked back. */
+  move(distance: number, direction: number, by: string | null): void {
     const from = this.x
     const delta = distance * direction
     const buf = this.actionBuf
@@ -482,7 +483,8 @@ export class CombatHero extends Hero {
     else for (let i = 0; i > delta; --i) buf.setCharAt(this.x + i + this.actionBuf0, '(')
     this.x += delta
     this.comment(` to hex ${this.x}`)
-    this.commentStream?.step({ kind: cause, who: this.name, from, to: this.x })
+    const path = { who: this.name, from, to: this.x }
+    this.commentStream?.step(by == null ? { kind: 'knockback', ...path } : { kind: 'move', ...path, by })
     buf.setCharAt(this.x + this.actionBuf0, charAt(this.name, this.idOffset))
   }
 
@@ -611,7 +613,7 @@ export class CombatHero extends Hero {
     if (damage.knockback !== 0) {
       if (damage.direction !== 0) {
         this.comment('The knockback')
-        this.move(damage.knockback, damage.direction, 'knockback')
+        this.move(damage.knockback, damage.direction, null)
       } else {
         this.comment('The knockdown')
         this.commentStream?.step({ kind: 'knockdown', who: this.name })

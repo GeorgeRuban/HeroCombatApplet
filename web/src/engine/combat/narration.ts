@@ -23,8 +23,9 @@ export interface HexPosition {
 
 /** One animatable thing that happened during an action, in order. */
 export type ActionStep =
-  /** Moved under its own power, or was knocked back. */
-  | { kind: 'move' | 'knockback'; who: string; from: number; to: number }
+  /** Moved under its own power, `by` Run, Flight, Superleap... */
+  | { kind: 'move'; who: string; from: number; to: number; by: string }
+  | { kind: 'knockback'; who: string; from: number; to: number }
   /** An attack from one hex at another. A ranged miss flies `overshoot` hexes past. */
   | {
     kind: 'attack'; who: string; target: string; from: number; to: number
