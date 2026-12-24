@@ -165,6 +165,12 @@ export const sounds = {
   knockdown(pan: number) {
     tone('sine', 90, 35, 0.35, pan, 0.7)
   },
+  /** Dodging: two quick, light swishes, one to each side. */
+  dodge(ms: number, pan: number) {
+    const s = sec(ms)
+    hiss('bandpass', 900, 2200, s * 0.45, pan - 0.25, 0.4)
+    hiss('bandpass', 2000, 800, s * 0.45, pan + 0.25, 0.4, s * 0.45)
+  },
   /** Shaking off a stun: a rising two-note chime. */
   unstun(pan: number) {
     tone('sine', 660, 660, 0.18, pan, 0.15)

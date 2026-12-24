@@ -56,6 +56,12 @@ describe('action events', () => {
     }
   })
 
+  it('show a Dodge whenever one is used, and only then', () => {
+    const dodges = events.filter((e) => e.action?.name.includes('Dodge'))
+    expect(dodges.length).toBeGreaterThan(0)
+    expect(events.filter((e) => e.steps.some((s) => s.kind === 'dodge'))).toEqual(dodges)
+  })
+
   it('include ranged rays and missiles, hits and misses', () => {
     const attacks = events.flatMap((e) => e.steps).filter((s) => s.kind === 'attack')
     const kinds = new Set(attacks.map((s) => `${s.ranged ? s.projectile : 'hth'}:${s.hit ? 'hit' : 'miss'}`))

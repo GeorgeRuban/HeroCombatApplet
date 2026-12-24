@@ -22,6 +22,8 @@
 #     a half die does 1 BODY on 4-6; a roll of 3 always hits; skill levels
 #     are off after unstunning.
 # 10. Rules: a half move before an action costs no OCV (the original charged -1).
+# 11. Rules: every character can Dodge (+3 DCV, 1 END), unless they have a
+#     martial Dodge at least as good.
 set -e
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 BUILD="$ROOT/golden-build"
@@ -64,6 +66,9 @@ grep -qF 'die >= 4' hero/combat/Damage.java || { echo "rule patch failed: half d
 sed -i -e '/if(this\.halfMove != null) ++OCV;/d' -e '/if(halfMove != null) OCV --;/d' \
   -e 's/ + (halfMove != null ? 1 : 0)//' -e 's/ + (a\.halfMove != null ? 1 : 0)//' hero/combat/Action.java
 if grep -qE 'OCV --|\+\+OCV|halfMove != null \? 1' hero/combat/Action.java; then echo "half move patch failed" >&2; exit 1; fi
+# 11. everyone can Dodge
+perl -0pi -e 's|(\n\s*// have to insert moves here)|\n    { boolean has = false;\n      for(int i=NUMBER_SPECIAL_ACTIONS; i<actionsVector.size(); ++i) { Action a = (Action)actionsVector.elementAt(i); if(!(a instanceof Attack) \&\& a.DCV >= 3) has = true; }\n      if(!has) { ActionPower d = new ActionPower(); d.name = "Dodge"; d.DCV = 3; d.enduranceCost = 1; actionsVector.addElement(d.getAction()); } }$1|' hero/combat/CombatHero.java
+grep -q 'd.name = "Dodge"' hero/combat/CombatHero.java || { echo "dodge patch failed" >&2; exit 1; }
 
 javac -nowarn -encoding ISO-8859-1 -d "$BUILD/classes" \
   hero/*.java hero/combat/*.java hero/parser/*.java Golden.java 2>&1 | grep -v '^Note' || true

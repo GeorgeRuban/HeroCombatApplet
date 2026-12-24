@@ -26,6 +26,9 @@ export const OPTIMAL_ATTACK = new Action('Optimal Attack', -1)
 /** The strategy choices listed ahead of a hero's own actions, in order. */
 export const SPECIAL_ACTIONS = [RANDOM_ATTACK, BIGGEST_ATTACK, OPTIMAL_ATTACK, RANDOM_ACTION] as const
 
+/** The Dodge any character can make: +3 DCV, 1 END (5th Edition Revised, p. 386 and 425). */
+const DODGE = Object.assign(new ActionPower(), { name: 'Dodge', DCV: 3 })
+
 /** Adds an attack to a list of possible actions unless another attack in it
  * is at least as good (Attack.compareTo < 0), removing any attacks the new
  * one matches or beats. Since the list never holds an attack beaten by
@@ -154,6 +157,9 @@ export class CombatHero extends Hero {
         this.actionsVector.push(p.getAction())
       }
     }
+    // everyone can Dodge, though a martial artist's own Dodge is better
+    const own = this.actionsVector.slice(SPECIAL_ACTIONS.length)
+    if (!own.some((a) => !(a instanceof Attack) && a.DCV >= DODGE.DCV)) this.actionsVector.push(DODGE.getAction())
     this.actionsVector.splice(SPECIAL_ACTIONS.length, 0, this.getMove(-1)!, this.getMove(1)!)
     this.currentActionsVector = []
     this.stunned = false
@@ -347,7 +353,7 @@ export class CombatHero extends Hero {
     const attacks = cav.filter((a) => a instanceof Attack)
     const usesAttack = choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK
     if (current == null || (usesAttack && attacks.length === 0)) choice = RANDOM_ACTION
-    // Optimal Attack may move instead, or back off before attacking
+    // Optimal Attack may dodge or move instead, or back off before attacking
     const best = choice === OPTIMAL_ATTACK ? optimalAttack(this, cav) : null
     if (choice === OPTIMAL_ATTACK && best == null) choice = RANDOM_ACTION
 
@@ -357,7 +363,8 @@ export class CombatHero extends Hero {
         if (best.move != null) best.attack.aim(distance, best.move, true)
         else best.attack.aim(distance, best.attack.range >= distance ? null : this.getHalfMove(this.direction))
       }
-      this.setAction(best.attack ?? best.move!)
+      if (best.dodge != null) best.dodge.halfMove = best.move
+      this.setAction(best.attack ?? best.dodge ?? best.move!)
       this.assignSkillLevels(best.OCVLevels, best.DCVLevels, best.damageLevels)
     } else if (choice === RANDOM_ACTION || choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK) {
       const from = choice === RANDOM_ATTACK ? attacks : cav.slice(SPECIAL_ACTIONS.length)
@@ -458,6 +465,7 @@ export class CombatHero extends Hero {
       this.payForUse(action.halfMove)
     }
     if (action instanceof Attack) this.attack(action, target)
+    else if (/dodge/i.test(action.name)) this.commentStream?.step({ kind: 'dodge', who: this.name })
     this.payForUse(action)
     this.frame()
   }

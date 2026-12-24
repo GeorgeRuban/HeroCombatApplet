@@ -225,6 +225,10 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
           land(s.who)
           sfx(() => sounds.knockdown(pan(at(s.who))))
           await play(el, [{ transform: 'rotate(0)' }, { transform: 'rotate(80deg)' }, { transform: 'rotate(0)' }], ms)
+        } else if (s.kind === 'dodge') {
+          sfx(() => sounds.dodge(ms, pan(at(s.who))))
+          await play(el, ['0) rotate(0', '-25%) rotate(-14deg', '20%) rotate(11deg', '0) rotate(0']
+            .map((t) => ({ transform: `translateX(${t})` })), ms)
         } else if (s.kind === 'unstun') {
           sfx(() => sounds.unstun(pan(at(s.who))))
           await play(el, [{ transform: 'scale(1)' }, { transform: 'scale(1.25)' }, { transform: 'scale(1)' }], ms)

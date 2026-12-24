@@ -46,6 +46,8 @@ export type ActionStep =
   }
   /** Knocked down where they stand. */
   | { kind: 'knockdown'; who: string }
+  /** Took up a Dodge, harder to hit until their next phase. */
+  | { kind: 'dodge'; who: string }
   /** Spent the phase recovering from being stunned. */
   | { kind: 'unstun'; who: string }
 

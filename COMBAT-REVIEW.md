@@ -57,7 +57,7 @@ hero unstuns, while the rule says at the end of the segment they were stunned in
 | R5 | STUN spent as END costs 1d6 per 2 END **or fraction** (p. 425). | An odd point costs only a half die. | Slightly cheap |
 | R6 | Equal DEX: roll off each segment (p. 356). | The first hero always goes first. | Favours the left-hand hero |
 | R7 | Penalties start at 5" (p. 373). The table lists "Adjacent", then 2-4", so adjacent appears to count as 1". | Adjacent counts as 0, so every range is one hex short. | No penalty at exactly 5"; the same slip at 9", 17", ... |
-| R8 | Martial maneuvers cost no END of their own (p. 425); STR used with them still does. | Martial Dodge and similar cost 1 END. | Small. **Checked again 2026-12-23 and left as is for now.** The 1 END rule itself is right for ordinary maneuvers ("Block, Dodge, or firing a weapon", p. 425), but the engine has no ordinary Dodge: the only Dodges it offers are martial ones, which should cost 0. Martial attacks are already right (they cost only the END for the STR used). A fix would change how martial maneuvers without damage get their END cost, with the same patch to the Java copy and new golden fights. |
+| R8 | Martial maneuvers cost no END of their own (p. 425); STR used with them still does. | Martial Dodge and similar cost 1 END. | Small. **Checked again 2026-12-23 and left as is for now.** The 1 END rule itself is right for ordinary maneuvers ("Block, Dodge, or firing a weapon", p. 425), and the engine now gives everyone an ordinary Dodge at that cost; but martial Dodges also cost 1, and should cost 0. Martial attacks are already right (they cost only the END for the STR used). A fix would change how martial maneuvers without damage get their END cost, with the same patch to the Java copy and new golden fights. |
 
 ### Need a decision (possibly 4th Edition or a deliberate choice)
 
@@ -74,8 +74,23 @@ hero unstuns, while the rule says at the end of the segment they were stunned in
 - **Taking a Recovery as an action** (p. 424). Exhausted heroes keep attacking
   and can knock themselves out instead. Probably the most valuable addition,
   and a natural option for the Optimal strategy.
-- **Getting up after knockback or knockdown** costs a half phase (p. 418). A
-  knockback result of exactly 0 should also knock the target down.
+- **Falling and being prone.** Nobody is ever left lying down: a knockdown only
+  does its damage, and "Target Falls" and "You Fall" in a maneuver are ignored.
+  To model:
+  - A prone target is at half DCV (p. 381). Standing up takes a half phase and
+    no END (p. 382), or none with a Breakfall roll (p. 51).
+  - Knockback and knockdown leave the target prone, and so does a knockback
+    result of exactly 0 (p. 418).
+  - "Target Falls" maneuvers (Throw, Legsweep, Slam, Take Down) leave the
+    target prone if they hit. With "You Fall" the attacker ends up prone too.
+  - Related, and also ignored: the "+v/5" damage of maneuvers such as Slam.
+
+  Noticed 2026-12-23: Hercules' Jab isn't listed as an action, because without
+  its falls Take Down looks identical (+2/+1, 20d6, 5 END), and of two equal
+  attacks only the later is kept. Slam is hidden for the same reason: Take Down
+  seems to beat it. Modelling falls changes fights, so it needs the same patch
+  to the Java copy (or its retirement, section 4), and `optimal.ts` must weigh
+  falls too. The comparison of attacks must also take them into account.
 - **Knockback modifiers**: 1d6 less if the target is flying (p. 419), and
   Knockback Resistance.
 - **Force Field gives no protection.** Confirmed: no Force Field in the
@@ -174,3 +189,4 @@ Force Field.
 4. Decide D1-D5, then the remaining small rule fixes.
 5. Parser clean-up, then Force Field and other defenses.
 6. Recovery as an action.
+7. Falling and being prone.

@@ -2,9 +2,9 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { afterEach, describe, expect, it } from 'vitest'
-import { Attack, Damage } from './combat/actions'
+import { Attack, Damage, Move } from './combat/actions'
 import { Combat } from './combat/combat'
-import { CombatHero } from './combat/combatHero'
+import { CombatHero, SPECIAL_ACTIONS } from './combat/combatHero'
 import { NO_NORMAL_DEFENSE } from './combat/defense'
 import { SamBellParser } from './parser/samBell'
 import { setRandomSource } from './rng'
@@ -54,5 +54,27 @@ describe('rules', () => {
     hero1.act()
     expect(hero1.stunned).toBe(false)
     expect(hero1.DCV).toBe(base)
+  })
+
+  it('everyone can Dodge: +3 DCV for 1 END, or better with martial arts (p. 386, 425)', () => {
+    for (const h of heroes) {
+      const dodges = new CombatHero(h).actionsVector.slice(SPECIAL_ACTIONS.length)
+        .filter((a) => !(a instanceof Attack) && !(a instanceof Move))
+      // one Dodge of at least +3; the ordinary one only for those without a better
+      expect(dodges.some((a) => a.DCV >= 3)).toBe(true)
+      expect(dodges.filter((a) => a.name === 'Dodge' && a.DCV === 3 && a.enduranceCost === 1).length)
+        .toBe(dodges.some((a) => a.DCV > 3) ? 0 : 1)
+    }
+  })
+
+  it('a Dodge raises DCV until the next action', () => {
+    const hero = new CombatHero(heroes.find((h) => !/Dodge/.test(h.powers.map((p) => p.text).join()))!)
+    const { narration } = new Combat(hero, new CombatHero(heroes[1]))
+    const [DCV, END] = [hero.DCV, hero.END.value]
+    hero.actionChoice = hero.currentActionsVector.find((a) => a.name === 'Dodge')!
+    hero.act()
+    expect(hero.DCV).toBe(DCV + 3)
+    expect(hero.END.value).toBe(END - 1)
+    expect(narration.text).toContain('Dodge')
   })
 })

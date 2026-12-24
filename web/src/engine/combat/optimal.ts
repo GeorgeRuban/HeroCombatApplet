@@ -2,7 +2,8 @@
  * "Optimal Attack": picks the attack and skill-level split (OCV, DCV,
  * damage) that does the most expected harm to the opponent, less the harm
  * the hero can expect from the opponent before acting again. It may back
- * off first, or move instead of attacking, to shoot from out of reach.
+ * off first, or move instead of attacking, to shoot from out of reach; or
+ * dodge, to sit out an attack and strike when the opponent can't answer.
  *
  * Harm is measured as progress towards taking a character out: the larger
  * of the share of their remaining STUN and of their remaining BODY that a
@@ -60,7 +61,17 @@
  * - a full move away must lead to a better attack next phase than staying
  *   would, and one worth more than it costs.
  *
+ * Dodging. A hero may Dodge (+3 DCV, or more with a martial Dodge)
+ * instead of attacking, with every free level in DCV, where they stand
+ * or after closing in. It scores as a move does: no harm done, the
+ * opponent's reply worked out against the higher DCV, plus the hero's best
+ * attack at their next phase. It is tried only when the opponent gets fewer
+ * actions after the hero's next phase than after this one: otherwise a
+ * hero who is losing would dodge for ever.
+ *
  * Not modelled:
+ * - The opponent dodging or blocking (though a DCV they already have from
+ *   a Dodge is what the hero aims at), and Block, which the engine lacks.
  * - Knockback and its damage, which can also stun or knock out.
  * - A stunned opponent's halved DCV. In a duel it only helps the hero's
  *   next attack when the opponent has no action before it, and trying it
@@ -74,17 +85,20 @@
  * - More than one phase ahead, and what STUN and END either recovers.
  */
 import { f32, idiv, int, jround } from '../java'
-import { Attack, Move, TARGET_ECV, rangeMod } from './actions'
+import { Action, Attack, Move, TARGET_ECV, rangeMod } from './actions'
 import { type Defense, isResistant, nonResistant } from './defense'
 import type { CombatHero } from './combatHero'
 import { MovementPower } from './powers'
 import { phasesFor } from './speedChart'
 
 export interface Choice {
-  /** The attack to make, or null to make a full move instead. */
+  /** The attack to make, or null to dodge or make a full move instead. */
   attack: Attack | null
+  /** The Dodge to make instead of attacking, if any. */
+  dodge: Action | null
   /** The full move to make; or with an attack, a half move away to make
-   * first (null if there is none: a half move towards is the attack's own). */
+   * first (null if there is none: a half move towards is the attack's own);
+   * or with a Dodge, the half move towards to make first, if any. */
   move: Move | null
   OCVLevels: number
   DCVLevels: number
@@ -360,7 +374,7 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
     for (const a of listed) {
       const score = a.damageClass - exhaustion(hero, a.enduranceCost)
       if (best == null || score > best.score || (score === best.score && a.enduranceCost < best.attack!.enduranceCost)) {
-        best = { attack: a, move: null, OCVLevels: 0, DCVLevels: 0, damageLevels: hero.levelsFor(a).free, score, harm: 0 }
+        best = { attack: a, dodge: null, move: null, OCVLevels: 0, DCVLevels: 0, damageLevels: hero.levelsFor(a).free, score, harm: 0 }
       }
     }
     return best
@@ -523,7 +537,7 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
             const better = best == null || score > best.score + 1e-9
               || (Math.abs(score - best.score) <= 1e-9 && END < bestEND)
             if (better) {
-              best = { attack: a, move: halfMove < 0 ? move : null, OCVLevels: o, DCVLevels: d, damageLevels: g, score, harm }
+              best = { attack: a, dodge: null, move: halfMove < 0 ? move : null, OCVLevels: o, DCVLevels: d, damageLevels: g, score, harm }
               bestEND = END
             }
           }
@@ -562,7 +576,28 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
       if (away && (next <= Math.max(0, future(distance)?.score ?? 0) || then!.harm < 2 * KEEP * standing(distance))) continue
       const score = next - exhaustion(hero, m.enduranceCost) - (foeTurns > 0 ? danger(options, foeTurns, 0, 0) : 0)
       if (best == null || score > best.score + 1e-9) {
-        best = { attack: null, move: m, OCVLevels: 0, DCVLevels: levels.free, damageLevels: 0, score, harm: 0 }
+        best = { attack: null, dodge: null, move: m, OCVLevels: 0, DCVLevels: levels.free, damageLevels: 0, score, harm: 0 }
+      }
+    }
+  }
+  // A Dodge instead of attacking, with every free level in DCV, where it
+  // stands or after closing in. Only when the opponent gets fewer actions
+  // after the hero's next phase than after this one: that is, to sit out
+  // the opponent's attacks and strike when they can't answer. Otherwise a
+  // hero who is losing would dodge for ever.
+  if (foeTurns > laterTurns) {
+    for (const a of actions) {
+      if (!(a instanceof Action) || a instanceof Attack || a instanceof Move || a.original == null || a.chargesLeft() === 0) continue
+      const levels = hero.levelsFor(a)
+      const closing = hero.getHalfMove(hero.direction)
+      for (const m of closing ? [null, closing] : [null]) {
+        const gap = distance - (m?.distance ?? 0)
+        const options = replies(gap, heroCV + a.DCV + levels.free + levels.DCVOnly)
+        const score = (future(gapAfter(options, gap, foeTurns))?.score ?? 0)
+          - exhaustion(hero, a.enduranceCost + (m?.enduranceCost ?? 0)) - danger(options, foeTurns, 0, 0)
+        if (best == null || score > best.score + 1e-9) {
+          best = { attack: null, dodge: a, move: m, OCVLevels: 0, DCVLevels: levels.free, damageLevels: 0, score, harm: 0 }
+        }
       }
     }
   }

@@ -29,6 +29,7 @@ function weight(s: ActionStep): number {
       return 0.8
     case 'knockdown':
       return 0.6
+    case 'dodge':
     case 'unstun':
       return 0.5
   }

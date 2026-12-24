@@ -105,9 +105,9 @@ be no benefit, margins are twice the standard error):
 
 | Pairs of heroes | vs. Random Attack | vs. Biggest Attack | vs. Random Action |
 |---|---|---|---|
-| Even, one high DEF and one high DCV | 83% ±2 | 71% ±3 | 85% ±2 |
-| Even, similar DEF and DCV | 74% ±2 | 63% ±3 | 79% ±2 |
-| Identical heroes | 76% ±2 | 67% ±3 | 82% ±2 |
+| Even, one high DEF and one high DCV | 84% ±2 | 72% ±3 | 87% ±2 |
+| Even, similar DEF and DCV | 74% ±2 | 64% ±3 | 81% ±2 |
+| Identical heroes | 75% ±2 | 67% ±3 | 84% ±3 |
 
 An earlier figure of 59% came from random pairs, most of them so lopsided that
 the same hero wins whatever the strategy. A separate test showed that the extra
@@ -137,9 +137,25 @@ ended. With nothing in reach, Optimal Attack now closes in rather than
 acting at random. Against the version before it (`npm run benchmark --
 --against e1bbb67`), it wins 52% ±2 of fights in each of the three groups
 (measured after the half-move penalty below was dropped);
-against the other strategies it gains 1 to 3 points (the table above; it
-was 82/69/84, 73/63/77 and 75/66/78). Decisions take about 2 to 4 ms, at
+against the other strategies it gained 1 to 3 points (to 83/71/85, 74/63/79
+and 76/67/82, from 82/69/84, 73/63/77 and 75/66/78). Decisions take about 2 to 4 ms, at
 worst about 30.
+
+Dodge (2026-12-23): every hero can now Dodge (+3 DCV, 1 END; 5th Edition
+Revised p. 386 and 425), unless their martial arts give a better one (about
+a third have one at +5). The original had only the martial ones. The Java
+copy has the same change, so the golden fights and hero listings were
+regenerated. Optimal Attack may Dodge instead of attacking, to sit out the
+opponent's attack and strike on a phase the opponent can't answer. It is
+only tried when the opponent gets fewer actions after the hero's next phase
+than after this one, so it only helps faster heroes: against the version
+that never dodges (`--against b4ab3f7`) it wins 52% ±2 of fights between
+even pairs with opposite strengths, 50% with similar strengths, and exactly
+half between identical heroes. Random Action now dodges at random too, which
+is why Optimal Attack's share against it rose (the table above). Block is
+not in the engine at all: about a third of the heroes list a Martial Block,
+which the parser skips. It is left for later, with the question of whether
+the engine should let heroes abort an action to Dodge or Block.
 
 A half move before an action no longer costs -1 OCV (2026-12-23): the
 original charged it, but 5th Edition Revised has no such penalty (item D1 in
