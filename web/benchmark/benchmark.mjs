@@ -2,6 +2,7 @@
  *
  *   npm run benchmark                       against each other strategy
  *   npm run benchmark -- --against HEAD     against optimal.ts as of a commit instead
+ *   npm run benchmark -- --learned          Learned Attack instead, also against Optimal Attack
  *   npm run benchmark -- --fights 40        more fights per pair and side (default 20,
  *                                           or 10 with --against, which is slower)
  *   npm run benchmark -- --apart           start fights by perception, not side by side
@@ -35,7 +36,7 @@ const PAIRS_PER_GROUP = 100
 const TRIAL_FIGHTS = 60
 const EVEN = [0.3, 0.7]
 
-const STRATEGIES = { 'Random Attack': 0, 'Biggest Attack': 1, 'Optimal Attack': 2, 'Random Action': 3 }
+const STRATEGIES = { 'Random Attack': 0, 'Biggest Attack': 1, 'Optimal Attack': 2, 'Learned Attack': 3, 'Random Action': 4 }
 const EARLIER = 'Earlier Optimal'
 
 // ---- fighting (in the worker threads) -----------------------------------
@@ -78,12 +79,12 @@ async function fighter(bundle, apart) {
       }
       return decided >= TRIAL_FIGHTS * 0.75 ? score / decided : null
     },
-    /** Optimal Attack against another strategy, from both sides. */
-    match({ first, second, opponent, fights, seed }) {
+    /** Optimal Attack (or the strategy given) against another strategy, from both sides. */
+    match({ first, second, opponent, fights, seed, strategy = 'Optimal Attack' }) {
       const r = { score: 0, decided: 0, undecided: 0, changed: 0 }
       for (let k = 0; k < fights; k++) {
-        const one = fight(first, second, 'Optimal Attack', opponent, seed + k)
-        const two = fight(first, second, opponent, 'Optimal Attack', seed + k)
+        const one = fight(first, second, strategy, opponent, seed + k)
+        const two = fight(first, second, opponent, strategy, seed + k)
         for (const s of [one, two == null ? null : 1 - two]) {
           if (s == null) r.undecided++
           else {
@@ -227,18 +228,19 @@ function summary(results) {
   return `${mean.toFixed(1)}% ±${(2 * Math.sqrt(variance / shares.length)).toFixed(1)}`
 }
 
-async function benchmark(bundle, workers, fights, against) {
+async function benchmark(bundle, workers, fights, against, learned) {
   const e = await import(pathToFileURL(bundle).href)
   const names = e.readRoster(readFileSync(ROSTER, 'latin1')).map((h) => h.name)
   const groups = JSON.parse(readFileSync(PAIRS, 'utf8'))
-  const opponents = against ? [EARLIER] : ['Random Attack', 'Biggest Attack', 'Random Action']
+  const strategy = learned ? 'Learned Attack' : 'Optimal Attack'
+  const opponents = against ? [EARLIER] : ['Random Attack', 'Biggest Attack', 'Random Action', ...(learned ? ['Optimal Attack'] : [])]
   const jobs = []
   let seed = 1
   for (const [kind, pairs] of Object.entries(groups)) {
     for (const pair of pairs) {
       const [first, second] = pair.map((name) => names.indexOf(name))
       if (first < 0 || second < 0) throw new Error(`${pair.join(' or ')} isn't in the roster: run with --pick`)
-      for (const opponent of opponents) jobs.push({ kind, first, second, opponent, fights, seed })
+      for (const opponent of opponents) jobs.push({ kind, first, second, opponent, fights, seed, strategy })
       seed += 1000
     }
   }
@@ -246,7 +248,7 @@ async function benchmark(bundle, workers, fights, against) {
   const of = (kind, opponent) => results.filter((_, i) => jobs[i].kind === kind && jobs[i].opponent === opponent)
 
   const title = (o) => (o === EARLIER ? `vs. ${against}` : `vs. ${o}`)
-  console.log(`\nFights won by Optimal Attack (50% = no benefit)\n`)
+  console.log(`\nFights won by ${strategy} (50% = no benefit)\n`)
   console.log(''.padEnd(28) + opponents.map((o) => title(o).padEnd(20)).join(''))
   for (const kind of Object.keys(groups)) {
     console.log((LABELS[kind] ?? kind).padEnd(28) + opponents.map((o) => summary(of(kind, o)).padEnd(20)).join(''))
@@ -261,7 +263,7 @@ async function benchmark(bundle, workers, fights, against) {
 
 if (isMainThread) {
   const { values } = parseArgs({
-    options: { against: { type: 'string' }, fights: { type: 'string' }, pick: { type: 'boolean' }, apart: { type: 'boolean' } },
+    options: { against: { type: 'string' }, fights: { type: 'string' }, pick: { type: 'boolean' }, apart: { type: 'boolean' }, learned: { type: 'boolean' } },
   })
   const fights = Number(values.fights ?? (values.against ? 10 : 20))
   if (!Number.isInteger(fights) || fights < 1 || fights > 1000) throw new Error('--fights must be from 1 to 1000')
@@ -271,7 +273,7 @@ if (isMainThread) {
     const bundle = await bundleEngine(dir, values.against)
     workers = pool(bundle, values.apart)
     if (values.pick) await pick(bundle, workers)
-    await benchmark(bundle, workers, fights, values.against)
+    await benchmark(bundle, workers, fights, values.against, values.learned)
   } finally {
     await workers?.close()
     rmSync(dir, { recursive: true, force: true })
