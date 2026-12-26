@@ -86,7 +86,9 @@ export interface ActionEvent {
   END: { spent: number; over: number; exhausted: boolean }
   /** Charges left after using one, if it uses charges. */
   charges: number | null
-  /** What either hero, using Learned Attack, took in from this action (see knowledge.ts). */
+  /** The actor did nothing, not having noticed the opponent. */
+  unaware: boolean
+  /** What either hero noticed, or took in using Learned Attack (see knowledge.ts), from this action. */
   insights: string[]
   start: HexPosition[]
   steps: ActionStep[]
@@ -136,7 +138,7 @@ export class Narration {
   beginAction(round: number, phase: number, actor: string, positions: HexPosition[]): void {
     this.current = {
       kind: 'action', round, phase, actor, action: null, END: { spent: 0, over: 0, exhausted: false }, charges: null,
-      insights: [], start: positions, steps: [], end: positions,
+      unaware: false, insights: [], start: positions, steps: [], end: positions,
     }
     this.entries.push(this.current)
   }

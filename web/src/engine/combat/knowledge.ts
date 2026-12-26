@@ -9,7 +9,7 @@
  *   shows how well they stand up to that kind of attack. The hero takes it in
  *   on a successful roll.
  * - Being attacked shows that attack for what it is, with no roll, and on a
- *   successful roll how quick (or strong-willed) the attacker is.
+ *   successful roll how agile (or strong-willed) the attacker is.
  *
  * The roll is Tactics for those who have it, otherwise an INT Roll, 9 + INT/5
  * (5th Edition Revised, p. 72 and 37). The rules leave what a character can
@@ -22,14 +22,21 @@
  * defense they haven't yet seen tested, if it could do better (see
  * optimalAttack).
  *
- * Always in plain sight: where the opponent is, how fast they act and move,
- * how much STUN and BODY they have left, and whether they are stunned or down. */
+ * - Seeing the opponent move shows that way of moving, with no roll. Until
+ *   the first, the hero expects them to move as the hero can.
+ * - Watching the opponent through a full turn shows how often they act (their
+ *   Speed), on a successful roll at the end of it. Until then the hero
+ *   expects them to act as often as the hero does.
+ *
+ * Always in plain sight: where the opponent is, how much STUN and BODY they
+ * have left, and whether they are stunned or down. */
 import type { Hero } from '../hero'
 import { attackRoll } from '../rng'
-import { Attack, TARGET_ECV } from './actions'
+import { Attack, type Move, TARGET_ECV } from './actions'
 import type { CombatHero } from './combatHero'
 import { type Defense, defenseName, isResistant, nonResistant, perDefense } from './defense'
 import { perceptionOf } from './perception'
+import { MovementPower } from './powers'
 
 /** The roll to take in what the fight shows: Tactics if the hero has it, else an INT Roll. */
 export function tacticsOf(hero: Hero): { roll: number; skill: 'Tactics' | 'INT Roll' } {
@@ -48,8 +55,8 @@ export interface KnownAttack {
 }
 
 export class Knowledge {
-  /** How quick the opponent is: their DEX, and so their OCV and DCV. */
-  quickness = false
+  /** How agile the opponent is: their DEX, and so their OCV and DCV. */
+  agility = false
   /** How strong-willed: their EGO, and so their ECV. */
   will = false
   /** How much it takes to stun them: their CON. */
@@ -58,6 +65,41 @@ export class Knowledge {
   defenses: boolean[] = perDefense().map(() => false)
   /** The opponent's attacks seen so far, by name. */
   attacks = new Set<string>()
+  /** The opponent's ways of moving seen so far. */
+  moves = new Set<MovementPower>()
+  /** How often the opponent acts: their Speed. */
+  speed = false
+
+  /** How far the hero expects the opponent can go in a full and a half move:
+   * by the ways of moving seen so far, or until the first, as far as the hero can. */
+  movement(hero: CombatHero, foe: CombatHero): { full: number; half: number } {
+    const from = this.moves.size > 0 ? foe : hero
+    let full = 0
+    for (const p of from.parsedPowers) {
+      if (p instanceof MovementPower && p.charges !== 0 && (from === hero || this.moves.has(p))) full = Math.max(full, p.distance)
+    }
+    return { full, half: Math.floor((full + 1) / 2) }
+  }
+
+  /** The opponent's Speed as the hero expects it: their own, until learned. */
+  speedOf(hero: CombatHero, foe: CombatHero): number {
+    return this.speed ? foe.SPD.value : hero.SPD.value
+  }
+
+  /** The hero sees the opponent move. Returns the line for the log, if it is news. */
+  sawMove(hero: CombatHero, foe: CombatHero, move: Move): string | null {
+    const power = move.original
+    if (!(power instanceof MovementPower) || this.moves.has(power)) return null
+    this.moves.add(power)
+    return `${hero.name} sees ${foe.name}'s ${power.distance}" ${power.name}.`
+  }
+
+  /** At the end of a full turn spent watching the opponent: a roll to take
+   * in how often they act. */
+  afterTurn(hero: CombatHero, foe: CombatHero): string | null {
+    if (this.speed) return null
+    return this.roll(hero, foe, ['how often they act'], () => (this.speed = true))
+  }
 
   /** The opponent as the hero believes them to be: the real one, with
    * whatever is still unknown replaced by the hero's own. With `hopeful`,
@@ -65,7 +107,7 @@ export class Knowledge {
   view(hero: CombatHero, foe: CombatHero, hopeful = false): CombatHero {
     const seen = Object.create(foe) as CombatHero
     const set = (key: string, value: unknown) => Object.defineProperty(seen, key, { value })
-    if (!this.quickness) set('DEX', hero.DEX)
+    if (!this.agility) set('DEX', hero.DEX)
     if (!this.will) set('EGO', hero.EGO)
     if (!this.grit) set('CON', hero.CON)
     for (const key of ['defenses', 'stunReductions', 'bodyReductions'] as const) {
@@ -88,9 +130,9 @@ export class Knowledge {
     const what: string[] = []
     const learn: (() => void)[] = []
     const mental = attack.target === TARGET_ECV
-    if (mental ? !this.will : !this.quickness) {
+    if (mental ? !this.will : !this.agility) {
       what.push(mental ? 'how strong-willed they are' : 'how hard they are to hit')
-      learn.push(() => (mental ? (this.will = true) : (this.quickness = true)))
+      learn.push(() => (mental ? (this.will = true) : (this.agility = true)))
     }
     if (hit) {
       // a Killing Attack's STUN is also reduced by the ordinary defense
@@ -116,13 +158,13 @@ export class Knowledge {
   }
 
   /** After the hero is attacked: they now know that attack, and on a roll
-   * how quick or strong-willed the attacker is. */
+   * how agile or strong-willed the attacker is. */
   afterBeingAttacked(hero: CombatHero, foe: CombatHero, attack: Attack): string | null {
     this.attacks.add(attack.name)
     const mental = attack.target === TARGET_ECV
-    if (mental ? this.will : this.quickness) return null
-    return this.roll(hero, foe, [mental ? 'how strong-willed they are' : 'how quick they are'],
-      () => (mental ? (this.will = true) : (this.quickness = true)))
+    if (mental ? this.will : this.agility) return null
+    return this.roll(hero, foe, [mental ? 'how strong-willed they are' : 'how agile they are'],
+      () => (mental ? (this.will = true) : (this.agility = true)))
   }
 
   private roll(hero: CombatHero, foe: CombatHero, what: string[], learn: () => void): string {

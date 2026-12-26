@@ -113,15 +113,16 @@ export interface Look {
 
 /** Rolls Perception, by whichever of sight and hearing reaches farther,
  * against the other's Stealth, if they have it: whatever Stealth is made by
- * comes off the Perception roll (p. 353). */
-export function look(viewer: CombatHero, other: CombatHero): Look {
+ * comes off the Perception roll (p. 353). `bonus` adds to the roll: for
+ * shots that have flown past, when looking again. */
+export function look(viewer: CombatHero, other: CombatHero, bonus = 0): Look {
   const senses = sensesOf(viewer)
   const { stealth } = sensesOf(other)
   const roll = attackRoll()
   const stealthRoll = stealth > 0 ? attackRoll() : 0
   const hidden = Math.max(0, stealth - stealthRoll)
-  const by = (name: string, bonus: number, far: number) => {
-    const needs = perceptionOf(viewer) + bonus
+  const by = (name: string, sharper: number, far: number) => {
+    const needs = perceptionOf(viewer) + sharper + bonus
     return { name, needs, far, distance: noticedAt(needs - roll - hidden, far) }
   }
   const sight = by('sight', senses.sight, senses.farSight)
@@ -129,6 +130,7 @@ export function look(viewer: CombatHero, other: CombatHero): Look {
   const best = hearing.distance > sight.distance || (hearing.distance === sight.distance && hearing.needs > sight.needs) ? hearing : sight
 
   let rolls = `Perception ${best.needs}-${best === hearing ? ' by hearing' : ''}, rolls ${roll}`
+  if (bonus > 0) rolls = rolls.replace('-', `- with +${bonus} for the shots that missed`)
   if (best.far > 0) rolls += `, telescopic ${best.name} +${best.far}`
   if (stealth > 0) rolls += `; ${other.name}'s Stealth ${stealth}-, rolls ${stealthRoll}`
   return { distance: best.distance, hidden, rolls }

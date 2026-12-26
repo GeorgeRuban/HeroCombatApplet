@@ -9,6 +9,7 @@ import {
 } from './defense'
 import { grown, growthLevels, reachOf, sizePenalty } from './growth'
 import { Knowledge } from './knowledge'
+import { look } from './perception'
 import { type Narration, isDown } from './narration'
 import {
   ActionPower, AttackPower, Breakfall, DamageReduction, DefensePower, ForceField, MovementPower, type ParsedPower, SkillLevels,
@@ -29,6 +30,9 @@ export const OPTIMAL_ATTACK = new Action('Optimal Attack', -1)
 /** Optimal Attack from what the hero has learned of the opponent (see knowledge.ts). */
 export const LEARNED_ATTACK = new Action('Learned Attack', -1)
 export const SPECIAL_ACTIONS = [RANDOM_ATTACK, BIGGEST_ATTACK, OPTIMAL_ATTACK, LEARNED_ATTACK, RANDOM_ACTION] as const
+
+/** What each shot that has missed an unaware hero adds to their next Perception roll. */
+const SHOT_BONUS = 2
 
 /** The Dodge any character can make: +3 DCV, 1 END (5th Edition Revised, p. 386 and 425). */
 const DODGE = Object.assign(new ActionPower(), { name: 'Dodge', DCV: 3 })
@@ -96,6 +100,9 @@ export class CombatHero extends Hero {
   /** Until they have noticed the opponent, the farthest off they would notice
    * them (see perception.ts). An attack from beyond that is a surprise. */
   noticesWithin = Infinity
+  /** Ranged attacks that have missed the hero while they were unaware: each
+   * makes the next Perception roll to notice the opponent easier. */
+  shotsMissed = 0
   /** What the hero has worked out about the opponent, for Learned Attack. */
   knowledge = new Knowledge()
   /** What the last action taken, and the skill levels used with it, add to
@@ -184,6 +191,7 @@ export class CombatHero extends Hero {
     this.stunned = false
     this.prone = this.gotUp = false
     this.noticesWithin = Infinity
+    this.shotsMissed = 0
     this.knowledge = new Knowledge()
     this.stance = { OCV: 0, DCV: 0 }
     this.x = 0
@@ -315,6 +323,26 @@ export class CombatHero extends Hero {
 
   get DCV(): number {
     return this.DCVFrom(this.target == null ? 0 : Math.abs(this.x - this.target.x) - 1)
+  }
+
+  /** Whether the hero has yet to notice the opponent. Until they do, they
+   * take no action. */
+  get unaware(): boolean {
+    return this.noticesWithin < Infinity
+  }
+
+  /** Another Perception roll to notice the opponent, +2 for each shot that
+   * has missed them. Returns the line for the log. */
+  lookAgain(): string {
+    const target = this.target!
+    const gap = Math.abs(this.x - target.x) - 1
+    const seen = look(this, target, SHOT_BONUS * this.shotsMissed)
+    if (seen.distance >= gap) {
+      this.noticesWithin = Infinity
+      return `${this.name} (${seen.rolls}) notices ${target.name}, ${gap}" away.`
+    }
+    this.noticesWithin = Math.max(this.noticesWithin, seen.distance)
+    return `${this.name} (${seen.rolls}) still hasn't noticed ${target.name}.`
   }
 
   /** DCV against an attack from this many hexes away: halved if it is a surprise (p. 380). */
@@ -463,6 +491,15 @@ export class CombatHero extends Hero {
     this.actionBuf.setCharAt(this.x + this.actionBuf0, charAt(this.name, this.idOffset))
     this.actionBuf.setCharAt(target.x + this.actionBuf0, charAt(target.name, target.idOffset))
 
+    if (this.unaware) {
+      // nobody to fight, as far as they know
+      this.action = null
+      this.commentln(`${this.name}, unaware of ${target.name}, does nothing.`)
+      const event = this.commentStream?.current
+      if (event) event.unaware = true
+      this.frame()
+      return
+    }
     if (this.stunned) {
       this.stunned = false
       this.action = null
@@ -522,6 +559,13 @@ export class CombatHero extends Hero {
   moveBy(m: Move): void {
     this.move(m.distance, m.direction, m.name)
     this.commentln('.')
+    // an opponent using Learned Attack now knows this way of moving
+    const watcher = this.target
+    if (watcher?.actionChoice !== LEARNED_ATTACK || watcher.unaware) return
+    const line = watcher.knowledge.sawMove(watcher, this, m)
+    if (!line) return
+    this.commentln(line)
+    this.commentStream?.current?.insights.push(line)
   }
 
   /** Moves, drawing the path into the frame. `by` names the power used; null
@@ -597,10 +641,26 @@ export class CombatHero extends Hero {
       }
     }
     if (attack.selfFalls) this.fallInManeuver()
-    // those using Learned Attack take in what the attack showed
+    if (isDown(target.status())) return
+    // A target who hadn't noticed the attacker does now, if hit, or swung at
+    // from close by. A shot that misses gives them another Perception roll.
+    let noticing: string | null = null
+    if (target.unaware) {
+      if (hit || !attack.isRanged) {
+        target.noticesWithin = Infinity
+        noticing = `${target.name} now knows ${this.name} is there.`
+      } else {
+        target.shotsMissed++
+        noticing = target.lookAgain()
+      }
+    }
+    // Those using Learned Attack take in what the attack showed (unless it
+    // put the target out of the fight, when there is nobody left to learn,
+    // and nothing more worth learning about them).
     for (const line of [
+      noticing,
       this.actionChoice === LEARNED_ATTACK && this.knowledge.afterAttacking(this, target, attack, hit),
-      target.actionChoice === LEARNED_ATTACK && target.knowledge.afterBeingAttacked(target, this, attack),
+      target.actionChoice === LEARNED_ATTACK && !target.unaware && target.knowledge.afterBeingAttacked(target, this, attack),
     ]) {
       if (!line) continue
       this.commentln(line)

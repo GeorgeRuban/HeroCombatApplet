@@ -78,7 +78,7 @@ describe('Learned Attack', () => {
     allDice(1)
     foe.actionChoice = punch(foe)
     foe.act()
-    expect(foe.knowledge.quickness).toBe(false)
+    expect(foe.knowledge.agility).toBe(false)
     expect(narration.text).not.toContain('Hercules sizes up')
   })
 
@@ -86,10 +86,41 @@ describe('Learned Attack', () => {
     // Wolverine, with 75% damage reduction, expects little of any attack;
     // and has found that his claws can't cut the Vision's armour
     const { hero } = fight('Vision')
-    hero.knowledge.quickness = hero.knowledge.grit = true
+    hero.knowledge.agility = hero.knowledge.grit = true
     hero.knowledge.defenses[PHYSICAL_DEFENSE] = hero.knowledge.defenses[RESISTANT_PHYSICAL_DEFENSE] = true
     allDice(3)
     hero.act()
     expect((hero.action as Attack).defense).toBe(NO_NORMAL_DEFENSE)
+  })
+
+  it('learns nothing from the blow that knocks the hero out', () => {
+    const { hero, foe, narration, punch } = fight()
+    hero.STUN.value = 1
+    allDice(1) // hits; and would make the roll
+    foe.actionChoice = punch(foe)
+    foe.act()
+    expect(hero.status()).toBe('unconscious')
+    expect(hero.knowledge.attacks.size).toBe(0)
+    expect(narration.text).not.toContain('sizes up')
+  })
+
+  it('expects the opponent to move as the hero does, until it sees them move', () => {
+    const { hero, foe } = fight('Vision')
+    const run = hero.getMove(-hero.direction)!.distance
+    expect(hero.knowledge.movement(hero, foe).full).toBe(run)
+    const flight = foe.getMove(-foe.direction)!
+    expect(hero.knowledge.sawMove(hero, foe, flight)).toBe('Wolverine sees Vision\'s 13" Flight.')
+    expect(hero.knowledge.movement(hero, foe).full).toBe(13)
+    expect(hero.knowledge.sawMove(hero, foe, flight)).toBeNull() // no news the second time
+  })
+
+  it('expects the opponent to act as often as the hero, until a roll after a full turn', () => {
+    const { hero, foe } = fight()
+    expect(hero.knowledge.speedOf(hero, foe)).toBe(hero.SPD.value)
+    allDice(6)
+    expect(hero.knowledge.afterTurn(hero, foe)).toContain('learns nothing')
+    allDice(1)
+    expect(hero.knowledge.afterTurn(hero, foe)).toContain('learns how often they act')
+    expect(hero.knowledge.speedOf(hero, foe)).toBe(foe.SPD.value)
   })
 })

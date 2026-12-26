@@ -58,7 +58,7 @@ it('someone attacked before they notice is at half DCV, but not from closer', ()
   expect(b.DCVFrom(8)).toBe(full)
 })
 
-it('whoever notices first acts first, once, and then both are aware', () => {
+it('whoever notices first acts first, once', () => {
   let openings = 0
   for (let seed = 1; seed <= 30; seed++) {
     setRandomSource(mulberry32(seed))
@@ -69,7 +69,8 @@ it('whoever notices first acts first, once, and then both are aware', () => {
     openings++
     c.nextAction()
     expect(c.narration.lastAction()!.actor).toBe(first.name)
-    expect([c.opening, c.hero1.noticesWithin, c.hero2.noticesWithin]).toEqual([null, Infinity, Infinity])
+    expect(c.opening).toBeNull()
+    expect(first.unaware).toBe(false)
     c.run()
     expect(c.finished()).toBe(true)
   }
@@ -85,4 +86,60 @@ it('heroes with nothing in reach close in', () => {
     c.nextAction()
     expect(Math.abs(a.x - b.x)).toBeLessThan(65)
   }
+})
+
+/** Hawkeye, 6" from a Hercules who hasn't noticed him. */
+function ambush() {
+  const [archer, brick] = [hero('Hawkeye'), hero('Hercules')]
+  const c = new Combat(archer, brick)
+  c.hero2.x = 7
+  brick.noticesWithin = UNNOTICED
+  archer.actionChoice = BIGGEST_ATTACK
+  return { archer, brick, text: () => c.narration.text }
+}
+const allDice = (face: number) => setRandomSource(() => (face - 0.5) / 6)
+
+it('a hero who has not noticed the opponent does nothing', () => {
+  const { brick, text } = ambush()
+  const x = brick.x
+  brick.act()
+  expect(brick.x).toBe(x)
+  expect(text()).toContain('Hercules, unaware of Hawkeye, does nothing.')
+})
+
+it('being hit shows them the opponent', () => {
+  const { archer, brick, text } = ambush()
+  allDice(1) // hits
+  archer.act()
+  expect(brick.unaware).toBe(false)
+  expect(text()).toContain('Hercules now knows Hawkeye is there.')
+})
+
+it('a shot that misses gives them another Perception roll, easier each time', () => {
+  const { archer, brick, text } = ambush()
+  allDice(6) // misses; and the Perception roll fails
+  archer.act()
+  archer.act()
+  expect(brick.unaware).toBe(true)
+  expect(text()).toContain('with +2 for the shots that missed, rolls 18')
+  expect(text()).toContain("still hasn't noticed Hawkeye.")
+  expect(text()).toContain('with +4 for the shots that missed')
+})
+
+it('looking again can find the opponent', () => {
+  const { brick } = ambush()
+  // Hercules rolls 3 for Perception; Hawkeye 18 for Stealth
+  let dice = 0
+  setRandomSource(() => (dice++ < 3 ? 0.5 : 5.5) / 6)
+  expect(brick.lookAgain()).toContain('notices Hawkeye, 6" away.')
+  expect(brick.unaware).toBe(false)
+})
+
+it('they notice an opponent who comes close enough', () => {
+  const c = new Combat(hero('Hawkeye'), hero('Hercules'))
+  c.hero2.x = 5
+  c.hero1.noticesWithin = 8
+  c.nextAction() // hero1 does nothing, and then sees who is 4" away
+  expect(c.hero1.unaware).toBe(false)
+  expect(c.narration.text).toContain(`${c.hero1.name} notices ${c.hero2.name}, now 4" away.`)
 })

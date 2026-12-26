@@ -16,6 +16,7 @@ const distance = (s: { from: number; to: number }) => `${Math.abs(s.to - s.from)
 export function ActionSummary({ event }: { event: ActionEvent }) {
   const { actor, action, steps, END, charges, insights } = event
   const stillProne = event.end.find((p) => p.name === actor)?.prone
+  if (event.unaware) return <p className="log-text">{actor}, unaware of an opponent, does nothing.</p>
   if (!action) return <p className="log-text">{actor} recovers from being stunned{stillProne && ', still lying down'}.</p>
 
   const all = <K extends Kind>(kind: K) => steps.filter((s): s is Step<K> & ActionStep => s.kind === kind)

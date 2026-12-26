@@ -1,6 +1,6 @@
 /** One-on-one HERO System combat. Port of hero/combat/Combat.java. */
 import { isSpace } from '../java'
-import { CombatHero } from './combatHero'
+import { CombatHero, LEARNED_ATTACK } from './combatHero'
 import { type HexPosition, Narration } from './narration'
 import { look, senseDanger, UNNOTICED } from './perception'
 
@@ -69,7 +69,11 @@ export class Combat {
    * first of the two to notice the other does so. They get a free action
    * before the usual order begins, and surprise the other if they attack from
    * farther off than the other would notice them, and no Danger Sense warns
-   * them. */
+   * them. Until the other notices them, the other does nothing. They do if
+   * hit, or attacked hand to hand, or once the opponent comes that close; or
+   * on another Perception roll, made each turn and whenever a shot misses
+   * them (easier each time). The rules give Perception rolls but no such
+   * timetable. */
   meet(): void {
     const { hero1, hero2 } = this
     const [see1, see2] = [look(hero1, hero2), look(hero2, hero1)]
@@ -120,7 +124,6 @@ export class Combat {
     if (this.opening) {
       this.perform(this.opening)
       this.opening = null
-      this.hero1.noticesWithin = this.hero2.noticesWithin = Infinity
       this.heroesThisSegment = [this.hero1, this.hero2]
       return
     }
@@ -129,6 +132,15 @@ export class Combat {
       if (++this.phase > 12) {
         this.hero1.recover()
         this.hero2.recover()
+        // once a turn, those who haven't noticed the opponent look again
+        for (const h of [this.hero1, this.hero2]) if (h.unaware) this.narration.println(h.lookAgain())
+        // after a full turn of watching the opponent (the first is only
+        // segment 12), those using Learned Attack may see how often they act
+        for (const [h, other] of [[this.hero1, this.hero2], [this.hero2, this.hero1]]) {
+          if (this.round === 1 || h.actionChoice !== LEARNED_ATTACK || h.unaware || !h.isActive() || !other.isActive()) continue
+          const line = h.knowledge.afterTurn(h, other)
+          if (line) this.narration.println(line)
+        }
         this.phase = 1
         ++this.round
       }
@@ -143,6 +155,13 @@ export class Combat {
     this.narration.beginAction(this.round, this.phase, actor.name, this.positions())
     actor.act()
     this.narration.endAction(this.positions())
+    // anyone unaware notices an opponent who has come close enough
+    const gap = Math.abs(this.hero1.x - this.hero2.x) - 1
+    for (const [h, other] of [[this.hero1, this.hero2], [this.hero2, this.hero1]]) {
+      if (!h.unaware || gap > h.noticesWithin || !h.isActive()) continue
+      h.noticesWithin = Infinity
+      this.narration.println(`${h.name} notices ${other.name}, now ${gap}" away.`)
+    }
   }
 
   /** Whether a hero is still to act in the current segment. */

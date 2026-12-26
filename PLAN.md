@@ -170,6 +170,15 @@ not in the engine at all: about a third of the heroes list a Martial Block,
 which the parser skips. It is left for later, with the question of whether
 the engine should let heroes abort an action to Dodge or Block.
 
+Unaware heroes (2026-12-25): when a fight starts by perception, the hero who
+didn't notice the other now does nothing until they do, and the log says
+when that is. They notice if hit, or attacked hand to hand, or once the
+opponent comes within the distance their first roll allowed. Otherwise they
+get another Perception roll at the end of each turn, and one whenever a shot
+misses them, at +2 for every shot that has missed so far. (Before, they
+became aware after the opponent's free action, without a word.) The rules
+give the roll but not this timetable.
+
 Learned Attack (2026-12-25): a fifth strategy, between knowing nothing and
 knowing everything. It makes the same choice as Optimal Attack, but from
 what the hero believes about the opponent (`knowledge.ts`). A hero starts by
@@ -177,8 +186,11 @@ assuming the opponent is like themselves: as hard to hit, as tough, with the
 same attacks. Attacking shows how hard the opponent is to hit, and a hit how
 well they stand up to that kind of attack; the hero takes that in on a
 Tactics roll, or an INT Roll (9 + INT/5) without the skill. Being attacked
-shows that attack with no roll. Position, Speed, movement and the STUN and
-BODY the opponent has left are always known. The rules leave all this to the
+shows that attack with no roll, and seeing the opponent move shows that way
+of moving; until then the hero expects them to move as the hero can. How
+often they act (their Speed) takes a roll at the end of each full turn, and
+until then is taken to be the hero's own. Position and the STUN and BODY the
+opponent has left are always known. The rules leave all this to the
 GM; Analyze is the nearest thing, and nobody in the rosters has it. One rule
 was needed beyond that: a tough hero expects every attack to bounce off, and
 would never find out that an untried one works, so a hero whose best attack
@@ -188,9 +200,9 @@ against a defense not yet tested. Fights won by Learned Attack
 
 | Pairs of heroes | vs. Random Attack | vs. Biggest Attack | vs. Random Action | vs. Optimal Attack |
 |---|---|---|---|---|
-| Even, one high DEF and one high DCV | 78% ±3 | 65% ±3 | 82% ±2 | 42% ±2 |
-| Even, similar DEF and DCV | 70% ±2 | 60% ±3 | 77% ±2 | 47% ±2 |
-| Identical heroes | 77% ±3 | 66% ±3 | 83% ±3 | 49% ±2 |
+| Even, one high DEF and one high DCV | 77% ±3 | 63% ±3 | 82% ±2 | 40% ±2 |
+| Even, similar DEF and DCV | 70% ±2 | 59% ±3 | 76% ±2 | 46% ±2 |
+| Identical heroes | 76% ±3 | 67% ±3 | 83% ±3 | 49% ±2 |
 
 Between identical heroes the first guess is exactly right, so it plays as
 Optimal Attack does. Not done: a bonus to the roll for sharper senses, and

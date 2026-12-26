@@ -313,11 +313,12 @@ export function toHitRoll(hero: CombatHero, a: Attack, OCVLevels: number, foe: C
 /** How many times the opponent can act before the hero's next phase, after
  * the hero acts now (losing one action to unstunning if stunned). With
  * `later`, the same count between the hero's next phase and the one after. */
-export function opponentActions(hero: CombatHero, later = false): number {
+export function opponentActions(hero: CombatHero, later = false, believedSPD: number | null = null): number {
   const target = hero.target!
   const combat = hero.combat
   if (!combat) return 1
   const now = combat.phase
+  const theirs = phasesFor(believedSPD ?? target.SPD.value)
   // a free action before the first segment: the hero's next phase is in it
   const opening = combat.opening === hero
   const ours = phasesFor(hero.SPD.value)
@@ -326,8 +327,12 @@ export function opponentActions(hero: CombatHero, later = false): number {
   const to = later ? coming[1] : coming[0]
   // on a shared segment the higher DEX (hero1) goes first
   const theyGoFirst = combat.hero1 === target
-  let n = !later && combat.actsLaterThisSegment(target) ? 1 : 0
-  for (const s of phasesFor(target.SPD.value)) {
+  // still to act this segment? If the hero only believes they know the
+  // opponent's Speed: if that Speed acts now, and the hero has gone first
+  const stillToAct = believedSPD == null ? combat.actsLaterThisSegment(target)
+    : !opening && !theyGoFirst && theirs.includes(now)
+  let n = !later && stillToAct ? 1 : 0
+  for (const s of theirs) {
     for (const seg of [s, s + 12, s + 24]) {
       const after = seg > from || (later && seg === from && !theyGoFirst)
       if (after && (seg < to || (seg === to && theyGoFirst))) n++
@@ -422,9 +427,12 @@ function choose(hero: CombatHero, actions: readonly unknown[], known: Knowledge 
   const foeLevels = expected ? expected.map((e) => e.levels) : foeAttacks.map((a) => foe.levelsFor(a))
   const heroCV = baseCV(hero.DEX.value)
   const heroHalf = farthest(hero, true)
-  const foeHalf = farthest(foe, true)
-  const foeFull = farthest(foe, false)
-  const foeTurns = opponentActions(hero)
+  const reach = known?.movement(hero, hero.target)
+  const foeHalf = reach ? reach.half : farthest(foe, true)
+  const foeFull = reach ? reach.full : farthest(foe, false)
+  // the opponent's Speed, if the hero has yet to learn it: their own
+  const believedSPD = known && !known.speed ? hero.SPD.value : null
+  const foeTurns = opponentActions(hero, false, believedSPD)
 
   // the opponent's harm to the hero per attack and damage levels, worked out once
   const foeHarms = new Map<number, number>()
@@ -497,7 +505,7 @@ function choose(hero: CombatHero, actions: readonly unknown[], known: Knowledge 
 
   const blows = new Map<number, Blow>()
   const futures = new Map<number, Choice | null>()
-  const laterTurns = opponentActions(hero, true)
+  const laterTurns = opponentActions(hero, true, believedSPD)
   // an opponent lying down gets up if they act before the hero's next phase
   // (and has noticed the hero by then)
   const laterDCV = foe.DCVIf(foe.prone && foeTurns === 0)
@@ -635,7 +643,8 @@ function choose(hero: CombatHero, actions: readonly unknown[], known: Knowledge 
   // after the hero's next phase than after this one: that is, to sit out
   // the opponent's attacks and strike when they can't answer. Otherwise a
   // hero who is losing would dodge for ever.
-  if (foeTurns > laterTurns) {
+  // (Nor against an opponent who hasn't noticed the hero, and so won't attack.)
+  if (foeTurns > laterTurns && !hero.target.unaware) {
     for (const a of actions) {
       if (!(a instanceof Action) || a instanceof Attack || a instanceof Move || a.original == null || a.chargesLeft() === 0) continue
       const levels = hero.levelsFor(a)
