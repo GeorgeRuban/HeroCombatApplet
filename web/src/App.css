@@ -468,6 +468,11 @@ main {
   font-size: 0.85rem;
 }
 
+.deciders select {
+  padding: 0.2rem 0.4rem;
+  font-size: 0.85rem;
+}
+
 .deciders [aria-pressed='true'] {
   background: var(--side-bg);
   border-color: var(--side);

@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
 import { Attack } from '../engine/combat/actions'
-import { SPECIAL_ACTIONS } from '../engine/combat/combatHero'
+import { BIGGEST_ATTACK, LEARNED_ATTACK, SPECIAL_ACTIONS } from '../engine/combat/combatHero'
 import { hitChance } from '../engine/combat/optimal'
 import { Arena } from './arena'
 
@@ -97,4 +97,18 @@ test('starting by perception, the first step only shows where they stand', () =>
   expect(arena.combat!.narration.lastAction()).toBeNull()
   arena.fight('phase')
   expect(arena.combat!.narration.lastAction()).not.toBeNull()
+})
+
+test('the computer plays a new hero, with Learned Attack or as it last played that side', () => {
+  const arena = new Arena()
+  arena.loadRoster(roster)
+  arena.selectHero(0, arena.roster[0])
+  expect(arena.strategy(0)).toBe(LEARNED_ATTACK)
+  arena.chooseStrategy(0, SPECIAL_ACTIONS.indexOf(BIGGEST_ATTACK))
+  arena.takeOver(0)
+  expect(arena.strategy(0)).toBeNull()
+  arena.playComputer(0)
+  expect(arena.strategy(0)).toBe(BIGGEST_ATTACK)
+  arena.selectHero(0, arena.roster[1])
+  expect(arena.strategy(0)).toBe(BIGGEST_ATTACK)
 })

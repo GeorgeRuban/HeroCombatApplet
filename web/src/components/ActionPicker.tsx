@@ -1,6 +1,8 @@
 import type { Arena } from '../app/arena'
 import { type Action, Attack, Move, TARGET_ECV, diceString } from '../engine/combat/actions'
-import { SPECIAL_ACTIONS } from '../engine/combat/combatHero'
+import {
+  BIGGEST_ATTACK, LEARNED_ATTACK, OPTIMAL_ATTACK, RANDOM_ACTION, RANDOM_ATTACK, SPECIAL_ACTIONS,
+} from '../engine/combat/combatHero'
 import {
   type Defense, ENERGY_DEFENSE, FLASH_DEFENSE, MENTAL_DEFENSE, NO_NORMAL_DEFENSE, PHYSICAL_DEFENSE, POWER_DEFENSE,
   RESISTANT_ENERGY_DEFENSE, RESISTANT_PHYSICAL_DEFENSE, defenseName,
@@ -16,6 +18,15 @@ const DEFENSE_SHORT: Record<Defense, string> = {
   [RESISTANT_PHYSICAL_DEFENSE]: 'rPD',
   [RESISTANT_ENERGY_DEFENSE]: 'rED',
 }
+
+/** How the computer can play a hero, from the most thought to the least. */
+const STRATEGIES = [
+  { action: LEARNED_ATTACK, does: 'Works out the best action from what the hero has learned about the opponent' },
+  { action: OPTIMAL_ATTACK, does: 'Works out the best action, knowing all about the opponent' },
+  { action: BIGGEST_ATTACK, does: 'Always the attack with the most dice' },
+  { action: RANDOM_ATTACK, does: 'Any attack in reach, at random' },
+  { action: RANDOM_ACTION, does: 'Any action at all, at random' },
+]
 
 const signed = (n: number) => (n >= 0 ? `+${n}` : String(n))
 const plain = (a: Action) => a.toString().replace(/\t/g, ' ')
@@ -70,16 +81,20 @@ export function ActionPicker({ arena, side }: { arena: Arena; side: number }) {
 
   return (
     <>
-      <div className="deciders" role="group" aria-label="Who chooses the action?">
-        <span className="field-label">Who chooses?</span>
-        <button aria-pressed={strategy == null} onClick={() => arena.takeOver(side)}>Me</button>
-        {SPECIAL_ACTIONS.map((a, i) => (
-          <button key={a.name} aria-pressed={strategy === a} onClick={() => arena.chooseStrategy(side, i)}>{a.name}</button>
-        ))}
+      <div className="deciders" role="group" aria-label="Who plays this hero?">
+        <span className="field-label">Played by</span>
+        <button aria-pressed={strategy == null} onClick={() => arena.takeOver(side)}>You</button>
+        <button aria-pressed={strategy != null} onClick={() => arena.playComputer(side)}>Computer</button>
+        {strategy != null && (
+          <select aria-label="How the computer plays" value={strategy.name}
+            onChange={(e) => arena.chooseStrategy(side, SPECIAL_ACTIONS.findIndex((a) => a.name === e.target.value))}>
+            {STRATEGIES.map(({ action }) => <option key={action.name}>{action.name}</option>)}
+          </select>
+        )}
       </div>
       <p className="hint" aria-live="polite">
         {strategy != null
-          ? `${strategy.name} decides each phase. Click any action to take over.`
+          ? `${STRATEGIES.find((x) => x.action === strategy)!.does}. Click any action to play the hero yourself.`
           : s.strategyIndex < 0
             ? `${hero.actionChoice.name} isn’t possible right now: pick another, or a random action is used.`
             : 'Used every phase until you pick another.'}

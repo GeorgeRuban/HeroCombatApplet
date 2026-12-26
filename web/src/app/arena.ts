@@ -6,7 +6,7 @@
  * number on every change and React re-renders from it.
  */
 import { Combat } from '../engine/combat/combat'
-import { CombatHero, SPECIAL_ACTIONS } from '../engine/combat/combatHero'
+import { CombatHero, LEARNED_ATTACK, SPECIAL_ACTIONS } from '../engine/combat/combatHero'
 import { type Action, Attack, Move } from '../engine/combat/actions'
 import { averageDamage, hitChance, toHitRoll } from '../engine/combat/optimal'
 import { Hero } from '../engine/hero'
@@ -51,12 +51,14 @@ export interface Side {
   /** Index of the choice (a strategy or an action) in
    * hero.currentActionsVector; -1 if the chosen action isn't possible now. */
   strategyIndex: number
+  /** The strategy the computer plays this side with, when it is in charge. */
+  computer: Action
   editText: string
   editError: string | null
 }
 
 function newSide(): Side {
-  return { hero: null, source: null, view: 'sheet', strategyIndex: -1, editText: '', editError: null }
+  return { hero: null, source: null, view: 'sheet', strategyIndex: -1, computer: LEARNED_ATTACK, editText: '', editError: null }
 }
 
 const readHeroes = (text: string) => (isNetBook(text) ? readNetBook(text) : new SamBellParser().readAll(text))
@@ -134,6 +136,8 @@ export class Arena {
     s.view = 'sheet'
     this.message = null
     s.hero = new CombatHero(h)
+    // a new hero is played by the computer, as it last played this side
+    s.hero.actionChoice = s.computer
     s.editText = h.text ?? ''
     s.editError = null
     this.refreshCombatOptions(s)
@@ -163,8 +167,14 @@ export class Arena {
     const s = this.sides[side]
     if (!s.hero) return
     s.strategyIndex = index
+    if (index < SPECIAL_ACTIONS.length) s.computer = SPECIAL_ACTIONS[index]
     s.hero.selectActionAt(index)
     this.changed()
+  }
+
+  /** Hands the hero to the computer, playing as it last did on this side. */
+  playComputer(side: number): void {
+    if (this.strategy(side) == null) this.chooseStrategy(side, SPECIAL_ACTIONS.findIndex((a) => a === this.sides[side].computer))
   }
 
   /** The strategy in charge, or null if the player chooses the actions. */
