@@ -1,0 +1,232 @@
+Name: Angel
+
+Val	Char	Cost
+16	STR	6
+20	DEX	30
+20	CON	20
+14	BODY	8
+13	INT	3
+18	EGO	16
+20	PRE	10
+18	COM	4
+8	PD	5
+8	ED	4
+4	SPD	10
+8	REC	2
+40	END	0
+32	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 12-, EGO: 13-, PER: 14-
+Run: 6/10", Swim: 2", Jump: 3", Lift: 229½kg
+
+Cost	Powers	END/Roll
+6	Enhanced Perception (all) (+2 to PER)
+40	24" Flight (NC: 48"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	71; Limited Power: Restrainable: -½; Reduced END: Half, +¼	2
+6	Mental Defense (10 pts); Add to Total
+8	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 12	2
+8	Armor (4 PD/4 ED); OIF: -½
+7	Instant Change: Image inducer.; Clothes: Any Set, 10; IAF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Bureaucratics	13-
+3	Flying Tackle (OCV +0, DCV -1, 3+v/5)
+3	High Society	13-
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+15	Money (Filthy Rich)
+3	Navigation	11-
+5	Offensive Strike (OCV -2, DCV +1, 7d6)
+3	Seduction	13-
+3	Stealth	13-
+3	Tactics	12-
+2	Air Vehicles
+
+100+	Disadvantages
+20	Berserk: If drugged. (14-, 11-, Berserk); Circumstances: Uncommon, +5
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+10	Distinctive Features: Wings and blue skin.; Concealability: Easily, 5; 	
+	Reaction: Always noticed & major reaction, +5
+15	Hunted: Mutant haters. (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Overconfident. (Common, Moderate)
+15	Psych. Lim.: In love with Psylocke. (Common, Strong)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+10	Public Identity: Warren K. Worthington III
+5	Reputation: Mutant hero. (8-)
+10	2d6 Unluck
+10	Watched: by Professor X (11-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 10; Phases: 3, 6, 9, 12
+PD/rPD: 12/4; ED/rED: 12/4
+
+Costs:	Char.:	118	Disad.:	150
+	Powers:	+ 132	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Warren Kenneth Worthington III
+Other known aliases: Archangel, Avenging Angel, Death III.
+Occupation: Adventurer.
+Current group affiliation: X-Men
+Past group affiliations: Defenders, X-Factor, X-Terminators, Horsemen of
+Apocalypse, Champions, Army of the Goddess.
+Major enemies: Apocalypse, Magneto, Sabretooth, the Sentinels.
+First appearance: X-Men #1
+Origin: X-Men #54-56
+Description: Warren is a lean and handsome man standing 6' tall and
+weighing 150 lbs. He has blue eyes and blonde hair. His skin is light blue
+and he has a pair of large feathered wings on his back.
+
+Explanation of the conversion: Warren is essentially a flying martial
+artist. In groups he often attempts to draw fire from opponents, since he
+is so difficult to hit, which is teammates take them down.
+
+History: Warren Worthington III was attending a private school in his
+adolescence when wings began to grow from his shoulder blades. The wings
+reached their full adult size within months, but Worthington kept them a
+secret by strapping them tightly to his back and concealing them under
+clothes. At first he thought himself a freak. However, Worthington learned
+that he could use his wings to fly and came to enjoy his newfound ability.
+
+Then one night there was a fire in his dormitory, and he resolved to use
+his flying power to rescue the people inside. To conceal his identity,
+Worthington wore a long blonde wig and a long nightshirt, so that he
+looked like an angel. The rescue was successful and his identity remained
+a secret.
+
+Shortly thereafter, Worthington became a costumed crime fighter
+in New York City under the name the Avenging Angel. He was then contacted
+by the X-Men, a team of superhuman mutants, and agreed to join them,
+becoming one of the group's original members.
+
+Years later, shortly after Professor Charles Xavier, the founder of the
+X-Men, recruited several new members for the group, the Angel II decided
+to leave the team. After his parents' death, Worthington inherited a vast
+fortune, and he used part of it to found a Los Angeles-based organization
+of superhumans called the Champions. Worthington also publicly revealed
+that he was the Angel II, although he and Xavier managed to keep secret
+Worthington's connection with Xavier's school, the cover and home base for
+the X-Men. When the Champions failed as an organization, Worthington
+decided to devote his time from then on to his business duties and to his
+girlfriend Candace "Candy" Southern. Worthington also briefly returned to
+the X-Men.
+
+The Angel II later joined another team of superhuman adventurers, the
+Defenders, and remained with them after the Beast, another of the original
+X-Men, reorganized the group. The Defenders used the mansion and estate
+that Worthington and Southern jointly owned in the Colorado Rocky
+Mountains as their base of operations.
+
+After several of the Defenders seemingly perished in a battle against
+Moondragon and the Dragon of the Moon, the Angel II joined four other
+original members of the X-Men in founding X-Factor, an organization that
+would seek out and aid superhuman mutants under the pretense of hunting
+down "mutant menaces." Worthington brought in a friend from school,
+Cameron Hodge, to act as X-Factor's public relations director. Unknown to
+Worthington, Hodge was the leader of an organization called The Right and
+intended to use X-Factor to exacerbate anti-mutant sentiments in the
+general public.
+
+Mystique, leader of Freedom Force, discovered that Worthington, a known
+mutant, was secretly the financial backer of X-Factor, which was publicly
+believed to be a mutant-hunting organization, and leaked this information
+to the news media, generating great controversy.
+
+Subsequently, in a battle with the Marauders during their massacre of the
+mutant Morlocks, the Angel II was caught by Blockbuster. Another Marauder,
+Harpoon, then impaled the Angel II's wings with his weapons. The thunder
+god Thor rescued the Angel II, but the bones of the Angel II's wings had
+been permanently crippled, and his wounds became infected. As a result,
+surgeons amputated Worthington's wings.
+
+Worthington changed his will, leaving his fortune to X-Factor, thereby
+unwittingly playing into Hodge's plans. Shortly afterwards, in despair
+over the loss of his wings, his breakup with Southern, and the controversy
+plaguing X-Factor, Worthington apparently committed suicide in a small
+aircraft that exploded.
+
+In fact, however, Worthington was teleported to safety by the mutant
+Apocalypse who, through genetic manipulation, caused the Angel II's wings
+to grow back in a new form. His views towards the world radically altered
+by his recent traumatic experiences, Worthington became one of
+Apocalypse's warriors, the so-called Four Horsemen of the Apocalypse, and
+took the name Death. As Death, he battled the other four founding members
+of X-Factor, but he was shocked into ending his attack when one of the
+X-Factor members, Iceman, faked his own demise. Abandoning both Apocalypse
+and X-Factor, Worthington flew off to live a solitary life. He then
+rejoined X-Factor and adopted the new name of Archangel.
+
+About this time he started dating police officer Charlotte Jones, who he
+saved from a group of vampires he destroyed. While on a date with her, she
+sighted the panic caused by the Darkling, and he went to investigate (New
+Warriors #32).
+
+While saving people from an attack by darkforce tendrils, he was captured
+and possessed by the darkforce (New Warriors #33).
+
+While under it's control he and several other possessed heroes were forced
+to fight the New Warriors, the Avengers, Spider-Man and the Thing (New
+Warriors #34).
+
+He was eventually saved from the darkforce by Firestar (New Warriors Annual
+#3).
+
+Warren was among the heroes who were mentally compelled into joining the
+Goddess in her Infinity Crusade (Infinity Crusade #1).
+
+Recently Warren underwent yet another transformation. This time Archangel
+shed his metallic wings which gave way to his older, more familiar
+feathered wings. The mystery surrounding this change is yet uncovered, but
+Warren fears it could be the next step in some higher plan that Apocalypse
+may have in store for him. This transformation was seemingly triggered by
+injuries he suffered to his wings inflicted by Sabretooth.
+
+His newfound relationship with his fellow X-Man, Psylocke, has been the
+anchor he needs while dealing with his current changes. It's no surprise
+that Warren is also providing the same comfort to Betsy as she deals with
+her own "evolution" as a result of her exposure to the life-saving Crimson
+Dawn.
+
+Trivia: Because of his connection in upper-class circles, Warren is a
+member of the Hellfire Club, although he was not aware of the actions of
+it's Inner circle.
+
+Note: The first Angel was a minor costumed hero of World War II.
+
+Powers: Angel II is a mutant who can fly by means of his wings. His normal
+flight speed is about 70 mph. Fully feathered like a bird's, the wings
+have a very flexible skeletal structure, enabling him to press them to the
+back of his torso and legs with only the slightest bulge visible under his
+clothing. Angel II's entire anatomy is naturally adapted to flying. His
+bones are hollow like a bird's, making him weigh far less than usual for a
+man of his build. His body is virtually devoid of fat and possesses
+greater proportionate muscle mass than an ordinary human does. His eyes
+are specially adapted to withstand high-speed winds which would hurt the
+average human eye. He possesses a special membrane in his respiratory
+system enabling him to extract oxygen from the air at high velocities or
+altitudes. Angel II flies by flapping his wings, as a bird does. Though he
+generally flies below the height of clouds (6,500 feet), Angel II can
+reach a height of 10,000 feet with little effort. With severe strain he
+can reach the highest recorded altitude of a bird in flight (African geese
+at 29,000 feet above sea level), but he can only remain that high for
+several minutes. He can fly nonstop under his own power for a maximum of
+approximately twelve hours. Contrary to some reports, he could not make a
+transatlantic flight solely under his own power. However, since his
+genetic alteration by Apocalypse, Angel II may be able to fly for longer
+periods non-stop than he could previously.
+
+Warren wears an armored costume and carries an image inducer that can make
+his skin tone appear normal and provide him with holographic clothes.
+
+                    Character created by Marvel Comics.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                         Last Updated - July, 2002
+

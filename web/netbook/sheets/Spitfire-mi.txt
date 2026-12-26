@@ -1,0 +1,181 @@
+Name: Spitfire
+
+Val	Char	Cost
+13/23	STR	3
+20	DEX	30
+21	CON	22
+10	BODY	0
+13	INT	3
+14	EGO	8
+18	PRE	8
+20	COM	5
+6	PD	3
+7	ED	3
+5	SPD	20
+7	REC	0
+42	END	0
+28	STUN	0
+
+Characteristic Rolls: STR: 12/14-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/33", Swim: 2", Jump: 5", Lift: 151½kg/606½kg
+
+Cost	Powers	END/Roll
+2	Immune to Aging; Limited Power: Ages slowly.: -½
+5	+10 STR; Doesn't Affect Figured: -½; Affects Figured: No; Limited 
+	Power: Only with legs.: -½	1
+12	Armor: Protective costume. (4 PD/4 ED)
+
+77	Multipower (77-pt reserve)
+u-4	33" Flight (NC: 132"); Non-Combat Multiplier: ×4, +5; Non-Combat 
+	(MPH): 246; Multipower: Fixed Slot; Limited Power: Only on surfaces 
+	and must keep moving.: -¾	7
+u-8	Running (+27", 33", NC: 132"); Non-Combat Multiplier: ×4, +5; 
+	Non-Combat (MPH): 201; Multipower: Fixed Slot; Reduced END: 
+	Half, +¼	3
+
+Cost	Skills, Talents, Perks	Roll
+3	Breakfall	13-
+3	Bureaucratics	13-
+1	Deduction	8-
+4	Fast Strike (OCV +2, DCV +0, 6½d6)
+3	High Society	13-
+3	Knowledge Skill: History	12-
+8	+1 level w/All Combat
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+3	Persuasion	13-
+1	Planes
+
+100+	Disadvantages
+15	DNPC: Various family and friends. (Incompetent, 8-); Skills: Normal, +0
+10	Distinctive Features: Hot shapely blonde.; Concealability: Concealable,
+	10; Reaction: Noticed and Recognizable, +0
+10	Hunted: by various villains. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Requires larger amounts of food then normal. (Infrequently,
+	Slightly)
+15	Psych. Lim.: Feels out of place in modern heroics. (Very Common, 
+	Moderate)
+15	Psych. Lim.: Always helping others. (Common, Strong)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+10	Public Identity: Jacueline Falsworth.
+5	Reputation: Lady speedster of WWII. (8-)
+10	2d6 Unluck
+5	Watched: The the British government and media. (8-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 10/4; ED/rED: 11/4
+
+Costs:	Char.:	105	Disad.:	115
+	Powers:	+ 144	Base:	+ 100
+			Exp.:	+ 35
+	Total:	= 250	Total:	= 250
+
+Real name: Jacqueline Falsworth-Crichton, formerly Jacqueline Falsworth.
+Other known aliases: Jackie, Lady Crichton.
+Occupation: Adventurer, CEO of Falsworth Industries.
+Current group affiliation: None
+Past group affiliations: Invaders
+Major enemies: Black Queen, formerly Master Man, Warrior Woman and Baron
+Blood.
+First appearance: Invaders #7
+Origin: Invaders #11
+Description: Spitfire is an attractive and fit woman who appears to be in
+her late teens, but she's been around since World War II! She is 5'4''
+tall, weighs 110 lbs., has blonde hair and blue eyes.
+
+
+Explanation of the conversion: The two slots represent two types of
+running. The regular running is for land travel, the flight is for moving
+across water or up the sides of buildings.
+
+History: Jacqueline Falsworth was the daughter of Lord Montgomery
+Falsworth, the original Union Jack. Lord and Lady Falsworth had two
+children, Jacqueline and her older brother Brian. In 1938, when the
+British government voted for appeasement to Adolph Hitler's Nazi party,
+Lord Falsworth and Brian had bitter arguments; Lord Falsworth opposed
+appeasement and Brian supported it. Brian eventually left home, leaving
+Lord Falsworth devastated. Lord Falsworth was further crushed in 1941.
+During the Nazi blitz of Britain Lady Falsworth was killed when the
+hospital she volunteered at was bombed. Lord Falsworth became a bit of a
+recluse, and Jacqueline followed her mother by volunteering. During a
+blackout, Jacqueline was helping a British soldier when she was attacked
+by her father's World War I enemy Baron Blood. Fortunately, the original
+Human Torch was nearby and was able to save her from the Nazi vampire
+(Invaders #7).
+
+In gratitude, Jacqueline invited the Invaders to dinner at Falsworth manor.
+When the other members of the team learned her father was Union Jack, they
+quickly invited him to join the team. Fearing the loss of another parent,
+Jacqueline became outraged and passed out. It was then discovered that she
+had two small puncture marks on her neck, Baron Blood had bitten her
+before. At this time, the Invaders didn't know that Baron Blood was
+actually Lord Falsworth's own brother John. When John made his next move
+on his niece, the Invaders were able to destroy him. But the victory was
+costly: Lord Falsworth's legs were crushed and Jacqueline lost tremendous
+amounts of blood. An emergency transfusion was in order, and the Human
+Torch (who was secretly in love with Jacqueline) donated his blood. The
+unique combination of vampire and android blood inexplicably gave
+Jacqueline the ability to move at superhuman speeds (Invaders #11).
+
+Now understanding her father's love for costumed
+adventuring, Jacqueline adopted the identity Spitfire (Invaders #12).
+
+After aiding the Invaders in their battle with the Face, Spitfire was
+officially voted into the team. Spitfire remained with the group for most
+of the war, eventually serving alongside her brother Brian as the second
+Union Jack (Invaders #30).
+
+Near the end of the war, after Captain America and Bucky were lost and
+presumed dead, the U.S. and British governments decided to split the
+Invaders into separate groups. While the other members were sent to
+various parts of the globe, Spitfire and Union Jack were stationed in
+London. After the war, Spitfire's powers gradually faded away. Brian was
+killed in a car crash in 1953, and Jacqueline married Lord Crichton. They
+had a son together, Kenneth, and moved into Falsworth manor to take care
+of the aged Lord Falsworth. Jacqueline's husband died in the late 1970s,
+and Lord Falsworth passed away in the early 80s after a battle with the
+restored Baron Blood. When Lord Falsworth died, Jacqueline's son Kenny
+proved too weak to carry on the Union Jack tradition. He instead passed
+the role on to his school friend Joey Chapman.
+
+[Namor #12] A few years later, the Invaders' old foes Master Man and
+Warrior Woman were awoken from suspended animation. They took the Namor
+the Sub-Mariner prisoner, and Namor's cousin Namorita, the third Union
+Jack, and Lady Crichton went to save him. During the course of the ensuing
+battle, Lady Crichton was shot. She would likely have died, if not for the
+original Human Torch. Also taken captive by Master Man and Warrior Woman,
+he was able to perform another transfusion. This time, not only did the
+transfusion restore her powers, it restored her youth. The aged Jacqueline
+Falsworth-Crichton now had the strength and appearance of a sixteen year
+old (Namor the Sub-Mariner #12).
+
+Instead of resuming her role as Spitfire, Jacqueline spent her time
+throwing parties for wealthy British socialites and taking care of her
+sickly son Kenneth. Although the doctors treated him for anemia, Kenneth
+was actually being drained by the Baroness, a follower of the deceased
+Baron Blood. Since Kenny was the only living male descendant of Baron
+Blood, the Baroness transformed him into a vampire and made him the second
+Baron Blood. Although Jacqueline and Union Jack III tried to stop the
+Baroness, they couldn't prevent her treachery that cost Kenny his life.
+The still-youthful Jacqueline Falsworth-Crichton buried her son next to
+her father and brother, leaving her with no family members. It remains to
+be seen if she will ever resume her identity as Spitfire.
+
+Trivia: When she was first introduced in comics, the writers had planned to
+maked her the second Union Jack, but they decided the costume didn't look
+good on a woman, so they changed Jacqueline into Spitfire.
+
+Powers: Spitfire has enhanced stamina and peak human agility. Her reflexes
+surpass those possible for normal humans and she can run with amazing
+speed. She can reach 250 mph for short periods of time, although
+maintaining this speed would quickly tire her out. As a side effect of her
+powers she maintains her physical youth, despite being over 70 years old.
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                       Last Updated - October, 2001
+

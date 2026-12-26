@@ -1,0 +1,149 @@
+                          Garganta for Champions
+
+Real name: Doctor Carol Heisler
+Other known aliases:
+Occupation: Adventurer and intern, former research scientist.
+Current group affiliation: Femforce
+Past group affiliations:
+Major enemies: Formerly Femforce.
+First appearance: Femforce #30
+Origin: Femforce #30
+Description: Carol is an attractive and athletic woman who appears in her
+late 20's. She is 5'6'' tall and weighs 150 lbs. when not employing her
+growth powers. She has tan skin, blonde hair and blue eyes.
+
+Characteristics
+
+13/63     STR      3
+   13     DEX      9
+13/18     CON      6
+10/20     BODY     0
+   18     INT      8
+   13     EGO      6
+   18     PRE      8  
+   20     COM      5
+    8     PD       5
+ 8/ 9     ED       5
+    4     SPD     17
+ 7/ 8     REC      2
+26/36     END      0
+25/37     STUN     1
+Characteristics Cost: 75
+
+Powers, Skills and Equipment
+
+ 7     +5 CON,Linked(-1/2),"to Growth."     
+ 5     EC (7),"Super size powers.",Linked(-1/2),"to Growth."     
+ 5a)   0/10 Armor     
+ 5b)   10/0 Armor     
+ 5c)   25% Damage Reduction (ED),resistant     
+ 5d)   25% Damage Reduction (PD),resistant     
+80     10 LVLS Growth (stats already included),Concentrate(-1/4),0     
+        END Persistent(+1)                                         0
+ 8     Life Support,immune to aging,breathe env: Water     
+11     +10" Running,has turn mode,Linked(-1/2),"to Growth."        2
+ 3     +5" Swimming,Linked(-1/2),"to Growth."                      1
+17     6D6 Telepathy,Concentrate(-1/2),constant concentration,     
+        Emotions only.(-1/4)                                       3
+ 3     Animal Handler 11-     
+ 6     2 Levels: with punch, haymaker and crush.,tight group     
+ 3     SC: Biochemistry 14-,(INT based)     
+ 2     SC: Marine Biology 13-,(INT based)     
+ 2     SC: Psychology 13-,(INT based)     
+ 3     Scientist     
+ 5     4/4 Armor,"Protective Span-XX swimsuit.",OIF(-1/2),11-     
+        Activation(-1)     
+Powers Cost: 175
+
+Disadvantages
+
+Base Points: 100
+15     Accidental Chg,"Grows if enraged.",uncommon,occur 14-
+10     Distinctive,"Giant blonde woman.",easily concealable,major
+10     Enraged,"If animals are hurt.",uncommon,occur 14-,recover
+        11-
+20     Hunted,"By various villains.",as powerful,non-combat
+        influence,harsh,appear 11-
+10     Psych Lim,"Scientific curiosity.",common,moderate
+10     Psych Lim,"Occasionally child-like.",uncommon,strong
+15     Psych Lim,"Protective of nature and animals.",common,strong
+15     Psych Lim,"Quick to use violence when nature is
+        threatened.",common,strong
+10     Public ID,"Doctor Carol Heisler"
+15     Rep,"Super Heroine",occur 14-
+ 5     Rivalry,"Stella Stargaze",professional
+ 5     Unluck,1D6
+10     Watched,"by the U.S. government.",more powerful,non-combat
+        influence,mild,appear 11-
+Disadvantages Total: 150
+
+Experience Spent: 0
+Total Points: 250
+
+Explanation of the conversion: The two sets of Characteristics represent
+Carol at normal size and with full Growth activated. Elemental Control
+Linked to the Growth means that she only gets the Armor equal to the level
+of Growth she is at. No Resistance when it is off, 1 point of Armor for
+one level of Growth, and all the way up to 10 points of Armor for 10
+levels of Growth. She gets her Damage Reduction if she has any amount of
+Growth activated. She must Concentrate to change her size. When she
+activates her Growth her Running increases 1'' for each level of Growth,
+and Swimming increases 1'' for every two levels of Growth. The low
+Activation roll on her Armor in the Focus represents how little of her
+body her Span-XX swimsuit covers.
+
+History: Carol Heisler was born in Yuma, Arazona on January 12th, 1919. She
+became a biochemist.
+
+Doctor Carol Heisler, an elderly brunette, was one of the researchers on
+the V-47 formula which the government wanted modified to create more
+paranormals. She-Cat, Stardust and Synn were on hand to witness as Dr.
+Heisler tested the new compound on herself. She started experiencing a
+strong and painful reaction to the formula. At this time, Joan Wayne, Ms.
+Victory, was in her rebellious Rad persona and her daughter, Jennifer
+Burke, was taking up the mantle of Ms. Victory. Across town from Dr.
+Heisler's experiment, Jennifer awakened to the sound of a loud explosion.
+She became Ms. Victory to investigate and discovered the Femforce battered
+and beaten amid the rubble of the government complex. Jennifer was told
+that Dr. Heisler was now gone from the complex and rampaging out of
+control. When Ms. Victory caught up with her, Dr. Heisler, who had become
+physically larger, youthful and silver-haired, unleashed bolts of raw
+energy at her. Jennifer was forced to take her out with an extremely
+powerful single blow. Unfortunately, when Dr. Heisler revived, she grew to
+gigantic proportions. She then had even more immense power to accompany
+her mindless rage. Utilizing a powerful combined attack, all the Femforce
+members were able to make Dr. Heisler expend all of the V-47 in her
+system, which returned the good doctor to normal (Femforce #30).
+
+Later, after recovering, Dr. Heisler continued her government research. One
+morning, however, she was unwillingly subjected to an electro-stimulation
+experiment which caused her to again grow to titanic proportions, become
+even more powerful than before and begin another mindless rampage. She
+dove into the sea to escape. Her powers had given her the power to heal
+and enabled her to adapt to her environment and mutate into a giant sea
+creature (Femforce #32).
+
+After being shot with energy rays during a kidnapping eventually foiled by
+the Femforce, Dr. Heisler, who by that time resembled a large whale,
+transformed back into a human of giant proportions. She eventually learned
+to resume normal size with meditation.
+
+When the Volusa County Beach Rangers noticed a rash of women disappearing
+from their beaches, all of who looked much like Carol, they called
+Garganta in to investigate. Carol let herself be used as bait and was
+kidnapped by a slavery ring. Garganta then apprehended the slavers and
+turned them in to the Coastguard (Femforce #114).
+
+Powers: Garganta has the ability to grow from her normal height to up to 60
+feet tall by concentrating. As she grows she becomes extraordinarily
+strong and tough, and can run faster. At full height she can lift about
+160 tons. Because her powers would destroy normal clothes, she wears a
+bikini made of the adaptable Span-XX material, which protects what little
+of her body it covers. She is empathic. Garganta can breath under water.
+
+Garganta used to display the ability to fire beams of energy, but lost that
+power.
+
+                      Character created by AC Comics.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                       Last Updated - October, 2002

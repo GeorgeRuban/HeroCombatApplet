@@ -1,0 +1,80 @@
+Name: Mr Immortal
+
+Val	Char	Cost
+15	STR	5
+24	DEX	42
+20	CON	20
+12	BODY	4
+10	INT	0
+8	EGO	-4
+15	PRE	5
+16	COM	3
+10	PD	7
+5	ED	1
+5	SPD	16
+7	REC	0
+40	END	0
+30	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 14-, CON: 13-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6/9", Swim: 2/3", Jump: 3/8", Lift: 200kg
+
+Cost	Powers	END/Roll
+35	Regeneration (5 BODY/Turn); Regenerate: From Death, +20; Only when at 
+	0 Body or Below: Half, -1
+37	4d6 Super Heailing (Aid) (Fade/turn, Max. 40); Range: 0; Affects: All 
+	Powers of Special Effect, +2; Restore Only Lost Characteristics and 
+	Powers: -½; Only after Regeneration to normal Body: -¾	6
+	Heals All Powers and Attributes
+
+2	Communicator: Lightning Rods Comlink; OAF: -1
+6	Running (+3", 9", NC: 18"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 11	2
+4	Superleap (+5", 8", NC: --); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): --; No Non-Combat: -¼	1
+1	Swimming (+1", 3", NC: 6"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 4	1
+5	Power Defense (5 pts)
+3	Immune to Aging
+3	Immune to Disease
+
+Cost	Skills, Talents, Perks	Roll
+10	+2 level w/HTH Combat
+3	Acrobatics	14-
+3	Breakfall	14-
+3	Climbing	14-
+3	Stealth	14-
+1	Criminology	8-
+1	Deduction	8-
+1	Tracking	8-
+24	Comic Book Martial Arts
+(4)	+1 DC for Martial Attacks
+(4)	Block (OCV +2, DCV +2
+(4)	Dodge (OCV --, DCV +5
+(5)	Kick (OCV -2, DCV +1, 8d6)
+(4)	Punch (OCV +0, DCV +2, 6d6)
+(3)	Throw (OCV +0, DCV +1, 4d6+v/5)
+2	Membership: Lightning Rods
+3	High Society	12-
+1	Interrogation	8-
+3	Streetwise	12-
+
+100+	Disadvantages
+20	Berserk: When Returns to Life (14-, 14-); Circumstances: Common, +10
+20	Code Against Killing (Common, Total)
+15	Overconfidence (Very Common, Moderate)
+20	Wants to be a respected Superhero (Very Common, Strong)
+20	Absolutely Fearless (Common, Total)
+5	Reputation: Minor League Superhero (8-)
+15	Secret Identity: Craig ????
+38	Heroic Bonus
+
+OCV: 8; DCV: 8; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 10/0; ED/rED: 5/0
+
+Costs:	Char.:	99	Disad.:	153
+	Powers:	+ 154	Base:	+ 100
+	Total:	= 253	Total:	= 253
+
+Height: 180cm (5'11"), Weight: 75kg (165 lbs), Age: 20, Race: Human
+

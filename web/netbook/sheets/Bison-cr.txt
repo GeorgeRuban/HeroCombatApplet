@@ -1,0 +1,82 @@
+Name: Bison
+
+Val	Char	Cost
+50/55	STR	40
+17	DEX	21
+28	CON	36
+14/15	BODY	8
+10	INT	0
+10	EGO	0
+18	PRE	8
+5	COM	-2
+30	PD	20
+28	ED	22
+4	SPD	13
+16	REC	0
+56	END	0
+53/54	STUN	0
+
+Characteristic Rolls: STR: 19/20-, DEX: 12-, CON: 15-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6/10", Swim: 2", Jump: 11", Lift: 25 ton/50 ton
+
+Cost	Powers	END/Roll
+10	Knockback Resistance (-5")
+10	Damage Resistance (10 PD/10 ED)
+8	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat
+ 	(MPH): 12	2
+5	Infrared Vision
+2	Masters of Evil Communicator; OAF: -1
+7	Growth-1 (×2 mass, ×1.2 height); Mass: 250 kg/550 lbs; Height: 
+	210 cm/6'11"; Extra STR: 5; Knockback Reduction: -1; Extra BODY: 1; 
+	Extra STUN: 1; DCV Penalty: -1; PER Penalty: +1; Always On: -½; 
+	Reduced END: Zero & Persistent, +1	0
+
+Cost	Skills, Talents, Perks	Roll
+2	City Knowledge: New York	11-
+25	+5 level w/HTH Combat
+2	Knowledge Skill: Criminal Underworld	11-
+1	Knowledge Skill: Scientific Community	8-
+2	Knowledge Skill: Unlimited Class Wrestling	11-
+17	Brawling
+(4)	Punch (OCV +0, DCV +2, 13d6)
+(5)	Roundhouse (OCV -2, DCV +1, 15d6)
+(4)	Low Blow (OCV -1, DCV +1, 2d6 NND)
+(4)	Disarm (OCV -1, DCV +1
+3	Interrogation	13-
+
+100+	Disadvantages
+10	Enraged: If Condition Mocked (11-, 11-); Circumstances: Common, +10
+15	Distinctive Features: Furry Horned Man, Very Large; Concealability: 
+	Concealable, 10; Reaction: Always noticed & major reaction, +5
+10	DNPC: Wife (Normal, 8-); Skills: Normal, +0
+15	Hunted: NYPD (11-); Capabilities: As Powerful, 10; Non-combat 
+	Influence : Extensive, +5; Geographical Area: Limited, -5; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Hunted: SHIELD (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Hates his condition, Longs to regain his humanity (Very Common, Strong)
+15	Protective of Wife (Uncommon, Total)
+10	Vengeful (Uncommon, Strong)
+15	Reputation: Monstrous Villain (14-)
+30	Villain Bonus
+
+OCV: 6; DCV: 6 / 5; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 30/10; ED/rED: 28/10
+
+Costs:	Char.:	166	Disad.:	160
+	Powers:	+ 94	Base:	+ 100
+	Total:	= 260	Total:	= 260
+
+Background: Apparently not thrilled with his present condition, the Bison is 
+in crime to make money to get back to normal
+
+Height: 175/210cm (5'9"/6'11"), Weight: 125/250kg (275 lbs/550 lbs), 
+Sex: Male, Age: 30, Race: Altered Human
+
+Appearance: Large, powerfully built humanoid with dark brown fur, a tan 
+underbelly and horns protruding from his head.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

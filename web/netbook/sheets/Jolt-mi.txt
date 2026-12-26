@@ -1,0 +1,154 @@
+Name: Jolt
+
+Val	Char	Cost
+31	STR	21
+28/38	DEX	54
+24	CON	28
+14	BODY	8
+15	INT	5
+15	EGO	10
+18	PRE	8
+16	COM	3
+18	PD	12
+15	ED	10
+6	SPD	12
+11	REC	0
+48	END	0
+42	STUN	0
+
+Characteristic Rolls: STR: 15-, DEX: 15/17-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/14", Swim: 2", Jump: 6/16", Lift: 1838kg
+
+Cost	Powers	END/Roll
+20	+10 DEX; Affects Figured: No: -½; Special Effect: Electricity; Costs 
+        END: -½
+25	Elemental Control (25-pt reserve); Special Effect: Electricity
+a-35	Damage Reduction (Energy, 75% Resistant); Special Effect: Electricity
+b-30	4d6 Energy Blast; Range: 275; Versus: ED; Damage Shield: +½; Reduced 
+        END: Half, +¼; Continuous: +1; Special Effect: Electricity	2
+c-17	10d6 Energy Blast; Range: 0; Versus: ED; Special Effect: Electricity; 
+        No Range: -½; Special Effect: Electricity	5
+5	Power Defense (5 pts)
+16	Running (+8", 14", NC: 28"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 36	3
+8	Modified Characteristic: STR; END: 1; Reduced END: Half, +¼	1
+12	Superleap (+10", 16", NC: 32"); Non-Combat Multiplier: ×2, +0; Non-
+        Combat (MPH): 45; Reduced END: Half, +¼	1
+2       Reduced END: Half, for base Leaping
+8	Armor: Padded costume (4 PD/4 ED); OIF: -½
+2	Flash Defense: Goggles (Sight, 5 pts); OAF: -1
+4	Radio Listen and Transmit: Costume radio.; IIF: -¼
+10	Regeneration (1 BODY/Turn); Regenerate: Standard, +0
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	17-
+3	Breakfall	17-
+4	Fast Strike (OCV +2, DCV +0, 8d6)
+3	Flying Tackle (OCV +0, DCV -1, 6+v/5)
+5	Knowledge Skill: Super heroes	14-
+3	Shadowing	11-
+
+100+	Disadvantages
+5	Distinctive Features: Covered with electricty when using powers; 
+        Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+5	Distinctive Features: Brightly colored costume.; Concealability: 
+        Easily, 5; Reaction: Noticed and Recognizable, +0
+25	Hunted: By authorities and various enemies. (11-); Capabilities: More 
+        Powerful, 15; Non-combat Influence: Extensive, +5; Geographical Area: 
+        Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Insecure about friends motivations. (Common, Moderate)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Psych. Lim.: Must always do the "right" thing. (Uncommon, Strong)
+5	Reputation: Hangs with former criminals. (8-)
+8	Watched: By police, Avengers, etc. (11-); Capabilities: As Powerful, 
+        10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+        -0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 13; DCV: 13; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 22/4; ED/rED: 19/4
+
+Costs:	Char.:	171	Disad.:	88
+	Powers:	+ 220	Base:	+ 100
+			Exp.:	+ 203
+	Total:	= 391	Total:	= 391
+
+
+''Cheer up, Atlas. Things aren't as bad as they seem. We'll get out of this
+you'll see...'' - Kidnapped by aliens and sentenced to die, Jolt never
+gives up hope in Thunderbolts #13 - April 1998.
+
+Real name:  Helen Takahama
+Other known aliases:  Hallie, Holly Tsuruta.  She has 
+ impersonated Flatman of the Lightning Rods and 
+ Joystick of the Masters Of Evil.
+Occupation:  Full time hero.
+Current group affiliation:  The Thunderbolts
+Past group affiliations:  None  
+Major enemies:  Arnim Zola, Masters Of Evil VI. 
+First appearance:  Thunderbolts #1
+Description:  Helen is an atheletic young asian woman.
+ She wears a black body stocking with a yellow and red
+ thunderbolt on the chest and has a set of red plastic
+ eye covers. 
+    
+Explanation of the conversion: The characteristics for Jolt were arrived by
+creating stats for her in the MSH RPG and and using the Champions Plus
+rules from Adventurers Club magazine to convert them. The Dexterity bonus
+power that costs Endurance is based on her ability to go into an overdrive
+mode, but it exhausts her if done for a long while. The Elemental Control
+contains two Energy Blasts. The first is a low power charge she can emit
+from her body when fighting, stinging her opponents whenever she touches
+them or they touch her. The second is a special concentrated attack that
+she releases from her hands. Her high Speed combined with her superleap
+allow her to travel rapidly, as well as fall from great heights unharmed.
+
+History: Hallie moved with her parents from Ojal, California to New York 
+when she was very young. Her parents were killed during the Onslaught 
+incident which claimed the lives of the Avengers, whom she idolized. 
+
+She was captured by the Rat Pack and experimented on by Arnim Zola, which is 
+where she developed her powers. 
+
+After escaping Zola Hallie showed up at the Thunderbolts doorstep
+looking for the Fantastic Four, and informed them that she and dozens of
+children were the subjects of Arnim Zola's cruel experiments. Thinking
+it'd be great PR, the 'Bolts took her along as they went to one of Doctor
+Doom's castles to take Zola down, and when the press got wind of it,
+Meteorite II decided it would serve her purposes to have Jolt on the team.
+Jolt didn't know her new teammates were really the Masters of Evil in
+disguise until the rest of the world (in Thunderbolts #10). While on the
+run from the authorities she and the Thunderbolts faced the Lightning
+Rods, formerly the Great Lakes Avengers, and defeated them (Thunderbolts
+#16). Crimson Cowl III then offered the team the option to join her
+Masters Of Evil, and gave them time to think about it.
+
+With the Thunderbolts, Jolt helped stop a bank robbery in Boulder, Colorado
+and were approached from some kids who escaped from Burton Canyon. They
+reported that an army called the Imperial Forces had taken over the town
+and no one would help. The Thunderbolts infultrated the town and were
+confronted with Charcoal The Burning Man. After allowing themselves to be
+captured in civilian identities, Moonstone II snuck in with their costumes
+and they broke out the other captives and fought Charcoal. During the
+fight the Masters arrived told them they had to make up their minds soon
+about joining them, and Charcoal escaped (Thunderbolts #19).
+
+Note: In the alternate future depicted in A Next #1, Jolt is retired from
+superheroing and has become a full time mother. She is also depicted as a
+former member of the Avengers.
+
+Powers: Arnim Zola had some mercenaries kidnap lots of test subjects in the
+fallout of the Onslaught incident, but only Hallie exhibited some
+"special" property that gave her superhuman powers. According to Techno,
+Hallie absorbs ambient energy to perform extraordinary physical feats.
+Incredibly agile and full of energy, Jolt also seems to be able to express
+her powers in the form of electrical energy seething from her hands and
+eyes.
+
+
+
+---------------------------------------------------------------------------
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                         Last Updated - August, 2000
+

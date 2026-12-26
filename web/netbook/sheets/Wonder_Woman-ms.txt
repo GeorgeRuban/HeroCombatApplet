@@ -1,0 +1,136 @@
+Name: Wonder Woman
+
+Val	Char	Cost
+80	STR	70
+24	DEX	42
+35	CON	50
+14	BODY	8
+18	INT	8
+20	EGO	20
+28	PRE	18
+25	COM	7
+28	PD	12
+25	ED	18
+6	SPD	26
+23	REC	0
+70	END	0
+75	STUN	3
+
+Characteristic Rolls: STR: 25-, DEX: 14-, CON: 16-, INT: 13-, EGO: 13-, PER: 15-
+Run: 6/21", Swim: 2/12", Jump: 16", Lift: 1600 ton
+
+Cost	Powers	END/Roll
+6	Telescopic Sense (Sight, +4 to PER)
+6	Telescopic Sense (Hearing, +4 to PER)
+6	Enhanced Perception (all) (+2 to PER)
+62	MP: Movement (62-pt reserve)
+u-6	25" Flight (NC: 50"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+        112; Reduced END: Half, +¼	2
+u-6	Supersonic Flight (Mach 5, 3,750 MPH); Reduced END: Half, +¼	1
+u-4	Running (+15", 21", NC: 42"); Non-Combat Multiplier: ×2, +0; Non-
+        Combat (MPH): 67; Reduced END: Half, +¼	2
+u-1	Swimming (+10", 12", NC: 24"); Non-Combat Multiplier: ×2, +0; Non-
+        Combat (MPH): 45	2
+ 	
+20	Missile Deflection (All Ranged Attacks, None, OCV 13); Deflect 
+        Attacks: Normal, +0; Deflection Bonus: 5, 10; OCV: 13; OIF: 
+        Braclets: -½
+15	EC: Golden Lasso (40-pt reserve); OAF: Lasso: -1; Independent: -2; 
+        Reduced END: Zero, +½
+a-15	8d6 Entangle (DEF 8); Range: 600; OAF: Lasso: -1; Independent: -2; 
+        Reduced END: Zero, +½	0
+b-15	16d6 Mind Control; Communication: Verbal, +0; OAF: Lasso: -1; 
+        Independent: -2; Reduced END: Zero, +½	0
+18	4d6 RKA (Tiara); Range: 300; OAF: Tiara: -1; Charges: 1, -1¼; 
+        Recoverable Charges: -2 lev	0
+7	E-DM: To Paradise Island; Dimensions: One, +0; Time Travel: None, +0; 
+        Mass Multiplier: ×2, +5; Carrying Mass: 100; OIF: Sandles of Hermes: 
+       -½; Independent: -2	2
+
+Cost	Skills, Talents, Perks	Roll
+3	Animal Handler	11-
+4	AK: Paradise Island	14-
+1	AK: Gateway City	8-
+3	Breakfall	14-
+1	Bureaucratics	8-
+3	Climbing	14-
+3	Combat Sense	13-
+1	High Society	8-
+4	KS: Greek Mythology	14-
+2	KS: Ancient History	11-
+12	Languages
+       (3)	Linguist
+       !(0)	Greek (Native Accent); Literacy: Standard, 0
+       (3)	English (Native Accent); Literacy: Standard, 0
+       (3)	Macedonian (Native Accent); Literacy: Standard, 0
+       (3)	Turkish (Native Accent); Literacy: Standard, 0
+19	Amazonian Fighting Style
+       (5)	Defensive Strike (OCV +1, DCV +3, 16d6)
+       (4)	Martial Block (OCV +2, DCV +2
+       (4)	Martial Escape (OCV +0, DCV +0, STR 95)
+       (3)	Martial Grab (OCV -1, DCV -1, STR 90)
+       (3)	Martial Throw (OCV +0, DCV +1, 16d6+v/5)
+3	Oratory	15-
+3	Paramedic	13-
+5	PERK: Diplomatic Immunity
+5	PERK: Princess
+3	PS: Ambassador	12-
+3	Riding	14-
+3	Stealth	14-
+5	Survival	12-
+1	Tactics	8-
+3	Tracking	13-
+7	Weapon Fam.
+       (2)	WF: Common Melee
+       (2)	WF: Common Missile
+       (2)	WF: Lasso
+       (1)	WF: Quarterstaff
+24	+3 level w/All Combat
+12	+4 level w/Lasso
+10	+2 level w/HTH Combat
+10	+1 level w/Overall Level
+
+100+	Disadvantages
+10	DF: Great Beauty; Concealability: Easily, 5; Reaction: Always noticed 
+        & major reaction, +5
+10	DNPC: Julia Kapatelis (Normal, 11-); Skills: Useful, -5
+15	DNPC: Jenny Kapatelis (Incompetent, 8-); Skills: Normal, +0
+25	HUN: Ares (11-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	HUN: Vandal Savage (8-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+10	HUN: Enchantress (8-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+20	PSY: Loyal to Ideals (Very Common, Strong)
+10	PSY: Overly Trusting (Common, Moderate)
+10	PSY: Unsure of Modern Society (Common, Moderate)
+10	PSY: Protective of Innocents (Common, Moderate)
+10	P-ID: Diana, Princess of Themyscira
+10	REP: Amazon Ambassador (11-)
+15	WAT: The Greek Gods (14-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+20	VUL: Magic (1½× STUN and BODY); Attack: Common, +10
+300	Hero Bonus
+
+OCV: 8; DCV: 8; ECV: 7; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 28/0; ED/rED: 25/0
+
+Costs:	Char.:	282	Disad.:	490
+	Powers:	+ 340	Base:	+ 100
+			Exp.:	+ 32
+	Total:	= 622	Total:	= 622
+
+Height: 181cm (5'11"), Weight: 61kg (134 lbs), Sex: Female, Age: 24
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

@@ -1,0 +1,85 @@
+Name: Atom Smasher
+
+Val	Char	Cost
+40/80	STR	30
+20	DEX	30
+25	CON	30
+15/23	BODY	10
+13	INT	3
+10	EGO	0
+20/60	PRE	10
+14	COM	2
+12	PD	4
+12	ED	7
+5	SPD	20
+13	REC	0
+50	END	0
+48/56	STUN	0
+
+Characteristic Rolls: STR: 17/25-, DEX: 13-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 16", Lift: 6400kg/1600 ton
+
+Cost	Powers	END/Roll
+20	Elemental Control (20-pt reserve)
+a-20	Desolidification	4
+b-20	Growth-8 (×250 mass, ×6.3 height); Mass: 31,750 kg/69,850 lbs; 
+	Height: 1,436.4 cm/47'2"; Extra STR: 40; Knockback Reduction: -8; 
+	Extra BODY: 8; Extra STUN: 8; DCV Penalty: -5; PER Penalty: +5	4
+c-42	Armor (24 PD/24 ED); Scaled to Growth (+3DEF per Levl of Growth): -¼
+d-16	+40 PRE; Scaled to Growth (+3DEF per Levl of Growth): -¼
+
+Cost	Skills, Talents, Perks	Roll
+3	Mechanics	11-
+3	Electronics	11-
+3	Combat Piloting	13-
+2	Air Vehicles
+1	Boats
+2	Ground Vehicles
+2	Contact: Former members of Infinity, Inc.; Usefulness: Normal, +0	11-
+2	Contact: JLA; Usefulness: Normal, +0	11-
+2	Contact: JSA; Usefulness: Normal, +0	11-
+
+100+	Disadvantages
+10	Public Identity: Albert Julian Rothstein
+20	Code Against Killing (Common, Total)
+15	Distinctive Features: Really, really big guy; Concealability: Not 
+	Concealable, 15; Reaction: Noticed and Recognizable, +0
+10	Watched by DEO (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+	Watching: ×½; Punishment: Harsh, 0
+5	1d6 Unluck
+10	Hunted by past Infinity, Inc. Villains (8-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: None, +0; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Dependent NPC - Mom (Normal, 8-); Skills: Normal, +0
+
+OCV: 7; DCV: 7 / 2; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 36/24; ED/rED: 36/24
+
+Costs:	Char.:	146	Disad.:	80
+	Powers:	+ 138	Base:	+ 100
+			Exp.:	+ 104
+	Total:	= 284	Total:	= 284
+
+Height: 228/1436cm (7'6"/47'2"), Weight: 127/31750kg (279 lbs/69,850 lbs), 
+Sex: Male
+Appearance: Eyes: Blue
+Hair: Red
+
+Background: Albert Rothstein inherited his powers from his Grandfather 
+(Cyclotron) and took the name Nuklon. With the sons and daughters of the 
+Justice Society of America (who also inherited powers), they decided to 
+petition the Justice Society for membership. Their membership was denied but 
+together, they formed the super-hero group called Infinity Inc. In recent 
+years, Infinity Inc. was disbanded and Nuklon joined the last incarnation of 
+the Justice League of America which soon fell apart. Recently, Nuklon took on 
+the guise of Atom Smasher in honor of his God-father and joined the new JSA.
+
+Creators: Nuklon created by Roy Thomas - Atom Smasher created by Mark Waid & 
+Alex Ross
+
+===============================================================
+Champions Write-Up by John Desmarais (john.desmarais@attglobal.net).
+Use as you please, but leave this note.
+
+

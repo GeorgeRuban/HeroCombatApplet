@@ -1,0 +1,50 @@
+Name: Flashback
+
+Val	Char	Cost
+10	STR	0
+10	DEX	0
+15	CON	10
+12	BODY	4
+15	INT	5
+11	EGO	2
+15	PRE	5
+14	COM	2
+4	PD	2
+4	ED	1
+3	SPD	10
+5	REC	0
+30	END	0
+25	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 11-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+110	Duplication (10 50-point forms)
+
+Cost	Skills, Talents, Perks	Roll
+9	+3 level w/Coordinated Attacks
+5	Mimicry	12-
+2	Knowledge Skill: Film	11-
+2	Knowledge Skill: Omega Flight	11-
+3	Acting	12-
+3	Oratory	12-
+
+100+	Disadvantages
+15	Watched: Roxxon Oil (14-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+	Watching: ׽; Punishment: Harsh, 0
+15	Secret Identity: Gardner Monroe
+15	Goes into Shock if Duplicate Slain (Uncommon, Total)
+15	Greedy (Common, Strong)
+15	Overconfidence (Very Common, Moderate)
+
+OCV: 3; DCV: 3; ECV: 4; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 4/0; ED/rED: 4/0
+
+Costs:	Char.:	41	Disad.:	75
+	Powers:	+ 134	Base:	+ 100
+	Total:	= 175	Total:	= 175
+
+===============================================================================
+Chad Riley <chadriley01@sprynet.com>

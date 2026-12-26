@@ -1,0 +1,56 @@
+Name: Micro Lad (Lalo Muldron)
+
+Val	Char	Cost
+23 	STR 	13 
+18 	DEX 	24 
+20 	CON 	20 
+13 	BODY	 6 
+15 	INT	 5 
+13 	EGO	 6 
+15 	PRE	 5 
+10 	COM	 - 
+ 8 	PD	 4 
+ 8 	ED	 4 
+ 5 	SPD 	22 
+ 9 	REC	 - 
+40 	END	 - 
+35 	STUN	 - 
+
+Characteristic Rolls: STR: 14-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 5", Lift: 606.5 kg
+
+Cost	Powers	END/Roll
+100 	5 levels of Shrinking, 0 End, Persistant 
+320 	+20 Levels Shrinking, 0 End, Persistant, No growth Momentum (-1/4) 
+40 	15" Flight, 0 End, Invis vs Sight, OIF "Flight Back-pack" 
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Stealth 14-   
+ 15 	3 HTH levels   
+  5 	Def Strike +1 / +3 7d6 Strike 
+  4 	Martial Strike +0 / +2 9d6 Strike 
+  4 	Dodge - / +5 abort 
+  3 	Throw +0 / +1 7d6 + v/5 Strike 
+ 12 	+3 Martial Damage Classes 
+  
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	109   	Disad.:	0
+	Powers:	+ 506 	Base:	+ 100
+			Exp.:	+ 515
+	Total:	= 615  	Total:	= 615
+
+Background: 
+
+He gets really small, which is really expensive relative to how useful it is.
+
+An Imskian patriot, he has a long rivalry with Shrinking Violet. 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

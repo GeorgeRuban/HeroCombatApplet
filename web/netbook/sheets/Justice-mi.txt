@@ -1,0 +1,158 @@
+Name: Justice
+  
+Val	Char	Cost
+10	STR	 0
+14	DEX	12
+20	CON	20
+12	BODY	 4
+13	INT	 3
+14	EGO	 8
+18	PRE	 8
+14	COM	 2
+ 6	PD	 4
+ 6	ED	 2
+ 4	SPD	16
+ 6	REC	 0
+40	END	 0
+27	STUN	 0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+ 5	8 Mental Defense
+	
+95	MP (119),Concentrate(-1/4)	
+ 6-m    15" Flight (Telekinesis),x4 Non-Combat	   3
+ 3-m    11/11 Force Field	    2
+ 7-m    9/9 Force Wall (Telekinesis)						   4
+18-m    44 STR TK (Telekinesis),fine manipulation,Area Effect(+1/2) 11
+
+ 8	4/4 Armor,OIF(-1/2)	
+ 3	Radio XMIT/REC,"Radio tranceiver in suit.",OIF(-1/2)
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Breakfall 12-	
+ 3	Criminology 12-	
+ 3	Grappling Throw	
+ 3	Federal Police Powers	
+ 3	KS: Superhuman trivia. 12-,(INT based)	
+ 5	1 Levels: with all telekinesis.,related group	
+ 3	Oratory 13-	
+ 1	PS: Pro Wrestler 8-	
+ 1	Tactics 8-	
+ 1	TF,Other Air Vehicles	
+	
+
+100+	Disadvantages
+ 5	Distinctive,"Colorful costume.",easily concealable,minor
+10	Distinctive,"Mutant",easily concealable,major
+15	Hunted,"Mutant haters and other enemies.",less powerful,
+	   non-combat influence,harsh,appear 11-
+20	Normal Stats
+ 5	Psych Lim,"In awe of most of his fellow Avengers.",uncommon,
+	   moderate
+10	Psych Lim,"In love with Firestar.",uncommon,strong
+15	Psych Lim,"Protector of the innocent.",common,strong
+20	Psych Lim,"Code vs. killing.",common,total
+10	Public ID,"Vance Astrovic"
+10	Rep,"Former convict turned hero.",occur 8-,extreme
+	   reputation
+10	Unluck,2D6
+10	Watched,"by the U.S. government.",more powerful,non-combat
+	   influence,mild,appear 11-
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 19/13; ED/rED: 19/13  
+
+Costs:	Char.:	79   	Disad.:	140
+	Powers:	+ 171  	Base:	+ 100
+			Exp.:	+ 10
+	Total:	= 250  	Total:	= 250
+
+Real name: Vance Astrovic
+Other known aliases: Manglin John Mahoney, Squire Justice, Marvel Boy II.
+Occupation: Full time hero, former professional wrestler.
+Current group affiliation: Avengers reserve.
+Past group affiliations: Avengers, Queen's Vengeance, New Warriors,
+Unlimited Class Wresting Federation.
+Major enemies: A.I.M., Psionex, Sphinx.
+First appearance: The alternate future version of Vance who joined the
+Guardians of the Galaxy was first seen in Marvel Super Heroes #18.
+Origin: New Warriors Annual #1
+Description: Vance is an athletic man standing 6'1'' tall and weighing 250
+lbs.
+
+History: Vance Astrovic was a latent mutant telekinetic who would
+have probably never realized his powers if not for the fact that he was
+visited by a future version of himself. Major Vance Astro of the Guardians
+of the Galaxy had decided to warn young Vance not to become an astronaut
+like he had and the psychic backlash of meeting his future self activated
+his latent telekinetic abilities. Vance soon ran away to develop and learn
+more about his powers. Of course, he wanted to escape the abuse of his
+father as well. In an attempt to evade a private detective that his
+parents had hired to find him, Vance became a wrestler in the Unlimited
+Class Wrestling Federation under the alias of Manglin John Mahoney. While
+most of his opponents had superhuman strength, Vance used his telekinetic
+bolts to knock down opponents. While wrestling, he teamed up with the
+Thing, who was doing some serious soul-searching of his own. The Thing
+eventually convinced Vance to return to his parents, and his mother
+assured him that his father was attending a therapy program.
+
+Mr. Astrovic continued to abuse his son, and Vance sought refuge in a team
+of super heroes, the Avengers. Ironically, Vance was rejected by his idol,
+Captain America because of his youth. He was recruited by Night Thrasher
+as a founding member of the New Warriors under the name Marvel Boy II and
+met and later fell in love with another Warrior, Firestar.
+
+Finally, the scorn and abuse he received from his father became too much
+for Vance to handle. In a rage of anger, Vance lashed out and accidently
+killed his father. Although Vance was acquitted of first degree murder, he
+was found guilty of negligent homicide and sent to the Vault. At the
+Vault, Vance earned the respect of his overseers as well as that of his
+fellow inmates. He was instrumental in helping solve many conflicts in the
+prison, and helped the guards train in super-powered combat. After he was
+released on parole, he returned to the Warriors, this time as Justice.
+Vance participated in the assault on the home of the Gamesmaster in the
+Alps where the Gamesmaster mind controlled him into attacking Cable,
+Domino and Night Thrasher. Domino knocked him out with a neurological
+scrambler (New Warriors #46). During one time-spanning battle with the
+Sphinx, Vance was sent back in time to discover that his father had been
+abused as a son too. Since then, Vance has strived to end the circle of
+abuse in the world. Justice and the other New Warriors teamed up with the
+Thunderbolts, Heroes For Hire, Spider-Man, Darkhawk, the Swordsman and
+Magdalene in protecting the city from the Elements of Doom II
+(Thunderbolts #8). Justice and Firestar went on to join the Avengers
+together. In a mistaken attempt to rescue Hawkeye from the Thunderbolts he
+battled Jolt and with the Avengers and Thunderbolts battled Dominex
+(Avengers III #12). Alongside Firestar and the Vision II he unsuccessfully
+attempted to subdue Wolverine when he was possessed by an alien and went
+on a rampage (Wolverine #134).
+
+Justice eventually won over his insecurities during the Avengers' battle
+with the robot Ultron.
+
+Vance and Firestar recently took some time off from the Avengers to spend
+time together.
+
+Note: In the alternate time line depicted in New Warriors #11 to #13 Vance
+was a member of the mutant underground lead by Magneto and went by the
+name Marvel Man. In the alternate future where the Guardians of the Galaxy
+come from an alternate version of Vance exists who goes by the name Major
+Vance Astro and sometimes Major Victory II. Vance is in no way related to
+the first Marvel Boy, who was a man who wore the Quantum Bands before
+Quasar III and is now known by the name Blue Marvel. Vance passed his old
+Marvel Boy costume on to a young boy named David Bank, who has tremendous
+potential for super-powers. David became Marvel Boy III.
+
+Trivia: The American Heritage Dictionary defines justice as ''Fair
+treatment and due reward in accordance with honor, standards or law.''
+
+Powers: Vance is a powerful telekinetic with the ability to move great
+weights as well as manipulate fine objects. He can effect a number of
+objects at one time. He can levitate himself and others, allowing flight,
+project psychokinetic blasts, and create force fields for himself and
+others.
+				Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+				    Last Updated - April, 2001

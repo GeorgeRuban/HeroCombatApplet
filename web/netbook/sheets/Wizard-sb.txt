@@ -1,0 +1,68 @@
+Name: Wizard (unrevealed)
+
+Val	Char	Cost	
+15	STR	5
+20	DEX	30
+18	CON	16
+12	BODY	4
+23	INT	13
+14	EGO	8
+20	PRE	10
+8	COM	-1
+8	PD	5
+8	ED	4
+5	SPD	20
+7	REC	0
+36	END	0
+29	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 3", Lift: 200 kg
+
+Cost	Powers	END/Roll
+12	12/12 Armor, OIF
+90	Multipower: 135 active, OIF "Gloves"
+4u	+15 Str, Doesn't Add, 0 End, +10d6 Hand Attack 0 End
+9u	18d6 Energy Blast, 0 End "Power Blast"
+8u	13d6 EB, Armor Piercing, 0 End No KB "Electric Blast"
+9u	18/18 Forcewall, 1 Hex Only (-1/4) 0 End
+	
+9	6 1/2d6 Entangle, 0 End, AoE Hex "Vortex Beam"
+41	19" Flight, x4 non-combat, 0 End, OIF
+81	19" Flight, OIF, Usable vs Others at range, Uncontrolled, Upwards Only
+        (-1/4) 8 ch 1 hour duration "Anti-Grav Disks"
+
+Cost	Skills, Talents, Perks	Roll
+12	Computer Programming, Deduction, Inventor, Security Systems 14-
+6	Mechanics, Electronics 11-
+6	Scientist: Gravitons, Dimensional Physics, Metallurgy 11-
+20	+4 w/Sciences
+20	2 Overall levels
+2	Hobby: Chess 11-
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/8; ED/rED: 20/8
+
+Costs:	Char.:	114   	Disad.:	
+	Powers:	+ 329	Base:	+ 100
+	Total:	= 443	Total:	= 
+
+
+Notes:
+The Wizard throws anti-grav disks at people which adhere and lift them up 
+(eventually out of the atmosphere if not stopped). The reasonably common way to 
+turn off the flight usable against others is to destroy the disks. They have 10 
+def and 1 body. The Wizard likes to put them on difficult-to reach areas (the 
+back). Take the amount the Wiz hits by and make that a negative modifier to the 
+victim's Dex roll. Failure to make the roll means the disk cannot be reached. 
+Powers such as shapeshift, stretching, damage shields or the contortionist 
+skill may come in handy. If you don't have those, you better have Life Support 
+or a friend to help you... 
+
+
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

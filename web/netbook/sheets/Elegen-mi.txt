@@ -1,0 +1,110 @@
+Name: Elegen
+
+Val	Char	Cost
+18/34	STR	8
+20	DEX	30
+19	CON	18
+12/13	BODY	4
+13	INT	3
+13	EGO	6
+18	PRE	8
+10	COM	0
+7	PD	1
+8	ED	4
+4	SPD	10
+10	REC	0
+38	END	0
+37/38	STUN	0
+
+Characteristic Rolls: STR: 13/16-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/21", Swim: 2", Jump: 7", Lift: 303kg/2786kg
+
+Cost	Powers	END/Roll
+5	Elemental Control: Electric Eel (6-pt reserve); Only in Hero ID: -¼
+ a-5	Armor (4 PD/4 ED); Only in Hero ID: -¼
+ b-43	2d6 RKA; Range: 300; Damage Shield: +½; Reduced END: Zero, +½; Only in 
+	Hero ID: -¼	0
+
+3	Extra Limbs: Tenticles (4); Number: 4; Linked (to Shapeshift): -½
+10	5" Flight (NC: 10"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	15; Linked (to Ranged Killing Attack): -½; Reduced END: Zero, +½      0
+7	Growth-1 (×2 mass, ×1.2 height); Mass: 0 kg/0.00 lbs; Height: 0 cm/0"; 
+	Extra STR: 5; Knockback Reduction: -1; Extra BODY: 1; Extra STUN: 1; DCV 
+	Penalty: -1; PER Penalty: +1; Add to Characteristics: Yes; Linked (to 
+	Shapeshift): -½; Reduced END: Zero & Persistent, +1	0
+3	Breathe in Unusual Environment; Linked (to Shapeshift): -½
+24	Running (+15", 21", NC: 42"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 45; Only in Hero ID: -¼	4
+11	Shape Shift (Single Form); Concentrate: ½ DCV, -¼; Extra Time: full 
+	phase, -½; Reduced END: Zero & Persistent, +1	0
+9	+11 STR; Only in Hero ID: -¼	1
+12	Stretching (2", NC: 4); Non-Combat Multiplier: ×2, +0; Only in Hero ID: 
+	-¼; Reduced END: Zero, +½	0
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Breakfall	13-
+4	Fast Strike (OCV +2, DCV +0, 8½d6)
+3	Knowledge Skill: Chronos and Zoaforms.	12-
+4	+2 level w/Fast Strike
+3	Martial Grab (OCV -1, DCV -1, STR 44)
+3	Stealth	13-
+3	Streetwise	13-
+
+100+	Disadvantages
+15	Distinctive Features: Horrifying monster in combat form.; 
+	Concealability: Easily, 5; Reaction: Extreme, +10
+15	Hunted: by anti-Chronos forces. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Overconfident (Common, Strong)
+15	Psych. Lim.: Enjoys his powers. (Common, Strong)
+20	Psych. Lim.: Loyal to Chronos. (Common, Total)
+5	Rivalry: with the Lost Unit and other Hyperzoanoids.; Situation: 
+	Professional, 5; Position: Equal, +0; Rival: NPC, +0
+15	Secret Identity: Corperate bodyguard.
+20	Vulnerability: All mental powers. (2× Effect); Attack: Common, +10
+15	Watched: by the Zoalords. (14-); Capabilities: More Powerful, 15; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+15	Psych. Lim.: Vengeful (Common, Strong)
+
+OCV: 7; DCV: 7 / 6; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 11/4; ED/rED: 12/4
+
+Costs:	Char.:	92	Disad.:	150
+	Powers:	+ 158	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Unrevealed
+Other known aliases: None
+Occupation: Bodyguard
+Current group affiliation: Hyperzoanoid Team 5
+Past group affiliations: None
+Major enemies: Guyver I, Guyver III
+First appearance:
+Origin:
+Description: In combat form Elegen appears to be a large purple humanoid
+eel with tenticles. He stands 6'2'' tall and weighs 606 lbs.
+
+Explanation of the conversion: The two sets of Characteristics represent
+him in human and combat form.
+
+History: This zoanoid type was designed, by Doctor Hamilcal Valkus, with
+the primary purpose of producing massive amounts of bio-electrical energy,
+to give the Hyperzoanoid Team 5 a substantial tactical advantage. Examples
+include the ability to suppliment the Zx-Tole's energy reserves, or
+disable enemy/target power and/or communication systems, or simply
+electricute a given target.
+
+Powers: Like most zoanoids Elegen can change from a human form into that of
+a powerful monster. In his combat form Elegen is able to lift about 3.3
+tons. He can run at about 60 mph. Elegen can generate massive electrical
+discharges on his body, which effect his opponents when he strikes. He has
+a number of tenticle whips. When he generates an electrical charge he can
+fly at 10 mph.
+
+                   Character created by Yoshiki Takaya.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - October, 2001
+

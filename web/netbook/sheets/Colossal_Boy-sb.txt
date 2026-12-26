@@ -1,0 +1,73 @@
+Name: Colossal Boy (Gim Allon)
+
+Val	Char	Cost
+30 	STR 	20 
+20 	DEX 	30 
+23 	CON 	26 
+18 	BODY 	16 
+18 	INT	 8 
+14 	EGO	 8 
+23 	PRE 	13 
+14 	COM	 2 
+20 	PD 	14 
+20 	ED 	15 
+ 5 	SPD 	20 
+11 	REC	 - 
+46 	END	 - 
+47 	STUN	 - 
+
+Characteristic Rolls: STR: 15-, DEX: 13-, CON: 14-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6/36", Swim: 2", Jump: 6", Lift: 1600 kg / 50 kton
+
+Cost	Powers	END/Roll
+112 	15 Levels Growth, 0 End (3,200tons, +75 Str, -15" KB, +15 Bod, 
+	+15 Stun, 32" Tall) 
+ 40 	+30" Running, +2"/level of growth (-1/2) 
+ 20 	+15 pd / +15 ed, +1/level of growth (-1/2) 
+ 20 	1/4 Resistant Physical & Energy Reduction Based on 8 levels of 
+	Growth (-1/2) 
+ 23 	+7 w/HTH OCV, +1/2 levels of growth (-1/2) 
+ 20 	+30 Pre, +2/level of growth (-1/2)   
+ 26 	1/2 End on 105 Str 
+  
+Cost	Skills, Talents, Perks	Roll
+  2 	Weapon Famil: Science Police Weapons 
+  6 	Criminology, Paramedics 13- 
+  4 	KS: Law, Police Proceedure Martial Arts 
+  4 	Martial Strike +0 / +2 +2d6 Strike 
+  5 	Offense Strike -2 / +1 +4d6 Strike 
+  4 	Block +2 / +2 abort 
+  3 	Grab -1 / -1 +10 Str to hold   
+ 10 	1 Overall level 
+ 10 	2 HTH levels 
+  
+ 83 	Flight Ring 
+  4 	Telepathic Earplugs 
+ 11 	Transsuit 
+
+100+	Disadvantages
+
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20(35)/(18); ED/rED: 20(35)/(17)
+
+Costs:	Char.:	172   	Disad.:	
+	Powers:	+ 407  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 579  	Total:	= 579
+
+Background: 
+
+-------------------------------------------------------------------------------
+
+Most of Gim's powers are prorated to his growth, For instance, if he has 6 levels of growth on, he would have +12" running, +6pd/ed, +3 OCV HTH and +12 Presence. 
+
+See Rokk for notes on equipment.
+
+
+-------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

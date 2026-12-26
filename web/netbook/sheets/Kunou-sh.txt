@@ -1,0 +1,60 @@
+Name: Kunou
+
+Val	Char	Cost
+18	STR	8
+30	DEX	60
+25	CON	30
+21	BODY	22
+11	INT	1
+23	EGO	26
+27	PRE	17
+20	COM	5
+7	PD	3
+7	ED	2
+4	SPD	0
+15	REC	12
+50	END	0
+45	STUN	2
+
+Characteristic Rolls: STR: 13-, DEX: 15-, CON: 14-, INT: 11-, EGO: 14-, PER: 11-
+Run: 6", Swim: 2", Jump: 4", Lift: 303kg
+
+Cost	Powers	END/Roll
+7	Elemental Control - kendo powers (15-pt reserve); OAF - bokken: -1
+a-22	2d6 Killing Attack (HTH) (Total 2d6+1); Range: 0; Increased STUN 
+	Multiplier: 2, 1; OAF - bokken: -1	6
+b-18	2d6 Killing Attack (HTH) (Total 2d6+1); Range: 0; Armor Piercing: 1, 
+	+½; Penetrating: +½; Only vs. inanimate objects: -½; OAF - bokken: -1	6
+c-8	Hand-to-Hand Attack (7d6, Total 10½d6); Range: 0; Reduced END: Zero, 
+	+½; OAF - bokken: -1	0
+10	Change Environment (lightning strikes in the distance) (8" rad.); 
+	Effect: Fixed, +0; Only during dramatic soliloquy: -1	2
+
+100+	Disadvantages
+15	Egotist (Very Common, Moderate)
+15	Feels the need to spout bad poetry (Common, Strong)
+10	No apparent sense of humor (Uncommon, Strong)
+15	In Love with 'pigtailed girl' (Ranma) (Common, Strong)
+15	Reputation (14-)
+10	Rivalry with Ranma; Situation: Professional and Romantic, 10; 
+	Position: Equal, +0; Rival: NPC, +0
+5	Rivalry with Ryouga; Situation: Romantic, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+20	Vulnerability: Head hits (glass jaw) (2× STUN); Attack: Common, +10
+48	Clueless Comic Villain Bonus
+
+OCV: 10; DCV: 10; ECV: 8; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 7/0; ED/rED: 7/0
+
+Costs:	Char.:	188	Disad.:	153
+	Powers:	+ 65	Base:	+ 100
+	Total:	= 253	Total:	= 253
+
+Background: 
+
+Writer's Notes:  The HA represents the "flat of the blade".
+
+===========================================================
+Hero System writeup by Sarah Himmel (sd@irony.resnet.upenn.edu)
+
+

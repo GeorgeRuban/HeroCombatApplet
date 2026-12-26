@@ -1,0 +1,78 @@
+Name: Trailbreaker
+
+Val	Char	Cost
+38/53	STR	28
+18	DEX	24
+40	CON	60
+15/18	BODY	10
+18	INT	8
+18	EGO	16
+15	PRE	5
+10	COM	0
+24	PD	16
+24	ED	16
+4	SPD	12
+16	REC	0
+120	END	20
+57/60	STUN	3
+
+Characteristic Rolls: STR: 17/20-, DEX: 13-, CON: 17-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6/12", Swim: 2", Jump: 11", Lift: 4850½kg/38 ton
+
+Cost	Powers	END/Roll
+90	Force Field (30 PD/30 ED); Hardened: ×1, ¼; Area Effect (Radius): 8" 
+	radius, +1; Increased END: ×2, -½	26
+20	Growth-3 (×8 mass, ×2 height); Mass: 0 kg/0.00 lbs; Height: 0 cm/0"; 
+	Extra STR: 15; Knockback Reduction: -3; Extra BODY: 3; Extra STUN: 3; 
+	DCV Penalty: -2; PER Penalty: +2; Reduced END: Zero & Persistent, +1; 
+	Always On: -½	0
+35	3d6 Suppress; Range: 4250; Affect: Single Power, +0; Area Effect (Any 
+	Area): 6 hexes, +1; Increased Area: ×2, +¼; Increased Maximum Range: 
+	×3125, +1¼; Increased END: ×2, -½	10
+12	Running (+6", 12", NC: 24"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 18	2
+2	+5 STR; Doesn't Affect Figured: -½; Only vs. grabs and Entangles: -1; 
+	Only in Truck form: -¼	1
+27	Transformer Package
+55	Multipower (55-pt reserve)
+u-4	8d6 Energy Blast; Range: 300; Versus: PD; Explosion (Extended Area 
+	+0"/DC): +½; Charges: 2, -1½	0
+u-5	11d6 Energy Blast (laser); Range: 275; Versus: ED	5
+
+Cost	Skills, Talents, Perks	Roll
+3	Tactics	13-
+5	+5 level w/Tactics; Only for defensive tactics: -1
+
+100+	Disadvantages
+10	Feelings of inadequacy (Common, Moderate)
+5	Practical joker (Uncommon, Moderate)
+
+OCV: 6; DCV: 6 / 4; ECV: 6; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 54/30; ED/rED: 54/30
+
+Costs:	Char.:	218	Disad.:	15
+	Powers:	+ 258	Base:	+ 100
+			Exp.:	+ 361
+	Total:	= 476	Total:	= 476
+
+Appearance: Trailbreaker is a black Blazer-style truck in his disguised form.
+
+Identifying Quote:  An Autobot's as good as the fuel in his tank.
+
+Background: Trailbreaker makes light of any situation, no matter
+how serious.  Practical joker and cheerleader, but considers himself a 
+liability to Autobots since he consumes the most fuel.  Lacks self-esteem
+and often asks to be left behind.  Often mopes about his handicaps, but his 
+bravery and defensive prowess is unquestioned. 
+
+Powers/Tactics:  Projects nearly impenetrable invisible force-field.  Can jam 
+radio transmissions.  Very slow.
+
+Writer's Notes:  Extra STR in truck form is to represent four-wheel drive.
+
+
+
+========================================================
+Hero System writeup by Tim Lawson (TEL002@acad.drake.edu)
+
+

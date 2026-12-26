@@ -1,0 +1,108 @@
+Name: Hawkman IV
+
+Val	Char	Cost
+23	STR	13
+15	DEX	15
+15	CON	10
+15	BODY	10
+18	INT	8
+18	EGO	16
+20	PRE	10
+18	COM	4
+12	PD	7
+12	ED	9
+4	SPD	15
+8	REC	0
+30	END	0
+35	STUN	0
+
+Characteristic Rolls: STR: 14-, DEX: 12-, CON: 12-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 5", Lift: 606½kg
+
+Cost	Powers	END/Roll
+50	Multipower (75-pt reserve); OIF - Wings: -½
+u-3	25" Flight (NC: 200"); Non-Combat Multiplier: ×8, +10; Non-Combat (MPH):
+	298; Reduced END: Half, +¼; OIF - Wings: -½; OIF - Wings: -½	2
+u-3	75" Gliding (NC: 150"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH):
+	223; OIF: -½; OIF - Wings: -½
+14	Armor (12 PD/12 ED); Activation (Wing coverage): 11-, -1; OIF: -½
+6	Telescopic Sense (Sight, +4 to PER)
+10	4d6 Telepathy; Only vs. Birds: -1	2
+53	Variable Power Pool (Weapon Pool) (40-pt Pool); Control Cost: 20; 
+	Change Only Between Adventures: -½; Restricted Type of Powers 
+	Available (Low Tech Weapons): -½; OAF (Weapons du juer): -1; No Skill 
+	Required for Change: +1
+5	Damage Resistance (Tough Skin) (5 PD/5 ED)
+
+Cost	Skills, Talents, Perks	Roll
+3	Bureaucratics	13-
+3	Criminology	13-
+3	Forensic Medicine	13-
+3	High Society	13-
+3	Oratory	13-
+3	Tactics	13-
+2	Professional Skill: Archeologist	11-
+2	Professional Skill: Thangarian Police	11-
+3	Scientist
+1	Anthropology	11-
+1	Archaeology	11-
+1	History	11-
+3	Linguist
+2	Arabic (Completely Fluent w/accent); Literacy: Standard, 0
+3	Coptic (Native Accent); Literacy: Standard, 0
+3	English (Native Accent); Literacy: Standard, 0
+4	Thangarian (Imitate Dialects); Literacy: Standard, 0
+2	Common Melee Weapons
+2	Common Missile Weapons
+20	Comic Book Martial Arts
+(4)	Punch (OCV +0, DCV +2, 6½d6)
+(5)	Kick (OCV -2, DCV +1, 8½d6)
+(4)	Block (OCV +2, DCV +2)
+(3)	Throw (OCV +0, DCV +1, 4½d6+v/5)
+(4)	Dodge (OCV --, DCV +5)
+5	Use Martial Maneuvers with several Common Melee Weapons; Unarmed 
+	Combat: +5
+10	+2 level w/Group of Attacks - Medieval Weapons
+7	Eidetic Memory; Activation: 14-, -½
+	Simulates having memories of all past lives.
+
+100+	Disadvantages
+15	Secret Identity
+20	Code Against Killing (Common, Total)
+15	In Love with Sheira reincarnated as Kendra Saunder (Common, Strong)
+15	Overdeveloped sense of Justice (Common, Strong)
+15	Reputation (14-)
+
+OCV: 5; DCV: 5; ECV: 6; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 24/17; ED/rED: 24/17
+
+Costs:	Char.:	117	Disad.:	80
+	Powers:	+ 233	Base:	+ 100
+			Exp.:	+ 170
+	Total:	= 350	Total:	= 350
+
+Height: 185cm (6'1"), Weight: 89kg (196 lbs), Sex: Male
+
+Background: Prince Khufu was the discoverer of a crashed Thangarian spaceship.
+Among the wreckage was the mysterious Thangarian Nth Metal.
+
+Carter Hall was an archaeologist who discovered a metal (Nth) that defied 
+gravity. Constructing a harness with wings around this, he created a rigging 
+which would allow him to fly. Prodded by memories of a past life (of Prince 
+Khufu), he constructed a costume and dubbed himself Hawkman. He served in the 
+All-Star Squadron as well as the Justice Society of America. 
+
+Katar Hol (also linked in some way that I haven't yet understood to Prince 
+Khufu) was a Thanagarian policeman who had too strong a sense of justice. He 
+was stripped of everything and left to rot. He managed to survive and help 
+overthrow the corrupt government. He then went to Earth to track down one of 
+the former leaders. 
+
+This write-up is of teh current (2001) Hawkman, newly returned to the pages of 
+JSA, all past lives reintegratred.  I call the Golder Age Hawkman number I, the
+Silver Age Hawkman number II, the horrible post crisis mess is number III 
+(there will be NO writeup of him), and this incarnation number IV.
+
+==========================================================
+Hero System write-up by John Desmarais
+Use as you please, but leave this note attached.

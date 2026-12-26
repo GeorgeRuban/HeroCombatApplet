@@ -35,6 +35,7 @@ function saveSetting(key: string, on: boolean): void {
     // storage unavailable (private mode): just don't remember it
   }
 }
+import { isNetBook, readNetBook } from '../engine/parser/netBook'
 import { LineReader, SamBellParser, toSamBell } from '../engine/parser/samBell'
 
 /** What a fighter's panel shows: the sheet until a fight starts, unless the
@@ -57,6 +58,8 @@ export interface Side {
 function newSide(): Side {
   return { hero: null, source: null, view: 'sheet', strategyIndex: -1, editText: '', editError: null }
 }
+
+const readHeroes = (text: string) => (isNetBook(text) ? readNetBook(text) : new SamBellParser().readAll(text))
 
 export class Arena {
   roster: Hero[] = []
@@ -85,9 +88,9 @@ export class Arena {
     return [...new Set(this.roster.map((h) => h.group))]
   }
 
-  /** Replaces the roster with heroes parsed from Sam Bell text. */
+  /** Replaces the roster with heroes from Sam Bell text or Net Book sheets. */
   loadRoster(text: string): void {
-    const { heroes, error } = new SamBellParser().readAll(text)
+    const { heroes, error } = readHeroes(text)
     this.roster = heroes
     this.loadError = error ? `Stopped reading after ${heroes.length} heroes: ${error.message}` : null
     this.stopAuto()
@@ -98,13 +101,20 @@ export class Arena {
     this.changed()
   }
 
-  /** Adds heroes from more Sam Bell text (e.g. a user's own file). */
-  appendRoster(text: string): number {
-    const { heroes, error } = new SamBellParser().readAll(text)
-    this.roster.push(...heroes)
-    this.loadError = error ? `Read ${heroes.length} heroes, then: ${error.message}` : null
+  /** Adds heroes from the user's own files, of Sam Bell text or Net Book sheets. */
+  appendFiles(files: { name: string; text: string }[]): number {
+    const problems: string[] = []
+    let count = 0
+    for (const { name, text } of files) {
+      const { heroes, error } = readHeroes(text)
+      this.roster.push(...heroes)
+      count += heroes.length
+      if (error) problems.push(`${name}: ${error.message}`)
+      else if (heroes.length === 0) problems.push(`${name}: no heroes found`)
+    }
+    this.loadError = problems.length > 0 ? `Read ${count} heroes, but not everything. ${problems.join('; ')}` : null
     this.changed()
-    return heroes.length
+    return count
   }
 
   setView(side: number, view: View): void {
@@ -240,9 +250,15 @@ export class Arena {
     }
     let h: Hero
     try {
-      const parser = new SamBellParser()
-      parser.defaultGroup = s.source?.group ?? null
-      h = parser.readHero(new LineReader(text))
+      if (isNetBook(text)) {
+        const { heroes, error } = readNetBook(text, s.source?.group)
+        if (error) throw error
+        h = heroes[0]
+      } else {
+        const parser = new SamBellParser()
+        parser.defaultGroup = s.source?.group ?? null
+        h = parser.readHero(new LineReader(text))
+      }
       void new CombatHero(h) // surface power-parsing failures now, not mid-fight
     } catch (e) {
       s.editError = e instanceof Error ? `${e.name}: ${e.message}` : String(e)

@@ -1,0 +1,123 @@
+Name: Hulk
+
+Val	Char	Cost
+70/85	STR	60
+15	DEX	15
+55	CON	90
+17/18	BODY	14
+7	INT	-3
+20	EGO	20
+30	PRE	20
+8	COM	-1
+43/45	PD	29
+43/45	ED	32
+5	SPD	25
+40	REC	30
+110	END	0
+99/100	STUN	19
+
+Characteristic Rolls: STR: 23/26-, DEX: 12-, CON: 20-, INT: 10-, EGO: 13-, PER: 11-
+Run: 6/7", Swim: 2", Jump: 17/30", Lift: 400 ton/3200 ton
+
+Cost	Powers	END/Roll
+158	Gamma Augmented Body
+       (56)	Damage Resistance (45 PD/45 ED); Hardened: ×1, ¼
+       (30)	Damage Reduction (Physical, 50% Resistant)
+       (30)	Damage Reduction (Energy, 50% Resistant)
+       (13)	Density Increase-2 (×4 mass); Mass: 260 kg/572 lbs; 
+                Extra PD: +2; Extra ED: +2; Extra STR: +10; Knockback: -2"; 
+                Reduced END: Zero & Persistent, +1; Always On: -½	0
+       (7)	Growth-1 (×2 mass, ×1.2 height); Mass: 130 kg/286 lbs; Height: 
+                228 cm/7'6"; Extra STR: 5; Knockback Reduction: -1; Extra 
+                BODY: 1; Extra STUN: 1; DCV Penalty: -1; PER Penalty: +1; 
+                Reduced END: Zero & 
+        Persistent, +1; Always On: -½	0
+22	Hardened Defense (45 PD/45 ED); Hardened: 1, ¼
+3	Enhanced Perception (all) (+1 to PER)
+15	Flash Defense (Sight, 5 pts); Hearing: +5; Touch: +5
+10	Lack of Weakness (-10 to Roll)
+19	Life Support
+(10)	Need Not Breathe
+(3)	Life Support: Intense Heat/Cold
+(3)	Life Support: High Radiation
+(3)	Life Support: High Pressure/Vacuum
+3	Mental Awareness
+6	Mental Defense (10 pts)
+10	Power Defense (10 pts)
+2	Running (+1", 7", NC: 14"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 4	1
+38	Superleap (+13", 30", NC: 1920"); Non-Combat Multiplier: ×64, +25; 
+        Non-Combat (MPH): 1,548	3
+115	MP: Strength Effects (115-pt reserve)
+u-11	AE: Cone 17" (up to 23)	11
+u-11	STR  Explosion w/Hole  1/2 Endurance	11
+72	Enrage Bonus
+(22)	+30 STR; Doesn't Affect Figured: -½; Reduced END: Zero, +½; 10 Points 
+        per turn: -½	0
+(20)	+15 REC; 10 Points per turn: -½
+(20)	+30 STUN; 10 Points per turn: -½
+(10)	+3 level w/HTH Combat; +1 Level per Turn: -½
+
+Cost	Skills, Talents, Perks	Roll
+1	AK: American Southwest	8-
+2	CON: Doc Samson; Usefulness: Very, +1	8-
+4	CON: Dr. Strange; Usefulness: Incredibly, +3	8-
+1	KS: Defenders	8-
+1	Survival	8-
+15	+5 level w/Punch, Grab & Haymaker
+10	+1 level w/Overall Level
+
+100+	Disadvantages
+15	AC: When Calm or Sleeping (11-)
+15	AC: Hit by Gamma Rays (14-)
+15	BER: When Enraged for 2 Turns (11-, 11-, Berserk); Circumstances: 
+        Uncommon, +5
+15	DF: Green Monster; Concealability: Easily, 5; Reaction: Extreme, +10
+15	DNPC: Betty Ross (Normal, 11-); Skills: Normal, +0
+15	DNPC: Rick Jones (Normal, 11-); Skills: Normal, +0
+15	ENR: When in Combat for 1 Turn (14-, 8-); Circumstances: Common, +10
+20	HUN: US Government (14-); Capabilities: Less Powerful, 5; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	HUN: Abomination (11-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	HUN: Leader (8-); Capabilities: As Powerful, 10; Non-combat Influence: 
+        Extensive, +5; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; 
+        Punishment: Harsh, 0
+15	PHY: Child-like Mentality (Frequently, Greatly)
+20	PSY: Loves Betty (Common, Total)
+15	PSY: Wants to be away from people (Very Common, Moderate)
+15	PSY: Settles Everything with Force (Very Common, Moderate)
+10	P-ID: Dr. Bruce Banner
+15	REP: Mindless Monster (11-, Extreme)
+5	RIV: Any Brick; Situation: Professional, 5; Position: Equal, +0; 
+        Rival: NPC, +0
+20	VUL: Sonics (2× STUN); Attack: Common, +10
+5	1d6 Unluck
+10	WAT: Avengers (8-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+5	WAT: Doc Samson (8-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Only Watching: 
+        ×½; Punishment: Harsh, 0
+400	Hero Bonus
+
+OCV: 5; DCV: 5 / 4; ECV: 7; Mental Def.: 10; Phases: 3, 5, 8, 10, 12
+PD/rPD: 45/45; ED/rED: 45/45
+
+Costs:	Char.:	350	Disad.:	690
+	Powers:	+ 507	Base:	+ 100
+			Exp.:	+ 67
+	Total:	= 857	Total:	= 857
+
+Height: 190/228cm (6'3"/7'6"), Weight: 65/520kg (143 lbs/1,144 lbs)
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

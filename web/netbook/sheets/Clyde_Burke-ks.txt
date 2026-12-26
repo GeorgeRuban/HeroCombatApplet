@@ -1,0 +1,104 @@
+Name:  Clyde Burke (crime reporter, The Shadow's research analyst)
+
+Val	Char    Cost
+13	STR	 3
+14	DEX	12
+12	CON	 4
+10	BODY    
+18	INT	 8
+11	EGO	 2
+18	PRE	 8
+10	COM	
+ 5	PD	 2
+ 2	ED	
+ 3	SPD	 6
+ 5	REC	
+24	END	
+23	STUN    
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 11-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 2-1/2", Lift: 150 kg
+
+Cost    Powers  END/Roll
+
+
+Cost    Skills, Talents, Perks  Roll
+3	Bureaucratics 13-
+3	Conversation 13-
+3	Deduction 13-
+5	Disguise 12-
+3	Eavesdropping 13-
+3	Persuasion 13-
+5	Shadowing 12-
+3	Streetwise 13-
+3	PS:  Journalism 12-
+2	PS:  Photographer 11-
+2	KS:  The Underworld 11-
+2	KS:  Police Procedures 11-
+2	KS:  Research Methods and Resources 11-
+2	Familiar with Common Melee Weapons
+1	Familiar with Pistols
+3	+1 Level with Pistols
+5	Talent:  Luck 1D6
+3	Talent:  Speed Reading
+1	Perk:  Press Pass
+3	Contact 12-:  Inspector Joe Cardona, NYCPD
+
+
+50+	Disadvantages
+15	Never Gives Up, common, strong
+10	Meticulous, common
+ 5	Newspaper Reporter, easily concealable
+10	Reputation 11-:  That Smart Young Reporter Who Works For That Rag, 
+	The "Classic"
+10	Watched 11-:  The Mob, more powerful
+
+OCV: 5 (6 with Pistols); DCV: 5; ECV: 4; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 3/0; ED/rED: 2/0  
+
+Costs:  Char.:  45	Disad.:  50
+	Powers: + 55	Base:   + 50
+			Exp.:   + 
+	Total:  = 100	Total:  = 100
+
+Background: 
+
+Despite his skill as a crime reporter, Clyde Burke lost his job when his 
+newspaper merged with another.  He was hired by George Clarendon, a wealthy 
+criminologist, to clip crime stories out of national newspapers and analyze 
+the cases.  Unknown to Burke, "Clarendon" was actually The Shadow, and his 
+assignment was an examination of sorts.  After his insightful summaries helped 
+Clarendon break a big case, Burke was contacted by Harry Vincent and recruited 
+as an agent of The Shadow.  He still doesn't know that Clarendon and The Shadow
+are the same man.
+
+The Shadow helped Burke land a job with the "New York Classic," a sleazy 
+tabloid in need of a crime reporter.  While his friends at police headquarters 
+constantly remind Burke that he's capable of greater things, the mismanaged 
+tabloid gives him a freedom of movement he wouldn't have at a respectable 
+paper.  His press pass and his rapport with the police enable him to examine 
+crime scenes and gather inside information.  Burke is a master at gleaning 
+essential information from seemingly endless court documents and library 
+files.  His Deduction skill represents his ability to recognize patterns in 
+seemingly unrelated tidbits of information.  His efforts save The Shadow 
+countless hours of preparation.
+
+Player characters may initially be put off by his employer's reputation, but 
+they will find Clyde Burke to be a competent, serious young man.  He listens 
+more than he speaks, but when Burke does finally ask a question it goes 
+straight to the heart of the matter being discussed.
+
+Height:    cm (5' 6"), Weight:   kg (140 lbs), Sex:    Male, Race: Caucasian
+
+Appearance: 
+
+Burke is wiry man in his mid-twenties with a determined set to his mouth.  He 
+typically sticks his press pass in the band of his fedora and often wears the 
+slacks and vest of his inexpensive suit without the jacket.
+
+Acknowledgement:
+
+Some of the details for this write-up were gleaned from John Olsen's "The 
+Shadow Magazine" web site at http://www.spaceports.com/~deshadow/.
+=====================
+Hero System write-up by Kevin Scrivner

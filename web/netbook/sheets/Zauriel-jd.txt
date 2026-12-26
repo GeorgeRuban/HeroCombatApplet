@@ -1,0 +1,112 @@
+Name: Zauriel
+
+Val	Char	Cost
+50/70	STR	40
+18	DEX	24
+30	CON	40
+20	BODY	20
+30	INT	20
+30	EGO	40
+30	PRE	20
+30	COM	10
+28	PD	18
+15	ED	9
+6	SPD	32
+16/26	REC	0
+60	END	0
+60	STUN	0
+
+Characteristic Rolls: STR: 19/23-, DEX: 13-, CON: 15-, INT: 15-, EGO: 15-, PER: 15-
+Run: 6", Swim: 2", Jump: 14", Lift: 25 ton/400 ton
+
+Cost	Powers	END/Roll
+10	Detect spiritual beings, objects, and events (+0 to PER); Time 
+        Required: Instant, +2; Range: Ranged, +5
+5	Extra Limbs - Wings (1); Number: 1
+10	Mental Defense (16 pts); Add to Total
+10	Damage Resistance (10 PD/10 ED)
+9	Mind Link; Minds: Any One Mind, +15; Number of Minds: 1, +0; Distance:
+        Single Planet, +0; Dimension: Current, +0; Link with: Anyone, +0; 
+        Animals only: Significantly, -¾
+50	4d6 Ego Attack - "Angelic overmind"; Damage Shield: +½; Reduced END: 
+        Zero & Persistent, +1; Linked to Clairsentience: -½; Always On (when 
+        linked to power on): -½	0
+112	Multipower - Angelic Powers (112-pt reserve)
+m-22	5d6 Killing Attack (RKA) "Sonic Cry"; Range: 560; Penetrating: +½	11
+m-22	41" Flight (NC: 5125"); Non-Combat Multiplier: ×125, +30; Non-Combat 
+        (MPH): 11,439	8
+m-22	Clairsentience "Angelic overmind" (Detect); See: Present, +0; 
+        Dimensions: Current, +0; Range: 1,600,000"; Reduced END: Half, +¼	4
+50	Angelic Powersuit; IIF: -¼; Focus Applicability: Personal
+(17)	+20 STR; Doesn't Affect Figured: -½; Reduced END: Zero, +½; IIF: -¼; 
+        Focus Applicability: Personal	0
+(16)	+10 REC; IIF: -¼; Focus Applicability: Personal
+(17)	Armor (7 PD/7 ED); IIF: -¼; Focus Applicability: Personal
+33	3d6 Killing Attack (HTH) "Flaming Sword" (Total 6d6); Range: 0; Armor 
+        Piercing: 1, +½; OAF: -1; Focus Applicability: Personal; Focus 
+        Breakability: Unbreakable	7
+
+Cost	Skills, Talents, Perks	Roll
+3	Scholar
+2	Knowledge Skill: The Supernatural	15-
+2	Knowledge Skill: Magick	15-
+2	Knowledge Skill: Divine technology	12-
+1	Knowledge Skill: Ancient Combat Techniques	11-
+3	Mechanics	11-
+3	Electronics	11-
+30	+6 level w/HTH Combat
+3	Animal Handler	11-
+3	Area Knowledge: The planes of reality beyond our own	15-
+3	Bureaucratics	15-
+2	City Knowledge: The Silver City	11-
+3	Conversation	15-
+7	Oratory	17-
+5	Persuasion	16-
+
+100+	Disadvantages
+15	Distinctive Features: Angel; Concealability: Concealable, 10; 
+        Reaction: Always noticed & major reaction, +5
+10	Watched by "You know who" (8-); Capabilities: More Powerful, 15; 
+        Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only Watching: ×½; Punishment: Harsh, 0
+15	Hunted by Asmodel, King-Angel of the Pax-Dei (8-); Capabilities: More 
+        Powerful, 15; Non-combat Influence: None, +0; Geographical Area: 
+        Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Hunted by Neron, Lord of the Underworld (8-); Capabilities: More 
+        Powerful, 15; Non-combat Influence: Extensive, +5; Geographical Area: 
+        Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+25	Psych: Protective of humans (Very Common, Total)
+10	Psych: Doesn't always understand humans and human cultures (Uncommon, 
+        Strong)
+15	Psych: Want to increase people's awareness of Heaven (Common, Strong)
+
+OCV: 6; DCV: 6; ECV: 10; Mental Def.: 16; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 35/17; ED/rED: 22/17
+
+Costs:	Char.:	273	Disad.:	110
+	Powers:	+ 427	Base:	+ 100
+			Exp.:	+ 490
+	Total:	= 700	Total:	= 700
+
+Background: Active and current member of the JLA. Former Guardian Angel of the
+Eagle Host of Heaven, Zauriel forsook his immortality and assumed human form 
+in order to be with the woman he protected and loved. The angel also knew of 
+the secret plans of Bull angel Asmodel, who sought to destroy the Earth and 
+conquer Heaven. With the aid of the JLA, Zauriel defeated the traitorous 
+angel's and became a member of the Justice League. The guardian of the air 
+observes vigilantly from his lofty fortress Aerie high above Los Angeles. No 
+longer involved with the object of his affections, Zauriel looks at his new 
+post as a way of increasing peoples awareness of Heaven in a world where Evil 
+is all too apparent and visible. 
+
+Height: 200cm (6'7"), Weight: 100kg (220 lbs), Sex: Male, 
+Race: Divine Humanoid
+
+Appearance: Silver hair, and red eye. Pure white skin and huge white feathered
+wings.
+
+=======================================
+Charcter write-up by John Desmarais <john.desmarais@attglobal.net>.  Character
+copywrite and trademark DC Comics
+
+
+

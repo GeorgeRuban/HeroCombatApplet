@@ -1,0 +1,89 @@
+Name: Vector (U-foes)
+
+Val	Char	Cost
+20	STR	10
+20	DEX	30
+40	CON	60
+10	BODY	0
+20	INT	10
+20	EGO	20
+20	PRE	10
+12	COM	1
+10	PD	6
+10	ED	2
+5	SPD	20
+12	REC	0
+80	END	0
+50	STUN	10
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 17-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+25	Elemental Control: Telekinisis (25-pt reserve)
+a-40	Telekinesis: Telekinetic Control (STR 40); Range: 375; Manipulation: 
+        Coarse, +0; Affects All Parts: -¼; Reduced END: Half, +¼	3
+b-22	6d6 Energy Blast: Repulsion; Range: 260; Versus: PD; Damage: Stun Only; 
+        Beam Attack: -¼; Double Knockback: +¾	5
+c-25	Missile Deflection: Repelling (Bullets, None, OCV 12); Deflect Attacks: 
+        At Range, +1; Deflection Bonus: 5, 10; OCV: 12
+d-25	20" Flight (NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+        74; Reduced END: Half, +¼	2
+12	Armor: Toughness (5 PD/5 ED); Only in Hero ID: -¼
+
+Cost	Skills, Talents, Perks	Roll
+3	Bribery	13-
+3	Bureaucratics	13-
+1	Conversation	8-
+1	Deduction	8-
+3	Gambling	11-
+3	High Society	13-
+3	Knowledge Skill: Business/Finance	13-
+2	Knowledge Skill: Business World	11-
+1	Knowledge Skill: Super Powers	8-
+4	Portuguese (Native Accent); Literacy: Standard, 0
+3	Professional Skill: Politician	13-
+2	Professional Skill: Industrialist	11-
+3	Streetwise	13-
+3	Systems Operation	13-
+1	Favor: Political Buddies
+1	Favor: The Master
+1	Contact: Underworld; Usefulness: Normal, +0	11-
+1	Contact: Business Comminity; Usefulness: Normal, +0	11-
+1	Contact: Politician; Usefulness: Normal, +0	11-
+3	Well-Connected
+10	Money (Wealthy)
+5	+1 level w/Business Skills
+15	+3 level w/Elemental Control
+
+100+	Disadvantages
+10	Accidental Change: When Surprised (8-)
+5	Berserk: If Plans Fall Apart (8-, 14-, Enraged Only); Circumstances: 
+        Common, +10
+20	Hunted: SHIELD (11-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: Various Super Teams (8-); Capabilities: As Powerful, 10; Non-
+        combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+10	Watched: The Master (8-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Only Watching, ×½; Punishment: Harsh, 0
+15	Psych. Lim.: Power Hungry (Common, Strong)
+15	Psych. Lim.: Overconfident (Common, Strong)
+20	Psych. Lim.: Revels in Superhuman Abilities (Very Common, Strong)
+10	Reputation: Second Class Supervillian (11-)
+15	Secret Identity: Simon Utrecht
+10	2d6 Unluck
+160	Villain Bonus
+
+OCV: 7; DCV: 7; ECV: 7; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 15/5; ED/rED: 15/5
+
+Costs:	Char.:	179	Disad.:	300
+	Powers:	+ 222	Base:	+ 100
+	Total:	= 401	Total:	= 400
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  
+

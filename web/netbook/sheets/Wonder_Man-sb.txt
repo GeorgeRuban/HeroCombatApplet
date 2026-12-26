@@ -1,0 +1,62 @@
+Name: Wonderman (Simon Williams)
+
+Val	Char	Cost		
+95	STR	80
+29	DEX	57
+93	CON	166
+30	BOD	40
+13	INT	3
+14	EGO	8
+20	PRE	10
+16	COM	3
+50	PD	31
+50	ED	30
+6	SPD	21
+40	REC	6
+186	END	-
+122	STN	-
+
+Characteristic Rolls: STR: 28-, DEX: 15-, CON: 28-, INT: 12-, EGO: 11-, PER: 12-
+Run: 9", Swim: 2", Jump: 18", Lift: 12.5 Kton
+
+Cost	Powers	END/Roll
+7	1 level Density Increase
+47	0 End Str
+50	50/50 resistant pd/ed
+37	50/50 hard resistant
+30	Full Life Support
+10	Flash Def
+10	Power Def
+18	+4d6 Hand Attack, 0 End
+6	+3" Running
+
+36	18" Flight, 0 End, OIF
+4	Radio Listen/Transmit IIF (Avenger's Comm Card)
+
+Cost	Skills, Talents, Perks	Roll	
+1	KS: Business 8-
+1	Famil: Acting 8-
+10	1 Overall level
+4	Radio Listen/Transmit IIF (Avenger's Comm Card)
+5	International Police Powers (Avenger's Clearance)
+
+100+	Disadvantages
+10	Distinctive Features: Glowing Red Eyes (Concealable, Is Noticed)
+10	Psych: Wants to be an actor (com, mod)
+10	Psych: Underconfident (com, mod) (Was "total" when he came back from 
+        the dead)
+10	Public ID
+5	Reputation: Criminal Record (8-)
+20	DNPC: Supporting Cast (Normal, 14-)
+
+OCV: 10; DCV: 10; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 50/50; ED/rED: 50/50
+
+Costs:	Char.:	455   	Disad.:	65
+	Powers:	+ 272  	Base:	+ 100
+	Total:	= 727  	Total:	= 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

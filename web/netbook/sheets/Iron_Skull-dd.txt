@@ -1,0 +1,82 @@
+Name: Iron Skull
+
+Val	Char	Cost
+40 	STR 	30 
+20 	DEX	30 
+30 	CON 	40 
+20 	BODY 	20 
+13 	INT	 3 
+11 	EGO	 2 
+23 	PRE 	13 
+ 6 	COM 	-2 
+20 	PD 	12 
+15 	ED	 9 
+ 4 	SPD 	10 
+14 	REC	 - 
+60 	END	 - 
+55 	STUN	 - 
+
+Characteristic Rolls: STR: 17-, DEX: 13-, CON: 15-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 8", Lift: 6400 kg
+
+Cost	Powers	END/Roll
+15 	Cyborg EC 
+15-a 	+10 PD/ED armor 
+15-b 	1/4 Resistant PD/ED Reduction 
+  
+ 3 	Does Not Age (or ages very slowly) 
+
+15 	Weapons Multipower: 4 shots per slot 
+u-1 	1d6+1 EKA, AE 1 Hex; missiles (only one shown to date) 
+u-1 	2d6 RKA; rifle bullets from forearm barrel 
+u-1 	3d6 NND; gas jet (LS10 defense) 
+u-1 	2d6 Flash, AE 1 Hex; flares 
+  
+ 5 	IR Vision 
+ 3 	Ultrasonic Hearing 
+ 6 	+2 to PER rolls (only sight and sound) 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	PS: Self-maintenance 12- 
+ 3 	KS: Purple Dragon Tong operations (from time as slave) 12- 
+ 3 	+1 with Multipower 
+
+100+	Disadvantages
+10 	Public ID: as Iron Skull, real name unknown 
+15 	Distinctive Features: Blue skin, extensive cyberware 
+20 	Hunted: Purple Dragon Tong (AP, NCI, 11-) 
+ 5 	Reputation: Mysterious WWII era cyborg (8-) 
+10 	Psych: Hunting Purple Dragon (replace by Emotionless when under 
+        thrall) 
+20 	Physical Limitation: Cyborg (only half of BOD taken heals naturally, 
+        needs maintenance, can be controlled by device built into spinal 
+        circuits) 
+50 	Susceptibility: 3d6 BOD and STUN every phase that a spinal unit is 
+        destroyed (BOD done to location, -6 called shot to hit) continues 
+        until unit repaired 
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 30/10; ED/rED: 25/10  
+
+Costs:	Char.:	167	Disad.:	130
+	Powers:	+  90	ase:	+ 100
+			Exp.:	+  27
+	Total:	= 257	Total:	= 257
+
+Background: "Since his first appearance in 1940, much of the origin of Iron 
+Skull is cloaked in mystery. With the added prostesis [sic] to his human body,
+he is believed to be the world's first cyborg. Having disappeared from the 
+public sight for some 25 years, many believed the robotic additions to his 
+body finally killed the human trapped...within. It has now been revealed that 
+Iron Skull was captured by his evil foe, the Purple Dragon, making Iron Skull 
+more robotic, and a slave to their mission." - Protectors Handbook
+
+Freed by Ferret, he has since continued his fight against the Purple Dragon 
+Tong, aided by the advanced weapons and sensor package given him by the 
+Dragon's scientists.
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Dave Van Domelen 
+(dvandom@magnus.acs.ohio-state.edu). Permission granted to duplicate and 
+transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

@@ -1,0 +1,56 @@
+Name: Richard Kent Shakespeare (Impulse)
+
+Val	Char	Cost
+53 	STR 	43 
+33 	DEX 	69 
+30 	CON 	40 
+20 	BODY	20 
+28 	INT 	18 
+20 	EGO 	20 
+20 	PRE 	10 
+18 	COM 	 4 
+40 	PD 	29 
+40 	ED 	34 
+ 8 	SPD 	37 
+17 	REC	 - 
+60 	END	 - 
+62 	STUN	 - 
+
+Characteristic Rolls: STR: 19-, DEX: 16-, CON: 15-, INT: 15-, EGO: 13-, PER: 15-
+Run: 6", Swim: 2", Jump: 11", Lift: 38 ton
+
+Cost	Powers	END/Roll
+30 	30/30 Resistant Pd/Ed 
+76 	38" Flight, 1/2 End [4], Only along surfaces (-1/4) 
+27 	+27" Superleap = 38"   
+20 	N-Ray Vision, can't see though dense matter "X-Ray Vision" 
+30 	+20 vs Visual Range Mods   
+13 	1/2 End Str [3] 
+  
+Cost	Skills, Talents, Perks	Roll
+16 	2 Combat levels 
+ 3 	Scientest
+ 1	Biology 11-
+ 1	Biochemistry 11-
+ 1	Virology 11- 
+ 3 	Paramedics 15- 
+
+100+	Disadvantages
+
+
+OCV: 11; DCV: 11; ECV: 7; Mental Def.: 0; Phases: 2, 3, 5, 6, 8, 9, 11, 12
+PD/rPD: 40/30; ED/rED: 40/30  
+
+Costs:	Char.:	324   	Disad.:	
+	Powers:	+ 221  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 545  	Total:	= 545
+
+Background: 
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

@@ -1,0 +1,105 @@
+Name: Martinex 5
+
+Val	Char	Cost
+25	STR	10
+20	DEX	30
+28	CON	36
+15	BODY	10
+28	INT	18
+14	EGO	 8
+20	PRE	10
+10	COM	 0
+20	PD	15
+40	ED	33
+ 5	SPD	20
+10	REC	 0
+56	END	 0
+39	STUN	 0
+
+Characteristic Rolls: STR: 14-, DEX: 13-, CON: 15-, INT: 15-, EGO: 12-, PER: 15-
+Run: 7", Swim: 2", Jump: 4", Lift: 800 kg
+
+Cost	Powers	END/Roll
+ 7	1 level Density Increase, Always On
+12	Life Support: Temperature, Radiation, Pressure, Disease
+15	Hardened 20/40 defense
+37	Resistant, Hardened 20/40 Defense
+
+75	Multipower: 93.75 Active, Reduced by Range
+u-7	15d6 Energy Blast, 1/2 End [3] No KB "Heat Ray"
+u-7	8d8 NND, 1/2 End [4] "Cold Ray"
+u-7	7 1/2d6 Entangle, 1/2 End [3], 1 Body Only (-1/2) "Ice Sheath"
+	
+2	+1" Running
+
+83	Flight Ring
+4	Telepathic Earplugs
+
+Cost	Skills, Talents, Perks	Roll
+10	Eidetic Memory
+ 3	Lightning Calculator
+ 3	Speed Reading
+ 3	Computer Programming
+ 3	Criminology 18-
+ 3	Cryptography 18-
+ 3	Deduction 18-
+ 3	Inventor 18-
+ 3	Paramedic 18-
+ 3	Electronics 11-
+ 3	Mechanics 11-
+ 3	Scientist
+ 3	Jack of all Trades
+ 1	Science: Medicine 11-
+ 1	Science: Anatomy 11-
+ 1	Science: Xenobiology 11-
+ 1	Science: Chemistry 11-
+ 1	Science: Biochemistry 11-
+ 1	Science: Biophysics 11-
+ 1	Science: Genetics 11-
+ 1	Science: Nuerology 11-
+ 1	Science: Astronomy 11-
+ 1	Science: Astrophysics 11-
+ 1	Science: Thermal Dynamics 11-
+ 1	Science: Mathematics 11-
+ 1	Science: Psychology 11-
+ 1	Science: Sociology 11-
+ 1	Science: Computer Design 11-
+ 1	Science: Vehicle Design 11-
+ 1	Science: Weapon Design 11-
+ 1	Science: Sensor Design 11-
+ 1	Science: Robot Design 11-
+ 1	Science: Encryption 11-
+ 1	Science: Metallurgy 11-
+ 1	Science: Temporal Physics 11-
+ 1	Professional Skills: Astronomer 11-
+ 1	Professional Skills: Surgeon 11-
+ 1	Professional Skills: Psychotherapist 11-
+20	+4 w/Int Skills
+30	+6 w/Sciences
+20	2 Overall levels
+
+100+	Disadvantages	
+20	Psyche Lim: Occasionally blows up the base
+20	Psyche Lim: Occasionally creates mega villains
+ 5	Unusual looks
+ 5	Love: Kara Zor-El (Ultra-Daxamite Girl)
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/20; ED/rED: 40/40
+
+Costs:	Char.:	190	Disad.:	50
+	Powers:	+ 397	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 587	Total:	= 
+
+Background: An amalgamation of Braniac-5 and Martinex. He doesn't wear a 
+transsuit (doesn't need one). 
+
+I'm allowing the 'reduced by range' limitation to be placed on an entangle, 
+and assuming that this causes it to have 1 less Def and one less die worth of 
+body for each range increment. 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

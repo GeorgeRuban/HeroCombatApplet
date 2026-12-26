@@ -1,0 +1,104 @@
+Name: Chameleon Boy (Reep Daggle)
+
+Val	Char	Cost
+20 	STR 	10 
+23 	DEX 	39 
+20 	CON 	20 
+12 	BODY	 4 
+28 	INT 	18 
+15 	EGO 	10 
+20 	PRE 	10 
+10 	COM	 - 
+15 	PD 	11 
+15 	ED 	11 
+ 6 	SPD 	27 
+ 8 	REC	 - 
+40 	END	 - 
+32 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 15-, EGO: 12-, PER: 15-
+Run: 6", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll
+ 30 	1/4 Physical & Energy Reduction 
+ 40 	Shapeshift, Any Form, 0 End, Persistant 
+ 13 	Detect Life Forms, Discriminatory, at Range 
+  
+180 	Multipower 
+ 12-m 	20/20 Armor 
+ 4-m 	50 Clinging STR 
+ 1-u 	Active Sonar 
+ 1-u 	Discrim Smell 
+ 1-u 	+3 Vision 
+ 1-u 	+3 Hearing 
+ 1-u 	IR Vision 
+ 1-u 	UV Vision 
+ 1-u 	Extra Limbs 
+ 1-u 	10pts Flash Def 
+ 8-m 	20" Flight 
+ 4-m 	20" Gliding 
+ 12-m 	40pt HKA @ 0 End 
+ 3-u 	Full Life Support 
+ 4-m 	+10" Running 
+ 6-m 	6" Stretching 
+ 2-m 	+10" Leap 
+ 6-m 	+30 Pre 
+ 1-u 	360 degree Vision 
+ 2-m 	10" Swimming 
+ 1-u 	Tracking Scent 
+ 8-m 	8" 8def Tunneling 
+ 4-m 	+20 Str 
+ 1-u 	Ultrasonic Hearing 
+ 12-m	8 levels Growth 0 End 
+ 24-m	8 levels Shrinking, 0 End 
+  
+ 60 	30pt Cosmic Power Pool, Only to mimic known creatures (-1/2) 
+  
+Cost	Skills, Talents, Perks	Roll
+  3 	Acting 12- 
+  3 	Bribery 12- 
+  3 	Conversation 12- 
+  3 	Streetwise 12- 
+  3 	Bugging, Concealment, Criminology, Cryptography, Deduction, Forensic Medicine, Paramedic, Security Systems, Tracking 15- 
+  6 	Climbing, Stealth 14- 
+  3 	Disguise 11-   
+ 40 	4 Overall levels  
+	Martial Arts (generic) 
+  4 	Punch - +2 +2d6 
+  4 	Block +2 +2 abort 
+  4 	Dodge - +5 abort 
+  3 	Throw 0 +1 str+v/5 
+  4 	Disarm -1 +1 str+10 disarm 
+  
+ 83 	Flight Ring 
+  4 	Telepathic Earplugs 
+ 11 	Transsuit 
+
+100+	Disadvantages
+ 20 	CVK 
+ 10 	Unusual Looks (Very Easily Concealable, Major Prejudice) 
+ 15 	Rep (Durlan) 14- 
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 15/  ; ED/rED: 15/  
+
+Costs:	Char.:	160   	Disad.:	45
+	Powers:	+ 650  	Base:	+ 100
+			Exp.:	+ 665
+	Total:	= 810  	Total:	= 810
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+By mixing & matching multipower slots and the power pool you should be able to 
+simulate most life forms in the galaxy.
+
+See Rokk for notes on equipment.
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

@@ -1,0 +1,74 @@
+Name: Wolfsbane (Rahne Sinclair)
+
+Val	Char	Cost
+25 	STR 	12 
+23 	DEX 	27 
+23 	CON 	22 
+12 	BODY	 3 
+13 	INT	 3 
+11 	EGO 	 2 
+20 	PRE	 8 
+ 6 	COM	 - 
+15 	PD	 9 
+15 	ED	 8 
+ 5 	SPD	18 
+10 	REC	 - 
+46 	END	 - 
+37 	STUN	 - 
+
+Characteristic Rolls: STR: 14-, DEX: 14-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 9/11", Swim: 2", Jump: 5", Lift: 400kg / 800kg
+
+Cost	Powers	END/Roll
+ 2 	Life Support vs Temperature, Only vs Cold (-1/2), OIHID 
+ 4 	Infrared Vision, OIHID 
+ 2 	Ultrasonic Hearing, OIHID 
+ 7 	+3 Per Rolls, OIHID 
+ 5 	+3" Running = 9", OIHID 
+17 	1d6 HKA, +1 Stun, 0 End, Red Pen, No KB, OIHID, "Bite" 
+22 	6d6 Telepathy, Invisible Effect (+1/2), 0 End, Only vs animals (-1), 
+        Only to receive (-1/2), OIHID 
+11 	+3d6 Hand Attack, 0 End, OIHID "Claws" 
+ 3 	Discrim Smell, OIWF 
+ 7 	Tracking Scent, OIWF 
+ 3 	+2" Running = 11", OIWF 
+ 4 	+5 Str, 0 End, Doesn't Add, OIWF 
+ 7 	+5pd/+5ed, OIWF 
+30 	Shapeshift: Two Forms (15pts), 0 End, Persistant 
+ 5 	7pts Mental Defense 
+
+	OIHID: Only in Hero ID (-1/4 limitation)
+	OIWF: Only in Wolf Form (-1/2 limitation)
+
+Cost	Skills, Talents, Perks	Roll
+ 9 	Stealth, Climbing, Breakfall 13-/14- 
+16	2 Combat levels 
+
+100+	Disadvantages
+20 	Hunted: Misc Mutant Haters (AP, NCI, 11-) 
+15 	Psych: Rigid Conservative Moral Code (com, str) 
+20 	Psych: Code vs Killing (com, tot) 
+15 	Psych: Underconfident (com, str) 
+96 	Lon Chaney Bonus 
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 7; Phases: 3, 5, 8, 10, 12
+PD/rPD: 15(20)/0(5); ED/rED: 15(20)/0(5)
+
+Costs:	Char.:	112   	Disad.:	166
+	Powers:	+ 154	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 266	Total:	= 266
+
+In hero ID she has the following additional limitations. She does not get 
+points for them, they are part of the limitation.
+
+ 25 Distinctive Features (not concealable, causes extreme reaction)
+ 15 Phys Lim: Can't Speak (frequent, greatly impairing)
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------
+

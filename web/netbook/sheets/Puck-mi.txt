@@ -1,0 +1,155 @@
+Name: Puck
+
+Val	Char	Cost
+30	STR	20
+18	DEX	24
+21	CON	22
+13	BODY	6
+18	INT	8
+18	EGO	16
+13	PRE	3
+10	COM	0
+8	PD	2
+8	ED	4
+4	SPD	12
+10	REC	0
+42	END	0
+39	STUN	0
+
+Characteristic Rolls: STR: 15-, DEX: 13-, CON: 13-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+7	Elemental Control: Compacted body. (7-pt reserve)
+a-8	Armor (5 PD/5 ED)
+b-8	Damage Reduction (Energy, 25% Resistant)
+c-8	Damage Reduction (Physical, 25% Resistant)
+6	Life Support
+(3)	Life Support: High Pressure/Vacuum
+(3)	Immune to Aging
+10	Mental Defense (14 pts); Add to Total
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Deduction	13-
+3	Federal/National Police Powers
+3	Flying Tackle (OCV +0, DCV -1, 6+v/5)
+4	Killing Strike (OCV -2, DCV +0, 1d6+1 HKA)
+3	Knowledge Skill: Magical Rituals.	13-
+4	French (Native Accent); Literacy: Standard, 0
+3	Japanese (Completely Fluent w/accent); Literacy: Standard, 0
+3	Russian (Completely Fluent w/accent); Literacy: Standard, 0
+3	Lockpicking	13-
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Escape (OCV +0, DCV +0, STR 45)
+3	Martial Grab (OCV -1, DCV -1, STR 40)
+4	Martial Strike (OCV +0, DCV +2, 8d6)
+3	Martial Throw (OCV +0, DCV +1, 6d6+v/5)
+4	Nerve Strike (OCV -1, DCV +1, 2d6 NND)
+3	Paramedic	13-
+3	Simulate Death
+3	Sleight of Hand	13-
+3	Stealth	13-
+3	Streetwise	12-
+3	Takedown (OCV +1, DCV +1, 6d6)
+3	Tracking	13-
+4	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Small Arms
+
+100+	Disadvantages
+5	Distinctive Features: Thick Canadian accent, eh?; Concealability: 
+	Easily, 5; Reaction: Noticed and Recognizable, +0
+10	Distinctive Features: Short muscular man.; Concealability: 
+	Concealable, 10; Reaction: Noticed and Recognizable, +0
+20	Hunted: By various enemies of Alpha Flight. (11-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Humorous (Common, Moderate)
+15	Psych. Lim.: In love with Vindicator II. (Common, Strong)
+5	Reputation: Famous Canadian hero. (8-)
+5	Rivalry: With Guardian.; Situation: Romantic, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+15	Secret Identity: Eugene Judd
+10	2d6 Unluck
+15	Watched: by Dept. H. (14-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6; ECV: 6; Mental Def.: 14; Phases: 3, 6, 9, 12
+PD/rPD: 13/5; ED/rED: 13/5
+
+Costs:	Char.:	117	Disad.:	110
+	Powers:	+ 133	Base:	+ 100
+			Exp.:	+ 40
+	Total:	= 250	Total:	= 250
+
+Real name: Eugene Milton Judd
+Other known aliases: None
+Occupation: Canadian government super agent, former mercenary.
+Current group affiliation: Alpha Flight.
+Past group affiliations: Beta Flight, Army of the Goddess.
+Major enemies: Razer, Master of the World.
+First appearance: Alpha Flight #1
+Origin: Alpha Flight #32
+Description: Eugene is an unusually muscular and short man with brown eyes
+and black hair. He is balled, 3'6'' tall and weighs 225 lbs. He appears to
+be in his late 30's, but is actually over 80 years old!
+
+History: Puck of all the Alphans definitely has the most experience in the
+odd and supernatural. Born in Saskatoon Saskatchewan on the Canadian
+prairie at the turn of the century he went on to a life of adventure and
+mystery as a mercenary working all over the world. At this point in his
+life however he was six feet tall. Becoming well known in his field he was
+commissioned to steal the Black Sword of Baghdad, a mystical blade of
+power. When he took the blade however Judd managed to free the sorcerer
+imprisoned therein. The sorcerer Razer then began to attack Judd but Judd
+trapped the sorcerer inside himself using his own life-force to do so. At
+the end of the encounter Puck was only three and a half feet tall but
+retained all the agility and strength he had had before. With Razer inside
+him Puck became immortal as well not aging at all since the fight though
+he was in constant pain that he had to focus past.
+
+He first became involved with members of Alpha Flight when he aided Weapon
+Alpha and Weapon X in combating Chinook.
+
+Continuing on his life on the edge Puck eventually found himself in jail
+for murder where he was found by James Hudson and recruited into Alpha
+Flight on the condition he never kill again. Puck didn't actually get to
+Alpha Flight until the team was broken up by the government before that he
+had served in Beta Flight, Alpha's training team.
+
+While with the team Puck came in contact with the fire
+fountain of Svartalfheim which released Razer and gave Puck back his
+height and real age. Loki the god of lies then transported him to Tibet
+where he could carry on being an adventurer like before his time with
+Alpha. While there he saw a Buddhist temple being attacked by communist
+Chinese troops and decided to help out. During the fight the head priest
+gave him the option of traveling to other dimensions or helping his old
+friends in Alpha Flight. Puck decided to help his friends and was sent to
+the Dream Queen's dimension. He helped to defeat her but was trapped with
+her in this other dimension. There she tortured him and made him young
+again until she left (Alpha Flight #59-60).
+
+Alpha found Puck yet again while passing through this dimension trying to
+get back to Earth to battle Llan the Sorcerer. With the help of Puck they
+got home but he began to feel horrible. Taken to the hospital with Shaman
+he was abducted by agents of the Master of the World and made a guinea pig
+for his genetic experiments. The twisted form of Puck was found and
+changed back by Sasquatch but the method used left him yet again three
+feet tall. The process however gave him the super powers he had lacked
+before making him super strong and tough (Alpha Flight #87-90).
+
+Puck was among the heroes who were mentally compelled into joining the
+Goddess in her Infinity Crusade (Infinity Crusade #1).
+
+Powers: Puck is bulletproof as well as having enhanced strength. He is an
+exceptionally skilled martial artist and acrobat. He is also experienced
+in deep meditation, able to enter a death-like trance.
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - December, 2001
+

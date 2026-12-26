@@ -1,0 +1,179 @@
+Name:  Flash Gordon
+
+Val	Char    Cost
+20	STR	10
+20	DEX	30
+16	CON	12
+15	BODY    10
+15	INT	 5
+15	EGO	10
+20	PRE	10
+18	COM	 4
+ 8	PD	 4
+ 8	ED	 5
+ 3	SPD	
+ 7	REC	
+24	END	
+33	STUN    
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run:  10", Swim:  7", Jump:   4", Lift: 400 kg
+
+Cost    Powers  END/Roll
+
+20	Luck 4D6
+8	+4" Running (Total 10")
+5	+5" Swimming (Total 7")
+
+Cost    Skills, Talents, Perks  Roll
+
+	Boxing Maneuvers
+4	Block, +2 OCV, +2 DCV, Block, Abort
+4	Cross, +2 DCV, STR+2D6 Strike
+5	Hook, -2 OCV, +1 DCV, STR+4D6 Strike
+	  Wrestling Maneuvers
+5	Choke Hold, -2 OCV, Grab One Limb, 2D6 NND
+4	Escape, +15 STR vs. Grabs
+4	Hold, -1 OCV, -1 DCV, Grab Two Limbs, +10 STR for Holding On
+3	Sacrifice Throw, +2 OCV, +1 DCV, STR Strike, Both Target and Attacker 
+	Fall
+3	Slam, +1 DCV, STR + velocity/5, Target Falls
+
+3	Acting 13-
+3	Breakfall 13-
+3	Climbing 13-
+3	Combat Driving 13-
+3	Combat Piloting 13-
+3	Concealment 12-
+3	Conversation 13-
+3	Disguise 12-
+3	Fast Draw 13-
+3	High Society 13-
+3	Interrogation 13-
+2	AK:  Mongo 11-
+2	CK:  Mingo (Capitol City) 11-
+2	KS:  Boxing 11-
+2	KS:  Mongonese Underground 11-
+2	KS:  Wrestling 11-
+2	PS:  Resistance Leader 11-
+0	Language:  English, native
+4	Language:  Mongonese, idiomatic with literacy
+3	Navigation 12-
+3	Oratory 13-
+3	Paramedics 12-
+3	Persuasion 13-
+3	Riding 13-
+3	Shadowing 12-
+3	Stealth 13-
+3	Survival 12-:  Tropical, Deserts
+3	Systems Operation:  Cosmophone 12-
+3	Tactics 12-
+3	Teamwork 13-
+11	Transport Familiarity:  Riding Animals, Common Motorized Ground 
+	Vehicles, Military Vehicles (all), Railed Vehicles, Science Fiction 
+	and Space Vehicles, Aircraft (all)
+2	Familiar with Common Melee Weapons
+2	Familiar with Small Arms
+2	Familiar with Energy Weapons
+2	Familiar with Emplaced Weapons
+1	Familiar with Rocketship-Mounted Weapons
+16	+2 Levels with All Combat
+6	Talent:  Combat Luck, +3 Resistant PD/ED
+3	Talent:  Lightning Calculator
+5	Talent:  Resistance, +5 to EGO Rolls to Resist Interrogation
+3	Contact 11-:  Prince Barin of Arborea, good relationship
+
+200+    Disadvantages
+
+20	Psychological Limitation:  Chivalrous, common, total
+15	Psychological Limitation:  Loves Dale Arden, common, strong
+15	DNPC 14-:  Dale Arden, normal fiancee, useful skills
+25	Hunted 14-:  Ming the Merciless, more powerful, non-combat influence
+10	Reputation 11-:  Freedom Fighter/Dangerous Subversive
+10	Distinctive Features:  Matinee Idol, easily concealable, attracts 
+	unwanted female attention
+  5	Unluck 1D6
+
+OCV: 7 (9 w/ All Combat); DCV: 7; ECV: 5; Mental Def.:  0; Phases: 4, 8, 12
+PD/rPD:  8/3; ED/rED:  8/3  
+
+Costs:  Char.:  100	Disad.: 100
+	Powers: + 200	Base:   + 200
+			Exp.:   + 
+	Total:  = 300	Total:  = 300
+
+Source:  Alex Raymond, "Flash Gordon," King Features Syndicate, 1934; 
+"Flash Gordon," Universal Pictures, 1936, 13-chapter serial
+
+Background: 
+
+College athlete Flash Gordon and fiancee Dale Arden traveled to the planet 
+Mongo as unwilling companions of eccentric inventor Dr. Hans Zarkov, who forced
+them to help test his experimental rocketship at gunpoint.  Seems the rogue 
+planet was about to collide with the Earth.  The trio crashed and were captured 
+by soldiers of Ming the Merciless, a galactic dictator intent on enslaving the 
+sentient races of Mongo -- and Earth, too, while he was on a roll.  The evil 
+emperor immediately fell in lust with nubile Arden, while his buxom daughter 
+Aura had the hots for gorgeous Gordon.  The pair's working at cross purposes 
+enabled Flash and his associates to escape along with Prince Barin of Arborea, 
+rightful ruler of Mongo.  During a series of misadventures, the foursome 
+encountered other oppressed races such as the winged Hawkmen and the feral 
+Lionmen.  Gordon proved a charismatic leader and clever tactician.  He 
+eventually forged a coalition capable of thwarting Ming's schemes for universal
+conquest.  The Earthlings then headed home in a rocketship confiscated from the
+former overlord's fleet.
+
+Emperor Ming was not so easily defeated, however.  He infested the coalition 
+government with his spies, established a base on Mars, and loosed a genetically
+manufactured plague on Earth.  Gordon, Zarkov, and Arden had to return to Mongo
+several times during the next two decades to counter his plots.  Gordon 
+eventually killed Ming by crashing a rocketship into his palace.  The despot 
+was impaled by the radio antenna on the nose cone of Flash's spacecraft.
+
+Flash Gordon is a classic action hero:  loyal to his comrades, devoted to Dale
+Arden, implacable in his opposition to Ming's tyranny.  He's capable of 
+brilliant strategy but tends to strike first and think later.  He's a gung-ho,
+black-and-white sort of fellow.  He will heartily welcome the player-characters'
+assistance against Ming -- if they can persuade him they're on the level.  
+Gordon has become less trusting after betrayals by Ming's sleeper agents.  He 
+has a knack for turning enemies into allies.  The one thing he won't forgive the
+PCs is any romantic advance toward Dale.
+
+Powers and Abilities:
+
+Gordon is a skilled fighting man, a powerful orator, and a talented military 
+commander.  His most notable gift, however, is his ability to fly or drive 
+almost any alien vehicle after a mere glance at its controls.  He also seems 
+to be about the luckiest man  alive, surviving countless aircraft crashes and 
+battles that should have left him a mangled corpse.  One skill Gordon doesn't 
+have is Computer Programing; despite all its advanced technology, Mongonese 
+civilization never conceived an electronic information storage and retrieval 
+system.  When he pilots a rocketship, Flash plots its course and calculates 
+all those vectors in his head.  He also doesn't have Seduction.  Gordon is 
+mostly unaware of his effect on the opposite sex and can't understand why Dale
+is so jealous.
+
+Disadvantages:
+
+Flash Gordon's weaknesses are largely self-explanatory.  He's noble to a fault,
+which makes him vulnerable to Ming's spies and to the lecherous queen of 
+whatever region of Mongo he happens to be visiting at the moment.  The reason 
+Dale Arden rarely leaves his side -- besides their affection for one another 
+-- is because she knows some scheming femme fatale will inevitably latch onto 
+Flash.  She even stows away aboard his rocketship when he's going into battle.
+Ming searches for Gordon fanatically, and Flash's reputation as the emperor's 
+opponent draws both supporters and fifth-columnists like a magnet.  Only his 
+phenomenal Luck has kept his head from being displayed on the palace gates in
+Mingo.
+
+Height:    cm (6' 3"), Weight:   kg (250 lbs), Sex: Male, Race: Caucasian
+
+Appearance: 
+
+Flash Gordon is the archetypal Strong-Jawed Hero:  cleft chin, gleaming smile, 
+wavy blond hair, manly physique, sex appeal that won't quit even when he wants 
+it to.  Because his hazardous activities as a freedom fighter are  equally 
+dangerous to his wardrobe, Gordon wears no set costume.  He favors form-fitting
+military uniforms and typically carries a saber and a pair of ray guns.
+=========
+Hero System write-up by Kevin Scrivner

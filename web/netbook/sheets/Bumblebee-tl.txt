@@ -1,0 +1,84 @@
+Name: Bumblebee
+
+Val	Char	Cost
+27 	STR	 2 
+18 	DEX 	24 
+28 	CON 	38 
+17 	BODY 	10 
+24 	INT 	14 
+20 	EGO 	20 
+13 	PRE	 3 
+10 	COM 	 0 
+18 	PD 	15 
+22 	ED 	15 
+ 4 	SPD 	12 
+ 8 	REC	 0 
+56 	END	 0 
+37 	STUN	 0 
+  = 153 
+
+Characteristic Rolls: STR: 14-, DEX: 13-, CON: 15-, INT: 14-, EGO: 13-, PER: 12-
+Run: 10", Swim: 7", Jump: 2", Lift: 1055.5 kg
+
+Cost	Powers	END/Roll
+13 	0 END on STR 
+10 	12 PD/ED Damage Resistance; 15- act. 
+13 	Growth (x4 mass, +10 STR, -2" KB; +2 BODY/STUN, -1 DCV, +1 PER 
+	against); 0 END pers., +1; always on 
+12 	+4" running; 0 END 
+ 4 	x2.5 NC on running; car mode only, -1/4; turn mode, -1/4 {120 km/h 
+	noncombat} 
+ 7 	+5" swimming; 0 END 
+74 	+37 sight PER 
+27 	Full Invisibility; 0 END, +1/2; only in traffic, -1/2; 12- activation,
+	-3/4 
+37 	10d6 EB; 0 END, +1/2; OAF laser gun 
+27 	Transformer package 
+ 7 	Density Increase (x2 mass, +5 STR, -1" KB, +1 PD/ED); 0 END, +1/2; 
+	persistent, +1/2; always on, -1/2 
+ 5 	Radio listen/transmit 
+
+Cost	Skills, Talents, Perks	Roll
+11 	Stealth, 17- 
+12 	LS: self-contained, need not excrete 
+ 3 	KS: Autobot/Decepticon tactics (INT based) 
+
+100+	Disadvantages
+15 	Psych: Eager, brave (c,s) 
+10 	Psych: Idolizes "strong" Autobots (c,m) 
+ 5 	Transformer package vuln: x1.5 STUN from magnetic attacks 
+
+OCV: 6; DCV: 5; ECV: 7; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 18/12; ED/rED: 22/12
+
+Costs:	Char.:	  153 	Disad.:	   30
+	Powers:	+ 262	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 415	Total:	= 130
+
+Background: Small, eager, and brave, Bumblebee acts as messenger and spy. Due 
+to his small size, Bumblebee dares to go where others can't and won't. He 
+idolizes the bigger Autobots, especially Optimus Prime and Prowl, and strives 
+to be accepted. 
+
+Identifying Quote:
+"The least likely can be the most dangerous." 
+
+Powers/Tactics:
+He is the most energy efficient and has the best vision of all the Autobots. 
+He can go underwater for reconnaisance and salvage missions. Although 
+physically the weakest Autobot, his stealth more than compensates for this 
+inadequacy. 
+
+Appearance:
+Bumblebee's disguised form is that of a yellow Volkwagen Beetle. 
+
+Writer's Notes:
+The invisibility is to represent the ability that small cars have of being 
+virtually unnoticed. 
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Tim Larson (spock@courtave.net)
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.

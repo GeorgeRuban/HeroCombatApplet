@@ -1,0 +1,96 @@
+Name: Airman
+
+Val	Char	Cost
+15	STR	5
+18	DEX	24
+18	CON	16
+15	BODY	10
+20	INT	10
+14	EGO	8
+22	PRE	14
+12	COM	1
+5	PD	2
+5	ED	1
+4	SPD	12
+7	REC	0
+36	END	0
+36	STUN	4
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+40	20" Flight: Wings + jetpack (NC: 40"); Non-Combat Multiplier: ×2, +0; 
+        Non-Combat (MPH): 60; OIF: -½; Reduced END: Zero, +½	0
+2	x2 Non-combat Multiple for Flight; Charges: 1, -1; Continuing Charges:                 
+        1 Minute, -3 lev; OIF: -½
+20	Multipower: Hydraulic talons (30-pt reserve); OIF: -½
+u-1	+30 STR: STR affects legs; Doesn't Affect Figured: -½; Multipower: 
+        Fixed Slot; OIF: -½	3
+u-2	2d6 HKA (Total 3d6); Range: 0; Versus: PD; Multipower: Fixed Slot; 
+        OIF: -½	3
+u-1	Clinging (Clinging STR +30); Multipower: Fixed Slot; OIF: -½
+20	Armor: Costume (10 PD/10 ED); OIF: -½
+4	Hand-To-Hand Attack: Wings (3d6, Total 6d6); Range: 0; OIF: -½; Limited 
+        Power: Not in conjuction with talons: -½	1
+!4	Stretching (1", NC: 2); Non-Combat Multiplier: ×2, +0; Limited Power: 
+        No NC Multiple: -¼; Limited Power: No manipulation: +0; OIF: -½; 
+        Reduced END: Zero, +½	0
+5	Telescopic Sense: Cowl (Sight, +4 to PER); IIF: -¼
+3	Enhanced Perception: Cowl (Normal Sight, +2 to PER); IIF: -¼
+
+Cost	Skills, Talents, Perks	Roll
+10	+2 level w/aerial combat
+6	+3 level w/sweep with wings
+3	Inventor	13-
+3	Mechanics	11-
+3	Electronics	11-
+3	Navigation	11-
+4	Science: Winged flight	14-
+3	Knowledge Skill: Birds	13-
+1	Boats
+24	Protectors Package
+	(8)  HRRH IIF collar (if playing early adventures, add a 15- Burnout)
+	     (High Range Radio Hearing? Presumably Radio Listen and Transmit?)
+	(3)  Federal Police Powers
+	(1)  Passport
+	(2)  Contact: Phillip Reinhardt, government liason/leader 11-
+	(2)  Contact: President Brian O'Brien 11-
+	(5)  Contribution to the USS Jefferson, the Protectors' base
+	(2)  AK: Washington DC 11-
+	(1)  Familiarity: Team tactics and maneuvers
+
+100+	Disadvantages
+15	Secret Identity: Drake Stevens
+20	Normal Characteristic Maxima
+15	Psych. Lim.: Driven by justice (Common, Strong)
+15	Psych. Lim.: Protective of innocents (Common, Strong)
+10	Psych. Lim.: Loves birds (Common, Moderate)
+5	Psych. Lim.: Uncertain of self, sometime unassertive (Uncommon, 
+        Moderate)
+55	Protectors Package
+        (25)  Hunted: Minions of the Great Question (11-); Capabilities: More
+              Powerful, 15; Non-combat Influence: Extensive, +5; Geographical
+              Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+        (15)  Watched: U. S. Government (14-); Capabilities: More Powerful, 
+              15; Non-combat Influence: Extensive, +5; Geographical Area: 
+              Unlimited, -0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+        (15)  Reputation: Public fully aware or no-kill clause (14-)
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 15/10; ED/rED: 15/10
+
+Costs:	Char.:	107	Disad.:	135
+	Powers:	+ 162	Base:	+ 100
+	Total:	= 269	Total:	= 
+
+Background: Background/Personality:  Drake Stevens inherited his love of birds
+from his father, Edward.  When Drake's father was murdered, Drake devised the 
+Airman costume to bring the criminals to justice, and thereby launching his 
+career as a crimefighter.
+
+Writer's Notes:  No package deal bonus was taken, since I feel those should 
+only be for Heroic level characters.
+
+===============================================================================
+Character write-up by by Dave Van Domelen (dvandom@magnus.acs.ohio-state.edu)

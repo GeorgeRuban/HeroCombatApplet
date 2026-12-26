@@ -1,0 +1,56 @@
+Name: Mist Master (Ye Sti-Tuan)
+
+Val	Char	Cost
+10 	STR	 - 
+18 	DEX 	24 
+15 	CON 	10 
+11 	BODY	 2 
+13 	INT	 3 
+11 	EGO	 2 
+20 	PRE 	10 
+10 	COM	 - 
+10 	PD	 8 
+10 	ED	 7 
+ 4 	SPD 	12 
+ 5 	REC	 - 
+30 	END	 - 
+24 	STUN	 - 
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+67 	Multipower: Gas forms, 100pts, No Rng 
+ 7-u 	4d6 NND Affects Solid, 0 End, AOE Hex 
+ 7-u 	3d6 NND Does Body Affects Solid, 0 End, AOE Hex 
+ 2-u 	1" Radius Change Environment, Variable Effects, Affects Solid, 0 End 
+  
+60 	Desolid, 0 End 
+27 	10" Flight, Invis vs Normal Sight, 0 End, Linked to Desolid 
+20 	Invisibility vs Normal sight, 0 End, Linked to Desolid 
+
+Cost	Skills, Talents, Perks	Roll
+
+
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 10/  ; ED/rED: 10/  
+
+Costs:	Char.:	78   	Disad.:	0
+	Powers:	+ 190  	Base:	+ 100
+			Exp.:	+ 168
+	Total:	= 268  	Total:	= 268
+
+Background: 
+
+Mist Master can turn his body into a variety of gasses. He can sneak around 
+invisibly then turn into posionous or knock-out gas. His desolid form is 
+vulnerable to anything that would effect a volume of gas. 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+

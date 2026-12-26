@@ -1,0 +1,52 @@
+Name: Wing
+
+Val	Char	Cost
+ 15	STR      5
+ 20	DEX     30
+ 15	CON     10
+ 11	BOD      2
+ 18	INT      8
+ 14	EGO      8
+ 15	PRE      5
+ 12	COM      1
+ 8 	PD       5
+ 8 	ED       5
+ 5 	SPD     20
+ 6 	REC      -
+ 30	END      -
+ 27	STN      -
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 13-, EGO: 12-, PER: 13-
+Run: 7", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+ 2 	+1" Running
+
+Cost	Skills, Talents, Perks	Roll
+ 4 	Punch +0 +2 Strike +2d6 = 7d6
+ 4 	Block +2 +2 Block, Abort
+ 3 	Throw +0 +1 Strike +v/5
+ 4 	Dodge - +5 Abort
+ 4 	Disarm -1 +1 Disarm, +10 Str
+ 8 	2 Damage Classes
+
+12 	Breakfall, Climbing, Combat Driving, Stealth 13-
+ 3 	Lang: English
+
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	99   	Disad.:	
+	Powers:	+  44  	Base:	+ 143 (follower)
+	Total:	= 143 	Total:	= 143
+
+
+He's a chauffeaur an the Kung Fu expert Asian sidekick to a newspaper
+owner/crimefighter. What a great idea...
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
+

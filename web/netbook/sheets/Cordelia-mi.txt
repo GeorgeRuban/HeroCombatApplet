@@ -1,0 +1,266 @@
+Name: Cordelia
+
+Val	Char	Cost
+8	STR	-2
+14	DEX	12
+13	CON	6
+11	BODY	2
+13	INT	3
+14	EGO	8
+20	PRE	10
+18	COM	4
+6	PD	4
+7	ED	4
+4	SPD	16
+8	REC	6
+26	END	0
+22	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+15	Clairsentience (Normal Sight, Smell); See: Future, +20; 
+	Dimensions: Current, +0; Range: 225"; Sense: Smell, 5; No Conscious 
+	Control: -2	4
+5	Detect: Money (+0 to PER); Time Required: Instant, +2; Range: Touch, +0
+5	Mental Defense (8 pts); Add to Total
+5	Range: For her detect. (Detect)
+9	6d6 Energy Blast: Stunner, which she keeps in her purse.; Range: 0; 
+	Versus: ED; Damage: Stun Only; Special Effect: Electricity; OAF: -1; 
+	Charges: 6, -¾; No Range: -½	0
+7	1d6 HKA: Axe (Total 1d6+1); Range: 0; Versus: PD; OAF: -1	1
+
+Cost	Skills, Talents, Perks	Roll
+23	Danger Sense (Against All Attacks, Anywhere); Works: Against All Attacks
+	+10; Range: Anywhere, +15; Linked (to Clairsentience.): -½	11-
+15	Luck (3d6)
+10	Resistance (+10 to EGO Rolls)
+3	Acrobatics	12-
+3	Acting	13-
+3	Area Knowledge: Los Angeles area.	12-
+3	Bureaucratics	13-
+3	Contortionist	12-
+3	Conversation	13-
+3	Deduction	12-
+3	Disguise	11-
+5	High Society	14-
+3	Knowledge Skill: Demons & Vampires	12-
+5	Knowledge Skill: Who's who in Hollywood.	14-
+1	Spanish (Basic Conv.); Literacy: Standard, 0
+4	Martial Escape (OCV +0, DCV +0, STR 23)
+3	Oratory	13-
+3	Paramedic	12-
+5	Persuasion	14-
+3	Riding	12-
+3	Security Systems	12-
+3	Seduction	13-
+3	Shadowing	11-
+3	Weapon Familiarities
+(2)	Common Melee Weapons
+(1)	Crossbows
+15	Follower: Phantom Dennis Pearson (1, 75 pts, 0 Disad.); Number: 1, +0; 
+	File Name: Dennis
+
+100+	Disadvantages
+15	DNPC: Clients (Normal, 14-); Skills: Useful, -5
+5	Distinctive Features: Buxom brunette beauty.; Concealability: Easily, 5;
+	Reaction: Noticed and Recognizable, +0
+5	Distinctive Features: Adept; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+20	Hunted: By the forces of darkness. (11-); Capabilities: As Powerful, 10;
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Psych. Lim.: Falls for heroic types. (Uncommon, Moderate)
+15	Psych. Lim.: Nosey (Very Common, Moderate)
+15	Psych. Lim.: Loves her co-workers. (Common, Strong)
+20	Psych. Lim.: Totally honest by nature. (Very Common, Strong)
+1	Other: Quirk - Fashion slave.
+1	Other: Quirk - Loves fabulous L.A. parties.
+1	Other: Quirk - Pretends she's richer then she is.
+1	Other: Quirk - Thinks of Angel as family.
+1	Other: Quirk - Thinks she's a better singer then she is.
+5	Rivalry: With Wesley.; Situation: Professional, 5; Position: Equal, +0;
+	Rival: NPC, +0
+20	Susceptibility: To the use of her precog power. (2d6 STUN/Instant); 
+	Condition: Very Common, +15
+10	Vulnerability: To PRE attacks from the rich. (2× Effect); Attack: 
+	Uncommon, +5
+10	Watched: The Powers That Be (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 6/0; ED/rED: 7/0
+
+Costs:	Char.:	73	Disad.:	150
+	Powers:	+ 177	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Bewitched, Bothered and Bewildered 2.16 - Cordelia: ''I do what I want to
+do and I wear what I want to wear and you know what? I date whoever the
+hell I want to date... no matter how lame he is.''
+
+Real name: Cordelia Chase
+Other known aliases: See the list.
+Occupation: Seer, secretary and private investigator. Former student, sales
+girl, actress and monarch.
+Current group affiliation: Angel Investigations.
+Past group affiliations: Scooby Gang, Sunnydale High School Cheerleaders.
+Major enemies: Wolfram & Hart, formerly the Master and Angel.
+First appearance: Welcome To The Hellmouth 1.01
+Origin:
+Description: Cordelia is a busty 20 year old woman standing 5'7'' tall with
+long, dark hair, hazel eyes and a perfect tan.
+
+
+Explanation of the conversion: Cordelia's most obvious power is her vision,
+which informs her of danger in the future. This power is Uncontrolled, and
+cause her great pain when it kicks in. She has a more controlled power to
+Detect large sums of money nearby, probably a side effect of her visions
+influenced with her desire for great wealth. Cordelia's Resistance
+represents an ability to resist torture which is based on her enduring the
+non-stop vision in the Angel season 1 finale.
+
+History: Cordelia Chase was born in 1981 the only daughter of a wealthy
+family living in Sunnydale, California. She quickly climbed to be the head
+of her social click in her school, and had a tendency to belittle those
+she saw as nerds and outcasts.
+
+In her sophomore year Cordelia met and befriended Buffy Summers, a new girl
+in the school who had moved from Los Angeles. That didn't last long
+though, as Buffy couldn't stand Cordelia's attitude towards her less
+popular schoolmates (Welcome To The Hellmouth 1.01).
+
+Cordelia was commonly hit on by a boy named Jesse Mcnally, but
+she played hard to get. Unluckily she decided to let him dance with her
+the day after he became a vampire, and almost ended up a snack for Jesse
+and his new vampire buddies. Luckily Buffy and friends showed up to fight
+off the creatures, and saved her life (The Harvest 1.02).
+
+After that Cordelia had a tendency to fall into life threatening situations
+regularly, but seemed to pull through unharmed. During her sophomore year
+she tried out and qualified as a cheerleader. This really pissed off
+Catherine Madison, a former cheerleader turned witch who had gone through
+a lot of trouble to become a teen again only to not make the squad.
+Cordelia was cursed with blindness by Catherine, but it took a while to
+take effect. Cordelia was nearly killed when it kicked in while she was
+taking a driving test. Luckily Buffy showed up in time to save her. Buffy
+and friends were able to reverse Catherine's spells. (The Witch 1.03).
+
+She flirted with Owen Thurman, but was unable to gain his
+interested (Never Kill a Boy On The First Date 1.05).
+
+When nightmares started to come true at Sunnydale High Cordelia
+suffered from the worst bad hair day on record and was forced to join the
+chess club (Nightmares 1.10).
+
+Cordelia dated Mitch, and was targeted by Marcie Ross for revenge
+when the unpopular Marcie turned invisible thanks to being ignored by
+everyone in school (Invisble Girl 1.11).
+
+Cordelia was almost sacraficed by a college fraternity to the reptile demon
+Machida, but was saved by Angel, Xander, Rupert Giles and Willow
+Rosenberg. She then went on a date with Jonathan Levinson (Reptile Boy
+2.05).
+
+Cordelia dated Devon, the lead singer of the band Dingo's Ate My Baby, but
+then dumped him because of his lack of attention. She dressed up as a cat
+for a Halloween party in 1997, but ended up spending most of the night
+running away from kids who had turned into their costumes on that night
+thanks to a spell by Ethan Rhane (Halloween 2.06).
+
+When trapped in Buffy's basement by an assassin with
+Xander Harris, a class clown and schoolmate, she started a secret
+relationship with him (What's My Line Part 2 2.10).
+
+Knowledge of Xander and Cordelia's relationship crushed Xander's friend
+Willow when she discovered them kissing in the library (Innocence 2.14).
+
+Cordelia proved to be immune to a love charm cast on her by Amy Madison
+(Bewitched, Bothered and Bewildered 2.16).
+
+She assisted in a binding spell cast by Willow against a spirit
+(I Only Have Eyes For You 2.19).
+
+When Willow attempted to recast the curse that would give Angel a human
+soul, Cordelia assisted her (Becoming Part 2 2.22)
+
+Xander and Cordelia experienced an on-again off-again relationship.
+All went for the best until Cordelia walked in on Willow and Xander making
+out (Lovers Walk 3.08).
+
+When an evil genie tried to grant her a wish nothing happened (The Wish
+3.09).
+
+Cordelia set her sights set on the new Watcher in town, Wesley Wyndam-Price
+(Bad Girls 3.15).
+
+After much anticipation however Wesley and Cordelia just didn't
+spark romantically and decided to go their separate ways after Cordelia
+graduated from high school (Graduation Day Part 2 3.22).
+
+After graduating high school, Cordelia moved to Los Angeles to
+pursue an acting career. She was unable to find work in that field, but
+came across Angel, and helped him start a detective agency, in which she
+manages the daily affairs. There she met Angel's friend Doyle (City Of
+1.01).
+
+Angel, Cordelia and Doyle teamed up to fight a burrower demon
+named Talamour who was jumping into bodies at a local night club (Lonely
+Hearts 1.02).
+
+When Buffy sent the Oz with the magical Gem of Amara to Angel,
+Spike kidnapped Angel and told Cordelia and Doyle to get him the ring if
+they wanted to get Angel back. Cordelia, Doyle and Oz resuced Angel, but
+then Angel decided to destroy the ring because it was too dangerous (In
+The Dark 1.03).
+
+When Melissa Burns came to Angel Investigations because she was
+being stalked by the psychic surgeon Ronald Metzler, Angel, Cordelia and
+Doyle protected her. Ronald was cut into pieces and burried in cement to
+keep him from putting himself back together with his powers. (I Fall To
+Pieces 1.04).
+
+Doyle got into financial trouble with some demons as Cordelia
+was shopping for a new apartment. Angel agreed to help Doyle if he found
+Cordelia a nice place to move into. The place they found ended up being
+haunted by the ghost of Maude Pearson, and as they were exercising the
+ghost some hitmen came looking for Doyle. In the fight the ghost was
+destroyed, although Cordelia got a roommate, the ghost of Dennis Pearson,
+Maude's son who she murdered (Rm w/a Vu 1.05).
+
+When mob big-wig Tony Papazian was captured with Angel's help,
+he hired a sensitivity trainer to throw the L.A.P.D. into chaos. Angel was
+also effected and Cordelia and Doyle had to help him stop Tony while Angel
+got in touch with his emotions (Sense and Sensitivity 1.06).
+
+Cordelia was starting to date about this time, but despite being
+able to attract rich potential boyfriends, she learned to her display she
+wanted something more. She wanted a heroic man. When Doyle saved Cordelia
+from a vampire attack and she became attracted to him. This was blown to
+pieces when Doyle's estranged wife walked back into his life looking for a
+divorse so she could marry someone else. Doyle agreed, despite the fact
+that the other man was an Anomovic demon named Richard Straley. Doyle and
+Angel were invited to the bachelor party, but Doyle barely survived when
+Richard tried to eat Doyle's brain as part of a ceremony to insure a
+successful marriage (Bachelor Party 1.07).
+
+Angel, Cordelia and Doyle helped a group of half demons escaping
+the country who were being hounded by the Scourge. Although she learned
+that Doyle himself was half demon she fineally gave in to her attraction
+to him. Sadly their first kiss was also their last as Doyle sacrificed
+himself to save Cordelia, Angel and all those nearby when a bomb that
+killed anything with human blood was set by the Scourge. Doyle disarmed it
+but died in the process (Hero 1.09).
+
+Cordelia received the gift of visions that allow her to catch
+glimpses of future dangers, passed to her by Doyle before his death, but
+she didn't want the responsibility (Parting Gifts 1.10).
+
+Powers: Cordelia is a seer, who gets visions from the Power That Be. These
+visions lead Angel to who he is supposed to help and warn them of future
+disasters.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)
+

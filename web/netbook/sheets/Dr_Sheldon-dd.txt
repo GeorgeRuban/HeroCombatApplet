@@ -1,0 +1,63 @@
+Name: Dr. Sheldon
+
+Val	Char	Cost
+10 	STR	 - 
+18 	DEX 	24 
+13 	CON	 6 
+12 	BODY	 4 
+20 	INT 	10 
+14 	EGO	 8 
+15 	PRE	 5 
+17 	COM	 3 
+ 4 	PD	 2 
+ 4 	ED	 1 
+ 4 	SPD 	12 
+ 5 	REC	 - 
+26 	END	 - 
+30 	STUN	 6 
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 12-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 2", Lift: 100 kg
+
+Cost	Powers	END/Roll
+45 	3d6 EKA electrical, 0 END, OIF "wrist units" 
+
+Cost	Skills, Talents, Perks	Roll
+ 6 	+2 levels with EKA   
+ 6 	Inventor 14-, Computer Programmer 14- 
+ 6 	Criminology (Crime) 14-, Security Systems 14- 
+ 8 	Systems Operation 14-, +1 to all INT skills 
+ 3 	Electronics 11-, 
+ 9	Weaponsmith: Energy Weapons 14- 
+
+100+	Disadvantages
+15 	Public ID: Doctor Sheldon 
+20 	Hunted: Arrow (MP, 11-) 
+20 	Normal CHA maxima 
+15 	Psych: Sadistic 
+10 	Psych: Treats crime like a game 
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 4/0; ED/rED: 4/0
+
+Costs:	Char.:	 81  	Disad.:	80
+	Powers:	+  83  	Base:	+ 100
+			Exp.:	+ 8
+	Total:	= 164	Total:	= 
+
+Background: Dr. Sheldon's origin is unknown, but she was a frequent foe of 
+Arrow before the Brinkston disaster. In one of his final cases before 
+Brinkston, Arrow accidentally injured a bystander while apprehending her, and 
+when she taunted him about it, nearly beat her to death (her defenses suck on 
+ice). She was put away for life, thereby missing out on Brinkston. Soon after 
+the Protectors reformed, she escaped and went on a spree, eventually drawing 
+Arrow out of retirement (he had quit for a while after killing a child 
+accidentally). He put four arrows through her left arm, as a final warning 
+that she'd better cut this game out...next time it would be for keeps.
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Dave Van Domelen 
+(dvandom@magnus.acs.ohio-state.edu). Permission granted to duplicate and 
+transmit, as long as this note is not removed.
+------------------------------------------------------------------------------
+

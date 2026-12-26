@@ -1,0 +1,113 @@
+Name:  Dynomutt
+
+Val	Char    Cost
+10	STR	
+15	DEX	15
+10	CON	
+10	BODY    
+10	INT	
+14	EGO	8
+10	PRE	
+16	COM	3
+ 4	PD	2
+ 2	ED	 
+ 3	SPD	5
+ 6	REC	4
+20	END	
+20	STUN    
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 11-, INT: 11-, EGO: 12-, PER: 15-
+Run:  15", Swim:  2", Jump:   12", Lift:  100 kg
+
+Cost    Powers  END/Roll
+18	+9" Running (Total 15")
+10	1D6-1 HKA Bite, 2x 1D6-1 with STR
+12	+4 to PER Rolls, All Senses
+ 5	Tracking Scent
+ 5	Discriminatory Smell/Taste
+ 3	Ultrasonic Hearing
+20	Stretching 4", "Telescoping Joints"
+10	Leaping 10" (Total 12"), "Tension-Spring Limbs"
+24	Armor 8 PD/8 ED, "Robot Body"
+
+20	Multipower
+ 2	u-4D6 Entangle, +1/2 adv Takes No Damage From Attack, -1 limit OAF 
+	"Lariat/Bolo Launcher," -1 limit 4 Charges
+ 2	u-Darkness vs. Sight Group, 3" Radius, -1/2 limit Full Phase to 
+	Activate, "Fog Machine," 3 END
+ 2	u-+6D6 with Punch, -1/2 Hand-to-Hand Attack, "Spring-Loaded Boxing 
+	Glove," 3 END
+ 2	u-Flash 4D6 vs. Sight Group, "Strobe Light," 2 END
+
+Cost    Skills, Talents, Perks  Roll
+
+3	Combat Driving:  Falconcar 12-
+3	Computer Programing 11-
+3	Concealment 11-
+3	Criminology 11-
+3	Electronics 11-
+3	Language:  English, fluent with accent
+5	+1 Level with Hand-to-Hand Combat
+
+100+    Disadvantages
+
+20	Unluck 4D6
+15	Physical Limitation:  Absolute Klutz, frequently, greatly
+20	Psychological Limitation:  Must Assist Blue Falcon Whether He Wants The
+	"Help" Or Not, total, common
+15	Psychological Limitation:  Eager to Please, common, strong
+10	Reputation 11-:  Dog Wonder, Nemesis of Evil
+15	Secret ID
+
+OCV: 5 (6 with H-To-H Combat); DCV: 5; ECV: 5; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 4/8; ED/rED: 2/8  
+
+Costs:  Char.:  37	Disad.:  95
+	Powers: + 158	Base:   + 100
+			Exp.:   + 
+	Total:  =	Total:  = 195
+
+Source:  "The Scooby Doo/Dynomutt Hour," Hanna-Barbera, 1976
+
+Identifying Quote:  "Sorry about that, B.F."
+
+Background: 
+
+Radley Crown built Dynomutt to be the ultimate sidekick, a complete crime lab 
+and non-lethal arsenal on four legs.  While the robotic canine is a marvel of 
+animatronic engineering, its advanced artificial intelligence module doesn't 
+perform quite as Crown planned.
+
+Powers and Abilities:
+
+The robot dog's head, tail and limbs are attached by telescoping joints that 
+enable it to stretch 20 feet or more.  The head is equipped with sophisticated 
+sensory devices.  The torso conceals a variety of weapons systems designed to 
+restrain or incapacitate a suspect without harming him.
+
+Disadvantages:
+
+The Dog Wonder is a genuine threat to crime.  In fact, he's a genuine threat, 
+period, possibly the most dangerous being to exist since French police Inspector
+Jacques Clouseu.  His ability to adversely affect the well-being of those around
+him makes the Black Cat's unluck powers seem benign.  Villains may jeer at the 
+Blue Falcon.  They flee in terror from Dynomutt, as well they should.  To make 
+matters worse for his creator, Dynomutt insists on "helping out" even when his 
+assistance is unnecessary or counterproductive.
+
+Height: cm ( ' "), Weight: kg (    lbs), Sex: Male?, Race: Robot Dog
+
+Appearance: 
+
+Dynomutt is a bluish gray Doberman pinscher.  Despite his apparent maturity, 
+he moves with the clumsy energy of a puppy.  He speaks clear English in a 
+voice reminiscent of Disney's Goofy, but only when he and Radley Crown are
+alone or when he is in costume.  As Crown's animal companion he wears a 
+vacant expression and a doggie shirt that looks like a smoking jacket.  As 
+Dynomutt, Dog Wonder, he wears a green domino mask, boots, and cape, a 
+green halter emblazoned with a white letter "D," and a vacant expression.  
+He exudes numerous mechanical devices from various portions of his anatomy 
+and is capable of adopting a bipedal stance to perform certain tasks, 
+although he usually stays on all fours.
+==========
+Hero System write-up by Kevin Scrivner

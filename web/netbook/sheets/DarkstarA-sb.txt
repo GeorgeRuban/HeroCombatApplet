@@ -1,0 +1,59 @@
+Name: Darkstar (Laynia Mallor)
+
+Val	Char	Cost
+15	STR	 5
+20	DEX	30
+15	CON	10
+11	BODY	 2
+13	INT	 3
+11	EGO	 2
+20	PRE	10
+22	COM	 6
+ 8	PD	 5
+ 8	ED	 5
+ 5	SPD	20
+ 6	REC	 0
+30	END	 0
+27	STUN	 0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 200 kg
+
+Cost	Powers	END/Roll
+112	Multipower: Darkforce Control
+u-11	15d6 Energy Blast vs Pd, 0 End
+u-11	4 1/2d6 Entangle, AOE Hexes, 0 End, Dissipates if KO'ed (-1/4)
+u-11	7 1/2d6 Entangle, 0 End, Dissipates (-1/4)
+u-11	5" Flight, Usable by Others x 8 mass, 0 End, x256 non-combat
+u-6	6" T-port, 0 End, x8 mass, x128 non-combat 1 turn delay
+	
+ 77	32" Flight, 0 End, Can't carry any weight (-1/4)
+150	Darkness vs Normal Sight, IR, UV, Hearing Group 8" Radius 0 End
+ 49	25 ED Armor, Usable by Others at Range AOE radius x2 radius (8") 
+	linked w/Darkness, Only vs Heat/Light based attacks (-1)
+ 10	Flash Def
+ 20	N-Ray vision, can't see through anything solid
+
+ 83	Flight Ring
+  4	Telepathic Earplugs
+ 11	Transsuit
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/0; ED/rED: 8/0  
+
+Costs:	Char.:	 98   	Disad.:	
+	Powers:	+ 566	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 664	Total:	= 
+
+Background: An amalgamation of Shadowlass and Darkstar (the Russian mutant in 
+Marvel comics, not the space cops from DC). Combining darkness and darkforce 
+manipulation makes for a pretty tough character. 
+
+Laynia's N-Ray allows her to see without light (pretty amazing, when you think 
+about it) 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

@@ -1,0 +1,82 @@
+Name: Man-Killer
+
+Val	Char	Cost
+43	STR	33
+18	DEX	24
+23	CON	26
+20	BODY	20
+13	INT	3
+10	EGO	0
+20	PRE	10
+16	COM	3
+13	PD	4
+13	ED	8
+4	SPD	12
+14	REC	0
+46	END	0
+54	STUN	0
+
+Characteristic Rolls: STR: 18-, DEX: 13-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6/10", Swim: 2", Jump: 9", Lift: 9½ ton
+
+Cost	Powers	END/Roll
+15	Armor (5 PD/5 ED)
+8	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 12	2
+
+Cost	Skills, Talents, Perks	Roll
+1	Acting	8-
+3	Climbing	13-
+4	Crush (OCV +0, DCV +0, 12½d6)
+4	Fast Strike (OCV +2, DCV +0, 10½d6)
+3	Interrogation	13-
+4	Martial Disarm (OCV -1, DCV +1)
+2	Professional Skill: Bartender	11-
+3	Streetwise	13-
+
+100+	Disadvantages
+5	Distinctive Features: Amazon build.; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+15	Hunted: by authorities. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Occasionally overuses her STR in normal use. 
+	(Infrequently, Slightly)
+15	Psych. Lim.: Becomes angry at men at the drop of a hat. (Common, 
+	Strong)
+15	Psych. Lim.: Overconfident (Very Common, Moderate)
+10	Reputation: Minor villain strong woman. (8-, Extreme)
+15	Secret Identity: Katina Luisa Von Horn
+10	2d6 Unluck
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 18/5; ED/rED: 18/5
+
+Costs:	Char.:	143	Disad.:	90
+	Powers:	+ 47	Base:	+ 100
+	Total:	= 190	Total:	= 190
+
+
+Real name: Katina Luisa Von Horn
+Other known aliases: Wilma
+Occupation: Criminal mastermind.
+Current group affiliation: None
+Past group affiliations: Masters of Evil VI
+Major enemies: Thunderbolts
+First appearance:
+Origin:
+Description: Man-Killer is an attractive woman with an incredibly muscular
+physique and red hair.
+
+History: Man-Killer was one of the original members of
+the Masters of Evil VI lead by the Crimson Cowl III. Although most of that
+group was captured by the Thunderbolts and sent to prison, she escaped
+capture and got work as a bartender, laying low while the heat was on.
+
+Powers: Initially Man-Killer wore an exoskeleton under her costume that
+increased her strength. She seems to have developed superhuman strength
+enabling her to lift at least 10 tons. It is possibly she utilized the
+Power Broker service, but there is no evidence to back this up.
+
+                    Character created by Marvel Comics.
+   Conversion to Champions rules by Mathew R. Ignash - mignash@rust.net.
+                        Last Updated - March, 2001

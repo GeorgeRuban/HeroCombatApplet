@@ -1,0 +1,130 @@
+Name: Clark Kent
+
+Val	Char	Cost
+10/45	STR	0
+10/20	DEX	0
+13/23	CON	6
+10	BODY	0
+18	INT	8
+14	EGO	8
+15	PRE	5
+14	COM	2
+13	PD	4
+9	ED	4
+3/12	SPD	0
+14	REC	0
+46	END	0
+45	STUN	0
+
+Characteristic Rolls: STR: 11/18-, DEX: 11/13-, CON: 12/14-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6/12", Swim: 2", Jump: 9", Lift: 100kg/12½ ton
+
+Cost	Powers	END/Roll
+22	Armor (9 PD/9 ED); Limited Power: Not when near meteor fragments.: -¼
+16	+10 CON; Limited Power: Not when near meteor fragments.: -¼
+24	+10 DEX; Limited Power: Not when near meteor fragments.: -¼
+6	Life Support. Intense Heat/Cold; Iumune to Disease
+4	Power Defense (5 pts); Limited Power: Not when near meteor 
+	fragments.: -¼
+14	Running (+6", 12", NC: 24"); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): 54; Limited Power: Not when near meteor fragments.: -¼; Reduced
+	END: Zero, +½	0
+72	+9 SPD; Limited Power: Not when near meteor fragments.: -¼
+28	+35 STR; Limited Power: Not when near meteor fragments.: -¼	3
+11	N-Ray Vision; Substance: Lead; Concentrate: Throughout & ½ DCV, -½; 
+	Limited Power: Not when near meteor fragments.: -¼
+
+Cost	Skills, Talents, Perks	Roll
+10	Eidetic Memory
+3	Lightning Calculator
+2	Professional Skill: Farmer	11-
+1	Professional Skill: Reporter	8-
+
+100+	Disadvantages
+10	DNPC: Chloe, Pete and Lana. (Normal, 11-); Skills: Useful, -5
+15	DNPC: Parents. (Normal, 11-); Skills: Normal, +0
+20	Hunted: Weirdness magnet. (14-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Has a crush on Lana. (Very Common, Moderate)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+15	Psych. Lim.: Believes in truth, justice, etc. (Common, Strong)
+10	Rivalry: Whitney Fordman; Situation: Romantic, 5; Position: Superior, 
+	+5; Rival: NPC, +0
+15	Secret Identity: Alien
+10	Susceptibility: Meteor fragments. (1d6 STUN/Turn); Condition: 
+	Uncommon, +5
+10	2d6 Unluck
+5	Watched: by parents. (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Only Watching, ×½; Punishment: Mild, -5
+10	Watched: by Lex Luthor (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 1,2,3,4,5,6,7,8,9,10,11,12
+PD/rPD: 22/9; ED/rED: 18/9
+
+Costs:	Char.:	37	Disad.:	150
+	Powers:	+ 213	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+Real name: Clark Kent
+Other known aliases: The Scarecrow
+Occupation: Student and amature journalist.
+Current group affiliation: None
+Past group affiliations: None
+Major enemies:
+First appearance:
+Origin:
+Description: Clark is an attractive teen standing 6'3'' tall with dark
+hair.
+
+Explanation of the conversion: I decided to give Clark two sets of
+Characteristics. The higher ones are his normally, and the lower ones are
+when he his near meteor fragments. I tried to write this page based solely
+on the events of the Smallville television show, and not assume anything
+about the character other then what we see in it. Obviously Clark is only
+susceptible to the meteor fragments that arrived in Smallville the same
+time he did.
+
+History: The boy known today as Clark Kent arrived as a young
+child in a rocket that crashed on the farm of Martha and Jonathan Kent
+years ago during a meteor shower. The Kents adopted and raised the boy as
+their own naming him Clark. Little Clark displayed incredible strength and
+speed, but his parents were able to teach him to hide his gifts from
+others, worrying they would ask about his true origin.
+
+Clark currently attends Smallville High, where he works in the school
+paper. While there he has started to investigate strange happenings in
+Smallville linked to the meteor shower, and has made good friends with
+Chloe Sullivan and Pete Ross. Clark developed a crush on schoolmate Lana
+Lang, but she is dating school jock Whitney Fordman. Clark has recently
+learned that he is developing strange powers and that the meteor fragments
+weaken him, but he keeps this a secret from all except his parents.
+
+After Clark's parents told him the truth of his origin Clark developed a
+guilt over the all the bad things that have happened in Smallville because
+of the meteors. He does his best to make things better. Clark saved the
+wealthy Alexander "Lex" Luthor from a car crash, and since then Lex has
+tried to help Clark, while being suspicious of Clark's abilities.
+
+Trivia: On the Smallville television show, the part of Clark Kent is played
+by actor Tom Welling.
+
+Powers: Clark is an alien. Although he appears human he has powers beyond
+those of mortal men. He has great strength, enabling him to lift cars with
+ease. He can move so quickly he is a blur to others and can resist most
+conventional physical damage. He has displayed the ability to see through
+objects and has at least a small level of telescopic vision. Clark is also
+capable of making lightning fast calculations rivaling that of a computer
+and has a photographic memory. His powers seem to be increasing with age,
+and it is possible he will discover other abilities as he grows up. Clark
+once dreamed he was flying and woke up floating over his bed, but he
+cannot control that ability.
+
+Clark is diminished by the presence of meteor fragments from the shower
+that accompanied his crash, which sadly litter the ground in Smallville.
+
+Conversion by Mathew R. Ignash - February, 2002 (mathewignash@comcast.net)

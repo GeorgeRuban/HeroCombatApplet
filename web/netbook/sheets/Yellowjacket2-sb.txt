@@ -1,0 +1,61 @@
+Name: Yellowjacket (Rita DeMara)
+
+Val	Char	Cost
+15 	STR	 5 
+23 	DEX 	39 
+15 	CON 	10 
+10 	BODY	 - 
+13 	INT	 3 
+11 	EGO	 2 
+18 	PRE	 8 
+22 	COM	 6 
+ 8 	PD	 5 
+ 8 	ED	 5 
+ 5 	SPD 	17 
+ 6 	REC	 - 
+30 	END	 - 
+26 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 14-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+112 	7 levels shrinking, 0 End Persistant, IIF 
+ 16 	10" Flight [2], IIF 
+ 22 	+30 Str, 0 End, Does Not Add to figured, Based on Shrinking   
+ 60 	12d6 Energy Blast, 0 End, No KB, IIF 
+ 12 	+4d6 Energy Blast, 0 End, Based on Shrink, No KB, No Range, IIF   
+  6 	3/3 Armor, OIF 
+  4 	6pts Flash Def, OIF 
+
+Cost	Skills, Talents, Perks	Roll
+  3	Computer Programming 12-
+  3	Security Systems 12-   
+ 20 	2 Overall levels 
+
+100+	Disadvantages
+ 20 	Psych: Reluctant to use shrinking power (VC, str) 
+ 20 	Psych: Heart of Gold (not very evil) (VC, str) 
+218 	Marvel's Answer to Insect Queen Bonus 
+ 
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 11/2; ED/rED: 11/3  
+
+Costs:	Char.:	100   	Disad.:	258
+	Powers:	+ 258  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 358  	Total:	= 358
+
+Background: 
+
+Rita stole one of Dr. Pym's Yellowjacket costumes and modified it for her own 
+use. She had a short not particularly successful career as a criminal, then 
+reformed during Acts of Vengeance and eventually took off to the future and 
+was in the Guardians of the Galaxy for quite awhile. She returned to the 
+present and was immediately killed to let people know that The Crossing is a 
+Major Event (tm). I think she had potential, I'm sorry to see her gone.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

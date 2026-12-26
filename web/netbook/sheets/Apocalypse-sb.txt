@@ -1,0 +1,72 @@
+Name:  Apocalypse
+
+Val	Char	Cost
+ 80 	STR	 70 
+ 20 	DEX	 30 
+ 63 	CON 	106 
+ 25 	BODY	 30 
+ 28 	INT	 18 
+ 23 	EGO	 26 
+ 25 	PRE	 15 
+  6 	COM	 -2 
+ 40 	PD	 24 
+ 40 	ED	 27 
+  5 	SPD	 20 
+ 29 	REC	  0 
+126 	END	  0 
+ 97 	STUN	  0 
+ 
+Characteristic Rolls: STR: 25-, DEX: 13-, CON: 22-, INT: 15-, EGO: 14-, PER: 15-
+Run: 6", Swim: 2", Jump: 16", Lift: 1600ton
+
+Cost	Powers	END/Roll
+20 	20/20 Resistant Pd/Ed 
+60 	1/2 Physical & Energy Damage Reduction 
+30 	Life Support: Full 
+ 5 	Flash Def 
+10 	Power Def 
+10 	Lack of Weakness 
+20 	25pts Mental Def 
+20 	1/2 End Cost Str [4] 
+90 	Multipower: Body Control 
+ 3-u 	4 Levels Growth, 0 End 
+ 3-u 	4 Levels Density Increase, 0 End 
+ 3-u 	+20pd Armor 
+ 3-u 	+20ed Armor 
+ 3-u 	4" Stretching, 0 End 
+ 3-u	 +6d6 Hand Attack, 0 End 
+ 3-u 	Shapeshift-Any Form [3] 
+ 1-u 	+5" Running 
+ 1-u 	+10" Swimming 
+ 1-u 	+10 Pre 
+ 1-u 	30 Str Clinging 
+
+Cost	Skills, Talents, Perks	Roll  
+ 3 	Scientist
+ 1	Biology 11- 
+ 1	Biochemisty 11- 
+ 1	Genetics 11- 
+ 1	Mutation 11- 
+ 1	Cybernetics 11- 
+ 1	Celestial Technology 11- 
+16 	Universal Translator, Human Languages Only (-1/2) 17- 
+ 3 	Inventor 11- 
+ 3	Paramedics 11- 
+ 3	System Operation 11- 
+50	5 Overall levels 
+
+OCV: 7; DCV: 7; ECV: 8; Mental Def.: 25; Phases: 3, 5, 8, 10, 12
+PD/rPD:   /  ; ED/rED:   /  
+
+Costs:	Char.:	  364	Disad.:	
+	Powers:	+ 374 	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 738  	Total:	= 
+
+Background: 
+This guy started out as a kind of boring X-Factor bad guy. Now we are supposed
+to believe he is one of the most dangerous villains in the world. 
+------------------------------------------------------------------------------
+Write-up copyright © 1998 by Sam Bell(sam@shonen.Eng.Sun.COM). Permission 
+granted to duplicate and transmit, as long as this note is not removed.
+

@@ -1,0 +1,128 @@
+Name: Hussar
+
+Val	Char	Cost
+25	STR	15
+25	DEX	45
+25	CON	30
+12	BODY	4
+18	INT	8
+11	EGO	2
+18	PRE	8
+12	COM	1
+10	PD	5
+10	ED	5
+5	SPD	15
+10	REC	0
+50	END	0
+50	STUN	12
+
+Characteristic Rolls: STR: 14-, DEX: 14-, CON: 14-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6/8", Swim: 2", Jump: 5/10", Lift: 800kg
+
+Cost	Powers	END/Roll
+55	Imperial Guard Flight Ring; IIF: -¼
+(3)	Radio Hearing
+(20)	Mind Link: Other Guardsmen/Tactical Command; Minds: Related Group, +10; 
+        Number of Minds: 32, +25; Distance: Any, +5; Dimension: Current, +0; 
+        Link with: Those with Mind Link, -1
+(20)	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 37	2
+(3)	Absolute Time Sense
+(3)	Bump of Direction
+(20)	Universal Translator	13-
+33	Multipower: Nero-Whips (50-pt reserve); OIF: -½
+u-3	10d6 Energy Blast: Lasherstrikes; Range: 250; Versus: PD; OIF: -½	5
+u-3	4d6 Entangle:  (DEF 4); Range: 250; Entangle Damage: Entangle and 
+        Target Both Take Damage, +¼; OIF: -½	5
+u-3	3d6+1 HKA: NecroLash (Total 5d6); Range: 0; OIF: -½	5
+u-3	4d6 Energy Blast: Neuro Stunning; Range: 250; Versus: ED; Attack vs. 
+        Limited Defense: +1½; OIF: -½	5
+	Defense is Mental Defense
+u-1	Stretching (2", NC: 4); Non-Combat Multiplier: ×2, +0; Only for 
+        Grabing/pressing: -¼; OIF: -½	1
+u-1	Swinging (+10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 37; OIF: -½	2
+13	Armor (7 PD/7 ED); Hardened: ×1, ¼; Activation: 14-, -½; OIF: -½
+9	Running (+2", 8", NC: 32"); Non-Combat Multiplier: ×4, +5; Non-Combat 
+        (MPH): 15	2
+5	Superleap (+5", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-
+        Combat (MPH): 19	1
+
+Cost	Skills, Talents, Perks	Roll
+20	Imperial Guardsman Training/Perks (18)
+(1)	Paramedic	8-
+(5)	Imperial Guardsman
+(5)	Money (Well Off)
+(3)	Interrogation	13-
+(2)	Knowledge Skill: Imperial Guard 	11-
+(2)	Knowledge Skill: Shi'ar Law	11-
+3	Acrobatics	14-
+3	Breakfall	14-
+3	Climbing	14-
+8	+1 level w/All Combat
+20	+4 level w/Whips
+10	+2 level w/HTH Combat
+3	Contortionist	14-
+2	Knowledge Skill: poisons	11-
+2	Knowledge Skill: Assassin Cults/Guilds	11-
+3	Lockpicking	14-
+26	Neth-yin Assassin's Training
+(5)	Spin/Slice Kick (OCV -2, DCV +1, 9d6)
+(4)	Strike (OCV +0, DCV +2, 7d6)
+(5)	Back Kick (OCV +1, DCV +3, 5d6)
+(4)	Nerve Pinch (OCV -1, DCV +1, 2d6 NND)
+(4)	Escape (OCV +0, DCV +0, STR 40)
+(4)	Chop (OCV -2, DCV +0, 1d6+1 HKA)
+3	Security Systems	13-
+3	Seduction	13-
+3	Shadowing	11-
+3	Sleight of Hand	14-
+3	Stealth	14-
+3	Streetwise	13-
+3	Tracking	13-
+1	Whip
+
+100+	Disadvantages
+10	Distinctive Features: Red skinned; Hooved Feet; Concealability: Easily, 
+        5; Reaction: Always noticed & major reaction, +5
+5	Enraged: If tricked; Made to look foolish (11-, 14-); Circumstances: 
+        Uncommon, +5
+20	Hunted: Assassins Guilds (8-); Capabilities: More Powerful, 15; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+        Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: Enemies of the Empire (8-); Capabilities: As Powerful, 10; Non-
+        combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	Overconfidence (Very Common, Moderate)
+15	Sadistic (Common, Strong)
+10	Vengeful (Uncommon, Strong)
+15	Casual Killer (Common, Strong)
+10	Public Identity
+10	Reputation: Guardsman (8-, Extreme)
+15	Reputation: Assassin (11-, Extreme)
+15	Watched (14-); Capabilities: More Powerful, 15; Non-combat Influence: 
+        Extensive, +5; Geographical Area: Unlimited, -0; Only Watching: ×½; 
+        Punishment: Harsh, 0
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 17/7; ED/rED: 17/7
+
+Costs:	Char.:	150	Disad.:	150
+	Powers:	+ 254	Base:	+ 100
+			Exp.:	+ 154
+	Total:	= 404	Total:	= 404
+
+Background: Hussar joined the Guard later in life and had been an assassin 
+before (join or die). She is unpopular due to her sadistic tendencies. 
+
+Height: 177cm (5'10"), Weight: 60kg (132 lbs), Sex: Female, Race: unknown
+
+Appearance: Hussar is a red skinned femal humanied with large golden eyes, a 
+tiny nose and mouth. She has long bronze colored hair on her head as well as on 
+her lower legs. Her feet end in cloven hooves. Her costume is a white one piece 
+bathing suit with matching bracers. The suit and bracers are lined with golden 
+trim
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

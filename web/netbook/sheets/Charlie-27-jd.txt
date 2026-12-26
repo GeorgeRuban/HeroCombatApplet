@@ -1,0 +1,113 @@
+Name: Charlie-27
+
+Val	Char	Cost
+35/40	STR	25
+13	DEX	9
+40	CON	60
+25	BODY	30
+18	INT	8
+20	EGO	20
+25	PRE	15
+10	COM	0
+29/30	PD	22
+30/31	ED	22
+3	SPD	7
+17	REC	4
+80	END	0
+63	STUN	0
+
+Characteristic Rolls: STR: 16/17-, DEX: 12-, CON: 17-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 8", Lift: 3200kg/6400kg
+
+Cost	Powers	END/Roll
+!7	Density Increase-1 (×2 mass); Mass: 200 kg/440 lbs; Extra PD: +1; 
+        Extra ED: +1; Extra STR: +5; Knockback: -1"; Reduced END: Zero & 
+        Persistent, +1; Always On: -½	0
+10	Knockback Resistance (-5")
+5	Damage Resistance (5 PD/5 ED)
+15	Equipment
+(15)	12d6 Energy Blast; Range: 300; Versus: ED; OAF: -1; Focus Mobility: 
+        Bulky, -½; Charges: +16, +0; Weapon has STR Mimumin (30 STR): 
+        Significantly, -¾; Two-Handed Weapon: Significantly, -¾	0
+
+Cost	Skills, Talents, Perks	Roll
+2	Common Melee Weapons
+2	Small Arms
+2	Heavy Weapons
+1	Flamethrowers
+1	Grenade Launchers
+1	Heavy Machine Guns
+1	Man-guided Missiles
+1	Rocket Launchers
+2	Common Missile Weapons
+17	Boxing
+(5)	Jab (OCV +1, DCV +3, 8d6)
+(5)	Hook (OCV -2, DCV +1, 12d6)
+(4)	Block (OCV +2, DCV +2
+(3)	Clinch (OCV -1, DCV -1, STR 50)
+22	Wrestling
+(3)	Slam (OCV +0, DCV +1, 8d6+v/5)
+(3)	Take Down (OCV +2, DCV +1, 8d6)
+(4)	Escape (OCV +0, DCV +0, STR 55)
+(3)	Hold (OCV -1, DCV -1, STR 50)
+(5)	Choke (OCV -2, DCV +0, Grab, 2d6 NND)
+(4)	Reversal (OCV +2, DCV +2
+20	+4 level w/Ranged Combat
+2	Knowledge Skill - Zero Gravity Combat Techniques	11-
+3	Paramedic	13-
+7	Tactics	15-
+2	Space Vehicles
+3	Breakfall	12-
+3	Demolitions	11-
+3	Navigation	11-
+2	Professional Skill - Soldier	11-
+3	Survival	11-
+3	Systems Operation	13-
+12	+4 level w/Boxing
+9	+3 level w/Wrestling
+
+100+	Disadvantages
+10	Distinctive Features - Jovian; Concealability: Concealable, 10; 
+        Reaction: Noticed and Recognizable, +0
+20	Hunted by the Badoon (11-); Capabilities: More Powerful, 15; 
+        Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+        Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych: Hatred of Badoon (Common, Strong)
+10	Psych: Rigidly military thinking (Common, Moderate)
+10	Phys: Muge and massive (Frequently, Slightly)
+
+OCV: 4; DCV: 4; ECV: 7; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 30/5; ED/rED: 31/5
+
+Costs:	Char.:	222	Disad.:	65
+	Powers:	+ 161	Base:	+ 100
+			Exp.:	+ 218
+	Total:	= 383	Total:	= 383
+
+Background: History: Charlie was out on outer rim maneuvers when the Badoon 
+invaded his planet.  Upon returning to the Jupiter, he teleported to Pluto 
+met Martinex, then to Earth to form the Guardians of the Galaxy with Vance 
+and Yondu.
+
+Fighting Skills: Trained in hand-to-hand combat as a militiaman  
+
+Special Skills and Abilities: Ability to pilot most air and spacecraft of the 
+31st Century  
+
+Superhuman Physical Powers: Enhanced strength and durability
+
+Source of Superhuman Powers: Charlie-27 is a member of a genetically 
+engineered offshoot of humanity whose traits were designed for survival under 
+the heavy gravity conditions of the planet Jupiter. 
+
+Height: 183cm (6'0"), Weight: 100/200kg (220 lbs/440 lbs), Sex: Male, 
+Race: Jovian
+
+Appearance: Blue eyes, brown hair. Scar on right cheek and chin. Massive 
+individual.
+
+=======================================
+Character write-up by John Desmarais <john.desmarais@attglobal.net>. 
+Character copyright and trademark Marvel Comics.
+
+

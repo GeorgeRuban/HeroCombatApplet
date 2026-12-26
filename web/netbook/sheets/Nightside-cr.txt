@@ -1,0 +1,84 @@
+Name: Nightside
+
+Val	Char	Cost
+20	STR	10
+20	DEX	30
+20	CON	20
+15	BODY	10
+15	INT	5
+15	EGO	10
+15	PRE	5
+10	COM	0
+6	PD	2
+6	ED	2
+5	SPD	20
+8	REC	0
+40	END	0
+40	STUN	5
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+55	Imperial Guard Flight Ring; IIF: -¼
+(3)	Radio Hearing
+(20)	Mind Link: Other Guardsmen/Tactical Command; Minds: Related Group, +10; 
+        Number of Minds: 32, +25; Distance: Any, +5; Dimension: Current, +0; 
+        Link with: Those with Mind Link, -1
+(20)	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0	2
+(3)	Absolute Time Sense
+(3)	Bump of Direction
+(20)	Universal Translator	12-
+20	Elemental Control: Darkness Control (20-pt reserve)
+a-55	Darkness (Normal Sight, Sight, 4" radius); Range: 375; Personal 
+        Immunity: +¼; Reduced END: Half, +¼	3
+b-13	Desolidification: Shadow Form; Immune to Mental Powers: No, +0; Cannot 
+        Move through Solid Objects: -½	4
+c-35	Telekinesis: Shadow hand (STR 30); Range: 275; Manipulation: 
+        Fine, +10	5
+d-20	20" Flight: Shadow Walking/Shade carrier (NC: 40"); Non-Combat 
+        Multiplier: ×2, +0	4
+e-30	Force Wall: Shadow wall (8 PD/8 ED); Range: 250; Width: 8", +0; Stops 
+        Sense Group: Sight, 10	5
+f-20	3d6 Flash: Shadow Spots (Normal Sight, Sight); Range: 200	4
+g-40	Damage Reduction: Light Absorbtion (Energy, 75% Resistant)
+h-16	Armor: Shadow Resistance (20 PD/20 ED); Only affects Shadow/Darkness 
+        Based Attacks: -1½
+12	Armor: Armored Costume (6 PD/6 ED); OIF: -½
+10	Flash Defense: Shading (Sight, 10 pts)
+13	Shadow Sight; Only to see in Darkness: -½
+
+Cost	Skills, Talents, Perks	Roll
+22	Imperial Guardsman Training/Perks (16)
+(3)	Paramedic	12-
+(5)	Imperial Guardsman
+(5)	Money (Well Off)
+(1)	Interrogation	8-
+(1)	Knowledge Skill: Imperial Guard 	8-
+(1)	Knowledge Skill: Shi'ar Law	8-
+
+100+	Disadvantages
+10	Hunted: Enemies of Shi'ar (8-); Capabilities: As Powerful, 10; Non-
+        combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	Reputation: Imperial Guardsman (11-, Extreme)
+15	Watched: Imerial Command (14-); Capabilities: More Powerful, 15; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 32/26; ED/rED: 32/26
+
+Costs:	Char.:	119	Disad.:	40
+	Powers:	+ 361	Base:	+ 100
+	Total:	= 480	Total:	= 140
+
+Height: 168cm (5'6"), Weight: 50kg (110 lbs), Sex: Female, Race: Shadoon
+
+Appearance: Nightside is a blue skinned, black haired humanoid in a black 
+legless, sleeveless bodystocking. Her gloves and boots are black. She wears a 
+red cape.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

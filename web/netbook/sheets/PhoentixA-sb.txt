@@ -1,0 +1,54 @@
+Name: Phoenetix
+
+Val	Char	Cost		
+13	STR	 3
+18	DEX	24
+13	CON	 6
+11	BODY	 2
+18	INT	 8
+26	EGO	32
+18	PRE	 8
+24	COM	 7
+ 8	PD	 5
+ 8	ED	 5
+ 5	SPD	22
+ 6	REC	 0
+26	END	 0
+25	STUN	 0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 13-, EGO: 14-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 151.5kg
+
+Cost	Powers	END/Roll
+145	Multipower: Telekinesis
+m-18	60 Str Telekinesis 0 End
+m-18	30 Str Telekinesis 0 End AOE hexes, x4 area (12 hexes)
+m-18	12d6 Energy Blast vs Pd 0 End
+m-18	30/30 Forcefield 0 End
+m-9	12/12 Forcewall 0 End Feedback (-1)
+m-9	15" Flight, 0 End
+m-9	Missile Deflection, @ Range, +1 to roll
+	
+32	Life Support: Self Contained, Temperature, Pressure, Radiation, Usable 
+	by Others (+1/2) AOE Radius (+1) Based on Forcewall (-1/2) (Must be at 
+	least 10/10)
+
+83	Flight Ring
+ 4	Telepathic Earplugs
+11	Transsuit
+
+OCV: 6; DCV: 6; ECV: 9; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 38/30; ED/rED: 38/30
+
+Costs:	Char.:	122   	Disad.:	
+	Powers:	+ 374	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 496	Total:	= 
+
+Background: An amalgamation of Marvel Girl (Phoenix) and Kinetix. 
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

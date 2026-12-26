@@ -1,0 +1,179 @@
+Name: Beast for Champions
+     
+Val	Char	Cost
+43	STR	28
+23	DEX	39
+23	CON	26
+13	BODY	 6
+20	INT	10
+14	EGO	 8
+13	PRE	 3
+12	COM	 1
+ 8	PD	-1 
+ 8	ED	 2
+ 4	SPD	 7
+13	REC	 0
+46	END	 0
+44	STUN	 0
+
+Characteristic Rolls: STR: 18-, DEX: 14-, CON: 14-, INT: 13-, EGO: 12-, PER: 13-
+Run: 30", Swim: 2", Jump: 9", Lift: 9.5 ton
+
+Cost	Powers	END/Roll
+ 5	EC (5),"Beastman powers"	
+ 5a)	4/3 Armor	
+ 4b)	+0 STR Clinging,Must have a reasonable handhold.(-1/4)	
+ 3c)	1 LVLS Density Increase (stats already included),Always On	
+	   (-1/2),0 END Persistent(+1)	 0
+29d)	+24" Running,Gestures(-1/2),applies to constant power	 5
+
+ 5	2 Extra Limbs,"Feet can be used as hands."	
+ 8	11 Mental Defense	
+
+ 2	Radio XMIT/REC,"Avengers ID card.",OAF(-1)
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Acrobatics 14-	
+ 1	Acting 8-	
+ 3	Breakfall 14-	
+ 3	Computer Programming 13-	
+ 3	Contortionist 14-	
+ 3	Deduction 13-	
+ 3	Electronics 11-	
+ 3	KS: Literature 13-,(INT based)	
+ 1	Lang: French,fluent conversation	
+ 1	Lang: Italian,fluent conversation	
+ 1	Lang: Latin,fluent conversation	
+ 1	Lang: Russian,fluent conversation	
+ 3	Linguist	
+ 2	Local Police Powers	
+ 4	Martial Disarm	
+ 4	Martial Dodge	
+ 3	Oratory 12-	
+ 2	SC: Biochemistry 13-,(INT based)	
+ 2	SC: Chemistry 13-,(INT based)	
+ 2	SC: Genetics 13-,(INT based)	
+ 2	SC: Molecular Biology 13-,(INT based)	
+ 2	SC: Nuclear Physics 13-,(INT based)	
+ 3	SC: Virology 14-,(INT based)	
+ 3	Scientist	
+ 1	Tactics 8-	
+ 1	TF,Other Air Vehicles	
+
+100+	Disadvantages	
+10	Distinctive,"Mutant",easily concealable,major
+10	Distinctive,"Blue fur, fangs, pointed ears.",easily
+	   concealable,major
+15	Hunted,"Mutant Haters",as powerful,non-combat influence,
+	   harsh,appear 8-
+ 5	Physical Lim,"Far sighted.",infrequently,slightly
+ 5	Psych Lim,"Wisecracking",uncommon,moderate
+10	Psych Lim,"Uses big words and obscure quotes constantly.",
+	   common,moderate
+15	Psych Lim,"Curious",common,strong
+20	Psych Lim,"Code vs. killing.",common,total
+10	Public ID,"Dr. Henry P. McCoy"
+10	Rep,"Mutant Avenger.",occur 11-
+10	Unluck,2D6
+10	Watched,"by Professor X.",as powerful,non-combat influence,
+	   harsh,appear 11-
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 11; Phases: 3, 6, 9, 12
+PD/rPD: 12/4 ; ED/rED: 11/3
+
+Costs:	Char.:	129	Disad.:	110
+	Powers:	+ 121	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 250	Total:	= 250
+
+Real name: Doctor Henry P. McCoy
+Other known aliases: Hank, Kreature.
+Occupation: Adventurer and hero, former mutant hunter, biochemist and
+college lecturer.
+Current group affiliation: X-Men
+Past group affiliations: Avengers, Defenders, X-Factor, X-Terminators,
+Queen's Vengeance.
+Major enemies: Magneto, Apocalypse, Dark Beast, Juggernaut.
+First appearance: X-Men #1
+Origin: X-Men #49-53
+Description: Hank is a muscular man standing 5'11'' tall and weighing 355
+lbs. He has blue eyes and hair. His body is covered with blue fur, he has
+pointed ears and small fangs.
+
+Explanation of the conversion: The characteristics for Beast were arrived
+at by taking his latest stats in the MSH RPG and MU and using the
+Champions Plus rules from Adventurers Club magazine to convert them.
+
+History: Henry McCoy's father, Norton, worked at a nuclear power plant
+where he was exposed to massive amounts of radiation during an accident.
+Norton was unharmed, but the radiation affected his genes, and as a result
+his son Henry was born a mutant. Unlike most superhuman mutants, Henry
+showed signs of mutation from birth: unusually large hands and feet.
+
+Thanks to his superhuman agility, strength, and speed, Henry became a star
+football player as a teenager. His remarkable athletic abilities attracted
+the notice of both Professor Charles Xavier, who was forming the original
+X-Men, and a costumed criminal named El Conquistador. The Conquistador
+captured McCoy's parents in order to force McCoy to aid him in his
+criminal schemes. However, with the help of Xavier and the X-Men, Henry
+defeated the Conquistador, and he then joined the X-Men, taking the code
+name "Beast."
+
+A brilliant student, McCoy completed his doctoral studies under Xavier's
+tutelage, and finally left the X-Men and Xavier's school to take a
+position as a genetic researcher with the Brand Corporation. There he
+developed a serum that acted as a catalyst for activating latent
+mutations. On drinking the serum McCoy underwent radical physical changes.
+He grew fur over his entire body, his ears became larger and pointed, and
+his canine teeth became larger, resembling fangs. The serum also further
+increased his superhuman agility, endurance, speed, and strength (Amazing
+Adventures #15).
+
+Eventually, McCoy left Brand, joined the Avengers, and publicly revealed
+his dual identity (Avengers #137). After years of service with the
+Avengers, during which he also aided the X-Men against Dark Phoenix, the
+Beast took it upon himself to reorganize another super-hero group, the
+Defenders, into a more formal combat organization (Defenders #125). His
+X-Men cohorts Angel and Iceman served in the Defenders along with him, but
+the team collapsed after a climactic battle in which several other members
+seemingly perished (Defenders #152).
+
+Subsequently, the Beast and his fellow members of the original X-Men formed
+a new organization, the original X-Factor, which publicly appeared to hunt
+down allegedly dangerous mutants but secretly taught them how to use their
+superhuman abilities (X-Factor #1). Shortly after the formation of
+X-Factor, the Beast was captured by the geneticist Dr. Carl Maddicks, who
+performed an experiment that caused the Beast to revert to his original,
+more human appearance (X-Factor #2-3). Everything was fine until he was
+touched by Pestilance, one of the Horsemen of Apocalypse. In fighting off
+her disease causing touch he immune system was hyper accelerated, causing
+him to increase in strength but limiting his intelligence whenever he
+exerted himself. Some time later, however, the mutagenic powers of the
+mutant Infectia triggered the Beast's return to his furry, more
+animalistic appearance and restored his intelligence (X-Factor #33).
+
+After Professor Charles Xavier returned to Earth following an extended
+period in outer space with the Starjammers, the Beast and his fellow
+X-Factor founders returned to the X-Men (X-Men II #1). While serving with
+them he has spent a large amount of time researching a cure for the Legacy
+virus. Beast was among the members of the Avengers who were captured by
+Morgan LeFay and mind controlled into becoming her personal guard, the
+Queen's Vengeance. While under her control he went by the name Kreature.
+He was eventually freed and helped defeat her (Avengers III #2-3). Henry
+helped diagnose the power loss of his fellow Avenger, Carol Danvers, and
+helped her pick her new name Warbird (Avengers #4).
+
+Note: In the alternate time line depicted in New Warriors #11 to #13 Hank
+was a member of the mutant underground lead by Magneto.
+
+Note: The character of the Beast appeared in the X-Men
+television series.
+
+Trivia: Hank earned the nickname Beast while playing high school football.
+
+Powers: Hank has superhuman agility, endurance, speed, and strength. His
+top running speed is over 100 mph and he can lift at least 10 tons.
+
+		Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+		   Last Updated - February, 2001

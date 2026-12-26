@@ -1,0 +1,83 @@
+Name: Negative Man
+
+Val	Char	Cost
+10/23	STR	 0
+13	DEX	 9
+15	CON	10
+10	BODY	 0
+13	INT	 3
+18	EGO	16
+18	PRE	 8
+6	COM	-2
+6	PD	 4
+6	ED	 3
+3	SPD	 7
+8	REC	 6
+45	END	 7
+45	STUN	22
+
+Characteristic Rolls: STR: 11/14-, DEX: 12-, CON: 12-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 5", Lift: 100kg/606½kg
+
+Cost	Powers	END/Roll
+20	Elemental Control (20-pt reserve)
+	Negative Energy Form
+a-10	Desolidification; Leaves Physical Body Behind: -1; Immune to Mental
+	Powers: No, +0	4
+b-16	17" Flight (NC: 136"); Limited Power: Cannot fly through radio waves, 
+	Seriously, -½; Non-Combat Multiplier: ×8, +10	3	
+c-13	Darkness (Normal Sight, Sight, 3" radius); No Range: -½; Range: 0     4
+d-13	Telekinesis (STR 27); No Range: -½; Range: 0; Manipulation: 
+	Coarse, +0	4
+e-35	2d6 RKA; No Range: -½; Area Effect (Radius): 6" radius, +1; 
+	Reduced	END: Zero & Persistent, 1; Always On: -½; Always On: +0; 
+	Range: 0		0
+	Always on bought off as long Negative Man is covered in radiation 
+	resistant bandages.
+
+6	+13 STR; Linked: Negative Form -½	1	
+
+Cost	Skills, Talents, Perks	Roll
+10	+2 level w/HTH Combat
+9	Combat Piloting	15-
+3	Navigation	11-
+3	Paramedic	12-
+2	Air Vehicles
+2	Small Arms
+15	+3 level w/Group of Similar Skills Flight 
+
+100+	Disadvantages
+25	Distinctive Features; Concealability: Not Concealable, 15; Reaction:
+ 	Extreme, +10  Humaniod man covered in bandages
+20	Phys. Lim. (Frequently, Fully) Will die if separated from negative 
+	body for more than one hour.
+15	Code Against Killing (Common, Strong)
+10	Public Identity
+30	Susceptibility (2d6 STUN and BODY/Turn); Condition: Uncommon, +5
+	Radio waves
+20	Hunted by the Brotherhood of Evil (11-); Capabilities: As Powerful, 
+	10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Hunted by General Immortus (11-); Capabilities: As Powerful, 10;
+ 	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited,
+ 	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	DNPC (Incompetent, 8-); Skills: Useful, -5 The Chief
+
+OCV: 4; DCV: 4; ECV: 6; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 6/0; ED/rED: 6/0
+
+COSTS:	Char.:	93	Disad.:	150
+	Powers:	+ 157	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Background: Larry Trainor, a test pilot, flew through radiation belts in the 
+upper atmosphere, became radioactive himself, and found he had the power to 
+release a strange, black-hued being of radio waves from his body. This being, 
+which was dubbed Negative Man, could move at the speed of light. But if it 
+remained outside Trainor's body for over 60 seconds, both Trainor and Negative 
+Man would die. As a result of his mishap, Trainor has to be swathed in 
+specially treated mummy-like bandages to protect others from his deadly 
+radiation.
+
+Appearance: Negative man looks like a man of average height and weight.  He is 
+covered head to toe in bandages

@@ -1,0 +1,67 @@
+Name: Beast (Hank McCoy)
+
+Val	Char	Cost
+26 	STR 	16 
+24 	DEX 	42 
+20 	CON 	20 
+20 	BODY 	20 
+15 	INT	 5 
+15 	EGO 	10 
+17 	PRE	 7 
+ 6 	COM 	-2 
+ 6 	PD	 1 
+ 5 	ED	 1 
+ 5 	SPD 	16 
+ 9 	REC	 0 
+40 	END	 0 
+43 	STUN	 0 
+
+Characteristic Rolls: STR: 14-, DEX: 14-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 22", Swim: 2", Jump: 10", Lift: 919 kg
+
+Cost	Powers	END/Roll
+ 8 	Clinging; only to climb surfaces, -1/4 
+ 5 	Extra Limbs (feet as hands) 
+24 	22"x2 NC running; x3 END, -1 
+ 5 	+5" superleap 
+  
+Cost	Skills, Talents, Perks	Roll
+ 1 	License to practice science 
+ 2 	Member of the Society International of science 
+ 3 	Ambidexterity 
+ 5 	LS: English 
+16 	LS: French, Italian, Latin, Russian 
+ 7 	Acrobatics 16- 
+ 7 	Breakfall 16- 
+ 3 	Stealth 14- 
+ 1 	Computer prog. 8- 
+ 1 	KS: X-Men equipment 8- 
+ 7 	Electronics 14- 
+ 7 	Inventor 14- 
+ 5 	SC: Biology 14- 
+ 5 	SC: Genetics 14- 
+ 5 	SC: Chemistry 14- 
+ 3 	KS: Medicine 12- 
+ 5 	+1 w/ INT skills 
+
+100+	Disadvantages
+10 	Public ID: Hank McCoy 
+10 	Dist features: big, blue, furry 
+15 	psych lim: X-Men code of honor 
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 6/0; ED/rED: 6/5  
+
+Costs:	Char.:	136   	Disad.:	35
+	Powers:	+ 125	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 261	Total:	= 
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1996 by Flavio Genelhu Oliveira (GENELHU@BRLNCC.BITNET).
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.
+------------------------------------------------------------------------------
+

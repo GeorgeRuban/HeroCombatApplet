@@ -1,0 +1,137 @@
+Name: Kismet
+
+Val	Char	Cost
+53/58	STR	43
+23	DEX	39
+25	CON	30
+17	BODY	14
+13	INT	3
+18	EGO	16
+20	PRE	10
+20	COM	5
+11/12	PD	0
+10/11	ED	5
+5	SPD	17
+16	REC	0
+50	END	0
+57	STUN	0
+
+Characteristic Rolls: STR: 20/21-, DEX: 14-, CON: 14-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6/20", Swim: 2", Jump: 12", Lift: 38 ton/76 ton
+
+Cost	Powers	END/Roll
+12	Armor (4 PD/4 ED)
+ 7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; 
+	Extra 
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Always On: -½; Reduced END: Zero & Persistent, +1	0
+30	Life Support
+
+80	Multipower (80-pt reserve)
+u-5	11d6 Energy Blast; Range: 275; Versus: ED; Special Effect: Cosmic 
+	Power; Multipower: Fixed Slot	5
+u-2	Faster-Than-Light Travel (8 LY/Year); Multipower: Fixed Slot
+m-16	20" Flight (NC: 10000"); Non-Combat Multiplier: ×500, +40; Non-Combat 
+	(MPH): 18,600; Multipower: Variable Slot	4
+u-3	Running (+14", 20", NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): 52; Multipower: Fixed Slot	4
+u-5	2d6 Transform: Reshape matter. (Major, Anything); Range: 375; 
+	Cumulative: +½; Special Effect: Cosmic Power; Multipower: Fixed Slot; 
+	Concentrate: 0 DCV, -½	7
+
+10	Regeneration (1 BODY/Turn); Regenerate: Standard, +0; Special Effect: 
+	Cosmic Power
+3	+7 STR; Affects Figured: No; Charges: 1, -1¼; Continuing Charges: 
+	1 Turn, -2 lev	0
+
+Cost	Skills, Talents, Perks	Roll
+5	Navigation	12-
+3	Paramedic	12-
+
+100+	Disadvantages
+15	Accidental Change: Falls into a regeneration trance at 0 body. (14-)
+15	Distinctive Features: Beautiful woman with gold skin.; Concealability:
+	Concealable, 10; Reaction: Always noticed & major reaction, +5
+15	Hunted: By various villains. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Strong urge to mate, but needs a suitable male. (Uncommon,
+	Strong)
+20	Psych. Lim.: Wanderlust (Very Common, Strong)
+10	Phys. Lim.: Limited understanding of humanity. (Frequently, Slightly)
+10	Reputation: Powerful cosmic being. (8-, Extreme)
+10	2d6 Unluck
+
+OCV: 8; DCV: 8; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 16/4; ED/rED: 15/4
+
+Costs:	Char.:	182	Disad.:	105
+	Powers:	+ 181	Base:	+ 100
+			Exp.:	+ 158
+	Total:	= 363	Total:	= 363
+
+
+Real name: Paragon
+Other known aliases: Her, J'ridia Starduster.
+Occupation: Hero and wanderer.
+Current group affiliation: None
+Past group affiliations: Worked for the Enclave, one time partner to Quasar
+III.
+Major enemies: Consortium.
+First appearance: Incredible Hulk Annual #6
+Origin: Incredible Hulk Annual #6
+Description: Kismet is a striking beauty standing 6'6'' tall and weighing
+390 lbs. She has gold skin and hair and solid white eyes.
+
+
+History: Created by the Enclave using the same process that spawned Adam
+Warlock. They named their creation Paragon. After destroying thier citidel
+Paragon retreated into a cocoon (Incredible Hulk Annual #6).
+
+She emerged later in a female form called Her. The being known as Her tried
+to resurrect Warlock, the only man worthy of being her mate. Warlock's
+soul stubbornly refused to return to his revived body, leaving Her
+heartbroken and inconsolable (Marvel Two-In-One #61-62).
+
+Her wandered the universe for some years. While exploring space, she
+stumbled upon a world ruled by an authoritarian dictator whom she helped
+overthrow (Marvel Comics Presents #35).
+
+However, the leader had business connections with the alien Consortium, who
+were extremely displeased with what Kismet had done. They decided to
+eliminate her and chased her to earth where she landed in Toronto. Once
+there, Alpha Flight decided to protect her but was unprepared for how
+seriously the Consortium was taking the matter. They were finally able to
+resolve the matter when, after half of the team, along with several
+Avengers were transported to another dimension to face Galactus, used him
+to defeat the Consortium (Alpha Fight #97-100).
+
+Her then discovered that Warlock had resurrected again, this time with soul
+in place. However, Warlock refused to father Her's offspring. Miffed at
+his rejection, and feeling a strong urge to procreate, Her tested several
+of the champions of Earth, and choose Quasar III, Hercules, Wonder Man,
+Hyperion, Doc Samson and Gilgamesh all to father her children using
+reproductive pods. Quasar III talked her out of forcing them to father her
+children, but she settled on Quasar III as her ideal mate, much to his
+chagrin (Quasar #27-29).
+
+Convinced it was her destiny to follow Quasar III across the
+Universe and beyond, Her renamed herself Kismet and proceeded to embarrass
+Quasar III by dogging his footsteps. Seriously wounded in a battle with
+Quasar III's Star-Brand-wielding girlfriend, Kayla, Kismet involuntarily
+retreated into a life-sustaining cocoon. When she emerged, she healed
+members of the Enclave by encasing them in cocoons, accidentally turning
+them into cosmic beings. During Operation Galatic Storm she battled
+Starbolt (Quasar #33), the Super-Skrull and Binary (Quasar #34).
+
+Trivia: In the alternate future the Guardians of the Galaxy come from
+Kismet and Quasar III are the parents to the guardian called Starhawk.
+
+Powers: Kismet can channel cosmic power through her body. Kismet can
+survive in space and is capable of firing bolts of cosmic energy from her
+hands. She can rearrange matter and fly at great speeds.
+
+
+                    Character created by Marvel Comics.
+            Page setup by Mathew R. Ignash - mignash@rust.net.
+                         Last Updated - July, 2001

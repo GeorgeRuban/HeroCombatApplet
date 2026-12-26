@@ -1,0 +1,92 @@
+Name: Human Torch (Johnny Storm)
+
+Val	Char	Cost
+13 	STR	 3 
+14 	DEX 	12 
+18 	CON 	16 
+12 	BODY	 4 
+10 	INT	 - 
+10 	EGO	 - 
+18 	PRE	 - 
+14 	COM	 2 
+ 5 	PD	 2 
+10 	ED	 6 
+ 5 	SPD 	26 
+ 7 	REC	 - 
+36 	END	 - 
+28 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 13-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 3", Lift: 151.5kg
+
+Cost	Powers	END/Roll
+ 57 	Elemental Control (Flaming Body, 114pts) 
+ 57 	38" Flight, 0 End 
+ 86 	12d6 energy blast, damage shield, 0 End No KB, +6d6 No KB (4 end) 
+ 63 	Change environment: Temperature (level 5) 64" radius, 0 End 
+ 55 	40/40 Forcefield, 0 End, 30 pts of the Pd is only vs meltable 
+	weapons (+1/2) 
+  
+135 	Multipower (Heat control, 135 active) 
+  11-u 	18d6 energy blast, 0 End, No KB 
+  11-u 	13 1/2d6 explosive energy blast, 0 End, No KB 
+  11-u 	10 1/2d6 energy blast, Area of effect, line 0 End, No KB 
+  11-u 	10 1/2d6 autofire energy blast, 0 End, No KB 
+  13-u 	9d6 suppress, Area of Effect Radius, x4 area=16" radius, 0 End (vs 
+	flames) 
+  11-u 	6d6 energy blast, uncontrolled continuous, Area of effect hexes, x4 
+	area = 12 hexes, 0 End (SFX: flames last 3 minutes) 
+   4-u 	Change environment, temperature (level -2) x16 area 0 End 
+ 102-u 	20d6 energy blast, area of effect radius, [Nova Blast] x8 radius= 80" 
+	R No KB, x2 end cost, No range +10d6 explosive energy blast, No KB, 
+	x2 end cost, No range [total end=70] 
+  
+ 10 	10pts Flash defense 
+ 15 	+20 resistant Energy Defense, only vs heat/flame (+1) 
+ 15 	1/2 energy damage reduction, only vs heat/flame (+1) 
+  3 	Life Support vs Heat 
+  6 	3/3 Armor, OIF (unstable molecules are tough) 
+
+Cost	Skills, Talents, Perks	Roll
+  9 	Mechanics 14- 
+  7 	Combat Driving 14- 
+  4 	Prof Skill: Vehicle Design 13- 
+ 20 	4 Skill levels w/Multipower 
+
+100+	Disadvantages
+  5 	DNPC: Wyatt Wingfoot (Supercompetent, 8-) 
+ 15 	Physical Limitation: Can't use powers if soaked (Infrequent, fully 
+	impairing) 
+ 20 	Code vs Killing 
+ 10 	Public ID 
+
+OCV: 5; DCV: 5; ECV: 3; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 15(45)/10(40); ED/rED: 50/40
+
+Costs:	Char.:	   71	Disad.:	   50
+	Powers:	+ 716  	Base:	+ 100
+			Exp.:	+ 649
+	Total:	= 787  	Total:	= 799
+
+Background: 
+
+The Temperature power is from Hero Almanac 2. In brief, level 5 is about 165 
+degrees (F), everyone in the area without life support vs heat or some 
+special protection is -5 to REC. Level -2 is about 30F.
+
+I didn't put a +1/4 limit on all of his powers (doesn't work in vacuum, not 
+when soaked with water) because it doesn't seem to happen often enough to be 
+worth the limitation.
+
+The last slot in the multipower is the Nova Blast, and yes, it is that 
+powerful.
+
+The OHOTMU talks about how Johnny 'absorbs' flames, but he doesn't do anything
+with the energy he absorbs, so I just modelled it with extra def vs 
+heat/flame. 
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.

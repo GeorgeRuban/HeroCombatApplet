@@ -1,0 +1,137 @@
+Name:  The Copperhead
+
+Val	Char    Cost
+15	   STR	5
+18	   DEX	24
+18	   CON	16
+13	   BODY    6
+15	   INT	5
+11	   EGO	2
+15	   PRE	5
+16	   COM	3
+ 8	   PD	 5
+ 4	   ED	 
+ 3	   SPD	2
+ 7	   REC	
+36	   END	
+30	   STUN    
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run:  10", Swim:  2", Jump:   6", Lift: 200 kg
+
+Cost    Powers  END/Roll
+
+3	Leaping 3" (Total 6")
+8	Running 4" (Total 10")
+
+Cost    Skills, Talents, Perks  Roll
+
+	Boxing/Wrestling Maneuvers
+5	Uppercut (Offensive Strike), -2 OCV, +1 DCV, STR +4D6 Strike
+5	Cross (Martial Strike), +2 DCV, STR +2D6 Strike
+4	Grapple (Martial Block), +2 OCV, +2 DCV, Block, Abort
+3	Flying Tackle (Sacrifice Throw), +2 OCV, +1 DCV, STR; You Fall, Target 
+	Falls
+4	Escape (Martial Escape), +15 STR vs. Grabs
+3	Slam (Martial Throw), +1 DCV, STR +v/5 Strike; Target Falls
+
+3	Acrobatics 13-
+3	Breakfall 13-
+3	Bureaucratics 12-
+3	Combat Driving 13-
+3	Climbing 13-
+3	Eavesdropping 12-
+2	CK:  Capitol City 11-
+2	AK:  The State 11-
+3	Shadowing 13-
+3	Stealth 13-
+2	Familiar with Small Arms
+5	+1 with Hand-to-Hand Combat
+9	+3 with Pistols
+6	Talent:  Combat Luck, 3 PD/3 ED Armor
+2	Contact 11-:  Speed Martin, reporter, friendly, limited by identity
+5	Contact 11-:  District Attorney, friendly, access to D.A.'s office, 
+	limited by identity
+
+100+    Disadvantages
+
+15	Secret ID:  Bob Wayne, son of the late governor
+15	DNPC 11-:  Lois Scott, girl reporter; Professor Scott, inventor, both 
+	normal, useful skills
+20	Hunted 11-:  Dr. Satan, more powerful
+10	Reputation 11-:  Masked Do-Gooder
+  5	Distinctive Features:  Leaves Small Copper Snake As Marker, easily 
+  	concealable
+
+OCV:   6 (9 with Pistols); DCV:   6; ECV:  4; Mental Def.:  0; Phases: 4, 8, 12
+PD/rPD:   8/3  ; ED/rED:   4/3  
+
+Costs:  Char.:  73	 Disad.: 65
+	Powers: + 92	 Base:   + 100
+			 Exp.:   + 
+	Total:  = 165	 Total:  = 165
+
+Source:  "Mysterious Dr. Satan," Republic Pictures, 1940; 15-chapter serial
+
+Background: 
+
+Shortly before he was slain by henchmen of the elusive master criminal Dr. 
+Satan, Bob Wayne's adoptive father told him that he was the son of an Old West 
+masked vigilante called the Copperhead.  When Satan's goons threatened Professor 
+Scott, father of Wayne's pretty friend Lois, Wayne slipped on an heirloom mask 
+and slugged it out with the crooks.  Before long, Wayne, Lois Scott, and 
+reporter Speed Martin found themselves entangled in Dr. Satan's scheme to build 
+an army of robotic soldiers controlled by one of Professor Scott's inventions.
+
+As the Copperhead, Wayne struggled to keep Scott's remote control cell out of 
+Dr. Satan's hands, to prevent the evil mastermind from acquiring rare minerals 
+that would enable him to create more mechanical troops, to rescue the kidnapped 
+professor.  The wily Dr. Satan stayed a step ahead of the Copperhead until Wayne 
+succeeded in knocking the prototype soldier into a pool.  When Satan's minions 
+retrieved the automaton so that it could be repaired, Wayne followed them to 
+where Scott was held prisoner.  The pair then stormed Satan's laboratory, where 
+they rescued their friends and plainclothes policemen from the sinister 
+inventor's robot.
+
+Normally charming and cheerful, Wayne becomes grim when he pulls on the mask.  
+He feels that his efforts are somehow redeeming his predecessor's reputation.  
+Although he keeps the authorities informed of Dr. Satan's latest scheme, he 
+has an unfortunate tendency to single-handedly tackle henchmen or enemy hideouts 
+when calling the cops instead would be a good idea.  The Copperhead relies on 
+surprise and intimidation to achieve his aims and falls back on no-holds-barred
+brawling when these fail.  He's tricky and has more than once slipped his hood 
+on a captured thug to get the drop on waiting foes.  When thwarted, he doesn't 
+mind retreating so that he can clobber crime another day.  As Wayne, he'll 
+gladly cooperate with player-characters intent on stopping his nemesis.  As the 
+Copperhead, he'll be a somewhat elusive ally, trying not to stick around long 
+enough for the adventurers to connect him with Wayne.
+
+Powers and Abilities:
+
+Bob Wayne is an athletic young man with circus-level climbing and leaping 
+ability.  Good at fisticuffs, he's more energetic than skillful and has 
+occasionally been bested by thugs with formal training.  Wayne is accurate 
+enough with a pistol, however, to shoot guns out of opponents' hands.  As 
+the popular son of the state's late governor, he has good relations and more 
+than a little pull with the authorities.  Officials might normally frown on 
+the Copperhead's vigilante tactics, but they're concerned enough about Dr. 
+Satan's predations to be lenient.
+
+Disadvantages:
+
+It's tough to maintain your secret identity when you fight crooks in your 
+street clothes, although the Copperhead has gotten away with it so far.  
+Wayne follows the first Copperhead's practice of leaving a small copper snake 
+with notes to authorities or on the persons of captured malefactors.  He's 
+thwarted Dr. Satan enough to have earned the evil genius' especial hatred.
+
+Height:    cm (5' 8"), Weight:   kg (175 lbs), Sex:    Male, Race: Caucasian
+
+Appearance: 
+
+Bob Wayne is a boyishly handsome man in his late 20s with wavy dark hair 
+and grey eyes.  He wears stylish two-piece suits and a fedora.  As the 
+Copperhead, he removes his jacket and tie and dons a copper mesh hood with 
+holes for eyes and mouth.   In either guise, he carries a .38 police revolver.
+=====
+Hero System write-up by Kevin Scrivner

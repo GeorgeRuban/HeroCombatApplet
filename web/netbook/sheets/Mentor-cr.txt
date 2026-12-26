@@ -1,0 +1,158 @@
+Name: Mentor
+
+Val	Char	Cost
+15	STR	5
+15	DEX	15
+20	CON	20
+15	BODY	10
+45	INT	35
+15	EGO	10
+15	PRE	5
+10	COM	0
+8	PD	5
+8	ED	4
+5	SPD	25
+10	REC	6
+40	END	0
+40	STUN	7
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 13-, INT: 18-, EGO: 12-, PER: 18-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+120	Gadget Pool (100-pt Pool); Control Cost: 50; Change Only Between 
+        Adventures: -½; OAF: -1
+55	Imperial Guard Flight Ring; IIF: -¼
+(3)	Radio Hearing
+(20)	Mind Link: Other Guardsmen/Tactical Command; Minds: Related Group, +10; 
+        Number of Minds: 32, +25; Distance: Any, +5; Dimension: Current, +0; 
+        Link with: Those with Mind Link, -1
+(20)	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 37	2
+(3)	Absolute Time Sense
+(3)	Bump of Direction
+(20)	Universal Translator	18-
+50	Multipower (50-pt reserve)
+m-10	10d6 Energy Blast: Force Beam; Range: 250; Versus: PD	5
+m-10	5d6 Entangle: Force Cage (DEF 5); Range: 250	5
+m-10	Force Field (25 PD/25 ED)	5
+m-10	Force Wall (10 PD/10 ED); Range: 250; Width: 10", +0	5
+54	Battlesuit: Battlenet suit; OIF: -½
+(20)	Armor (8 PD/8 ED); Hardened: ×1, ¼; OIF: -½
+(20)	Life Support (total); OIF: -½
+(7)	Power Defense (10 pts); OIF: -½
+(7)	Mental Defense (13 pts); OIF: -½
+17	Energy Scanner; OIF: -½
+(10)	360-Degree Sensing (Smell/Taste)
+(10)	Detect: Energy (+1 to PER); Time Required: Half Phase, +0; Range: 
+        Ranged, +5
+(5)	Discriminatory Sense: Energy Analysis (Detect)
+
+Cost	Skills, Talents, Perks	Roll
+3	Computer Programming	18-
+3	Deduction	18-
+17	Electronics	18-
+3	Forensic Medicine	18-
+3	Inventor	18-
+19	Aikido
+(3)	Throw (OCV +0, DCV +1, 3d6+v/5)
+(3)	Hold (OCV -1, DCV -1, STR 25)
+(5)	Strike (OCV +1, DCV +3, 3d6)
+(4)	Dodge (OCV --, DCV +5
+(4)	Escape (OCV +0, DCV +0, STR 30)
+17	Mechanics	18-
+3	Paramedic	18-
+2	Aeronautics	18-
+2	Archaeology	18-
+2	Architecture	18-
+2	Astronomy	18-
+2	Bacteriology	18-
+2	Biochemistry	18-
+2	Biology	18-
+2	Biophysics	18-
+2	Botany	18-
+2	Chemistry	18-
+2	Computer Science	18-
+2	Cybernetics	18-
+2	Ecology	18-
+2	Economics	18-
+2	Electrical Engineer	18-
+2	Engineer	18-
+2	Exobiology	18-
+2	Explosives Engineer	18-
+2	Genetics	18-
+2	Geology	18-
+2	Hydrology	18-
+2	Inorganic Chemistry	18-
+2	Marine Biology	18-
+3	Mathematics	19-
+2	Mechanical Engineering	18-
+2	Medicine	18-
+2	Metallurgy	18-
+2	Microbiology	18-
+2	Nuclear Physics	18-
+2	Organic Chemistry	18-
+2	Pharmacology	18-
+2	Physics	18-
+2	Physiology	18-
+3	Research	19-
+2	Robotics	18-
+2	Subatomic Physics	18-
+2	Vehicle Engineer	18-
+2	Weapons Engineer	18-
+3	Security Systems	18-
+3	Scientist
+3	Systems Operation	18-
+3	Tactics	18-
+5	Cramming
+5	Cramming
+10	Eidetic Memory
+50	Find Weakness; Attack Type: All, +20	15-
+3	Lightning Calculator
+3	Speed Reading
+2	Small Arms
+1	Quarterstaff
+20	Imperial Guardsman Training/Perks (8)
+!(-11)	Paramedic	11-
+(5)	Imperial Guardsman
+(5)	Money (Well Off)
+(5)	Interrogation	13-
+(2)	Knowledge Skill: Imperial Guard 	11-
+(2)	Knowledge Skill: Shi'ar Law	11-
+20	+2 level w/Overall Level
+
+100+	Disadvantages
+15	Distinctive Features: Green Humanois with Big head and loud mouth; 
+        Concealability: Concealable, 10; Reaction: Always noticed & major 
+        reaction, +5
+10	Hunted: Enemies of Empire (8-); Capabilities: As Powerful, 10; Non-
+        combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+20	Honorable (Common, Total)
+15	Overconfidence (Very Common, Moderate)
+10	Complainer (Common, Moderate)
+15	Reputation: Guardsman (11-, Extreme)
+15	Reputation: Peerless Intellect (11-, Extreme)
+10	Rivalry: Reed Richards; Situation: Professional, 5; Position: Superior, 
+        +5; Rival: NPC, +0
+15	Secret Identity: Hoc Tor D'u
+15	Watched: Imperial High Command (14-); Capabilities: More Powerful, 15; 
+        Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+        Only Watching: ×½; Punishment: Harsh, 0
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 13; Phases: 3, 5, 8, 10, 12
+PD/rPD: 41/33; ED/rED: 41/33
+
+Costs:	Char.:	147	Disad.:	140
+	Powers:	+ 613	Base:	+ 100
+			Exp.:	+ 520
+	Total:	= 760	Total:	= 760
+
+Height: 200cm (6'7"), Weight: 75kg (165 lbs), Sex: Male, Race: Inculan
+
+Appearance: Mentor is a green skinned, bald humanoid with an incredible 
+intellect ant a tendancy to complain
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

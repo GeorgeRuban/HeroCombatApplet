@@ -1,0 +1,52 @@
+Name: Elongated Man (Ralph Dibny)
+
+Val	Char	Cost
+20	STR	10
+32	DEX	66
+25	CON	30
+13	BODY	6
+23	INT	13
+15	EGO	10
+18	PRE	8
+14	COM	2
+20	PD	16
+20	ED	15
+6	SPD	18
+9	REC	-
+50	END	-
+36	STUN	-
+
+Characteristic Rolls: STR: 13-, DEX: 15-, CON: 14-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+202	25" Stretching, 0 End, x8 non-combat
+ 10	20 resistant pd
+ 60	3/4 Physical Damage Reduction
+ 30	1/2 Energy Damage Reduction
+ 18	+30 Str, 0 End, Doesn't Add, Only for Holding (-1)
+	
+Cost	Skills, Talents, Perks	Roll
+  9	Deduction 17-
+  3	Criminology 14-
+  3	Concealment 14-
+  3	Forensic Medicine 14-
+  3	Cryptography 14-
+  6	Conversation, Streetwise 13-
+	
+ 30	3 Overall levels
+
+100+	Disadvantages
+
+
+OCV: 11; DCV: 11; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 20/20; ED/rED: 20/  
+
+Costs:	Char.:	194   	Disad.:	
+	Powers:	+ 377  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 571  	Total:	= 571
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

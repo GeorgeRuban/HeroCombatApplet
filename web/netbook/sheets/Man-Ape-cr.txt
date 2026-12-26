@@ -1,0 +1,78 @@
+Name: Man-Ape
+
+Val	Char	Cost
+45	STR	35
+20	DEX	30
+25	CON	30
+12	BODY	4
+10	INT	0
+11	EGO	2
+18	PRE	8
+12	COM	1
+25	PD	16
+15	ED	10
+5	SPD	20
+15	REC	2
+50	END	0
+50	STUN	2
+
+Characteristic Rolls: STR: 18-, DEX: 13-, CON: 14-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6/7", Swim: 2", Jump: 9/15", Lift: 12½ ton
+
+Cost	Powers	END/Roll
+5	Damage Resistance (5 PD/5 ED)
+2	Running (+1", 7", NC: 14"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 4	1
+6	Superleap (+6", 15", NC: 30"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 22	1
+
+Cost	Skills, Talents, Perks	Roll
+10	+2 level w/HTH Combat
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Climbing	13-
+3	Stealth	13-
+3	Tracking	11-
+2	Knowledge Skill: Lore (Wakanda)	11-
+3	English (Completely Fluent w/accent); Literacy: Standard, 0
+0	Wakandan (Native Accent); Literacy: Standard, 0
+22	Wrestling
+(3)	Slam (OCV +0, DCV +1, 9d6+v/5)
+(3)	Take Down (OCV +2, DCV +1, 9d6)
+(4)	Escape (OCV +0, DCV +0, STR 60)
+(3)	Hold (OCV -1, DCV -1, STR 55)
+(5)	Choke (OCV -2, DCV +0, Grab, 2d6 NND)
+(4)	Reversal (OCV +2, DCV +2
+3	Interrogation	13-
+
+100+	Disadvantages
+5	Distinctive Features: Large Powerfully Built Man in a Monkey Suit; 
+	Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+15	Overconfidence (Very Common, Moderate)
+10	Vengeful (Uncommon, Strong)
+15	Megalomania (Common, Strong)
+10	Reputation: Cult Leader (8-, Extreme)
+15	Hunted: Black Panther (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+58	White Monkey Bonus
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 25/5; ED/rED: 15/5
+
+Costs:	Char.:	160	Disad.:	128
+	Powers:	+ 68	Base:	+ 100
+	Total:	= 228	Total:	= 228
+
+Background: M'Baku is a nut. Wants to usurp the Wakandian throne from T'Challa.
+
+Height: 200cm (6'7"), Weight: 140kg (308 lbs), Sex: Male, Age: 27, 
+Race: Altered Human
+
+Appearance: Man-Ape is a large, poweruflly built black man who shaves his head 
+and wears the skin of a great white ape. He also wears what appears to be a 
+grass skirt and green, leafy, boots.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

@@ -1,0 +1,93 @@
+Name: Hercules
+
+Val	Char	Cost
+100 	STR 	 85 
+ 23 	DEX 	 39 
+ 98 	CON 	176 
+ 40 	BODT 	 60 
+ 10 	INT 	  - 
+ 20 	EGO 	 20 
+ 30 	PRE 	 20 
+ 20 	COM 	  5 
+ 30 	PD 	 20
+ 30 	ED 	 19 
+  5 	SPD	 17 
+ 40 	REC	  2 
+196 	END	  - 
+140 	STUN	  3 
+
+Characteristic Rolls: STR: 29-, DEX: 14-, CON: 29-, INT: 11-, EGO: 13-, PER: 11-
+Run: 9", Swim: 5", Jump: 19", Lift: 25kton
+
+Cost	Powers	END/Roll 
+ 7 	1 level Density Increase (325#) Always on 
+ 4 	5pt Resistant Pd & Ed 
+60 	1/2 Physical & Energy Damage Reduction 
+30 	3/4 Physical & Energy Damage Reduction, Only vs Body (+1) 
+12 	Life Support: Pressure, Temperature, Aging & Disease 
+45 	+45" Superleap 
+25 	1/2 End Cost on Str 10 -> 5 
+ 6 	+3" Running 
+ 6 	+3" Swimming 
+16 	20pts Mental Defense 
+15 	15pts Power Defense 
+ 6 	Regeneration: 1 body/hour 
+
+ 4 	Radio Listen/Transmit, IIF (Avengers Commincation Card) 
+
+Cost	Skills, Talents, Perks	Roll
+	Martial Arts: Ancient Boxing, Wrestling 
+ 4 	Block +2 / +2 Block, Abort 
+ 3 	Jab +2 / +1 Str Strike (20d6) 
+ 3 	Punch +1 / +0 Str +2d6 Strike (22d6) 
+ 4 	Escape +0 / +0 +15 Str vs Grabs (115 Str) 
+ 3 	Hold -1 / -1 +10 Str for Grabbing 
+ 4 	Reversal -1 / -2 +15 Str vs Grabs, Grab 
+ 3 	Slam +0 / +1 Str +v/5; Target Falls 
+ 3 	Take Down +2 / +1 Str Strike; You Fall; Target Falls 
+ 3 	Breakfall 14- 
+16 	2 Combat levels 
+10 	2 Hand to Hand levels 
+ 2 	Weapon Famil: Ancient Greek (Discus, Mace, Hammer, Javelin) 
+21 	Universal Translator 17- (Human Languages Only -1/2) 
+ 9 	Seduction +3 = 18- 
+ 3 	Riding 14- 
+ 5 	International Police Powers (Avengers Clearance) 
+
+100+	Disadvantages
+ 5 	Distinctive Features; 6'5", 325#, Red Hair 
+15 	Hunted: Hera (AP, NCI, 8-) 
+13 	Watched: Zeus (MP, NCI, 11-) 
+20 	Psych: Loves Hand to Hand Combat - the gift! (VC, str) 
+20 	Psych: Honorable (com, tot) 
+10 	Psych: Protects Mortals (com, mod) 
+10 	Public ID 
+
+OCV: 8; DCV: 8; ECV: 7; Mental Def.: 24; Phases: 3, 5, 8, 10, 12
+PD/rPD: 30/5; ED/rED: 30/5
+
+Costs:	Char.:	  466 	Disad.:	   93
+	Powers:	+ 332  	Base:	+ 100
+			Exp.:	+ 603
+	Total:	= 798  	Total:	= 796
+
+Background: 
+
+Notice that he isn't very bullet-proof (still very hard to kill with small 
+arms). I don't recall him bouncing bullets off his chest very often.
+
+OHOTMU says Hercules can do a standing high jump of at least 100', so he 
+needed a little superleap.
+
+I omitted 'Choke' from the wrestling martial art, since he doesn't seem to 
+use it. 
+
+He earned 603exp in 3000 years, or about 1 every five years. Reminds me of 
+some of my characters... 
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.
+

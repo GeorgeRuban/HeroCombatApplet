@@ -1,0 +1,71 @@
+Name: Air Wave (Larry Jordan)
+
+Val	Char	Cost
+ 18 	STR    	 8
+ 20 	DEX    	30
+ 18 	CON    	16
+ 11 	BOD    	 2
+ 18 	INT    	 8
+ 15 	EGO    	10
+ 18 	PRE    	 8
+ 12 	COM    	 1
+  8 	PD     	 4
+  8 	ED     	 4
+  5 	SPD    	20
+  8 	REC    	 -
+ 36 	END    	 -
+ 29 	STN    	 -
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 16", Swim: 2", Jump: 4", Lift:  303kg
+
+Cost	Powers	END/Roll
+ 27	30 Str Telekinesis, 0 End Only vs Metals (-1), OIF "Radio Belt"
+ 29	30" Flight, x8 non-combat, 0 End, Only along phone lines (-2), OIF
+   	"Radio Belt"
+ 12	10/10 Forcefield, 0 End, Only vs Metal/Electric attacks (-1), OIF
+   	"Radio Belt"
+  7	Telephone Hearing, OIF "Radio Belt"
+  7	Clinging: 18 Str OIF "Boots (suction cups)"
+ 20	+10" Running, 0 End, OIF "Boots (skates)"
+
+Cost	Skills, Talents, Perks	Roll
+ 2	Knowledge Skill: Criminal Law 11-
+ 6	Criminology, Deduction, Inventor 13-
+ 9	Interrogation, Oratory, Streetwise 13-
+ 2	Area Knowledge: New York City 11-
+ 3	Electronics 11-
+ 4	Science: Physics, Telecommunications 11-
+
+ 5	Jab +1 / +3 Strike 6 1/2 d6
+ 4	Punch +0 / +2 Strike +2d6 = 8 1/2 d6
+ 4	Block +2 / +2 Block, Abort
+ 4	Dodge - / +5 Abort
+12	3 Damage Classes
+
+20	2 Overall levels
+
+100+	Disadvantages
+ 15 	Secret ID
+ 20 	Psych: Code vs Killing (com, tot)
+ 20 	Psych: Superpatriot (com, tot)
+133 	"Where did all the points go?" Bonus
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8(18)/(10); ED/rED: 8(18)/(10)
+
+Costs:	Char.:	111   	Disad.:	188
+	Powers:	+ 177  	Base:	+ 100
+	Total:	= 288 	Total:	= 288
+
+Background: New York DA Larry Jordan invented the amazing Radio Belt to 
+help battle the Axis Menace. Telephone hearing is just like high range 
+radio hearing but he can only eavesdrop if he is next to a phone line. He 
+can place a phone call from anywhere! (In the 40s, this was considered a 
+pretty good superpower). At least he is bulletproof, sort of.
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

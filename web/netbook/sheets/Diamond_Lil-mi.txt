@@ -1,0 +1,115 @@
+Name: Diamond Lil
+
+Val	Char	Cost
+26	STR	16
+18	DEX	24
+39	CON	58
+18	BODY	16
+10	INT	0
+14	EGO	8
+13	PRE	3
+16	COM	3
+20	PD	15
+19	ED	11
+4	SPD	12
+13	REC	0
+78	END	0
+51	STUN	0
+
+Characteristic Rolls: STR: 14-, DEX: 13-, CON: 17-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6/8", Swim: 2", Jump: 5", Lift: 919kg
+
+Cost	Powers	END/Roll
+15	Elemental Control: Diamond hard skin. (15-pt reserve); Special 
+	Effect: Mutant Powers
+a-21	Armor (12 PD/12 ED); Special Effect: Mutant Powers; Special Effect: 
+	Mutant Powers
+b-12	1d6+1 HKA: Hardened finger nails. (Total 2½d6); Range: 0; Versus: PD; 
+	Special Effect: Mutant Powers; No Knockback: -¼; Reduced END: Zero, 
+	+½; Special Effect: Mutant Powers	0
+
+5	Lack of Weakness (-5 to Roll)
+9	Life Support; Special Effect: Mutant Powers. High Pressure/Vacuum;
+	Intense Heat/Cold; Immune to Disease
+5	Power Defense (5 pts)
+4	Running (+2", 8", NC: 16"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 6	2
+
+Cost	Skills, Talents, Perks	Roll
+4	Fast Strike (OCV +2, DCV +0, 7d6)
+3	Martial Grab (OCV -1, DCV -1, STR 36)
+3	Martial Throw (OCV +0, DCV +1, 5d6+v/5)
+3	Streetwise	12-
+
+100+	Disadvantages
+10	Distinctive Features: Unusually tall woman.; Concealability: 
+	Concealable, 10; Reaction: Noticed and Recognizable, +0
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+20	Hunted: By mutant hating groups. (8-); Capabilities: More Powerful, 
+	15; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited,
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Reduced sense of touch. (Infrequently, Slightly)
+15	Psych. Lim.: Brash (Common, Strong)
+15	Psych. Lim.: In love with Madison Jefferies. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Public Identity: Lillian Jeffries
+5	Reputation: Invulnerable Canadian heroine. (8-)
+10	2d6 Unluck
+10	Watched: by Dept H (14-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 32/12; ED/rED: 31/12
+
+Costs:	Char.:	166	Disad.:	130
+	Powers:	+ 84	Base:	+ 100
+			Exp.:	+ 20
+	Total:	= 250	Total:	= 250
+
+
+Real name: Lillian Jefferies, formerly Lillian Crawley (maiden name).
+Other known aliases: None
+Occupation: Occasional hero, former criminal.
+Current group affiliation: None, buy ally to Alpha Flight.
+Past group affiliations: Gamma Flight, Omega Flight, Alpha Flight
+Major enemies: Master of the World.
+First appearance: Seen in Alpha Flight #1, identified in Alpha Fight #11
+Origin: Unrevealed
+Description: Lillian is an athletic woman who is 6'4'' tall and weighs 165
+lbs. She has brown hair and hazel eyes.
+
+Explanation of the conversion: Lil's high Constitution, Physical Defense,
+Energy Defense, Armor, Lack of Weakness and Life Support represent her
+invulnerability to most harm. Her Hand Killing Attack represents her hard,
+claw like fingernails.
+
+History: It is unknown how Lillian Crawley gained her super-human powers or
+joined Department H's original Gamma Flight. However, after the government
+disbanded Department H, she was used as a dupe by Delphine Courtney and
+Jerome Jaxon and had a hand in the death of the original Guardian. She
+re-appeared again when Delphine released her from prison to help the
+android defeat Alpha Flight. Again, their attempt was unsucessful and
+Crawley went to prison where she remained until the government decided to
+form another team of super-heroes, one it could control. She didn't join
+the team though. Instead she sought out her old boyfriend Madison
+Jefferies, who was Box IV of Alpha Flight. She became a defacto member of
+Alpha Flight until she was made an official member of the team when
+Department H was re-formed. She and Madison fell in love again and soon
+married, retiring from active duty.
+
+Recently, Madison returned to Alpha Flight, without his Box identity, after
+the two had a fight but was captured by the new Zodiac. Lil eventually
+visited Department H looking for him and was captured by the Epsiolons.
+She was then placed under the experimentation of Dr. Huxely. He attempted
+to infect her with Thetagen-24, but her bio-aura resisted the infection.
+Her capture was soon realized but her current status is unknown.
+
+Powers: Diamond Lil is superhumanly invulnerable, as well as having a
+bio-aura which protects her from disease. Her strength is also superhuman,
+able to lift about 2 tons.
+
+                    Character created by Marvel Comics.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                       Last Updated - February, 2002

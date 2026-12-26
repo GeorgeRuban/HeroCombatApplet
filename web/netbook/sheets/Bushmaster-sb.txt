@@ -1,0 +1,52 @@
+Name: Bushmaster
+
+Val	Char	Cost
+25 	STR 	15 
+20 	DEX 	30 
+23 	CON 	26 
+15 	BODY 	10 
+13 	INT	 3 
+14 	EGO	 8 
+23 	PRE 	13 
+10 	COM	 - 
+15 	PD	10 
+15 	ED	10 
+ 5 	SPD 	20 
+10 	REC	 - 
+46 	END	 - 
+40 	STUN	 - 
+
+Characteristic Rolls: STR: 14-, DEX: 13-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 9", Swim: 2", Jump: 5", Lift: 800kg
+
+Cost	Powers	END/Roll
+10 	10/10 resistant pd/ed 
+ 6 	1/2 End Str [1] 
+35 	2d6+1 HKA, 1/2 End [2] 4d6 w/Str 
+15 	1d6 Body Drain, Unc Continuous, 0 End, Recover 1/hour Acts 1/5min, 
+	linked to HKA, Only if HKA does body(-1/4)   
+ 6 	+3" Running 
+
+Cost	Skills, Talents, Perks	Roll
+15 	3 Hand to Hand levels 
+
+100+	Disadvantages
+15 	Unusual looks: No legs, snake body 
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 15/10; ED/rED: 15/10  
+
+Costs:	Char.:	145   	Disad.:	15
+	Powers:	+  87  	Base:	+ 100
+			Exp.:	+ 117
+	Total:	= 232  	Total:	= 232
+
+Background: 
+
+The body drain is deadly venom. See Champions Almanac 1 for the Acts 1/[time 
+period] limitation. Assume that the venom will be effective for 3 hours (36 
+dice!). People will die from this unless they can get snake bite treatment.
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to 
+duplicate and transmit, as long as this note is not removed.

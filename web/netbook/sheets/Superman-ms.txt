@@ -1,0 +1,141 @@
+Name: Superman
+
+Val	Char	Cost
+110	STR	100
+25	DEX	45
+50	CON	80
+13	BODY	6
+15	INT	5
+24	EGO	28
+15	PRE	5
+14	COM	2
+50	PD	28
+50	ED	40
+7	SPD	35
+32	REC	0
+100	END	0
+100	STUN	7
+
+Characteristic Rolls: STR: 31-, DEX: 14-, CON: 19-, INT: 12-, EGO: 14-, PER: 12-
+Run: 6/30", Swim: 2/56", Jump: 22", Lift: 100 kton
+
+Cost	Powers	END/Roll
+71	Hardened Body
+       (6)	Damage Resistance (5 PD/5 ED); Hardened: ×1, ¼
+       (45)	Damage Resistance (45 PD/45 ED); Hardened: ×1, ¼; Not vrs. 
+        Kryptonite: -¼
+20	Hardened Defense (50 PD/50 ED); Hardened: 1, ¼; Not vrs. 
+        Kryptonite: -¼
+85	Enhanced Senses
+(30)	Telescopic Sense (Sight, +20 to PER)
+(22)	Telescopic Sense (Hearing, +15 to PER)
+(20)	N-Ray Vision
+(10)	High Range Radio Hearing
+(3)	Ultrasonic Hearing
+80	MP: Movement (80-pt reserve)
+u-8	32" Flight (NC: 64"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+        167; Reduced END: Half, +¼	3
+u-7	Supersonic Flight (Mach 6, 4,500 MPH); Reduced END: Half, +¼	1
+u-8	Running (+24", 30", NC: 480"); Non-Combat Multiplier: ×16, +15; Non-
+        Combat (MPH): 1,000; Reduced END: Half, +¼	3
+u-8	Swimming (+54", 56", NC: 448"); Non-Combat Multiplier: ×8, +10; Non-
+        Combat (MPH): 1,125; Reduced END: Half, +¼	5
+5	Flash Defense (Sight, 5 pts)
+5	Instant Change; Clothes: One Set, 5
+5	Lack of Weakness (-5 to Roll)
+19	Life Support
+(10)	Need Not Breathe
+(3)	Life Support: Intense Heat/Cold
+(3)	Life Support: High Radiation
+(3)	Life Support: High Pressure/Vacuum
+5	Mental Defense (10 pts)
+16	+20 PRE; Only in Hero ID: -¼
+15	+10 DEX; Doesn't Affect Figured: -½; Only to Go First or Dodge: -½
+131	7d6 RKA-Heat Vision; Range: 655; Reduced END: Half, +¼	5
+
+Cost	Skills, Talents, Perks	Roll
+5	AK: USA	14-
+5	AK: East Coast	14-
+3	Bribery	12-
+3	Bureaucratics	12-
+6	CK: Metropolis	15-
+7	CON: Justice League; Usefulness: Incredibly, +3	13-
+6	CON: Metropolis Police; Usefulness: Very, +1	14-
+5	CON: Prof. Hamilton; Usefulness: Incredibly, +3	11-
+2	CON: Bibbo; Usefulness: Normal, +0	11-
+3	Conversation	12-
+3	Deduction	12-
+1	Disguise	8-
+20	Fortress of Solitude: 100
+3	KS: Laws	12-
+2	KS: World Cultures	11-
+2	KS: Known Superhumans	11-
+2	KS: Farming	11-
+1	KS: Alien Cultures	8-
+1	KS: Luthor Corp	8-
+1	Navigation	8-
+1	PERK: Press Pass
+2	PERK: Metropolis Police Powers
+5	PS: Reporter	14-
+3	Systems Operation	12-
+3	Speed Reading
+1	TF: Cars
+20	Universal Translator	12-
+10	+1 level w/Overall Level
+10	+5 level w/Heat Vision
+9	+3 level w/Punch, Grab & Haymaker
+
+100+	Disadvantages
+15	DNPC: Lois Lane (Normal, 14-); Skills: Useful, -5
+15	DNPC: Jimmy Olson (Normal, 11-); Skills: Normal, +0
+10	DNPC: Ma & Pa Kent (Normal, 8-); Skills: Normal, +0
+20	HUN: Lex Luthor (14-); Capabilities: Less Powerful, 5; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+20	HUN: Brainiac (11-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+10	HUN: Metallo (8-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+10	PHY: Looses Power w/o Yellow Sunlight (Infrequently, Greatly)
+5	PHY: Requires Special Medical Attention (Infrequently, Slightly)
+20	PSY: Code Against Killing (Common, Total)
+20	PSY: Protective of Innocents (Common, Total)
+10	PSY: Always Keeps Word (Common, Moderate)
+20	REP: The Superhero! (14-, Extreme)
+5	REP: World Recognized Reporter (8-)
+5	RIV: Batman; Situation: Professional, 5; Position: Equal, +0; Rival: 
+        NPC, +0
+5	RIV: Lois Lane; Situation: Professional, 5; Position: Equal, +0; 
+        Rival: NPC, +0
+15	S-ID: Clark Kent
+20	SUS: Kryptonite (3d6 STUN/Turn); Condition: Uncommon, +5
+20	VUL: Kryptonite (2× STUN and BODY); Attack: Uncommon, +5
+20	VUL: Sonics (1½× STUN and BODY); Attack: Common, +10
+13	WAT: US Government (14-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+10	WAT: World Press (14-); Capabilities: Less Powerful, 5; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+500	Hero Bonus
+
+OCV: 8; DCV: 8; ECV: 8; Mental Def.: 10; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 50/50; ED/rED: 50/50
+
+Costs:	Char.:	381	Disad.:	788
+	Powers:	+ 613	Base:	+ 100
+			Exp.:	+ 106
+	Total:	= 994	Total:	= 994
+
+Height: 190cm (6'3"), Weight: 104½kg (230 lbs), Sex: Male, Age: 31, Race: Kryptonian
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

@@ -1,0 +1,68 @@
+Name: Polar Boy (Brek Bannin)
+
+Val	Char	Cost
+20 	STR 	10 
+20 	DEX 	30 
+18 	CON 	16 
+13 	BODY	 6 
+23 	INT 	13 
+13 	EGO	 6 
+18 	PRE	 8 
+12 	COM	 1 
+13 	PD	 9 
+13 	ED	 9 
+ 5 	SPD 	20 
+ 8 	REC	 - 
+36 	END	 - 
+32 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll 
+140 	Multipower: Ice powers 
+ 13-u 	9d6 NND AOE hex 0 End defense=cold life support 
+ 14-u 	7d6 AOE hex Entangle 0 End 
+ 14-u 	7d6 NND AOE hexes x4 Area (14 hexes) 0 End 
+ 13-u 	4 1/2d6 Entangle, x4 Area (16 hexes) 0 End 
+  
+  3 	Life Support vs Heat & Cold 
+ 37 	+50 resistant ED, only vs heat/flame attacks (-1) 
+  
+Cost	Skills, Talents, Perks	Roll
+ 10 	+2 w/mulitpower 
+  3 	Persuasion 13- 
+  1 	Transport Famil: Small Spacecraft 
+  
+ 83 	Flight Ring 
+  4 	Telepathic Earplugs 
+ 11 	Transsuit 
+
+100+	Disadvantages
+ 20 	CVK 
+  5 	Rep: Loser 8- 
+ 10 	Psych: Wants to prove himself 
+299 	Brek bonus 
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 13/  ; ED/rED: 13/  
+
+Costs:	Char.:	128   	Disad.:	35
+	Powers:	+ 346  	Base:	+ 100
+			Exp.:	+ 299
+	Total:	= 474  	Total:	= 474
+
+Background: 
+
+-------------------------------------------------------------------------------
+
+See Rokk for notes on equipment.
+
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

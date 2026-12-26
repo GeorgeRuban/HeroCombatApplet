@@ -1,0 +1,75 @@
+Name: Toxin
+
+Val	Char	Cost
+45 	STR 	35 
+18 	DEX 	24 
+33 	CON 	46 
+25 	BODY 	30 
+10 	INT 	 - 
+11 	EGO	 2 
+25 	PRE	15 
+ 4 	COM 	-3 
+25 	PD 	16 
+20 	ED 	13 
+ 4 	SPD 	12 
+16 	REC	 - 
+66 	END	 - 
+65 	STUN	 - 
+
+Characteristic Rolls: STR: 18-, DEX: 13-, CON: 16-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 9", Lift: 12.5 ton
+ 
+Cost	Powers	END/Roll
+60 	2d6 RKA poison tongue, Uncontrolled Continuous 0END, rare stopping 
+        condition: Antidote (+1), No Range, Slowed to 1/hour if foe has more 
+        than 20 CON (-1/4) [note: this would, for Ferret, average about 2 BOD 
+        per hour, which he would heal one of, and be reduced to dying after 
+        18 hours or so], Does not Continue if initial attack did not pierce 
+        skin [Ferret's rPD is fast healing, not invuln] 
+  
+10 	10 PD/ED Resistant 
+
+Cost	Skills, Talents, Perks	Roll
+10 	+2 in HTH 
+
+        Used to have several Contacts, and may have had a few skills, but has 
+        been out long enough to forget the skills, and his contacts are now 
+        trying to kill him. 
+
+100+	Disadvantages
+10 	Public ID 
+20 	Hunted: Ferret (AP, 14-) 
+25 	Hunter: Kill Corps (MP, NCI, 11-) 
+20 	Distinctive Features: Scaly green skin, fangs, odd tongue, large size 
+20 	Psych: Casual Killer 
+10 	Psych: Mildly Paranoid (everyone IS out to get him) 
+10 	Phys: Genetic Experiment, odd physiology 
+10 	Reputation: Killer, 8- extreme 
+20 	Vuln: 2x Effect from drugs 
+10 	Vuln: 1.5xSTUN temperature variation attacks 
+15 	Experience 
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 25/10; ED/rED: 20/10
+
+Costs:	Char.:	190   	Disad.:	160
+	Powers:	+ 80   	Base:	+ 100
+			Exp.:	+ 15
+	Total:	= 270  	Total:	= 270
+
+Background: Toxin was a 'failed' project of Professor Erwin Montag's, 
+abandoned by him shortly before he was shipped off to the doomed Arctic 
+Project. Toxin was then transferred to the Covert Operations branch, aka the 
+Kill Corps, and trained as one of their assassins. Shortly before the 
+Brinkston accident, Toxin was given the order to kill Ferret. Somehow he was 
+deactivated (drugged and put in a private wing of a hospital) before he could 
+fulfill his mission. Accidentally allowed to awaken, he went on a killing 
+spree before finding Ferret and injecting him. After this, Midnight Blue 
+attacked him at a Kill Corps safehouse, and he realized he had been betrayed. 
+He fled, and is still on the run at this time (circa Ferret #3).
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Dave Van Domelen 
+(dvandom@magnus.acs.ohio-state.edu). Permission granted to duplicate and 
+transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

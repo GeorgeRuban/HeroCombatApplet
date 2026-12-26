@@ -1,0 +1,98 @@
+                           Darzerb for Champions
+
+Real name: Unrevealed
+Other known aliases: None
+Occupation: Bodyguard
+Current group affiliation: Hyperzoanoid Team 5
+Past group affiliations: None
+Major enemies: Guyver I, Guyver III
+First appearance:
+Origin:
+Description: In combat form Darzerb appears to be a large humanoid
+rhinosaurus with grey hide. He stands 7'11'' tall and weighs 781 lbs.
+
+Characteristics
+
+20/44     STR     10
+   18     DEX     24
+   20     CON     20
+13/14     BODY     6
+   13     INT      3
+   13     EGO      6 
+   18     PRE      8
+   10     COM      0
+ 8/12     PD       4
+ 8/ 9     ED       4
+    4     SPD     12
+ 8/11     REC      0
+   40     END      0
+37/45     STUN     4
+Characteristics Cost: 101
+
+Powers and Skills
+
+14     7/7 Armor,Linked(-1/2),"to Shapeshift"     
+ 3     1 LVLS Density Increase (stats already included),Linked     
+        (-1/2),"to Shapeshift"                                       0
+ 7     1 LVLS Growth (stats already included),Linked(-1/2),"to     
+        Shapeshift",0 END Persistent(+1)                             0
+ 3     IR Vision,Linked(-1/2),"to Shapeshift"     
+24     2D6 RKA,"Flame breath.",Incantation(-1/4),Only In Hero ID     
+        (-1/4),No Range(-1/2),7-8 Charges(-1/2),Area Effect(+1),cone 0
+46     +29" Running,Only In Hero ID(-1/4)                            6
+11     Shape Shift,Concentrate(-1/4),Extra Time(-1/2),0 END     
+        Persistent(+1)                                               0
+ 9     +14 STR,Linked(-1/2),"to Shapeshift"                          1
+ 3     Acrobatics 13-     
+ 3     Breakfall 13-     
+ 3     Flying Tackle     
+ 4     Killing Strike     
+ 3     KS: Chronos and Zoaforms. 12-,(INT based)     
+ 6     2 Levels: With move through, flying tackle and haymaker.,     
+        tight group     
+ 4     Martial Block     
+ 3     Stealth 13-     
+ 3     Streetwise 13-     
+Powers Cost: 149
+
+Disadvantages
+
+Base Points: 100
+15     Distinctive,"Horrifying monster in combat form.",easily
+        concealable,extreme
+15     Hunted,"by anti-Chronos forces.",as powerful,non-combat
+        influence,harsh,appear 8-
+ 5     Physical Lim,"Huge, heavy and has a big horn.",infrequently,
+        slightly
+10     Psych Lim,"Vengeful",uncommon,strong
+15     Psych Lim,"Overconfident",common,strong
+15     Psych Lim,"Enjoys his powers.",common,strong
+20     Psych Lim,"Loyal to Chronos.",common,total
+ 5     Rivalry,"with the Lost Unit and other Hyperzoanoids.",
+        professional
+15     Secret ID,"Corperate bodyguard."
+20     Vuln,"All mental powers.",common,x2 effect
+15     Watched,"by the Zoalords.",more powerful,non-combat
+        influence,harsh,appear 14-
+Disadvantages Total: 150
+
+Experience Spent: 0
+Total Points: 250
+
+Explanation of the conversion: The two sets of Characteristics represent
+him in human and combat form.
+
+History: This type was designed by Doctor Hamilcal Valkus. Darzerb is the
+epitome of strength, Darzerb is muscle and is one of the strongest members
+of Hyperzoanoid Team 5. Though difficult to produce, the continuing threat
+of the Guyvers and their allies have required its continued use, along
+with the other members of the Hyperzoanoid Team 5.
+
+Powers: Like most zoanoids Darzerb can change from a human form into that
+of a powerful monster. In his combat form Darzerb is one of the strongest
+zoanoids in existance, able to lift about 11 tons. He can run at about 100
+mph. He can shoot a cone of flame from his mouth in that form as well.
+
+                   Character created by Yoshiki Takaya.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                       Last Updated - October, 2002

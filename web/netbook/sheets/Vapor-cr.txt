@@ -1,0 +1,53 @@
+Name: Vapor (U-Foes)
+
+Val	Char	Cost
+11	STR	1
+23	DEX	39
+25	CON	30
+10	BODY	0
+15	INT	5
+15	EGO	10
+15	PRE	5
+16	COM	3
+6	PD	4
+6	ED	1
+5	SPD	17
+10	REC	6
+50	END	0
+31	STUN	2
+
+Characteristic Rolls: STR: 11-, DEX: 14-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 115kg
+
+Cost	Powers	END/Roll
+53	Desolidification: Gaseous Form; Cannot Move through Solid Objects: -½; 
+        Vulnerability: Air Based Attacks; Reduced END: Zero & Persistent, +1	0
+87	Gaseous Forms Powers (50-pt Pool); Control Cost: 25; Restricted Type of 
+        Powers Available: -½; Change Powers as 0 Phase Action: +1; No Skill 
+        Required for Change: +1; No Range: -½
+0	Variable Power Pool Powers
+16	6" Flight: Gaseous Form (NC: 12"); Non-Combat Multiplier: ×2, +0; Non-
+        Combat (MPH): 22; Linked (Desolidifictaion): -½; Reduced END: Zero & 
+        Persistent, +1	0
+20	Life Support: Gaseous Form; Linked (Desolidification): -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Systems Operation	12-
+2	Science: Biology	12-
+2	Science: Biochemistry	12-
+2	Science: Biophysics	12-
+2	Science: Chemistry	12-
+2	Science: Virology	12-
+3	Scientist
+10	+1 level w/Overall Level
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 6/0; ED/rED: 6/0
+
+Costs:	Char.:	123	Disad.:	0
+	Powers:	+ 202	Base:	+ 100
+	Total:	= 325	Total:	= 100
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

@@ -1,0 +1,105 @@
+Name: Nikki
+
+Val	Char	Cost
+10	STR	0
+19	DEX	27
+16	CON	12
+12	BODY	4
+10	INT	0
+10	EGO	0
+15	PRE	5
+16	COM	3
+10	PD	8
+16/56	ED	13
+5	SPD	21
+5	REC	0
+32	END	0
+25	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 12-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+20	+40 ED; Only vs Heat, Infrared, & UV: Half, -1
+20	Flash Defense (Sight, 20 pts)
+58	Flaiming Hair
+(21)	6d6 Energy Blast; Range: 375; Versus: ED; Damage Shield: +½; Reduced 
+        END: Zero & Persistent, +1; Always On: -½; Activation if victim touches
+        her head or : 8-, -2	0
+(37)	9d6 Energy Blast; Range: 280; Versus: ED; Indirect (flame emits from 
+        back of head): Same Location & Fires Away, +¼; Reduced by Range: -¼; 
+        No Knockback: -¼	6
+82	Equipment
+(32)	9d6 Energy Blast - Wrist Blasters; Range: 280; Versus: ED; OIF: -½; 
+        Charges: 32, +¼; Gestures: Instant Power, -¼	0
+(25)	5d6 Energy Blast - Neuronic Frequency Stun Gun; Range: 250; Versus: 
+        ED; No Normal Defense (Force Field or lacking a nervous system): +1; 
+        OAF: -1; Charges: +16, +0	0
+(25)	3d6+1 Killing Attack (RKA) - Laser Pistol; Range: 250; OAF: -1; 
+        Charges: +16, +0	0
+
+Cost	Skills, Talents, Perks	Roll
+20	Comic Book Martial Arts
+(4)	Punch (OCV +0, DCV +2, 4d6)
+(5)	Kick (OCV -2, DCV +1, 6d6)
+(4)	Block (OCV +2, DCV +2
+(3)	Throw (OCV +0, DCV +1, 2d6+v/5)
+(4)	Dodge (OCV --, DCV +5
+3	Breakfall	13-
+8	+4 level w/Wrist Blasters
+15	+3 level w/Ranged Combat
+9	+3 level w/Martial Arts
+3	Acrobatics	13-
+
+100+	Disadvantages
+20	Psych: Flirt (Very Common, Strong)
+15	Psych: Hatred of Badoon (Common, Strong)
+15	Distinctive Features - Mercurian, grey skin, flaming ahir; 
+        Concealability: Not Concealable, 15; Reaction: Noticed and 
+        Recognizable, +0
+20	Hunted by the Badoon (11-); Capabilities: More Powerful, 15; 
+        Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+        Actions: Hunting, ×1; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 10/0; ED/rED: 56/0
+
+Costs:	Char.:	93	Disad.:	70
+	Powers:	+ 238	Base:	+ 100
+			Exp.:	+ 161
+	Total:	= 331	Total:	= 170
+
+Background: History: Nikki watched as the Badoons slaughtered Nikki's parents 
+in front of her. She fled her planet until she found and joined the Guardians 
+of the Galaxy. 
+
+Fighting Skills: Extensive proficiency in hand-to-hand combat  
+
+Special Skills and Abilities: Proficiency in gymnastics and sharpshooting  
+
+Superhuman Physical Powers: The ability to see in intense light; high degree 
+of resistance to heat and most types of radiation.  Her body temperature is 
+an average of 750 degrees C.  She can use her hair as a weapon (flames).  
+
+Source of Superhuman Powers: Nikki is a member of a genetically engineered 
+offshoot of humanity whose traits were designed for survival in the harsh 
+conditions of the planet Mercury.  
+ 
+Paraphernalia  
+Costume Specifications: Conventional attire, circa 3015 A.D.  
+Personal Weaponry: Neuronic frequency stun gun, laser pistol, blast-knuckles  
+
+Height: 172cm (5'8"), Weight: 62kg (136 lbs), Sex: Female, Race: Mercurian
+
+Appearance: Orange eyes and flaiming hair. 
+ 
+Bibliography  
+First Appearance: Marvel Presents #4  
+Origin Issue: Marvel Presents #4  
+
+=======================================
+Character write-up by John Desmarais <john.desmarais@attglobal.net>. 
+Character copyright and tradement Marvel Comics.
+
+
+

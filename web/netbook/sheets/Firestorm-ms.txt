@@ -1,0 +1,109 @@
+Name: Firestorm
+
+Val	Char	Cost
+10/40	STR	0
+11/21	DEX	3
+10/30	CON	0
+10/15	BODY	0
+11	INT	1
+12	EGO	4
+10/18	PRE	0
+14	COM	2
+3/25	PD	-5
+2/30	ED	-4
+2/5	SPD	-11
+14	REC	0
+60	END	0
+50	STUN	0
+
+Characteristic Rolls: STR: 11/17-, DEX: 11/13-, CON: 11/15-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 8", Lift: 100kg/6400kg
+
+Cost	Powers	END/Roll
+158	Characteristics; OIHID: -¼
+       (30)	+30 STR	3
+       (30)	+10 DEX
+       (40)	+20 CON
+       (10)	+5 BODY
+       (8)	+8 PRE
+       (22)	+22 PD
+       (28)	+28 ED
+       (30)	+3 SPD
+62	Professor Stein's Mind; OIHID: -¼
+       (18)	+18 INT
+       (30)	+15 EGO
+       (4)	AK: Pittsburg	13-
+       (1)	Bureaucratics	8-
+       (7)	Computer Programming	13-
+       (7)	Deduction	13-
+       (1)	Oratory	8-
+       (1)	Persuasion	8-
+       (4)	PS: Professor	13-
+       (4)	SC: Physics	13-
+       (1)	TF: Cars
+20	EC: Nuclear Powers (25-pt reserve); OIHID: -¼
+a-160	5d6 Transform (Major, Anything); Range: 1125; Cumulative: +½; Reduced 
+        END: Zero, +½; OIHID: -¼	0
+b-22	Missile Deflection (All Ranged Attacks, None, OCV 10); Deflect 
+        Attacks: At Range, +1; Deflection Bonus: 3, 6; OCV: 10; OIHID: -¼
+c-24	11d6 Energy Blast; Range: 275; Versus: ED; OIHID: -¼	5
+d-20	10d6 Absorption (Fade/turn, Max. 60); Affects: Single Power, +0;
+        OIHID: -¼
+e-20	Desolidification; Reduced END: Half, +¼; OIHID: -¼	2
+f-20	20" Flight (NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+        74; Reduced END: Half, +¼; OIHID: -¼	2
+g-20	Supersonic Flight (Mach 4, 3,000 MPH); Reduced END: Half, +¼; 
+        OIHID: -¼	1
+24	Life Support (total); OIHID: -¼
+12	Radar Sense; OIHID: -¼
+10	Regeneration (2 BODY/hour); Regenerate: Standard, +0; OIHID: -¼
+10	Instant Change; Clothes: Any Set, 10
+
+Cost	Skills, Talents, Perks	Roll
+2	AK: New York	11-
+1	AK: Pittsburg	8-
+1	Computer Programming	8-
+3	Mechanics	11-
+2	PS: Student	11-
+2	TF: Ground Vehicles
+12	+3 level w/Ranged Combat; OIHID: -¼
+8	+2 level w/HTH Combat; OIHID: -¼
+
+100+	Disadvantages
+10	AC: Intense Radiation (11-)
+10	DF: Flaming Hair; Concealability: Easily, 5; Reaction: Always noticed 
+        & major reaction, +5
+15	DNPC: Professor Stein's Family (Normal, 11-); Skills: Normal, +0
+15	DNPC: Lorraine Reily (Normal, 11-); Skills: Normal, +0
+20	HUN: Pozhar (11-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	HUN: Black Hand (11-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	PHY: Two People make up Firestorm (Frequently, Greatly)
+20	PSY: Overconfident (Common, Total)
+15	PSY: Light Attitude towards life (Very Common, Moderate)
+10	PSY: Impulsive (Common, Moderate)
+5	REP: The Nuclear Man (8-)
+15	S-ID: Ron Raymond 
+15	S-ID: Martin Stein
+300	Hero Bonus
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 25/0; ED/rED: 30/0
+
+Costs:	Char.:	-10	Disad.:	480
+	Powers:	+ 613	Base:	+ 100
+			Exp.:	+ 23
+	Total:	= 603	Total:	= 603
+
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

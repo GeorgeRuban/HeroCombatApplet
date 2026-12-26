@@ -1,0 +1,115 @@
+Name: Rommie
+
+Val	Char	Cost
+30	STR	20
+20	DEX	30
+19	CON	18
+10	BODY	0
+23	INT	13
+1	EGO	-18
+18	PRE	8
+18	COM	4
+8	PD	2
+8	ED	4
+5	SPD	20
+10	REC	0
+38	END	0
+35	STUN	0
+
+Characteristic Rolls: STR: 15-, DEX: 13-, CON: 13-, INT: 14-, EGO: 9-, PER: 15-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+5	Damage Resistance (5 PD/5 ED)
+3	Enhanced Perception (all) (+1 to PER)
+27	Life Support
+(10)	Need Not Breathe
+(5)	Doesn't Eat, Excrete or Sleep
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: High Radiation
+(3)	Immune to Disease
+(3)	Immune to Aging
+15	Mental Defense (15 pts); Add to Total
+5	Radio Listen and Transmit
+
+Cost	Skills, Talents, Perks	Roll
+3	Absolute Time Sense
+10	Eidetic Memory
+3	Lightning Calculator
+3	Acrobatics	13-
+3	Basic Strike (OCV +1, DCV +0, 8d6)
+3	Computer Programming	14-
+3	Cryptography	14-
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Dodge (OCV --, DCV +5)
+3	Navigation	11-
+3	Paramedic	14-
+3	Security Systems	14-
+3	Stealth	13-
+3	Systems Operation	14-
+3	Tactics	14-
+8	Transport Familiarities
+(2)	Ground Vehicles
+(2)	Air Vehicles
+(2)	Water Vehicles
+(2)	Space Vehicles
+24	Universal Translator	16-
+8	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Common Missile Weapons
+(2)	Small Arms
+(2)	Heavy Weapons
+
+100+	Disadvantages
+15	DNPC: Duties on the ship. (Normal, 11-); Skills: Normal, +0
+5	Distinctive Features: Hot chick in leather.; Concealability: Easily, 5;
+	Reaction: Noticed and Recognizable, +0
+20	Hunted: by anti-AI forces. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Phys. Lim.: Only heals BOD when repaired. (Infrequently, Greatly)
+10	Psych. Lim.: Logical (Common, Moderate)
+20	Psych. Lim.: Protective of her crew. (Common, Total)
+10	Public Identity: Rommie the Commonwealth android.
+20	Reputation: Avatar to a bad ass battleship. (14-, Extreme)
+10	2d6 Unluck
+10	Watched: by the Captain Hunt and Andromeda. (11-); Capabilities: More 
+	Powerful, 15; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 0; Mental Def.: 15; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/5; ED/rED: 8/5
+
+Costs:	Char.:	101	Disad.:	130
+	Powers:	+ 149	Base:	+ 100
+			Exp.:	+ 20
+	Total:	= 250	Total:	= 250
+
+Rommie: ''So, when you handled certain parts of me, did you wear gloves?''
+
+Real name: AI model GRA 112, serial number XMC-10-182
+Other known aliases: None
+Occupation: Avatar of the Andromeda Ascendent.
+Current group affiliation: Crew of the Andromeda Ascendent.
+Past group affiliations:
+Major enemies: The Magog.
+First appearance:
+Origin:
+Description: Rommie is a robot who appears to be an attractive woman with
+dark hair.
+
+History: After Shamus Harper joined the Andromeda crew, he decided that the
+ship should have a robotic avatar which resembled it's hologram avatar. He
+created Rommie.
+
+Trivia: On the Andromeda television show, the part of Rommie is played by
+actress Lexa Doig.
+
+Powers: Rommie is a robot, and the avatar of the Andromeda Ascendent. She
+is constantly in communications with the ship's main artificial
+intelligence, and her personality is based on it's personality, but she is
+a completely independent unit. She can operate indefinitely apart for the
+ship. Her robotic construction grants her enhanced strength, speed and
+senses. She is skilled in combat.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

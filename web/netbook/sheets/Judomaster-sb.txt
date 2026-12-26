@@ -1,0 +1,58 @@
+Name: Judomaster (Rip Jagger)
+
+Val	Char	Cost
+25 	STR 	15
+29 	DEX 	57
+20 	CON 	20
+13 	BOD 	 6
+18 	INT 	 8
+17 	EGO 	14
+20 	PRE 	10
+12 	COM 	 1
+ 8 	PD  	 3
+ 8 	ED  	 4
+ 7 	SPD 	31
+ 9 	REC 	 -
+40 	END 	 -
+36 	STN 	 -
+
+Characteristic Rolls: STR: 14-, DEX: 15-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 7", Swim: 2", Jump: 5", Lift: 800kg
+
+Cost	Powers	END/Roll
+ 2 	+1" Running
+
+Cost	Skills, Talents, Perks	Roll
+ 5 	Jab     +1 / +3  Strike      =  11d6
+ 5 	Kick    -2 / +1  Strike +4d6 =  15d6
+ 4 	Dodge    - / +5  Abort
+ 4 	Escape  +0 / +0  +15 Str vs Grab = 70 Str
+ 3 	M Throw +0 / +1  Strike      =  11d6 + v/5
+24 	6 Martial Damage Classes
+12 	Breakfall, Climbing, Combat Driving, Stealth 15-
+ 3 	Surival: Jungle 11-
+ 9	Concealment, Paramedic, Tracking 13-
+ 3	Oratory 13-
+
+30 	3 Overall levels
+31 	Follower: Tiger (153 pts)                       
+
+OCV: 10; DCV: 10; ECV: 6; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	169   	Disad.:
+	Powers:	+ 135  	Base:	+ 100
+	Total:	= 304  	Total:	= 
+
+Background:
+
+
+Note:  I haven't seen enough of these guys (Judomaster and Tiger) to guess at
+their disads, but I thought they were interesting enough to be written up.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit,
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
+
+

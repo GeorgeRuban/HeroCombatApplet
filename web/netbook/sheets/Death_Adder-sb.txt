@@ -1,0 +1,56 @@
+Name: Death Adder (Roland Burroughs)
+
+Val	Char	Cost
+28 	STR 	18 
+20 	DEX 	30 
+28 	CON 	36 
+15 	BODY 	10 
+13 	INT	 3 
+13 	EGO	 6 
+20 	PRE 	10 
+ 6 	COM 	-2 
+20 	PD 	14 
+20 	ED 	14 
+ 5 	SPD 	20 
+12 	REC	 - 
+56 	END	 - 
+43 	STUN	 - 
+
+Characteristic Rolls: STR: 15-, DEX: 13-, CON: 15-, INT: 12-, EGO: 12-, PER: 12-
+Run: 7", Swim: 18", Jump: 6", Lift: 1212.5kg
+
+Cost	Powers	END/Roll
+10 	10/10 resistant pd/ed 
+16 	Life Support: Self Contained Breathing, Pressure, Temperature 
+ 4 	+3 Vision, Only Underwater (-1) 
+22 	+6d6 Hand Attack, 1/2 End [1] 
+ 7 	1/2 End Str [1] 
+43 	27pt HKA, Armor Piercing (3d6 2/Str) No KB, 0 End "Claws" 
+15 	1d6 Dex Drain, Unc Continuous, Claws must do body (-1/2) Linked with 
+	claws, 0 End 
+15 	1d6 Body Drain, Unc Continuous, Claws must do body (-1/2) Linked with 
+	claws, 0 End, Recover 1/hour, Effect 1/5min 
+16 	+16" Swimming 
+ 2 	+1" Running 
+
+Cost	Skills, Talents, Perks	Roll
+ 6 	+3 OCV w/Claws 
+ 6 	+3 DCV, OIF, Only vs Grabs/Entangles (-1) 
+
+100+	Disadvantages
+20 	Mute 
+15 	Unusual Looks 
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/10; ED/rED: 20/10  
+
+Costs:	Char.:	159   	Disad.:	35
+	Powers:	+ 162  	Base:	+ 100
+			Exp.:	+ 186
+	Total:	= 321  	Total:	= 321
+
+Background: 
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to 
+duplicate and transmit, as long as this note is not removed.

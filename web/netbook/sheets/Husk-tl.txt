@@ -1,0 +1,96 @@
+Name: Husk
+
+Val	Char	Cost
+11	STR	1
+21	DEX	33
+23/26	CON	26
+17/20	BODY	14
+15	INT	5
+10	EGO	0
+13	PRE	3
+16	COM	3
+11	PD	9
+14	ED	9
+5	SPD	19
+10/13	REC	6
+46	END	0
+34	STUN	-1
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 14/14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 115kg
+
+Cost	Powers	END/Roll
+3	Elemental Control (3-pt reserve)
+a-2	+3 CON; Doesn't Affect Figured: -½
+b-2	+3 BODY; Doesn't Affect Figured: -½
+c-3	+3 REC
+d-14	2d6 Aid to STUN (Fade/turn, Max. 12); Range: 0; Affects: Single Power,
+	+0; Reduced END: Zero, +½; Usable By Others: Power Lost, +¼	0
+e-12	Damage Reduction (Physical, 25% Resistant)
+f-7	Damage Reduction (Energy, 25%)
+107	Variable Power Pool (63-pt Pool); Control Cost: 31; No Skill Required 
+	for Change: +1; No mental powers: -½; No Size powers: -¼; Change 
+	Powers as Half Phase Action: +½
+
+Cost	Skills, Talents, Perks	Roll
+1	Quatum physics	8-
+2	Undetermined Skill	11-
+2	Undetermined Skill	11-
+2	Undetermined Skill	11-
+2	Undetermined Skill	11-
+2	Undetermined Skill	11-
+2	Undetermined Skill	11-
+2	Undetermined Skill	11-
+2	Undetermined Skill	11-
+
+100+	Disadvantages
+15	Overeager (Common, Strong)
+10	Wants to be the elader of Generation X (Common, Moderate)
+15	Hatest eh "country hick" image (Very Common, Moderate)
+5	Young (Infrequently, Slightly)
+5	Very low alcohol tolerance (Infrequently, Slightly)
+
+OCV: 7; DCV: 7; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 11/0; ED/rED: 14/0
+
+Costs:	Char.:	127	Disad.:	50
+	Powers:	+ 167	Base:	+ 100
+			Exp.:	+ 144
+	Total:	= 294	Total:	= 294
+
+Background: Paige Guthrie discovered that her older brother, Sam, was a 
+mutant before she was thirteen.  After that she became fixated on the idea of 
+being a mutant herself.  She began testing herself for every possible mutant 
+power she could think of, until finally one day her power to shed her skin 
+manifested.  Husk is one of several young mutants who were detected by 
+Professor Xavier with the aid of Cerebro.  Xavier had plans for recruiting 
+these mutants to be his next generation of students.  These plans were 
+prematurely activated by the appearance of a group of techno-organic 
+mutacidal beings known as the Phalanx who accessed Xavier's records to 
+discover the locations of the youngsters.  Banshee, Sabretooth, Emma Frost 
+and Jubilee went after them to save the young mutants, some of whom didn't 
+even know of their powers.  Ultimately most of the kidnapped teens were 
+rescued and joined the school under the instruction of Banshee and Emma 
+Frost.  Paige wants very much to demonstrate her ability to be a competent 
+leader for Generation X, but she has a long way to go.  She doesn't want to 
+live in the shadow of her X-Man brother, Cannonball.  Her eagerness to show 
+her peers and elders what she's capable of sometimes leads to rash actions.  
+She hates being caught "looking stupid" in front of others.
+
+This write-up reflects Husk at the time of  Generation X #24.
+
+
+Powers/Tactics:  Husk can shed her outer skin for a new form underneath. 
+Watching this process in action can cause the uninitiated to become somewhat 
+queasy.  Her abilities are really only slightly more limited than her 
+imagination is.  So far she's shown the ability to become denser, stronger, 
+and more durable.  She can survive fatal attacks if someone "husks" her into 
+a new body very quickly.  In the _Age of Apocalypse_ series, in which the 
+characters are more experienced, she could transform her arms into spikes and 
+acid, change her structure so that desolidification attacks would not affect 
+her, impersonate others, and project energy beams.
+
+==============================================================
+Hero System writeup by Tim Larson (tel002@acad.drake.edu)
+
+

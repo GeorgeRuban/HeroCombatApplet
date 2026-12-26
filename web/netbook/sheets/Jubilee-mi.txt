@@ -1,0 +1,192 @@
+Name: Jubilee
+
+Val	Char	Cost 
+ 9	STR	-1
+20	DEX	30
+18	CON	16
+12	BODY	 4
+13	INT	 3
+14	EGO	 8
+18	PRE	 8
+14	COM	 2
+ 9	PD	 7
+13	ED	 9
+ 4	SPD	10
+ 6	REC	 0
+36	END	 0
+26	STUN	 0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 87kg
+
+Cost	Powers	END/Roll
+ 5	8 Mental Defense	
+
+49	MP (61),Limited range.(-1/4)	
+ 1-u    2" Change Environment,Desc: Light	 1
+ 5-u    9D6 EB,1/2 END(+1/4)	    2
+ 5-u    7D6 EB,Area Effect(+1/2),1/2 END(+1/4)	 2
+ 4-u    3D6 Flash,Sight Group,1/2 END(+1/4)    2
+ 4-u    2D6 Flash,Sight Group,1/2 END(+1/4),Area Effect(+1/2)     2
+
+ 8	4/4 Armor,"Protective costume.",OIF(-1/2)	
+ 2	5 Flash Defense,"Sun glasses",Sight Group,OAF(-1)	
+ 3	Radio XMIT/REC,"Communicator built in to uniform.",OIF(-1/2)	
+
+Cost	Skills, Talents, Perks	Roll
+ 5	Acrobatics 14-	
+ 3	Breakfall 13-	
+ 3	Concealment 12-	
+30	13- Find Weakness,any group of attacks,Desc: With her fireworks.	
+ 1	High Society 8-	
+ 3	KS: Video games. 12-,(INT based)	
+ 4	2 Levels: With her 9D6 EB.	
+ 4	Martial Dodge	
+ 4	Martial Escape	
+ 3	Shadowing 11-	
+ 3	Stealth 13-	
+ 5	Streetwise 14-	
+
+100+	Disadvantages
+ 5	Distinctive,"Flashy dressing teenage girl.",easily
+	   concealable,minor
+10	Distinctive,"Mutant",easily concealable,major
+25	Hunted,"By various mutant hating groups.",more powerful,non-combat 
+	influence,harsh,appear 11-
+10	Psych Lim,"Loves Wolverine (as a father figure).",uncommon,strong
+15	Psych Lim,"Afraid to use full powers.",common,strong
+15	Psych Lim,"Annoyingly talkative.",very common,moderate
+20	Psych Lim,"Code vs. killing.",common,total
+10	Physical Lim,"Minor",frequently,slightly
+10	Rivalry,"with M II",romantic,in superior position
+15	Secret ID,"Jubilation Lee"
+ 5	Unluck,1D6
+10	Watched,"By the White Queen and Banshee.",more powerful,mild,appear 14-
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 13/4; ED/rED: 17/4 
+
+Costs:	Char.:	96   	Disad.:	150
+	Powers:	+ 154  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 250  	Total:	= 250
+
+''Why does everyone say my name like it means shut up?'' - Jubilee
+
+Real name: Jubilation Lee
+Other known aliases: None
+Occupation: Student and hero.
+Current group affiliation: Generation X
+Past group affiliations: X-Men
+Major enemies: Phalanx, Emplate, Sentinels.
+First appearance: Uncanny X-Men #244
+Origin:
+Description: Jubilation is a 5'5'' tall Chinese girl in her early teens who
+weighs 105 lbs. She has dark hair and brown eyes.
+
+History: Jubilation "Jubilee" Lee was born and raised in Beverly
+Hills as the daughter of two prosperous Chinese immigrants, Dr. and Mrs.
+Lee. She attended an exclusive Beverly Hills school where she became an
+extremely talented gymnast. One weekend her parents lost their money in
+the stock market. That same weekend two hit men mistook Dr. and Mrs. Lee
+for their neighbors, also named the Lees, and killed them.
+
+Orphaned and impoverished, with nowhere to live, Jubilee was sent to the
+Los Angeles County Juvenile Hall. There she learned how to defend herself
+and became rebellious towards authority. The Juvenile Hall authorities
+arranged to send her to another orphanage. Fearing that she might
+eventually be sent to live with her only living relatives, who were in
+Communist China, Jubilee ran away to the Hollywood Mall.
+
+At first she survived as a petty thief, stealing whatever she needed. But
+one day, trapped by mall security police in a dead end, in her fear and
+panic she unwittingly activated her superhuman powers for the first time.
+Globules of energy, which she would later call fireworks, shot from her
+hands, exploding in front of the police, enabling her to make her escape.
+From then on Jubilee led a lonely life, her outwardly cynical attitude
+hiding her deeper fear that she could not trust anyone. She earned a
+living by creating fireworks displays for the mall customers with her
+newly emerged abilities.
+
+Then one day, mall security, having failed to capture her yet again,
+contacted the novice mutant hunters known as the M Squad. Luckily, several
+female members of the X-Men, Dazzler, Psylocke, Rogue, and Storm, happened
+to be shopping at the Hollywood Mall that day. They foiled the M Squad's
+attempt to capture Jubilee. Fascinated by these women, Jubilee followed
+them until they exited via a teleportation portal provided by the mutant
+aborigine Gateway back to the small town in the Australian outback, where
+the X-Men were then based. Before the portal closed, however, Jubilee
+jumped in (Uncanny X-Men #244).
+
+She emerged in front of Gateway moments after the female X-Men had left the
+scene. Gateway verbally welcomed Jubilee, although he had never spoken to
+any of the X-Men, led her to a tunnel, and pushed her down into it. She
+landed in the vast underground cavern that stored the bounty of the
+Reavers, the criminal cyborgs who had previously been the town's sole
+residents.
+
+Jubilee created a living space for herself within the cavern. Although part
+of her wanted to connect with the X-Men, she did not trust anyone yet,
+mutant or otherwise. So she kept her presence a secret, watching the X-Men
+from her hiding place. She became a scrounger, taking food and clothing
+from the X-Men while they were busy elsewhere.
+
+She finally emerged from hiding after most of the X-Men had abandoned their
+Australian base and the returning Reavers had captured and crucified the
+X-Man Wolverine. After Wolverine succeeded in freeing himself, she helped
+him escape to safety.
+
+Over the following months Jubilee accompanied Wolverine in his travels
+through Asia. He became like a second father to her.
+
+Jubilee finally met Professor Charles Xavier, the founder of the X-Men,
+when they were both captured by the alien Warskrulls. Subsequently, when
+the X-Men reunited under Xavier's leadership, she became a full member of
+the team. She continued to accompany Wolverine frequently on his solo
+missions.
+
+After the X-Men defeated the techno-organic Phalanx race, Xavier decided to
+found a new school where the various teenage mutants whom the Phalanx had
+captured would be trained in the uses of their superhuman powers.
+Pennance, Husk, M, Skin, and Synch became members of a new mutant team,
+Generation X. Xavier assigned Jubilee to join this new team as well, since
+she was in their age group. She was not happy, seeing her reassignment as
+a demotion.
+
+Jubilee quickly became the team player in Generation X that she had been
+with the X-Men. Despite her characteristically cynical remarks, Jubilee
+came to love and trust the members of her new team as if they were her new
+family.
+
+When the school started to suffer from financial trouble, Emma Frost
+brought in her sister Adrienne to help run things. Adrienne had hired
+Paladin to retrieve a sword that had killed her husband from a man named
+Noy in Mandipoor. Paladin showed up having been defeated by the Rising
+Sons, super-mercinaries working for Noy. Jubilee and several other members
+of Generation X joined Paladin in returning to Mandipoor and retrieving
+the sword (Generation X #52-54).
+
+While a member of Generation X Jubilee developed an attraction for another
+Generation X member, Synch and a rivalry with M II. This didn't bode well
+when Synch and M II started to date (Generation X #67).
+
+[Jubilee] Note: The character of Jubilee appeared in the X-Men television
+series.
+
+[Jubilee] [Jubilee from the Generation X Movie] Note: In the 1996
+Generation X movie the part of Jubilee was played by Heather Macomb. In
+the 1999 X-Men film she was played by Katrina Florece.
+
+Powers: Jubilee is a mutant with the superhuman ability to generate what
+she calls her fireworks, energy globules that vary in degrees of power and
+intensity. The globules obey her mental control, traveling where she
+directs them, arranging themselves in balls, streamers, and other shapes,
+and exploding when she wishes. These combinations may result in anything
+from a multitude of colorful sparkles capable of temporarily blinding a
+person to a fairly powerful detonation, capable of smashing tree trunks or
+metal objects. She can absorb these fireworks back into her own body
+without harm to herself.
+
+			   Character created by Marvel Comics.
+		  Page setup by Mathew R. Ignash - mignash@rust.net.
+				    Last Updated - April, 2001

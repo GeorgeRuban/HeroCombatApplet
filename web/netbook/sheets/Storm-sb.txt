@@ -1,0 +1,91 @@
+Name: Storm (Ororo Monroe)
+
+Val	Char	Cost
+18 	STR	 8 
+26 	DEX	48 
+18 	CON 	16 
+15 	BODY 	10 
+18 	INT	 8 
+20 	EGO 	20 
+23 	PRE 	13 
+24 	COM	 7 
+ 8 	PD	 4 
+ 8 	ED	 4 
+ 5 	SPD 	14 
+ 8	REC	 - 
+36 	END	 - 
+33 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 4", Lift: 303kg
+
+Cost	Powers	END/Roll
+71 	Elemental Control: Control of Elements, 0 End, Persistant, -1/4 for 
+        misc power limitations 
+71-a 	Wind level 4, x32r, x32r, 1 min delay, x512r, 1 day delay 
+71-b 	Rain level 4, x32r, x32r, 1 min delay, x512r, 1 day delay 
+71-c 	Temp level 4, x32r, x32r, 1 min delay, x512r, 1 day delay 
+  
+112 	20" Flight, x8 non-com, 0 End, Usable against others, x8 mass 
+
+112 	Multipower, 112.5 active 
+u-9 	6d6 RKA, 1/2 end (4), No KB (Lightning Bolt) 
+u-6 	18d6 Energy Blast, 1/2 end (4), Knockback only (+1) 
+u-11 	1d6 Rec Drain, 1d6 End Drain, 1d6 Stun Drain, NND, Invis vs Sight, AOE hex, 1/2 End, Returns 5pts/min Def: Heat life support 
+
+  6 	10pt mental defense 
+
+Cost	Skills, Talents, Perks	Roll  
+  3 	Breakfall
+  3	Climbing 14- 
+  3	Sleight of Hand 14- 
+  3	Stealth 14- 
+  9 	Lockpicking 17- 
+  6 	Paramedics, Security Systems 13- 
+  3 	Streetwise 14- 
+  4 	English 
+  9 	Survival: African Plains 14- 
+ 20 	2 Overall levels 
+ 
+	Martial Arts (generic) 
+  5 	Defensive Strike +1 OCV +3 DCV Strike, 8d6 
+  4 	Martial Strike +0 +2 Strike, 10d6 
+  5 	Offensive Strike -2 +1 Strike, 12d6 
+  4 	Block +2 +2 Block, Abort 
+  4 	Dodge - +5 Abort 
+  4 	Martial Escape +0 +0 +15 Str vs Grab 
+ 12 	3 Martial Damage Classes   
+
+100+	Disadvantages
+  5 	Distinctive Features (Black Woman w/White Hair & Blue Eyes) 
+ 20 	Hunted: misc mutant haters (AP, NCI, 11-) 
+ 15 	Psych: Claustrophobe (unc, tot) 
+ 20 	Psych: CVK 
+
+OCV: 9; DCV: 9; ECV: 7; Mental Def.: 10; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/0; ED/rED: 8/0  
+
+Costs:	Char.:	152   	Disad.:	60
+	Powers:	+ 641	Base:	+ 100
+			Exp.:	+ 633
+	Total:	= 793	Total:	= 793
+
+Notes:
+The Control Environment stuff is from Hero System Almanac 2. Go buy it.
+
+She can change the weather over the mat at will, within 1024 hexes 
+(1.27 miles) in 1 minute, and over a 650 mile radius within 1 day. The 
+limitations one the EC are: only on Earth, must work within local weather 
+extremes, sometimes gets out of control (altogether worth about 1/4). The 
+SFX on the persistant is that weather slowly reverts if she is stunned or 
+KO'ed.
+
+The rec/end/stun drain is the dehydration attack she used against Magneto in 
+his Antarctic base around issue 113.
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

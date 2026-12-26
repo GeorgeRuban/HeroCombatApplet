@@ -1,0 +1,48 @@
+Name: Bulldozer
+
+Val	Char	Cost
+45 	STR 	35 
+17 	DEX 	21 
+43 	CON 	66 
+20 	BODY	20 
+ 8 	INT 	-2 
+14 	EGO	 8 
+23 	PRE 	13 
+ 8 	COM 	-1 
+30 	PD 	21 
+30 	ED 	21 
+ 5 	SPD	23 
+20 	REC	 - 
+86 	END	 - 
+65 	STUN	 - 
+
+Characteristic Rolls: STR: 18-, DEX: 12-, CON: 18-, INT: 11-, EGO: 12-, PER: 11-
+Run: 10", Swim: 2", Jump: 9", Lift: 12.5 ton
+
+Cost	Powers	END/Roll
+14 	15/15 Resistant 
+11 	1/2 End Str [2] 
+ 2 	+1" Running 
+ 8 	+4" Running (11" total)
+
+Cost	Skills, Talents, Perks	Roll
+15 	3 HTH levels + various Special Abilities 
+ 4 	+2 OCV w/Move-Through
+
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 30/15; ED/rED: 30/15  
+
+Costs:	Char.:	225   	Disad.:	
+	Powers:	+  54  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 279  	Total:	= 
+
+Background: 
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

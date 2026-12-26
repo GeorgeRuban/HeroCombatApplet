@@ -1,0 +1,73 @@
+Name: Black Canary (Dinah Lance)
+
+Val	Char	Cost
+20	STR	10
+29	DEX	57
+18	CON	16
+12	BODY	4
+20	INT	10
+14	EGO	8
+18	PRE	8
+26	COM	8
+8	PD	4
+8	ED	4
+7	SPD	31
+8	REC	-
+36	END	-
+31	STUN	-
+
+Characteristic Rolls: STR: 13-, DEX: 15-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 7", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+93	8d6 Energy Blast, NND (flash def vs hearing or hard ear cover) Area of
+ 	Effect Cone (8") 0 End, No Rng
+27	2d6 Flash vs Hearing Group, AOE Cone, x2 Area (8") !0 End, No Range,
+ 	Linked to NND
+17	2d6 Energy Blast, NND, Does Body, AOE Cone, x4 Area (8"), !0 End, No
+ 	Range, Linked to NND, Only vs brittle objects (-1)
+	
+5	Flash Defense vs Hearing Group
+2	+1" Running
+
+Cost	Skills, Talents, Perks	Roll	
+1	Prof Skill: Florist 8-	
+3	Concealment 13-
+3	Criminology 13-
+3	Deduction 13-
+3	Breakfall 15-
+3	Climbing 15-
+3	Stealth 15-
+3	Conversation 13-
+3	Interrogation 13-
+3	Streetwise 13-
+5	Jab +1 / +3 Strike
+4	Punch +0 / +2 Strike +2d6 =
+5	Kick -2 / +1 Strike +4d6 =
+4	Block +2 / +2 Block, Abort
+4	Dodge - / +5 Abort
+3	Throw +0 / +1 Strike +v/5
+4	Escape +0 / +0 +15 Str vs Grab
+16	4 Martial Damage Classes	
+24	3 Combat Levels	
+
+100+	Disadvantages
+
+
+OCV: 10; DCV: 10; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	160   	Disad.:	
+	Powers:	+ 241  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 401  	Total:	= 
+
+The Canary Cry has been shown rather inconsistantly down the years, but I think 
+this is a reasonable way to do it. The small NND vs brittle objects allows her 
+to shatter windows. It also usually works against mundane foci (agent guns). 
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

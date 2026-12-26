@@ -1,0 +1,73 @@
+Name: Yellowjacket (Dr. Hank Pym)
+
+Val	Char	Cost	
+18	STR	8
+20	DEX	30
+18	CON	16
+13	BOD	6
+23	INT	13
+17	EGO	14
+20	PRE	10
+12	COM	1
+8	PD	4
+8	ED	4
+5	SPD	20
+8	REC	-
+36	END	-
+31	STN	-
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump:  4", Lift: 303kg
+
+Cost	Powers	END/Roll
+140	7 levels shrinking, 0 End Persistant
+13	10" Flight [2] Based on shrinking
+22	+30 Str, 0 End, Does Not Add to figured, Based on Shrinking
+	
+72	12d6 Energy Blast, 0 End, No KB
+13	+4d6 Energy Blast, 0 End, Based on Shrinking, No KB, No Rng
+	
+9	Cybernetic Helmet EC 45pts OIF, Only vs Ants (-1)
+9	2d6 Telepathy, AOE, x256 Radius, 0 End
+9	2d6 Mind Control, AOE x256 Radius, 0 End
+	
+6	3/3 Armor, OIF
+4	6pts Flash Def, OIF
+4	Radio Listen/Transmit IIF (Avenger's Comm Card)
+
+Cost	Skills, Talents, Perks	Roll
+3	Scientist
+6	Sciences: Entymology, Cybernetics, Sub-Atomic Physics, Robotics, 
+        Artificial Intelligence, Biochemistry 11-
+9	Paramedics, Inventor, Computer Programming 14-
+	
+10	2 levels w/Sciences
+30	3 Overall levels
+6	+3 OCV w/Energy Blast
+	
+5	Avenger's Clearance
+4	Radio Listen/Transmit IIF (Avenger's Comm Card)
+
+100+	Disadvantages
+15	Hunted: Ultron (MP, 8-)
+15	Psych: Code vs Killing (com, str)
+20	Psych: Occasionally creates mega villains
+15	Psych: Underconfident/Doubts Self (com, str)
+5	Psych: Uncomfortable around Janet (unc, mod)
+10	Reputation: Psychologically Unstable (11-)
+10	Public ID
+	
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 11/3; ED/rED: 11/3
+
+Costs:	Char.:	126   	Disad.:	90
+	Powers:	+  370 	Base:	+ 100
+	Total:	=  496 	Total:	= 496
+
+Background: This is my favorite incarnation of Dr. Pym, I may do some of his 
+others later.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

@@ -1,0 +1,68 @@
+Name: Wrecker (post-Wrecking Crew)
+
+Val	Char	Cost
+53 	STR 	43 
+17 	DEX 	21 
+43 	CON 	66 
+20 	BODY 	20 
+ 8 	INT 	-2 
+14 	EGO	 8 
+23 	PRE 	13 
+ 8 	COM 	-1 
+35 	PD 	24 
+35 	ED 	26 
+ 5 	SPD 	23 
+20 	REC	 - 
+86 	END	 - 
+69 	STUN	 - 
+
+Characteristic Rolls: STR: 20-, DEX: 12-, CON: 18-, INT: 11-, EGO: 12-, PER: 11-
+Run: 7", Swim: 2", Jump: 11", Lift: 38 ton
+
+Cost	Powers	END/Roll
+15 	15/15 Resistant 
+13 	1/2 End Str [2] 
+  
+37 	Multipower 75pts, OAF "Wrecking Bar" 
+ 2-u 	15d6 EB vs Pd, 1 recoverable charge 
+ 1-u 	+6d6 Hand Attack, 0 End, Not when 1st slot is gone (-1/4) 
+  
+ 2 	+1" Running 
+  
+14 	Detect: Wrecking Bar (-1/2), Ranged, +360 degree, +5 Per, 0 DCV 
+ 4 	Clairsentience, Only to Wrecking Bar (-1), 0 DCV 
+13 	8d6 Mind Control, x2 End [8] (-1/2), Only vs People touching Wrecking 
+	Bar (-1), 0 DCV (-1/2) 
+
+Cost	Skills, Talents, Perks	Roll
+20 	4 OCV levels 
+
+100+	Disadvantages
+ 20 	Psych: Loves to Wreck Stuff (com, tot) 
+ 20 	Psych: Overconfident (com, tot) 
+  5 	Psych: Hates Thor (unc, mod) 
+217 	Turnip-head Bonus 
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 35/15; ED/rED: 35/15  
+
+Costs:	Char.:	241   	Disad.:	262
+	Powers:	+ 121  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 362  	Total:	= 362
+
+Background: 
+
+
+I'm giving Detects that only work vs 1 specific item (or person) a 1/2 
+limitation.
+
+This guy was able to beat Thor when Thor's abilities were temporarily reduced 
+by Odin. Since then, he's been pretty much a loser. He shares his powers with 
+three other criminals to form the Wrecking Crew, which diminished him 
+somewhat. 
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted 
+to duplicate and transmit, as long as this note is not removed.

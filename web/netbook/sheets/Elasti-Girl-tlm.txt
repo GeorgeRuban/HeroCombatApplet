@@ -1,0 +1,87 @@
+Name: Elasti-Girl
+
+Val	Char	Cost
+10/50	STR	0
+15	DEX	15
+14	CON	8
+10/18	BODY	0
+12	INT	2
+12	EGO	4
+14	PRE	4
+18	COM	4
+8/18	PD	6
+5/15	ED	2
+4	SPD	15
+8	REC	6
+40	END	6
+41/49	STUN	19
+
+Characteristic Rolls: STR: 11/19-, DEX: 12-, CON: 12-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6/12", Swim: 2/6", Jump: 10", Lift: 100kg/25 ton
+
+Cost	Powers	END/Roll
+50	Multipower (40-pt reserve); Reduced END: Half, ¼ 
+u-5	Growth-8 (×250 mass, ×6.3 height); Mass: 16,250 kg/35,750 lbs; 
+	Height: 976.5 cm/32'0"; Extra STR: 40; Knockback Reduction: -8; Extra 
+	BODY: 8; Extra STUN: 8; DCV Penalty: -5; PER Penalty: +5; Reduced END: 
+	Half, ¼		2
+u-5	Shrinking-4 (DCV +8, Height 9.6875 cm/3.81"); Mass: 0.01587 kg/0.034 
+	lbs; Knockback Increase: 12; PER Bonus: -8; Reduced END: Half, ¼      2
+
+25	Sublist; Conditional Power: Frequently, -½ Only work when Grown
+(7)	+10 PD; Conditional Power: Frequently, -½
+(7)	+10 ED; Conditional Power: Frequently, -½
+(11)	Running (+6", 12", NC: 24"); Non-Combat Multiplier: ×2, +0; Has Turn 
+	Mode: No, +0; Conditional Power: Frequently, -½	3
+
+5	Swimming (+4", 6", NC: 12"); Non-Combat Multiplier: ×2, +0; Has Turn 
+	Mode: No, +0; Surface Only: No, +0	1
+
+Cost	Skills, Talents, Perks	Roll
+ 7	Acting	14-
+ 5	Breakfall	13-
+ 3	Demolitions	11-
+ 3	Lockpicking	12-
+ 3	Basic Strike (OCV +1, DCV 0, 12d6)
+ 3	Martial Grab (OCV -1, DCV -1, STR 60)
+ 4	Martial Block (OCV +2, DCV +2)
+ 5	Climbing	13-
+ 10	+2 level w/HTH Combat
+ 3	Conversation	12-
+ 3	High Society	12-
+ 3	Survival	11-
+ 2	Air Vehicles
+ 1	Boats
+ 7	Concealment	13-
+ 7	Stealth	14-
+
+100+	Disadvantages
+20	DNPC (Incompetent, 14-); Skills: Useful, -5 The Chief
+20	Normal Characteristic Maxima
+20	Code Against Killing (Common, Total)
+15	Protective of Team Members (Common, Strong)
+15	In Love with Mentallo (Common, Strong)
+10	Public Identity
+20	Hunted by the Brotherhood of Evil (11-); Capabilities: As Powerful, 10;
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Hunted by General Immortus (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Reputation  (11-) Former B-Movie actress
+
+OCV: 5; DCV: 5/0/13; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 18/0; ED/rED: 15/0
+
+COSTS:	Char.:	91	Disad.:	150
+	Powers:	+ 159	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Background: Rita Farr, a Hollywood actress, inhaled strange volcanic fumes 
+while on location in Africa, imbuing her with the power to grow to gigantic 
+size or shrink to a mite.
+
+Height: 155/977cm (5'1"/32'0"), Weight: 65/16250kg
+(143 lbs/35,750 lbs), Sex: Female, Race: Altered Human
+
+Appearance: Brown hair, brown eyes, wears a costume that is red with white trim.

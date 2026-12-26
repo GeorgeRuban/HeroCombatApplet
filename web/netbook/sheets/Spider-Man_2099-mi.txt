@@ -1,0 +1,187 @@
+Name: Spider-Man 2099
+
+Val	Char	Cost
+43	STR	33
+26	DEX	48
+21	CON	22
+12	BODY	4
+18	INT	8
+10	EGO	0
+10/18	PRE	0
+12	COM	1
+11	PD	2
+6	ED	2
+6	SPD	24
+13	REC	0
+42	END	0
+45	STUN	0
+
+Characteristic Rolls: STR: 18-, DEX: 14-, CON: 13-, INT: 13-, EGO: 11-, PER: 16-
+Run: 6", Swim: 2", Jump: 9", Lift: 9½ ton
+
+Cost	Powers	END/Roll
+8	Clinging (Clinging STR +0); Limited Power: Clawed: -¼
+!2	Damage Resistance (2 PD/2 ED)
+
+22	Elemental Control: Spider powers. (22-pt reserve)
+a-14	6d6 Energy Blast: Poison in bite.; Range: 300; Versus: ED; Damage: 
+	Stun Only; Limited Power: Only after a bite that does BOD.: -½; Linked:
+	-½; Charges: 6, -¾; No Normal Defense (Not having blood or being immune
+	to poisons.): +1	0
+b-52	8d6 Entangle (DEF 8); Range: 500; Entangle Damage: Entangle Takes 
+	Damage, +0; Limited Power: Always dissipates after one hour.: -¼; 
+	Limited Power: One quarter range.: -¼; Charges: 32, +¼	0
+c-30	2d6 HKA: Claws or bite. (Total 3½d6); Range: 0; Versus: PD; No 
+	Knockback: -¼; Penetrating: +½; Reduced END: Zero, +½	0
+
+9	Enhanced Perception (all) (+3 to PER)
+9	Telescopic Sense (Sight, +6 to PER)
+5	Ultraviolet Vision
+
+24	Multipower: Web shooter tricks. (30-pt reserve); Limited Power: Not if
+	he's used up his Entangle charges.: -¼
+u-2	1d6 Entangle (DEF 1); Range: 150; Entangle Damage: Entangle Takes 
+	Damage, +0; Stops Sense Group: Sight, 10; Multipower: Fixed Slot; 
+	Reduced END: Zero, +½; Limited Power: Not if he's used up his Entangle 
+	charges.: -¼	0
+u-2	Swinging (+25", NC: 50"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 112; Multipower: Fixed Slot; Limited Power: Not if he's used up 
+	his Entangle charges.: -¼	5
+u-1	Telekinesis (STR 13); Range: 95; Manipulation: Coarse, +0; Multipower: 
+	Fixed Slot; Limited Power: Only to grab and pull objects.: -½; Limited 
+	Power: Not if he's used up his Entangle charges.: -¼	2
+
+8	Armor (4 PD/4 ED); OIF: -½
+3	5" Gliding: Costume (NC: 10"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 22; OIF: -½
+5	+8 PRE: Famous costume.; OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	14-
+3	Breakfall	14-
+3	Computer Programming	13-
+3	Science: Genetics	13-
+3	Stealth	14-
+1	Streetwise	8-
+
+100+	Disadvantages
+5	DNPC: Family and friends. (Normal, 8-); Skills: Useful, -5
+5	Distinctive Features: Guy in colorful suit.; Concealability: Easily, 5;
+	Reaction: Noticed and Recognizable, +0
+20	Hunted: by a multitude of foes. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: In love with girlfriend. (Common, Strong)
+15	Psych. Lim.: Wise cracking. (Very Common, Moderate)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+20	Reputation: The friendly neighborhood Spider-Man! (14-, Extreme)
+5	Rivalry: with other scientists.; Situation: Professional, 5; Position: 
+	Equal, +0; Rival: NPC, +0
+15	Secret Identity: Miguel O'Hara
+10	2d6 Unluck
+10	Watched: by the Thorites. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 9; DCV: 9; ECV: 3; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 15/6; ED/rED: 10/6
+
+Costs:	Char.:	144	Disad.:	140
+	Powers:	+ 212	Base:	+ 100
+			Exp.:	+ 116
+	Total:	= 356	Total:	= 356
+
+Real name: Miguel O'Hara
+Other known aliases: Santa Claus, the Easter Bunny.
+Occupation: Geneticist and hero.
+Current group affiliation: None
+Past group affiliations: None
+Major enemies: Tyler Stone, Vulture 2099, Mutagen.
+First appearance: Amazing Spider-Man #365
+Origin: Spider-Man 2099 #1
+Description: Miguel is a good looking man standing 5'10'' tall and weighing
+170 lbs. He has brown hair and eyes.
+
+Explanation of the conversion: I reasoned that using his spinneretes to
+completely tie up his opponents (the 8D8 Entangle) is the only thing that
+really drains them signifigantly, the other uses, like simple swinging or
+blinding opponents works as long as he still has some charges left. A
+gamemaster might consider penalizing him a charge of his Entangle for
+excessive use of the Multipower. The clawed limitation on his Clinging
+means he can only cling to material he could penetrate with his claws, and
+leaves small holes when he does.
+
+History: Miguel was born a child prodagee in all areas excelling mainly in
+the sciences physical, and hypothetical. Before being sent off to an
+Alchemex boarding school he suffered from an abusive father who constantly
+beat him, his brother, and his mother. Growing up in this environment he
+became highly cynical and protective of his younger brother Gabrial. On
+his first day at the Alchemex boarding school he met two of the most
+important people in his life, Dana his future lover, and friend, but most
+importantly Kron Stone his half brother and later Venom 2099. After
+graduating from the boarding school/academy. He started working at
+Alchemex and became a department head.
+
+While working there he became involved in a project to
+restructure people's genes to create corporate raiders which can climb
+walls and sneak into other companies. Miguel decided to base his work on
+the legendary superhero Spider-Man, and worked with spider DNA. He also
+used samples of his own DNA as a reference for normal humans. Miguel
+created a device which was capable of rearranging the genetic code of
+living beings, but was only ready to test it on animals. Tyler Stone
+insisted on rushing into human testing with a volunteer convict. Miguel
+reluctantly agreed to attempt to grant the convict minor superhuman
+strength. The process went horribly wrong, turning the man into a short
+lived freak, but with superhuman strength. Shocked at what he had done
+Miguel threatened to quit. In an attempt to keep Miguel working for the
+company Tyler Stone slipped a narcotic called Rapture into Miguel's drink.
+The drug was designed to alter the genetics of the victim so that they
+would be dependent on the drug for the rest of their life. In an attempt
+to get the drug out of his system he used the device he was working on to
+rewrite his genetics to it's original form. Unbeknownst to him a rival
+tampered with the machine and mixed his program with the corporate raider
+program's spider template, and then pushed the machine past it's power
+limits, hoping to kill Miguel. The machine exploded and Miguel was left
+with spider-like qualities (Spider-Man 2099 #1).
+
+When Miguel learned he had mutated he jumped out a window to try to kill
+himself, he came to his senses, and grabbed hold of the wall. Miguel
+wanted to avoid being found in the lab by the authorities, and when he
+spotted a Thorite flying by on a Light Byte powered hang glider, he jumped
+on. The Thorite was amazed and asked him who he was. Miguel said ''Santa
+Claus, the Easter Bunny, Spider-Man take your pick.'' The Thorite saw the
+revelation as a sign from Thor. The two men were able to land, but the
+glider was ruined. The man gave Miguel his hang glider material to cover
+himself up until he got home, since Spider-Man should always cover his
+face. Miguel made it home, but was soon followed by the cyborg tracker
+Venture, who was hired by his bosses to find the man who destroyed the
+lab. Miguel spotted Venture coming and put on a masquerade costume he had
+from a Day of The Dead festival in Mexico he went to last year since. The
+costume concealed his identity and was made out of unstable molecules, so
+it wouldn't be ruined by his claws. He attached the Light Byte material
+from the hang glider on the back so it could slow his fall and leapt from
+the window. He attacked Venture throwing the cyborg off the trail that
+would let him know that the the man he tracked was Miguel O'Hara. The two
+fought, and eventually Miguel defeated Venture, thus Spider-Man 2099 was
+born (Spider-Man 2099 #2-3).
+
+He battled the Specialist (Spider-Man 2099 #4-5) and encountered the
+Freakers and Vulture 2099 (Spider-Man 2099 #6-8).
+
+Powers: Miguel has superhuman strength enabling him to lift 10 tons. His
+speed, stamina, durability and reflexes are all enhanced as well. His
+senses are very acute and he can see in almost total darkness. His fingers
+and toes have retractable clawed tips which are almost imperceptible when
+retracted. He can use these claws to climb any surface he can dig his
+claws into. His teeth are slightly fanged and he can inject a poison with
+his bite. The must unusual adaption Miguel has are the spinneretes on his
+forearms which can project webbing. Miguel is a skilled scientist with a
+speciality in genetics.
+
+As Spider-Man, Miguel wears an unstable molecule costume which has special
+Lyte Byte fragments attached to the arms and back, allowing him to glide
+while light hits the material.
+
+                    Character created by Marvel Comics.
+        Page setup by Mathew R. Ignash - mathewignash@comcast.net.
+                       Last Updated - February, 2002

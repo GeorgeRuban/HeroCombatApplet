@@ -1,0 +1,66 @@
+Name: Screaming Mimi (Mimi Schwartz)
+
+Val	Char	Cost
+30 	STR 	20 
+23 	DEX 	39 
+28 	CON 	36 
+10 	BODY	 - 
+10 	INT	 - 
+10 	EGO	 - 
+18 	PRE	 8 
+20 	COM	 5 
+20 	PD 	14 
+20 	ED 	14 
+ 5 	SPD 	17 
+12 	REC	 - 
+56 	END	 - 
+39 	STUN	 - 
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 15-, INT: 11-, EGO: 11-, PER: 11-
+Run: 7", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+ 2 	+1" Running 
+  
+60 	Multipower: 90 active, No Range 
+ 6-u 	4d6 NND, AOE Radius, x4 Rad, 0 End, Personal Immunity 
+ 6-u	2d6 Flash vs Vision, NND, AOE Rad, x4 Rad, 0 End, P.I. 
+ 6-u 	2 1/2 d6 Flash vs Hearing, AOE Rad, x4 Rad, 0 End, P.I.  
+ 6-u 	2d6 Drain vs Dex, NND, AOE Rad, x4 Rad, 0 End, P.I. 
+ 4-u 	6d6 Mental Illusion, AOE Rad, x2 Rad, 0 End, P.I. Random 
+	Hallucinations Only (-1/2) 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Breakfall 14- 
+ 2 	Prof Skill: Singer 11- 
+10 	2 HTH levels 
+ 3 	Throw +0 / +1 Strike +v/5 
+ 4 	Escape +0 / +0 +15 Str vs Grab = 65 Str 
+ 3 	M Grab -1 / -1 Grab, +10 Str = 60 Str 
+ 5 	Choke -2 / +0 Grab, 4d6 NND 
+ 4 	Block +2 / +2 Block, Abort 
+16 	4 Damage Classes 
+ 3 	Perfect Pitch 
+
+100+	Disadvantages
+  
+
+OCV: 8; DCV: 8; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/  ; ED/rED: 20/  
+
+Costs:	Char.:	153   	Disad.:	
+	Powers:	+ 143  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 296  	Total:	= 
+
+Background: 
+
+
+The defense to her NND powers is flash def vs hearing or having a non-human 
+physiology. Yes, she really can make people go blind by singing to them. Sort 
+of like Mariah Carrey (sp?) I guess.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

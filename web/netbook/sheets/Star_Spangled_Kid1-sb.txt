@@ -1,0 +1,68 @@
+Name: Star Spangled Kid (Sylvester Pemberton) aka Skyman
+
+Val	Char	Cost	
+20	STR	10
+23	DEX	39
+20	CON	20
+12	BOD	4
+23	INT	13
+13	EGO	6
+20	PRE	10
+12	COM	1
+8	PD	4
+8	ED	4
+6	SPD	27
+8	REC	-
+40	END	-
+32	STN	-
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll
+	Cosmic Converter Belt
+57	25" Flight 0 End, x8 Non-combat OIF
+40	20/20 Forcefield, 0 End OIF
+70	Multipower - OIF
+7u	14d6 Energy Blast 0 End
+7u	+35/35 Forcefield, 0 End
+
+Cost	Skills, Talents, Perks	Roll
+3	Breakfall 14-
+3	Inventor 14-
+4	Science: Physics, Astrophysics 11-
+2	Prof SKill: Business Administration 11-
+6	Bureacratics, High Society 11-
+15	Filthy Rich
+20	2 Overall levels
+	
+5	Jab +1 / +3 Strike 6d6
+4	Punch +0 / +2 Strike +2d6 = 8d6
+5	Kick -2 / +1 Strike +4d6 = 10d6
+4	Block +2 / +2 Block, Abort
+4	Dodge - / +5 Abort
+8	2 Damage Classes
+
+100+	Disadvantages
+10	Public ID
+20	Psych: Code vs Killing (Common, Total)
+15	Psych: Concerned with group's PR (Common, Strong)
+27	Silly super-hero name Bonus
+200	Silly secret-ID name Bonus
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 43/35; ED/rED: 43/35
+
+Costs:	Char.:	138   	Disad.:	272
+	Powers:	+ 264	Base:	+ 100
+	Total:	= 402	Total:	= 
+
+Background: When he changed his name to Skyman he got rid of the belt and 
+built some of its abilities into his costume (IIF). He kept the flight and 
+20/20 Forcefield but got rid of the multipower.
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

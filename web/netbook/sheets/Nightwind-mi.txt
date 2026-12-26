@@ -1,0 +1,123 @@
+Name: Nightwind
+
+Val	Char	Cost
+13	STR	3
+20	DEX	30
+19	CON	18
+13	BODY	6
+13	INT	3
+16	EGO	12
+20	PRE	10
+20	COM	5
+8	PD	5
+8	ED	4
+4	SPD	10
+7	REC	0
+38	END	0
+30	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 13-
+Run: 6/10", Swim: 2", Jump: 3", Lift: 151½kg
+
+Cost	Powers	END/Roll
+3	Enhanced Perception (all) (+1 to PER)
+18	Missile Deflection (All Ranged Attacks, None, OCV 8); Deflect Attacks:
+	Normal, +0; Deflection Bonus: 1, 2; OCV: 8; Special Effect: Darkness; 
+	Gestures: Instant Power, -¼
+
+48	Multipower: Sword (60-pt reserve); Special Effect: Darkness; Gestures:
+	Instant Power, -¼
+u-2	2d6 HKA (Total 2½d6); Range: 0; Versus: PD; Special Effect: Darkness; 
+	Multipower: Fixed Slot; Special Effect: Darkness; Gestures: Instant Power, -¼	3
+u-3	6d6 Ego Attack; Special Effect: Darkness; Multipower: Fixed Slot; No 
+	Range: -½; Special Effect: Darkness; Gestures: Instant Power, -¼	6
+
+8	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): 12	2
+2	Armor (2 PD/2 ED); OIF: -½; Activation: 11-, -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Combat Sense	12-
+3	Contortionist	13-
+15	Find Weakness (With HKA); Attack Type: One, +0	12-
+3	English (Completely Fluent w/accent); Literacy: Standard, 0
+0	Japanese (Native Accent); Literacy: Standard, 0
+6	+2 level w/sword.
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Strike (OCV +0, DCV +2, 4½d6)
+3	Shadowing	11-
+3	Stealth	13-
+3	Streetwise	13-
+3	Tracking	12-
+
+100+	Disadvantages
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+10	Distinctive Features: Beautiful and scantially clad lady ninja.; 
+	Concealability: Easily, 5; Reaction: Always noticed & major reaction, +5
+15	Hunted: By various enemies. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Quite woman of action. (Common, Moderate)
+20	Psych. Lim.: Overconfident. (Very Common, Strong)
+20	Psych. Lim.: Honorable. (Common, Total)
+5	Reputation: Mutant ninja for hire. (8-)
+5	Rivalry: With any other sword wielders.; Situation: Professional, 5; 
+	Position: Equal, +0; Rival: NPC, +0
+10	2d6 Unluck
+10	Watched: By superiors. (14-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 10/2; ED/rED: 10/2
+
+Costs:	Char.:	106	Disad.:	135
+	Powers:	+ 144	Base:	+ 100
+			Exp.:	+ 15
+	Total:	= 250	Total:	= 250
+
+
+Real name: Unrevealed
+Other known aliases: None
+Occupation: Mercenary
+Current group affiliation: Rising Sons
+Past group affiliations: None
+Major enemies: Paladin, Generation X.
+First appearance: Generation X #53
+Origin: Unrevealed
+Description: Nightwind is an attractive Japanese woman in her early 20s
+with long dark hair and brown eyes. She has a red mark over her left eye,
+possibly a tattoo.
+
+Explanation of the conversion: Since Nightwind has only appeared twice in
+comics, I took some libertities in her creation. If she appears again I
+will try to improve her conversion.
+
+History: Nightwind trained as a ninja, and learned to use her mutant power
+over darkforce to shape a sword which she could use to kill or stun her
+opponents. She became a member of the Rising Sons with Dragonwing,
+Spoilsport, Jet Black, the Sign and Tough Love. The Rising Suns were hired
+to protect a man named Noy, who had in his possession a sword that was
+used to kill Adrienne Frost's husband. Adrienne wanted the sword for
+herself and send the mercenary Paladin to get it, but the Rising Sons
+fought him off and left him for dead. Paladin returned alongside
+Generation X members Jubilee, Skin, Chamber, Synch and Husk. This lead to
+a confrontation with Generation X where Nightwind fought Chamber
+(Generation X #35).
+
+She then faced Synch, who had copied her powers. Although Nightwind was a
+superior fighter to Synch, Skin was able to ambush her and knock her out
+(Generation X #54).
+
+Powers: Nightwind is a mutant with the ability to generate a sword made of
+darkforce. This sword can be used to damage targets physically or mentally
+as she chooses.
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                       Last Updated - February, 2001

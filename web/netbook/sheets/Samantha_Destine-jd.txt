@@ -1,0 +1,73 @@
+Name: Samantha Destine
+
+Val	Char	Cost
+15	STR	5
+18	DEX	24
+15	CON	10
+12	BODY	4
+11	INT	1
+13	EGO	6
+13	PRE	3
+18	COM	4
+6	PD	3
+6	ED	3
+4	SPD	12
+6	REC	0
+30	END	0
+28	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+3	Immune to Aging
+26	Elemental Control - Metal body covering (26-pt reserve)
+a-26	Armor (17 PD/18 ED)
+b-30	3d6 Killing Attack (HTH) vs PD (Total 4d6); Range: 0; Reduced END: 
+	Half, +¼	2
+c-30	Stretching (9", NC: 18); Non-Combat Multiplier: ×2, +0; Reduced END: 
+	Half, +¼	2
+d-26	52" Gliding (NC: 104"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 155
+
+Cost	Skills, Talents, Perks	Roll
+2	Common Melee Weapons
+2	Common Martial Arts Weapons
+40	+8 level w/HTH Combat
+3	Professional Skill: Sculptress	13-
+2	Metallurgy	11-
+
+100+	Disadvantages
+15	Uncomfortable with powers (Very Common, Moderate)
+15	Approaches a state of Enranged in combat (Common, Strong)
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 23/17; ED/rED: 24/18
+
+Costs:	Char.:	75	Disad.:	30
+	Powers:	+ 190	Base:	+ 100
+			Exp.:	+ 135
+	Total:	= 265	Total:	= 265
+
+Appearance: Tall, slender, beautiful and strong. Dark blonde hair and blue eyes. 
+
+Background: aka Samantha Hasard aka Argent
+
+Sam is the youngest member of the Destine family (except the twins). Born 
+from the union of a Middle Age warrior (Adam) and a djinn, she got 
+superpowers after adolescence. Her powers consist of the ability to create 
+metal things, like swords, armors, or anything she can imagine, around her 
+body. She's also got an artist's sensibility that results in a very 
+particular kind of designs. When she left the family nucleus, she went to 
+live at the South of France, looking for a quiet life apart from troubles, 
+but she was attacked by strange creatures and joined the rest of the clan to 
+discover the source of troubles. She's not very happy with the super-hero 
+life, for she's quite a calm person, reserved and shy, but seems to be pushed
+into it by destiny.
+
+===============================================================
+Hero System write-up by John Desmarais (john.desmarais@attglobal.net)
+Use as you please, but leave this note attached.
+
+
+

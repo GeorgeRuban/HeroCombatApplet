@@ -1,0 +1,113 @@
+Name: Spoilsport
+
+Val	Char	Cost
+15	STR	5
+20	DEX	30
+20	CON	20
+15	BODY	10
+18	INT	8
+18	EGO	16
+20	PRE	10
+20	COM	5
+8	PD	5
+8	ED	4
+4	SPD	10
+7	REC	0
+40	END	0
+33	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+30	20" Flight: Anti-gravity inline skating. (NC: 40"); Non-Combat 
+	Multiplier: ×2, +0; Non-Combat (MPH): 60; OIF: -½; Limited Power: Only
+	along surfaces.: -½; Reduced END: Zero, +½	0
+2	Immune to Aging; Limited Power: Ages very slowly.: -½
+3	Immune to Disease
+10	Mental Defense (14 pts); Add to Total
+10	Power Defense (10 pts)
+20	Regeneration (2 BODY/Turn); Regenerate: Standard, +0
+!3	Armor: Protective pads. (2 PD/2 ED); OIF: -½; Activation: 12-, -¾
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Ambidexterity
+3	Breakfall	13-
+3	Combat Sense	13-
+10	Find Weakness (with Move By.); Attack Type: One, +0	11-
+6	+3 level w/Move By.
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Strike (OCV +0, DCV +2, 5d6)
+3	Seduction	13-
+3	Streetwise	13-
+3	Tracking	13-
+
+100+	Disadvantages
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+5	Distinctive Features: Pink hair.; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+10	Berserk: If insulted. (11-, 11-, Enraged Only); Circumstances: 
+	Common, +10
+15	Hunted: By various enemies. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Flirt. (Common, Moderate)
+15	Psych. Lim.: Just wants to have fun! (Very Common, Moderate)
+20	Psych. Lim.: Overconfident. (Very Common, Strong)
+5	Reputation: Mutant cutie for hire. (8-)
+5	Rivalry: With other teenage girls.; Situation: Romantic, 5; Position: 
+	Equal, +0; Rival: NPC, +0
+15	Secret Identity
+10	2d6 Unluck
+10	Watched: By superiors. (14-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 14; Phases: 3, 6, 9, 12
+PD/rPD: 10/2; ED/rED: 10/2
+
+Costs:	Char.:	123	Disad.:	150
+	Powers:	+ 127	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Unrevealed
+Other known aliases: None
+Occupation: Mercenary
+Current group affiliation: The Rising Sons
+Past group affiliations: None
+Major enemies: Paladin, Generation X.
+First appearance: Generation X #53
+Origin: Unrevealed
+Description: Spoilsport is an attractive young woman with long pink hair
+she keeps in a pair of pony tails.
+
+Explanation of the conversion: Since Spoilsport has only appeared twice in
+comics, I took some liberties in her creation. If she appears again I will
+try to improve her conversion. I decided to convert her as an advanced
+generation mutant, with all the normal powers.
+
+History: Spoilsport was born an advanced generation mutant and is the
+younger sister to the mutant Dragonwing. She became a member of the Rising
+Sons with Nightwind, Dragonwing, Jet Black, the Sign and Tough Love. The
+Rising Suns were hired to protect a man named Noy, who had in his
+possession a sword that was used to kill Adrienne Frost's husband.
+Adrienne wanted the sword for herself and send the mercenary Paladin to
+get it, but the Rising Sons fought him off and left him for dead. Paladin
+returned alongside Generation X members Jubilee, Skin, Chamber, Synch and
+Husk (Generation X #35).
+
+Spoilsport fought Jubilee and Skin and was overpowered by them (Generation
+X #54).
+
+Powers: Spoilsport is an advanced generation mutant with the ability to
+defy gravity when skating on her inline skates. She can zoom at high
+speeds up walls and on ceilings without any problem, and frequently uses
+surprise and her agility to take her opponents down quickly.
+
+                    Character created by Marvel Comics.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                         Last Updated - July, 2001

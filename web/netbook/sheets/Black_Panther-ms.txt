@@ -1,0 +1,135 @@
+Name: Black Panther
+
+Val	Char	Cost
+25	STR	15
+33	DEX	69
+25	CON	30
+15	BODY	10
+18	INT	8
+18	EGO	16
+23	PRE	13
+18	COM	4
+15	PD	10
+12	ED	7
+7	SPD	27
+10	REC	0
+50	END	0
+50	STUN	9
+
+Characteristic Rolls: STR: 14-, DEX: 16-, CON: 14-, INT: 13-, EGO: 13-, PER: 15-
+Run: 6/13", Swim: 2", Jump: 5/10", Lift: 800kg
+
+Cost	Powers	END/Roll
+7	Armor (3 PD/3 ED); IIF: Costume: -¼
+4	Flash Defense (Sight, 5 pts); IIF: Costume: -¼
+6	Swinging (+12", NC: 24"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 62; OAF: Line or Trees: -1	2
+5	Discriminatory Sense (Smell)
+6	Enhanced Perception (all) (+2 to PER)
+!3	Lack of Weakness (-3 to Roll)
+6	Mental Defense (10 pts)
+8	+17 PRE; Cats Only: -1
+17	Running (+7", 13", NC: 26"); Non-Combat Multiplier: ×2, +0; Non-Combat
+       (MPH): 36; Reduced END: Half, +¼	1
+5	Superleap (+5", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-
+        Combat (MPH): 26	1
+5	Ultraviolet Vision
+47	Gadget Pool (40-pt Pool); Control Cost: 20; Change Only in Certain 
+        Circumstance: -½; Restricted Type of Powers Available: -½; OAF: 
+        Gadgets: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	16-
+3	Ambidexterity
+3	Animal Handler	11-
+5	AK: Africa	14-
+5	Breakfall	17-
+5	Bureaucratics	15-
+3	Climbing	16-
+3	Combat Piloting	16-
+3	Combat Sense	13-
+28	Comic Book Martial Arts
+(8)	+2 DC for Martial Attacks
+(4)	Punch (OCV +0, DCV +2, 9d6)
+(5)	Kick (OCV -2, DCV +1, 11d6)
+(4)	Block (OCV +2, DCV +2
+(3)	Throw (OCV +0, DCV +1, 7d6+v/5)
+(4)	Dodge (OCV --, DCV +5
+3	Computer Programming	13-
+5	Concealment	14-
+5	CON: US State Department; Usefulness: Incredibly, +3	11-
+3	Contortionist	16-
+3	High Society	14-
+3	KS: African Politics	13-
+2	KS: World Politics	11-
+2	KS: Scientific Advances	11-
+2	KS: Mining	11-
+3	Lightsleep
+0	Wakandan (Native Accent); Literacy: Standard, 0
+4	English (Native Accent); Literacy: Standard, 0
+3	Mimicry	11-
+15	Money (Filthy Rich)
+3	Oratory	14-
+10	PERK: Head of State
+3	Riding	16-
+3	Security Systems	13-
+11	Shadowing	15-
+5	Stealth	17-
+7	Survival	13-
+3	Systems Operation	13-
+3	Tactics	13-
+3	Tracking	13-
+2	TF: Ground Vehicles
+1	TF: Scuba
+1	TF: Skiing
+2	TF: Water Vehicles
+10	Universal Translator; African Languages Only: -1	13-
+2	WF: Common Melee
+2	WF: Common Missile
+2	WF: Small Arms
+20	+2 level w/Overall Level
+10	+2 level w/HTH Combat
+
+100+	Disadvantages
+10	DF: Regal Bearing; Concealability: Concealable, 10; Reaction: Noticed 
+        and Recognizable, +0
+20	HUN: Gorilla Grodd (11-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+20	HUN: African Terrorists (11-); Capabilities: As Powerful, 10; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+        Actions: Hunting, ×1; Punishment: Harsh, 0
+15	PSY: Honorable (Very Common, Moderate)
+15	PSY: Protective of his people (Common, Strong)
+10	PSY: Sense of Responsibility (Common, Moderate)
+10	P-ID: T'Challa
+15	REP: King of Wakanda (11-, Extreme)
+20	VUL: Magic (1½× STUN and BODY); Attack: Common, +10
+10	WAT: Dr. Doom (8-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+10	WAT: STAR Labs (11-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+10	WAT: Panther Spirit (11-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Only Watching: 
+        ×½; Punishment: Harsh, 0
+250	Hero Bonus
+
+OCV: 11; DCV: 11; ECV: 6; Mental Def.: 10; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 18/3; ED/rED: 15/3
+
+Costs:	Char.:	218	Disad.:	415
+	Powers:	+ 336	Base:	+ 100
+			Exp.:	+ 39
+	Total:	= 554	Total:	= 554
+
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

@@ -1,0 +1,86 @@
+Name: Synch (Everett Thomas)
+
+Val	Char	Cost
+12 	STR	 2 
+20 	DEX 	30 
+18 	CON 	16 
+13 	BODY	 6 
+13 	INT	 3 
+10 	EGO	 0 
+13 	PRE	 3 
+12 	COM	 1 
+ 3 	PD	 1 
+ 4 	ED	 0 
+ 5 	SPD 	20 
+ 7 	REC	 2 
+46 	END	 3 
+33 	STUN	 5 
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 132kg
+
+Cost	Powers	END/Roll
+14 	Detect Mutant, ranged and discriminatory w/ +1 PER 
+
+11 	EC-mutant 
+a-11 	11"x2 NC flight 
+b-11 	9 PD/ED force field; 1/2 END, +1/4 
+  
+90 	Mimic VP Pool cost 
+23 	VP Control cost; mimic in order of Active Points, -1/2; only to max of
+	target's powers, -1/2 
+
+Cost	Skills, Talents, Perks	Roll  
+18 	Undetermined skills 
+ 	CK: St. Louis 8- 
+ 	Lang: English   
+
+100+	Disadvantages
+10 	Real ID: Everett Thomas 
+10 	Psych: overconfident (com, mod) 
+ 5 	Phys: minor (inf, slight) 
+
+OCV: 7; DCV: 7; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 12/9; ED/rED: 13/9
+
+Costs:	Char.:	   92	Disad.:	   25
+	Powers:	+ 178	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 270	Total:	= 125
+
+Background: Synch is one of several young mutants who were detected by 
+Professor Xavier with the aid of Cerebro. Xavier had plans for recruiting 
+these mutants to be his next generation of students. These plans were 
+prematurely activated by the appearance of a group of techno- organic 
+mutacidal beings known as the Phalanx who accessed Xavier's records to 
+discover the locations of the youngsters. Banshee, Sabretooth, Emma Frost and 
+Jubilee went after them to save the young mutants, some of whom didn't even 
+know of their powers. Ultimately most of the kidnapped teens were rescued and 
+joined the school under the instruction of Banshee and Emma Frost. 
+
+Synch is very confident in his abilities and his control of them.
+
+Powers/Tactics: Everett bio-sympathetically "synchs" with nearby mutagenic 
+auras, essentially giving him the powers of the other mutant. To do this he 
+must concentrate (i.e. use his Detect) to lock on from a distance, or else he 
+has no control and simply duplicates the powers of the most powerful mutant in
+the vicinity. Evidently he can retain the mimicked powers until he doesn't 
+want to any longer or the mimicked person moves beyond his range (which has 
+not yet been determined).
+
+He can use his synch aura to scan for mutants and determine the general nature
+of their powers, as well. When using his powers, his synch field fluctuates in
+rainbow hues about him. So far he has exhibited the ability to use the sonic 
+scream of Banshee, retain the bulk and strength of Sabretooth, and duplicate 
+the powers of his teammates Skin, Jubilee, and Chamber.
+
+His defenses aren't really very high; he relies on having his aura duplicate 
+those of others.
+
+This write-up reflects Synch at the time of Generation X #10.
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Tim Larson (spock@courtave.net);
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.

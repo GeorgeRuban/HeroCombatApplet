@@ -1,0 +1,145 @@
+Name: She-Cat
+
+Val	Char	Cost
+20	STR	10
+26	DEX	48
+21	CON	22
+10	BODY	0
+13	INT	3
+13	EGO	6
+20	PRE	10
+20	COM	5
+8	PD	4
+8	ED	4
+5	SPD	14
+8	REC	0
+42	END	0
+31	STUN	0
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 12-, EGO: 12-, PER: 16-
+Run: 6/19", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+16	Elemental Control: Cat powers. (16-pt reserve)
+a-16	Enhanced senses. Discriminatory Sense (Smell). Enhanced Perception 
+	(all) (+4 to PER). Tracking Scent. Infrared Vision
+b-17	2d6 HKA: Claws (Total 3d6+1); Range: 0; Versus: PD; Limited Power: No 
+	Knockback: -¼; Reduced END: Half, +¼	1
+
+6	Life Support. Immune to Disease. Immune to Aging
+6	Regeneration (1 BODY/hour); Regenerate: Standard, +0
+26	Running (+13", 19", NC: 38"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 48	4
+6	Armor: Protective Span-XX costume. (4 PD/4 ED); OIF: -½; 
+	Activation: 14-, -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	14-
+3	Animal Handler	11-
+3	Breakfall	14-
+3	Combat Sense	12-
+1	Disguise	8-
+1	German (Basic Conv.); Literacy: Standard, 0
+3	Paramedic	12-
+1	Science: Archaeology	8-
+3	Security Systems	12-
+3	Shadowing	11-
+3	Survival	11-
+3	Tracking	12-
+1	Planes
+
+100+	Disadvantages
+5	Distinctive Features: Adept; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+15	Distinctive Features: Very beautiful and cat-like.; Concealability: 
+	Concealable, 10; Reaction: Always noticed & major reaction, +5
+20	Hunted: By various foes. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Phys. Lim.: Sekhmet takes her over without her ring. (Infrequently, 
+	Fully)
+10	Psych. Lim.: Lecherousness (Common, Moderate)
+10	Psych. Lim.: Vengeful (Uncommon, Strong)
+15	Psych. Lim.: Cat-like (possessive, inquisitive). (Very Common, 
+	Moderate)
+15	Reputation: Famous heroine. (14-)
+5	Rivalry: with ever sexy woman around.; Situation: Romantic, 5; 
+	Position: Equal, +0; Rival: NPC, +0
+5	Rivalry: Justice Squad; Situation: Professional, 5; Position: Equal, 
+	+0; Rival: NPC, +0
+15	Secret Identity: Jessica Hunt
+10	2d6 Unluck
+10	Watched: by the U.S. government. (14-); Capabilities: As Powerful, 10;
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 12/4; ED/rED: 12/4
+
+Costs:	Char.:	126	Disad.:	150
+	Powers:	+ 132	Base:	+ 100
+	Total:	= 258	Total:	= 250
+
+''That's it! Slash and burn pal!'' - She-Cat
+
+Real name: Jessica Hunt
+Other known aliases:
+Occupation: Full time hero.
+Current group affiliation: Femforce
+Past group affiliations:
+Major enemies: Sekhmet
+First appearance: Femforce Special 1984
+Origin: Femforce Up Close #4
+Description: Jessica is an attractive and shapely woman who appears to be
+in her late 20's. She is 5'11'' tall and weighs 138 lbs. She has red hair
+and green eyes.
+
+Explanation of the conversion: Having Enhanced Senses in a Power Framework
+requires special permission from the Game Master.
+
+History: In 1938, Thadeus Hunt was investigating an
+anthropological find in the jungles of Burma when he witnessed a ceremony
+whereby the cat goddess Sekhmet would possess a human host. Hunt
+immediately recognized the statue of the cat goddess as a priceless
+artifact, and attacked before dawn, slaying all of the human cat cultists
+except for the victim of the possession. He brought her home with him as
+well, to amuse his daughter as a companion.
+
+Eventually Thadeus tried to summon Sekhmet. In the body of the enslaved
+native girl, Sekhmet tore his head off and hunted down Jessica Hunt. She
+preferred female forms, and Jessica's body and mind were accustomed with
+civilization, whereas Gautama (the possession victim) were not. Thus
+Sekhmet bonded with Jessica, bringing a chunk of Gautama's soul with it.
+Thus was born the She-Cat soul bonding process that she continued til
+recently in her career.
+
+Over the course of a few hours, Hunt knew she was not strong enough to
+maintain control over the cat demoness' bestial urges; on occasion, she
+would become completely possessed and have no memory of her savage
+outings. She developed the costumed identity of She-Cat to protect her
+identity during those periods. Over the course of many years, she has
+bonded with a number of people, using the process to keep the demoness at
+bay.
+
+[Good Girl Art Quarterly #7] Although She-Cat wanted the position as
+spokesmodel for Span-XX fabric, Yankee Girl had already filled the
+position. The two fought and Yankee Girl defeated She-Cat. Yankee Girl
+also confronted Stardust (Good Girl Art Quarterly #7).
+
+She recently discovered the Ring of Sekhmet which renders her immune to the
+demoness' control while maintaining her paranormal abilities.
+
+Jessica attended the wedding ceremony of Barbaric and Ricochet along side
+other members of Femforce (Savage Dragon #41).
+
+Powers: Bonding with Sekhmet has given Jessica cat-like abilities and the
+strength to lift 900 lbs., as well as superhuman speed and reflexes. She
+can run at about 34 mph. She has cat-like senses. She is immortal, in that
+she does not age or die from natural causes. She heals very quickly.
+Jessica has claw-like fingernails which inflict great damage in combat. As
+She-Cat Jessica wears a body suit made of Span-XX which protects her from
+harm.
+
+                      Character created by AC Comics.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                       Last Updated - November, 2001

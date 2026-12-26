@@ -1,0 +1,101 @@
+Name: Martinex
+
+Val	Char	Cost
+23/28	STR	13
+10	DEX	0
+20	CON	20
+18	BODY	16
+18	INT	8
+10	EGO	0
+10	PRE	0
+6	COM	-2
+10/11	PD	5
+9/10	ED	5
+5	SPD	30
+9	REC	0
+40	END	0
+40	STUN	0
+
+Characteristic Rolls: STR: 14/15-, DEX: 11-, CON: 13-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 6", Lift: 606½kg/1212½kg
+
+Cost	Powers	END/Roll
+9	Armor (3 PD/3 ED)
+!7	Density Increase-1 (×2 mass); Mass: 206 kg/453 lbs; Extra PD: +1; 
+        Extra ED: +1; Extra STR: +5; Knockback: -1"; Reduced END: Zero & 
+        Persistent, +1; Always On: -½	0
+30	Armor (30 PD/30 ED); Only vs Heat or Cold based attacks: Almost 
+        Completely, -2
+3	Life Support: Intense Heat/Cold
+72	12d6 Energy Blast; Range: 450; Versus: ED; Reduced END: Half, +¼; 
+        Variable Special Effects (Heat from right hand, Cold from left): 
+        Certain Group, +¼; Gestures: Instant Power, -¼	3
+
+Cost	Skills, Talents, Perks	Roll
+3	Scientist
+2	Engineer	13-
+2	Physics	13-
+2	Astronomy	13-
+2	Biophysics	13-
+2	Mathematics	13-
+2	Robotics	13-
+3	Computer Programming	13-
+3	Paramedic	13-
+2	Space Vehicles
+2	+1 level w/Energy Blast
+20	+4 level w/INT based skills
+
+100+	Disadvantages
+15	Psych: Self doubting (Common, Strong)
+15	Psych: Hatred of Badoon (Common, Strong)
+15	Distinctive Features - Plutonian (Silicon crystal body); 
+        Concealability: Not Concealable, 15; Reaction: Noticed and 
+        Recognizable, +0
+20	Hunted by the Badoon (11-); Capabilities: More Powerful, 15; 
+        Non-combat Influence: None, +0; Geographical Area: Unlimited, -0;
+        Actions: Hunting, ×1; Punishment: Harsh, 0
+
+OCV: 3; DCV: 3; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 44/33; ED/rED: 43/33
+
+Costs:	Char.:	95	Disad.:	65
+	Powers:	+ 166	Base:	+ 100
+			Exp.:	+ 96
+	Total:	= 261	Total:	= 261
+
+Background: History: As the last survivor  of his planet, it was his job to 
+destroy anything that the invading Badoon could use.  He did and got away 
+with the last survivor of Jupiter, Charlie-27.  They reached Earth, met Vance 
+Astro and Yondu and formed the Guardians of the Galaxy.
+
+Special Skills and Abilities: Expertise in various areas of the 31st Century 
+technology, including computers and cyborg design.
+
+Superhuman Physical Powers: Aside from those listed above, Martinex has the 
+ability to convert bodily energy into laser-like beams of energy which he can 
+project from his hands.  His right hand can project infrared energy, 
+stimulating heat in any object. His left hand can project microwave energy 
+that reduces thermal energies in objects, thereby producing coldness.  His 
+body is highly resistant to intense heat and cold as well as other 
+conventional forms of injury.  Due to being so far from the sun, Martinex can 
+see in almost absolute darkness.
+
+Source of Superhuman Powers: Martinex is a member of genetically engineered 
+offshoot of humanity whose traits were designed for survival under the cold 
+conditions of the planet Pluto.  
+
+Height: 185cm (6'1"), Weight: 103/206kg (227 lbs/453 lbs), Sex: Male, 
+Race: Plutonian
+
+Appearance: Grey eyes, Epidermis is composed of silicon-isotope organic 
+crystal.
+
+Bibliography 
+First Appearance: Marvel Super-Heroes Vol. 1 #18  
+Origin Issue: Marvel Super-Heroes Vol. 1 #18  
+
+=======================================
+Character write-up by John Desmarais <john.desmarais@attglobal.net>.  
+Character copyright and trademark Marvel Comics
+
+

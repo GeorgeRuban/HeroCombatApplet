@@ -1,0 +1,75 @@
+Name: Arc
+
+Val	Char	Cost
+13 	STR	 3 
+20 	DEX 	30 
+18 	CON 	16 
+13 	BODY	 6 
+10 	INT	 - 
+11 	EGO	 2 
+15 	PRE	 5 
+16 	COM	 3 
+ 5 	PD	 2 
+10 	ED	 6 
+ 4 	SPD 	10 
+ 7 	REC  	 - 
+36 	END	 - 
+35 	STUN	 4 
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 3", Lift: 151kg
+
+Cost	Powers	END/Roll
+62 	10d6 Energy Blast (Electrical), 1/2 END 
+10 	+10 PD/+5 ED, OIF costume 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Acrobatics, 13- 
+ 6 	+2 with Energy Blast 
+24	Protectors Package
+	(8)  HRRH IIF collar (if playing early adventures, add a 15- Burnout)
+	     (High Range Radio Hearing? Presumably Radio Listen and Transmit?)
+	(3)  Federal Police Powers
+	(1)  Passport
+	(2)  Contact: Phillip Reinhardt, government liason/leader 11-
+	(2)  Contact: President Brian O'Brien 11-
+	(5)  Contribution to the USS Jefferson, the Protectors' base
+	(2)  AK: Washington DC 11-
+	(1)  Familiarity: Team tactics and maneuvers
+  
+100+	Disadvantages
+15 	Secret ID: Brandee Douglas 
+10 	Psych: Idolizes Aura 
+10 	Psych: Reckless 
+55	Protectors Package
+        (25)  Hunted: Minions of the Great Question (11-); Capabilities: More
+              Powerful, 15; Non-combat Influence: Extensive, +5; Geographical
+              Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+        (15)  Watched: U. S. Government (14-); Capabilities: More Powerful, 
+              15; Non-combat Influence: Extensive, +5; Geographical Area: 
+              Unlimited, -0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+        (15)  Reputation: Public fully aware or no-kill clause (14-)
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 15/10; ED/rED: 15/5 
+
+Costs:	Char.:	 87  	Disad.:	90
+	Powers:	+ 105	Base:	+ 100
+			Exp.:	+ 2
+	Total:	= 192	Total:	= 192
+
+Background: "Arc is the youngest member of the Protectors. As a teenager, she 
+idolized the costumed supranormal Aura in the way that her friends felt 
+towards rock stars. She was therefore delighted when, at the age of 16, she 
+spontaneously developed the ability to project bolts of electrical energy. 
+Ecstatic over this development, she immediately plunged into the life of the 
+supranormal...without the consent or knowledge of her family. She quickly 
+gained a reputation for her spunky, gregarious nature, but was perceived as 
+being prone to recklessness." -Protectors Handbook
+
+
+Writer's Notes:  No package deal bonus was taken, since I feel those should 
+only be for Heroic level characters.
+
+===============================================================================
+Character write-up by by Dave Van Domelen (dvandom@magnus.acs.ohio-state.edu)

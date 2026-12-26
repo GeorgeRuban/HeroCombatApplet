@@ -1,0 +1,79 @@
+Name: Rory Destine
+
+Val	Char	Cost
+10/70	STR	0
+13	DEX	9
+10	CON	0
+10	BODY	0
+13	INT	3
+13	EGO	6
+10	PRE	0
+14	COM	2
+4	PD	2
+4	ED	2
+3	SPD	7
+4	REC	0
+20	END	0
+20	STUN	0
+
+Characteristic Rolls: STR: 11/23-, DEX: 12-, CON: 11-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 14", Lift: 100kg/400 ton
+
+Cost	Powers	END/Roll
+50	Multipower (Gravity control) (75-pt reserve); Powers only work if 
+	sister is nearby.: -½
+m-10	30" Flight (NC: 60"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 67; Reduced END: Half, +¼; Powers only work if sister is 
+	nearby.: -½	3
+m-10	Telekinesis (STR 40); Range: 375; Manipulation: Coarse, +0; Reduced 
+	END: Half, +¼; Powers only work if sister is nearby.: -½	3
+m-10	Force Field (30 PD/30 ED); Reduced END: Half, +¼; Powers only work if 
+	sister is nearby.: -½	3
+m-5	+60 STR (Actually, he's not geting stronger, the object being lifted 
+	is getting lighter); Doesn't Affect Figured: -½; Only for lifting and 
+	moving objects. Can't squeeze or strike.: -1; Reduced END: Half, +¼; 
+	Powers only work if sister is nearby.: -½	3
+m-10	12d6 Energy Blast; Range: 375; Versus: PD; Reduced END: Half, +¼; 
+	Powers only work if sister is nearby.: -½	3
+3	Immune to Aging
+
+Cost	Skills, Talents, Perks	Roll
+15	+5 level w/Gravity Powers
+
+100+	Disadvantages
+15	Secret Identity
+20	Over eager (Very Common, Strong)
+15	Really, really, really, really wants his family to be superheroes 
+	(Common, Strong)
+5	Very young (Infrequently, Slightly)
+
+OCV: 4; DCV: 4; ECV: 4; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 34/30; ED/rED: 34/30
+
+Costs:	Char.:	31	Disad.:	55
+	Powers:	+ 113	Base:	+ 100
+	Total:	= 144	Total:	= 155
+
+Background: aka Crimson Crusader
+
+Rory and his twin sister are part of the Destine family, born of the union of 
+a human Middle-Age warrior, who seems to be invulnerable and unable to die, 
+and a djinn (genie). All members of the clan's powers used to show up after 
+adolescence, but the fact of being twins made Rory and Pandora's show up quite 
+earlier, although they only work fine when the kids are together. Each one can 
+also extract power from the other. They were raised by Walter (elder brother) 
+who pretended to be their uncle and Flo (their very elder sister) pretending 
+to be her grandma, so they could have a normal childhood. However, their 
+powers made them think they were mutants and they began to fight the crime 
+(after school and homework) hiding their activies from their tutors. Later, 
+they discovered the family secret after a crisis and talked the reluctant 
+elders into fighting crime.
+
+Appearance: Rory is blonde and has blue eyes. He is around 13 and look his age.
+He is thin to the point of being skinny.
+
+===============================================================
+Hero System write-up by John Desmarais (john.desmarais@attglobal.net)
+Use as you please, but leave this note attached.
+
+

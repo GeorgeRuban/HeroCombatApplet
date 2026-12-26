@@ -1,0 +1,189 @@
+Name:  SANTO aka ENMASCARADO DE PLATA 
+
+Val	Char    Cost
+28	STR	18
+18	DEX	24
+18	CON	16
+13	BODY    6
+15	INT	5
+11	EGO	2
+20	PRE	10
+10	COM	
+15	PD	9
+ 9	ED	5
+ 4	SPD	12
+ 9	REC	
+36	END	
+40	STUN    
+
+Characteristic Rolls: STR: 15-, DEX: 13-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 9", Swim: 2", Jump: 5-1/2", Lift: 1200 kg
+
+Cost    Powers  END/Roll
+16	10 points Mental Defense (12 Total), 10 points Power Defense, -1/4 
+	Limit, IIF Mask
+6	+3" Running (9" Total)
+
+Cost    Skills, Talents, Perks  Roll
+	Wrestling Maneuvers
+3	Slam (Martial Throw), +1 DCV, STR + v/5; opponent falls
+3	Take Down (Sacrifice Throw), +2 OCV, +1 DCV, STR; you fall, opponent 
+	falls
+4	Escape (Martial Escape), +15 STR vs. Grabs
+3	Hold (Martial Grab), -1 OCV, -1 DCV, Grab, +10 STR for hold only (no 
+	damage)
+5	Choke (Choke Hold), -2 OCV, Grab, 2D6 NND (armored neck, self-contained 
+	breathing)
+4	Reversal (Martial Block), +2 OCV, +2 DCV, Block, Abort
+5	Forearm Smash (Offensive Strike), -2 OCV, +1 DCV, STR + 4D6; Strike
+4	Elbow Jab (Martial Strike), +2 DCV, STR + 2D6; Strike
+5	Sneak Punch (Defensive Strike), +1 OCV, +3 DCV, STR Strike
+
+3	Breakfall 13-
+3	Bugging 12-
+3	Bureaucratics 13-
+3	Climbing 15-
+3	Combat Driving 13-
+3	Concealment 12-
+3	Conversation 13-
+3	Criminology 12-
+3	Deduction 12-
+3	Interrogation 13-
+2	KS:  Professional Wrestling 11-
+2	KS:  Showmanship 11-
+2	KS:  The Occult 11-
+2	KS:  Criminal Law 11-
+2	AK:  Latin America 11-
+2	CK:  Mexico City 11-
+0	LS:  Spanish, native
+2	LS:  English, fluent
+2	LS:  (Mexican Indian language), fluent
+3	Lipreading 11-
+3	Lockpicking 13-
+3	Paramedic 12-
+3	Shadowing 11-
+3	Stealth 13-
+3	Streetwise 13-
+2	Familiar with Small Arms
+2	Familiar with Common Melee Weapons
+9	+3 Levels with Wrestling
+5	Perk:  International Police Powers    
+
+100+    Disadvantages
+
+15	Secret ID:  Rodrigo de la Plata
+15	Reputation 14-:  Celebrity Wrestler, Do-gooder
+20	Code of Honor, total
+15	Ladies Man, common, strong
+15	Never Removes His Mask, concealable with major effort, major reaction
+20	Hunted 8-:  The Supernatural, more powerful, non-combat influence
+20	Hunted 8-:  The Mob, more powerful, non-combat influence
+10	Watched 11-:  Interpol, more powerful
+10	DNPC 11-:  Manager, normal, useful position
+ 5	1D6 Unluck
+ 1	Quirk:  Loves Flashy Cars
+ 1	Quirk:  Gadget Hound
+
+OCV: 6 (9 with Wrestling); DCV: 6; ECV: 4; Mental Def.: 12; Phases: 3, 6, 9, 12
+PD/rPD: 15/0; ED/rED: 9/0  
+
+Costs:  Char.:  107	Disad.: 147
+	Powers: + 140	Base:   + 100
+			Exp.:   + 
+	Total:  = 247	Total:  = 247
+
+Source:  More than 50 Cuban and Mexican films produced by various studios 
+between 1958 and 1982.  Films currently distributed by Azteca Films and Clase-
+Mohme.
+
+The Real Santo:
+
+Santo (The Saint or The Man in the Silver Mask) was a professional wrestler of 
+the 1940s and '50s beloved by the Mexican public.  Beginning in 1958, he was 
+featured in a series of films of variable quality in which he portrayed a 
+wrestler turned Interpol agent.  His early movies coincided with the Batman 
+and James Bond crazes in the United States, and Santo's screen persona 
+combined elements of both.  He continued starring in feature films until his 
+death, by heart attack, in 1983.
+
+Background: 
+
+Eldest son of an ancient Mexican family, Rodrigo de la Plata was destined from 
+birth to don an heirloom silver mask to battle evil.  Traveling the Americas 
+as the professional wrestler Santo, de la Plata is actually an Interpol agent 
+who wages a one-man war against malefactors – both natural and supernatural.  
+Gangsters, mad scientists, and vampires alike have learned to fear The Man in 
+the Silver Mask.
+
+Santo is Mexico's premiere superhero, occupying a position among crime-fighters
+similar to that held by Superman in the DC Universe and Spiderman in the Marvel
+Universe.  It is almost obligatory that U.S. heroes traveling in Latin America 
+encounter him.  Because his career stretches from the 1940s to the present day 
+and because he doesn't possess overwhelming powers, Santo can easily fit into 
+a variety of campaign settings: pulp, horror, espionage, gang-busting, 
+four-color superheroics.  One difference for game masters to be aware of is 
+that while U.S. superheroes often defy or sidestep the authorities, foreign 
+heroes either work closely with or ARE the authorities.  Santo possesses 
+international police powers and tends to take care of villians himself rather 
+than dropping them off at the nearest police station.
+
+U.S. heroes tend to think they're the only ones out there fighting the good 
+fight.  Santo is useful for reminding player characters that a world exists 
+outside Campaign City, U.S.A.  Why didn't the Nazis succeed in turning Mexico 
+into an advance base?  How was the League of Women Vampires prevented from 
+subverting the continent?  What stopped Dr. Death from launching missiles at 
+major American cities (an event misunderstood in the north as the Cuban 
+missile crisis)?  Who saved Mexico City from the Aztec Mummy?  Where can you 
+find someone successfully waging the war on drugs?  There can be but one 
+answer:  Santo!
+
+Powers and Abilities
+
+In addition to being a brawny athlete with a flamboyant wrestling style, Santo 
+is a competent detective who has earned the respect of the Mexican police.  
+He's no slouch when it comes to fisticuffs, but Santo uses his brain as often 
+as his biceps to foil the schemes of evildoers.  He can usually count on 
+getting aid or information from one of his many fans during a case; his 
+admirers also tend to get in the way at crucial moments.  Although he has no 
+obvious paranormal powers, the mask -- which was molded centuries ago from 
+church sacramental vessels -- protects Santo against spiritual harm.  He has 
+grappled with werewolves and vampires without becoming infected with their 
+respective curses and has shrugged off sorcerers' attempts to dominate his 
+will.
+
+When he's off duty Santo lives the life of a celebrity bachelor, driving 
+flashy sports cars and enjoying the company of attractive women (he'd enjoy 
+their company more if his crusty old manager didn't keep following him around).
+He loves gadgets and, like Superman, has been known to give friends a signal 
+watch with which to summon him in time of need.  Also like Superman, he 
+frequently employs doubles to stand in for him when he needs to be in more 
+than one place at a time.  Many a villain has gloated over the fact that he 
+has captured or killed Santo only to have the genuine article show up to give 
+him a good thrashing.  In the event that Rodrigo really is slain, his closest 
+male relative will take up the mask and become Santo.
+
+Disadvantages
+
+Rodrigo de la Plata has carefully separated his private life from the persona 
+of Santo.  The wrestler is never seen in public or private without his mask.  
+Not even his manager has seen his face.  The mask and his status as a sports 
+celebrity prevent Santo from going anywhere incognito; when he's in the area 
+the crooks, the press, and his fans generally know it.  Beautiful women (and a 
+tendancy to be unlucky in love) are a major downfall; he's been lured into 
+traps by more than one pretty villainess, and his faithful manager 
+occasionally has to bail him out of potentially scandalous situations.
+
+Height:  cm (6' 9"), Weight: kg (300 lbs), Sex: Male, Race: Mestizo
+
+Appearance: 
+
+Santo's headgear is a helmet-like affair of thin beaten silver shaped somewhat 
+like a wrestling mask.  It has brow ridges like Batman's cowl and a generous 
+opening for the mouth.  During wrestling matches he wears a silver-colored 
+cloth mask.  Other than the mask, he has no regular costume.  The press has 
+photographed a bare-chested Santo body-slamming thugs while clad in wrestling 
+pants and a cape.  However, outside the ring Santo is more likely to wear a 
+tailored suit and fine Italian shoes.
+
+=========================
+Hero System write-up by Kevin Scrivner

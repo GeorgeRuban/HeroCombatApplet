@@ -1,0 +1,141 @@
+Name: Adam
+
+Val	Char	Cost
+35	STR	25
+23	DEX	39
+21	CON	22
+14	BODY	8
+20	INT	10
+13	EGO	6
+18	PRE	8
+0	COM	-5
+10	PD	3
+15	ED	11
+5	SPD	17
+11	REC	0
+42	END	0
+43	STUN	0
+
+Characteristic Rolls: STR: 16-, DEX: 14-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 7", Lift: 3200kg
+
+Cost	Powers	END/Roll
+7	Damage Resistance (6 PD/8 ED)
+5	Infrared Vision
+9	Mental Defense (12 pts); Add to Total
+30	Multipower: Inbuilt weapon systems. (30-pt reserve)
+u-3	4d6 Energy Blast: Explosive Missles; Range: 150; Versus: ED; Multipower: Fixed Slot; Explosion (Extended Area +0"/DC): +½; Charges: 16, +0	0
+u-3	2d6 HKA: Polgara bone spur. (Total 4d6); Range: 0; Versus: PD; Multipower: Fixed Slot	3
+u-3	1d6 RKA: Automatic rifle.; Range: 150; Versus: PD; Multipower: Fixed Slot; Autofire: 5 shots, ½; Charges: 64, +½	0
+5	Doesn't Eat, Excrete or Sleep
+
+Cost	Skills, Talents, Perks	Roll
+10	Eidetic Memory
+3	Deduction	13-
+3	Knowledge Skill: Demons & Vampires	13-
+6	+2 level w/Haymaker, strike, disarm.
+5	Oratory	14-
+3	Science: Biology	13-
+3	Science: Psychology	13-
+3	Tactics	13-
+2	Small Arms
+3	Computer Programming	13-
+
+100+	Disadvantages
+5	Distinctive Features: Deep evil voice.; Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+25	Distinctive Features: Misshapen fragmented monster.; Concealability: Not Concealable, 15; Reaction: Extreme, +10
+25	Hunted: By the forces of good. (14-); Capabilities: As Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Big and heavy. (Infrequently, Slightly)
+10	Psych. Lim.: Scientifically curious. (Common, Moderate)
+10	Psych. Lim.: Interested in chaos. (Common, Moderate)
+15	Psych. Lim.: Casual killer. (Common, Strong)
+15	Psych. Lim.: Wants to make an army of demonoids. (Common, Strong)
+1	Other: Quirk - Acts like a monstrous Tony Robins.
+1	Other: Quirk - Always speaks evenly and calmly.
+1	Other: Quirk - Likes to use others.
+1	Other: Quirk - Makes speeches.
+1	Other: Quirk - Thinks of Riley and Maggie as family.
+20	Reputation: Half demon killing machine. (14-, Extreme)
+5	1d6 Unluck
+10	Vulnerability: Magnetics (2× STUN); Attack: Uncommon, +5
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 12; Phases: 3, 5, 8, 10, 12
+PD/rPD: 10/6; ED/rED: 15/8
+
+Costs:	Char.:	144	Disad.:	150
+	Powers:	+ 106	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+Goodbye Iowa - Adam: ''I'm a kinematically redundant, biomechanical
+demonoid designed by Maggie Walsh. She called me Adam and I called her
+mother.''
+Engleman: ''Adam, Maggie would want you to stand down.''
+Adam: ''Yes, but I seem to have a design flaw. In addition to organic
+material I'm equipped with GP-2, D-11 infrared detectors, a harmonic
+decelerator, plus D.C. servo.''
+Buffy: ''She pieced you together from parts of other demons.''
+Adam: ''...and man, and machine. Which tells me what I am, but not who I
+am. Mother wrote things down. Hard data, but also her feelings. That's how
+I learned that I have a job here, and that she loved me.''
+
+New Moon Rising 4.19 - Spike: ''This all goes down, the chip comes out,
+yeah? No tricks.''
+Adam: ''Scout's honor.''
+Spike: ''You were a Boy Scout?''
+Adam: ''Parts of me.''
+
+Real name: Unknown
+Other known aliases:
+Occupation: Former military experiment and soldier, later leader of a demon
+army.
+Current group affiliation: Leader of his own army at time of death.
+Past group affiliations: Minion of Professor Maggie Walsh, former ally to
+Spike.
+Major enemies: Scooby Gang, The Initiative.
+First appearance: The I In Team 4.13
+Origin: Goodbye Iowa
+Description: Adam is a monstrous creation of human, demon and cybernetic
+parts. The upper right portion of his face is human and his left arm is
+that of a Polgara demon.
+
+
+History: Adam was the creation of Professor Maggie Walsh, an attempt
+to create the perfect soldier. Pieced together in the Initiative
+headquarters from body parts of various humans and demons, and laden with
+cybernetic enhancements, Adam was possibly one of the most physically
+powerful humanoids on the planet, with speed and intelligence to match.
+Sadly for Maggie, Adam self activated before she intended him to and his
+first action was to kill his creator (The I In Team 4.13).
+
+He then escaped and began to explore the world around him to the deadly
+results of those he met. Adam had no conscience and believed it was his
+destiny to destroy others. He started to raise an army of demons to
+complete this goal. These demons followed him religiously.
+
+Adam realized that the Vampire Slayer, Buffy Summers, would be an obstacle
+to his plans, so he recruited the vampire Spike in aiding him in weakening
+the Slayer's support. Adam promised to remove the inhibitor chip Professor
+Walsh had placed in Spike's head in exchange for his help (New Moon Rising
+4.19).
+
+He then purposely led his demons into a massacre within the
+Initiative headquarters, attempting to kill as many of them and the
+soldiers as he could in order to get parts to create an army of demonoids
+like himself. Although many humans and demons were killed in his plan,
+Adam was killed by Buffy Summers and her friends Alexander Harris, Willow
+Rosenberg and Rupert Giles when they combined their powers with a spell
+and became more powerful then Adam. They ripped Adam's power supply from
+his body and he died (Primeval 4.21).
+
+Trivia: The part of Adam is played by actor George Hertzberg.
+
+Powers: Adam is vastly strong and resistant to harm. His speed and reflexes
+are incredible. He can see into the infrared spectrum, and has an
+extendible bone weapon on his left wrist. His right arm can convert into
+an automatic weapon which also has an explosive launcher. He can read
+computer disks with his cybernetic implants. Adam has proven to be immune
+to magical mind control, and claims to be more aware of himself and the
+world around him then any human or demon that has ever existed.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

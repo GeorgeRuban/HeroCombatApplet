@@ -1,0 +1,81 @@
+Name: Deadpool (Wade Wilson)
+
+Val	Char	Cost
+20 	STR 	10 
+27 	DEX 	51 
+27 	CON 	34 
+19 	BOD 	18 
+13 	INT	 3 
+11 	EGO	 2 
+18 	PRE	 8 
+ 6 	COM 	-2 
+ 9 	PD	 5 
+ 9 	ED	 4 
+ 6 	SPD 	23 
+11 	REC	 4 
+54 	END	 0 
+43 	STN	 0 
+  = 160 
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 8", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll 
+ 0 	2/Turn Regeneration 
+ 6 	1/hour Regen, -3/4 
+20 	25% P/E Damage Red. 
+22 	2d6 HKA (3d6-1 w/ STR); 2-shot auto- fire, +1/2; OAF dual swords, 
+	-3/4; separate rolls and levels, -1/4 
+12 	2d6 RKA; explos., +1/2 [*] 
+11 	Darkness vs sight group in 3" radius [*] 
+ 4 	+2" running 
+ 
+	[*] range based on STR, -1/4; OAF grenades, -1; 2 charges, -1 1/2
+
+Cost	Skills, Talents, Perks	Roll 
+ 3 	Breakfall 14- 
+27 	Unknown skills 
+ 5 	+1 hand-to-hand 
+20 	Martial arts 
+ 1 	usable with swords 
+
+100+	Disadvantages
+15 	Psych: mercenary mentality (com, str) 
+15 	Psych: wisecracker (com, str) 
+15 	Distinctive Features: mutilated face (ec,ext) 
+
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 9/0; ED/rED: 9/0
+
+Costs:	Char.:	  160	Disad.:	   45
+	Powers:	+ 151 	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 311  	Total:	= 145
+
+Background: Deadpool is yet another product of Canada's Weapon X program. It 
+left him with heightened strength, quickness, and agility, as well as a 
+regenerative ability capable of replacing lost limbs. However, his body is in 
+a state of constant regeneration which leaves his face horribly disfigured. 
+
+He's a mercenary, but he has a heart and can (generally) be trusted to do the 
+right thing. 
+
+Identifying Quote:
+"If there's one thing I know, it's pain. Been livin' with it a long time. Just
+remember...I give as good as I get." 
+
+Powers/Tactics:
+Deadpool fights with skill and a pair of swords, and has other tricks up his 
+sleeve as well. 
+
+Appearance:
+Deadpool's costume is mostly red with black. It is crossed by sword belts and 
+weapon bandoliers. He always wears a mask to hide his face. 
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Tim Larson (spock@courtave.net);
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.
+

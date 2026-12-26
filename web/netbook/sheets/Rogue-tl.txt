@@ -1,0 +1,101 @@
+Name: Rogue
+
+Val	Char	Cost
+50 	STR 	 0 
+21 	DEX 	33 
+23 	CON 	26 
+14 	BODY	 8 
+13 	INT	 3 
+11 	EGO	 2 
+16 	PRE	 6 
+16 	COM	 3 
+10 	PD	 0 
+10 	ED	 5 
+ 5 	SPD 	19 
+13 	REC 	-4 
+46 	END	 0 
+51	STUN	 0 
+
+Characteristic Rolls: STR: 19-, DEX: 13-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 10", Lift: 25 ton
+
+Cost	Powers	END/Roll
+ 10	22-pt mental def, only vs telepathy (-1) 
+   	
+ 20 	EC-mutant powers 
+ 20-a 	+40 STR 
+ 30-b 	20"x4 NC flight 
+ 82-c 	30 PD/ED armor; hardened, +1/4; 10 PD/ED only vs BODY dmg, -1/2 
+212-d 	6d6 transfer (573 active); all powers and phys. primary char, +2 1/4; 
+	only vs natural powers (no magic or mechanical), -1/4; only to max of 
+	target, -1/2: 5d6 STUN drain; 5-hr recovery, +1; link, -1/2: 6d6 
+	telepathy; no range, -1/2; linked, -1/2: >ALL< 0 END pers., +1; 
+	always on, -1/2; side effects (take dist. feat. of victim, victim 
+	psyche is partially absorbed), -1/2 
+
+Cost	Skills, Talents, Perks	Roll
+ 15 	Unknown skills 
+  2 	+1 w/ Flight 
+
+100+	Disadvantages
+ 15 	Secret ID 
+  5 	DF: white hair streak (ec) 
+  5 	Watched: Mystique 
+ 20 	Psych: wants to be normal, hates being unable to touch others 
+        (VC, str) 
+ 15 	Psych: loves Gambit (com, str) 
+ 10 	Psych: feels remorse for Cody (com, mod) 
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0(22) ; Phases: 3, 5, 8, 10, 12
+PD/rPD: 40/30; ED/rED: 40/30
+
+Costs:	Char.:	101   	Disad.:	70
+	Powers:	+ 391	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 491	Total:	= 
+
+Background: 
+
+Background/Personality:
+Rogue discovered her mutant powers as a teenager after sharing her first kiss 
+with a boy named Cody. As she touched him, she absorbed his life energy right 
+out of his body, sending him into a deep coma. Her father drove her from the 
+house, not wanting a "stinking mutant freak" in his home.
+
+She was discovered by the mutant shapeshifter Mystique and joined Mystique's 
+group of mutant criminals. During this time she absorbed the powers of Ms. 
+Marvel (Carol Danvers) fully (making her extremely strong and damage 
+resistant), and her memory as well. Ms. Marvel has not since recovered, but 
+the experience drove Rogue to leave Mystique and search out the X-Men, hoping 
+that their telepathic mentor, Charles Xavier, could help her.
+
+Since joining the X-Men, a relationship between her and fellow mutant Remy 
+LeBeau, aka Gambit, has been slowly growing.
+
+Powers/Tactics:
+Rogue does not like to use her absorption powers, because the mind-sharing is 
+uncomfortable and of the possible danger of another complete transfer 
+occurring.
+
+Normally she fights using her great strength and the mobility granted her by 
+flight. She doesn't fight with any particular style or finesse; she's simply 
+stronger than just about anyone she meets.
+
+Writer's Notes:
+The psyche absorption caused by the Transfer means that psych lims of the 
+target are also temporarily hers to some degree. Keep in mind that they may 
+conflict with her own, causing further problems. The telepathic contact and 
+psyche absorption may take place even if the Transfer does not work due to 
+its limitations (generally worse if the powers were magical, generally less 
+or not at all if they were mechanical). The Side Effect does represent a 
+297-pt disadvantage, in effect, which should explain Rogue's reluctance to 
+use it. It can be a VERY traumatic experience for her. Thus, even though she 
+has a much higher point total than other X-Men, it really doesn't show that 
+much. The angst factor helps, too.
+
+
+------------------------------------------------------------------------------
+Write-up copyright © 1996 by Tim Larson (spock@courtave.net). Permission 
+granted to duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------
+

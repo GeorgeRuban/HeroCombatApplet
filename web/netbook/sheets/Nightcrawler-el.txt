@@ -1,0 +1,93 @@
+Name: Nightcrawler (Kurt Wagner)
+
+Val	Char	Cost
+15 	STR	 5 
+32 	DEX 	66 
+20 	CON 	20 
+17 	BODY	 4 
+17 	INT	 7 
+14 	EGO	 8 
+15 	PRE	 5 
+ 6 	COM	-2 
+12 	PD	 9 
+ 7 	ED	 3 
+ 7 	SPD 	28 
+ 9 	REC 	 4 
+60 	END 	10 
+40 	STUN	10 
+
+Characteristic Rolls: STR: 12-, DEX: 15-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 15", Lift: 200 kg
+
+Cost	Powers	END/Roll
+343 	343 pt. MP: Teleport 
+u-1 	20" Teleport, x128 NCM, 1 floating, armor-piercing (+1/2), 5 shot autofire (+1/2), 1/4 End (+3/4), not vertical (-1/2) 
+u-6 	10" TP, x128 NCM, 1 floating, armor-piercing (+1/2), x2 END (-1/2) 
+u-3 	10" TP, x64 NCM, x4 mass, 1 floating, armor-piercing (+1/2), x3 END (-1), side effect: 2d6 Drain, all powers & characteristics (-1) 
+u-4 	2d6 Drain, affects all powers (+2), affects all charactertistics (+2), 0 END (+1/2), auto-link: x4 mass TP (-1), no range (-1/2) 
+u-5 	6d6 RKA, 0 END (+1/2), auto-link: x4 mass TP (-1), no range (-1/2), only vs. inorganic (-1/2) 
+  
+  9 	3d6 HA, 5 shot autofire (+1/2), linked: autofire teleport (-1/2), one hit per location (-0) 
+ 12 	12" Superleap 
+ 10 	15 STR Cling 
+ 20 	Invisibility, 0 END (+1/2), persistent (+1/2), always on (-1/2), only in shadow or darkness (-1/2) 
+  2 	Extra limbs: prehensile tail, -5 STR on tail (-3 points) 
+  5 	8 pts. Mental Defense 
+  
+Cost	Skills, Talents, Perks	Roll
+  5 	+5 Resistance, 17- 
+  3 	Ambidexterity 
+  9 	Combat Sense, 15- 
+  5 	Defense Maneuver 
+  3 	Double Jounted 
+  7 	Acrobatics, 17- 
+  5 	Acting, 13- 
+  7 	Breakfall, 17- 
+  3 	Contortionist, 15- 
+  3 	Stealth, 15- 
+  4 	pts. German (native language) 
+  2 	pts. Yiddish (from German) 
+  1	Afrikaans (comp. only, from German), 12- 
+  1	Dutch (comp. only, from German), 12- 
+  2 	3 pts. English 
+   
+  4 	Martial Strike 
+  4 	Martial Block 
+  4 	Martial Dodge 
+  4 	Martial Escape 
+  1 	Weapon familiarity: sword 
+ 20 	4 CSL w/ hand-to-hand 
+  3 	2 CSL w/ swords 
+  7 	Area knowledge: Salem Center, NY; 16- 
+  5 	Area knowledge: London, England, 14- 
+  6 	Area knowledge: Muir Isle, 15- 
+  9 	Contact: various X-groups, 18- 
+
+100+	Disadvantages
+ 15 	Susceptibility: 3d6 Stun if pushes TP 
+ 15 	Distinctive feature: blue fur, tail 
+ 20 	Distinctive feature: 3 fingers/toes per hand/foot (one opposable) 
+ 20 	Hunted: Magneto, 11- 
+ 15 	Hunted: Mr. Sinister, 8- 
+ 15 	Hunted: Saturnyne, mild, 11- 
+ 10 	Hunted: Spiral, mild, 8- 
+ 13 	Watched: X-groups, 14- 
+ 20 	Psych: code of chivalry 
+ 20 	Psych: performer & show-off  
+  5 	Reputation: happy-go-lucky/show-off 
+
+OCV: 11; DCV: 11; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 7/7; ED/rED: 7/7 
+
+Costs:	Char.:	177   	Disad.:	168
+	Powers:	+ 553  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 780	Total:	= 
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1996 by Eric Langendorff (eric.langendorff@3do.com). 
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.
+------------------------------------------------------------------------------

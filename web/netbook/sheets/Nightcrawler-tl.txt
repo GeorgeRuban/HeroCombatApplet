@@ -1,0 +1,83 @@
+Name: Nightcrawler (Kurt Wagner)
+
+Val	Char	Cost
+15 	STR	 5 
+30 	DEX 	39 
+24 	CON 	28 
+15 	BODY	10 
+15 	INT	 5 
+11 	EGO	 2 
+23 	PRE 	13 
+10 	COM	 0 
+15 	PD 	12 
+15 	ED 	10 
+ 6 	SPD 	20 
+11 	REC	 6 
+48 	END	 0 
+43 	STUN	 8 
+
+Characteristic Rolls: STR: 12-, DEX: 15-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run:  ", Swim:  ", Jump:   ", Lift:  
+
+Cost	Powers	END/Roll
+10 	EC-mutant powers 
+11-a 	+7 DEX 
+56-b 	19"x64 NC teleport; x2 mass; x3 END on x2 mass, -1 
+49-c 	3d6 HKA; penet., +1/2; no STR adds,-1/2; can only be used with 
+	teleport, -1/4; +2d6 HKA; only if head is targetted, -3/4; Link, -1/2   
+22-d 	2d6 HKA (2.5 d6 w/ STR); 2-shot autofire, +1/2; OAF dual swords, -3/4;
+        separate rolls and levels, -1/4 
+  
+ 5 	Extra limbs (tail) 
+
+Cost	Skills, Talents, Perks	Roll 
+ 5 	+1 DCV   
+ 1 	PS: acrobat 11- 
+ 3 	Breakfall 15- 
+ 3 	Acrobatics 15- 
+ 3 	Stealth 
+15 	Unknown skills 
+ 3 	Ambidexterity 
+ 1 	WF: off-hand 
+20 	Comic book martial arts 
+ 1 	Swordsmanship with martial arts 
+
+100+	Disadvantages
+	Real ID: Kurt Wagner (Darkeholme) 
+20 	DF: looks like a demon (conc, extreme reaction) 
+
+OCV: 10; DCV: 10; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 15/0; ED/rED: 15/0
+
+Costs:	Char.:	158   	Disad.:	20
+	Powers:	+ 208	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 366	Total:	= 
+
+Background: 
+
+Background/Personality:
+Kurt is the son of Raven Darkeholme (Mystique) although he did not know this 
+for a long time, and he goes by the name Kurt Wagner. He is a devout 
+Christian, enough to repel vampires when combined with the sign of the cross. 
+He was with the X-Men for some time before leaving to lead Excalibur in 
+Europe.
+
+Powers/Tactics:
+Nightcrawler seldom uses the "teleport limbs off" power because it is so 
+deadly. Typically he fights unarmed, using his high DEX and acrobatics to 
+get "one up" on an opponent, sometimes teleporting them around with him to 
+cause disorientation. Against tougher opponents he will use his swords. When 
+teleporting, he disappears in a puff of blue, smelly smoke accompanied by a 
+"bamf" sound.
+
+Appearance:
+Nightcrawler is covered with short, dark blue fur. His hair is also dark blue.
+He has pointed elven ears and a pointed tail. He has three fingers on each 
+hand and three toes on each foot. He is sometimes drawn having short fangs.
+
+
+------------------------------------------------------------------------------
+Write-up copyright © 1996 by Tim Larson (spock@courtave.net). Permission 
+granted to duplicate and transmit, as long as this note is not removed.
+--------------------------------------------------------------------------

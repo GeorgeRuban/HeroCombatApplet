@@ -1,0 +1,60 @@
+Name: Spider Girl (Sussa Paka)
+
+Val	Char	Cost
+15 	STR	 5 
+18 	DEX 	24 
+13 	CON	 6 
+10 	BODY	 - 
+15 	INT	 5 
+10	EGO	 0
+18 	PRE	 8 
+22 	COM	 6 
+ 8 	PD	 5 
+ 8 	ED	 5 
+ 4 	SPD 	12 
+ 6 	REC	 - 
+26 	END	 - 
+25 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 7", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+ 2 	+1" Running 
+10 	2" Stretching 
+ 5 	5" Swinging 
+ 5 	Extra Limbs 
+11 	+15 Str, Only for Holding/Lifting (-1/2), Doesn't Add to Fig (-1/2), 
+	0 End 
+ 9 	+15 Str, Only for Holding (-1), Doesn't Add to Fig (-1/2), 0 End 
+  
+36 	Multipower 
+ 3-u 	+8d6 Hand Attack, 0 End "Hair Whip" 
+ 2-u 	Missile Deflection, Thrown & Projectiles, +5 to Roll 
+ 2-u 	10 Str TK, AOE hex, 0 End, 0 Rng 
+
+Cost	Skills, Talents, Perks	Roll  
+24 	3 Combat levels 
+10 	+5 OCV w/Grab 
+  
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	76   	Disad.:	0
+	Powers:	+ 119  	Base:	+ 100
+			Exp.:	+ 95
+	Total:	= 195  	Total:	= 195
+
+Background: 
+
+Not such a bad girl, really, just another Legion reject who got in with a bad 
+crowd. By the Tom&Mary era she reformed. 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+

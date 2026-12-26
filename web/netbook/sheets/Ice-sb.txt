@@ -1,0 +1,54 @@
+Name: Ice (Tora Olafsdotter)
+
+Val	Char	Cost
+13	STR	3
+20	DEX	30
+20	CON	20
+12	BODY	4
+15	INT	5
+14	EGO	8
+18	PRE	8
+24	COM	7
+8	PD	5
+8	ED	4
+4	SPD	10
+7	REC	-
+40	END	-
+29	STUN	-
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 151kg
+
+Cost	Powers	END/Roll
+120	Multipower
+ 11-u	6d6 Entangle, AOE hexes, 0 End(*)
+ 11-u	6 1/2d6 Autofire Energy Blast vs PD, AOE Cone, No Rng 0 End(*)
+  8-u	6d6 Entangle, 0 End(*)
+ 12-u	Change Environment: Cold 6, 16" Radius, 0 End
+ 12-u	6 1/2d6 NND, AOE Radius (3") 0 End
+
+  2	Life Support: Temperature, vs Cold Only (-1/2)
+
+Cost	Skills, Talents, Perks	Roll
+  4	Lang: English
+ 10	+2 w/Multipower
+  8	Combat level
+
+100+	Disadvantages
+
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	104  	Disad.:	
+	Powers:	+ 198  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 302  	Total:	= 
+
+*: The reduced End Cost on some slots has a -1/4 limit put on it "Not in very 
+hot/dry climates". These slots would cost full end in a hot, dry environment. 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

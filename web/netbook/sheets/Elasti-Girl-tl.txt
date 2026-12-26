@@ -1,0 +1,79 @@
+Name: Elasti-Girl
+
+Val	Char	Cost
+10/60	STR	0
+23	DEX	39
+21	CON	22
+11/21	BODY	2
+14	INT	4
+11	EGO	2
+15	PRE	5
+12	COM	1
+5/20	PD	3
+7/22	ED	3
+6	SPD	27
+6	REC	0
+42	END	0
+37/47	STUN	10
+
+Characteristic Rolls: STR: 11/21-, DEX: 14-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6/36", Swim: 2/12", Jump: 12/22", Lift: 100kg/100 ton
+
+Cost	Powers	END/Roll
+75	Multipower (75-pt reserve)
+u-7	Shrinking-5 (DCV +10, Height 0 cm/0"); Mass: 0 kg/0.00 lbs; Knockback 
+	Increase: 15; PER Bonus: -10; Reduced END: Zero, +½	0
+u-7	Growth-10 (×1000 mass, ×10 height); Mass: 0 kg/0.00 lbs; Height: 0 
+	cm/0"; Extra STR: 50; Knockback Reduction: -10; Extra BODY: 10; Extra 
+	STUN: 10; DCV Penalty: -7; PER Penalty: +7; Reduced END: Zero, +½	0
+
+10	+15 ED; Linked to Growth: -½
+10	+15 PD; Linked to Growth: -½
+43	Running (+30", 36", NC: 72"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 134; Reduced END: Half, +¼; Linked to Growth: -½; 
+	Limited to +3" per level of Growth: -¼	4
+7	Superleap (+10", 22", NC: 44"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 45; Reduced END: Half, +¼; Linked to Growth: -½; 
+	Limited to +1" per level of Growth: -¼	1
+7	Swimming (+10", 12", NC: 24"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 45; Reduced END: Half, +¼; Linked to Growth: -½; 
+	Limited to +1" per level of Growth: -¼	1
+
+Cost	Skills, Talents, Perks	Roll
+15	Luck (3d6)
+7	Gambling	13-
+10	Money (Wealthy)
+15	Other skills
+
+100+	Disadvantages
+10	Like to try new costumes (Common, Moderate)
+10	Adventuresome (Common, Moderate)
+20	In Love with Niles Cable (Very Common, Strong)
+
+OCV: 8; DCV: 8 / 1 / 18; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 20/0; ED/rED: 22/0
+
+Costs:	Char.:	118	Disad.:	40
+	Powers:	+ 213	Base:	+ 100
+			Exp.:	+ 191
+	Total:	= 331	Total:	= 331
+
+Background: Janet Van Dyne is a wealthy heiress who used her uncanny luck to 
+build her fortune even higher.  Her adventuresome spirit led her to finance 
+an expedition on which she was exposed to volcanic gasses that triggered her 
+mutant abilities to full power.  She was contacted by time-traveller Niles 
+Cable and gathered together X-Patrol from him to lead.
+
+Powers/Tactics:  As Elasti-Girl, Janet has the ability to control her size.  
+She can be anywhere from a few centimeters tall to the size of a eight-story 
+building.
+
+Author's Notes:  Elasti-Girl seems to be an Amalgamation of DC's Elasti-Girl 
+and Marvel's Domino and Wasp.
+
+Appearance: Janet wears a red and white costume that leaves her legs bare, a 
+yellow belt, and red boots.  However, she has a propensity for changing her 
+costume often.  She has brown hair and blue eyes.  Around her left eye is a 
+large violet mark.
+
+

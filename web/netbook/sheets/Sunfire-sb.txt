@@ -1,0 +1,65 @@
+Name:  Sunfire (Shiro Yoshida)
+
+Val	Char	Cost
+30 	STR 	20 
+23 	DEX 	39 
+20 	CON 	20 
+14	BODY	 8 
+13	INT	 3 
+13 	EGO	 6 
+23 	PRE 	13 
+12 	COM	 1 
+15 	PD	 9 
+25 	ED 	11 
+ 5 	SPD 	17 
+10 	REC	 - 
+40 	END	 - 
+39 	STUN	 - 
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+63 	120pt Heat EC, 60pts @ 0 End, +30pts, +30pts @ x10 End [from Batt] 
+51 	12d6 EB 0 End, +6d6 [3], +6d6 [30], no KB 
+63 	30/30 Force Field 0 End, +15/15 [3], +15/15 [30] 
+63 	28" Flight, x4 non-combat 0 End, +15" [3], +15" [30] 
+  
+ 5 	End Battery: 40 End, 1 Rec   
+10 	Flash Def 
+ 3 	Life Support: Temp, Radiation 
+  
+Cost	Skills, Talents, Perks	Roll
+ 5 	Jab +1 / +3 Strike 8d6 
+ 4 	Punch +0 / +2 Strike +2d6 = 10d6 
+ 5 	Kick -2 / +1 Strike +4d6 = 12d6 
+ 4 	Block +2 / +2 Block, Abort 
+ 4 	Dodge - / +5 Abort 
+ 8 	2 Damage Classes 
+ 3 	Breakfall 14- 
+ 4 	Lang: English 
+24 	3 Combat levels 
+
+100+	Disadvantages
+  8 	Enraged: Significant Threats to Japan (Uncommon, 11/11) 
+ 10 	Hunted: Misc Mutant Haters (AP, 8-) 
+ 20 	Psych: Overconfident (com, tot) 
+ 20 	Psych: Code of Bushido (com, tot) 
+ 20 	Psych: Superpatriot (com, tot) 
+ 10 	Public ID 
+278 	Nuclear Bonus 
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 30(45)/15(30); ED/rED: 40(55)/15(30)
+
+Costs:	Char.:	147   	Disad.:	366
+	Powers:	+ 319	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 466	Total:	= 466
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

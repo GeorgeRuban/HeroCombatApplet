@@ -1,0 +1,106 @@
+                          Godzilla for Champions
+
+Real name: Gojira
+Other known aliases: King of the Monsters, Gigantis the Fire Monster,
+Monster 01, G.
+Occupation: World menace.
+Current group affiliation: None.
+Past group affiliations: Occasional partner to Angulas, Rodan and Mothera.
+Major enemies: King Ghidora, armies of the world.
+First appearance: Godzilla - King of the Monsters
+Origin:
+Description: Godzilla is a 100 foot tall bipedal lizard with a row of
+armored plates on his back.
+       
+Characteristics
+
+   80     STR      5
+   10     DEX      0
+   15     CON     10
+   23     BODY     0
+    2     INT     -8
+   10     EGO      0
+ 0/28     PRE    -10
+    0     COM     -5
+    3     PD       0
+    3     ED       0
+    3     SPD     10
+   16     REC     20
+   30     END      0
+   39     STUN     0
+Characteristics Cost: 22
+
+Powers and Skills
+
+30     EC (30),"Dragon powers."     
+33a)   14/14 Armor,x2 Hardened(+1/2)     
+30b)   Damage Reduction - 50% Resistant ED and PD.     
+67c)   13 LVLS Growth (stats already included),Always On(-1/2),0     
+        END Persistent(+1)                                         0
+22d)   3D6 RKA (Fire),No Range(-1/2),Incantation(-1/4),Concentrate     
+        (-1/2),0 DCV,7-8 Charges(-1/2),Area Effect(+1),line        0
+ 2     Life Support - Can hold breath for CON turns.     
+13     MP (23),"Movement",Has turn mode.(-1/4),x2 Increased End     
+        Cost(-1/2)     
+ 1u    10" Running,x16 Non-Combat                                  4
+ 1u    10" Swimming,x16 Non-Combat                                 4
+ 1u    2" Tunneling,4 DEF Increased Def                            2
+16     28 PRE,No positive use EVER!(-1/2),MUST be used at full     
+        power!(-1/4)     
+ 8     1 BODY Regen,recovery rate: per minute     
+ 1     Climbing 8-     
+ 3     Survival 11-     
+Powers Cost: 228
+
+Disadvantages
+
+Base Points: 100
+25     Distinctive,"Giant lizard!",not concealable,extreme
+25     Hunted,"By military powers of the world.",as powerful,
+        non-combat influence,harsh,appear 14-
+10     Physical Lim,"Cannot communicate with humanity",
+        infrequently,greatly
+25     Physical Lim,"BIG!",all the time,fully
+10     Psych Lim,"Indifferent to property damage.",uncommon,strong
+25     Psych Lim,"Lords over the other monsters.",very common,total
+10     Public ID,"Godzilla"
+20     Rep,"King of the monsters!",occur 14-,extreme reputation
+Disadvantages Total: 150
+
+Experience Spent: 0
+Total Points: 250
+
+Explanation of the conversion: Basically he's a very large and nearly
+invulnerable brick with one powerful Energy Blast he can only use a few
+times a day. The double Endurance cost on the Tunneling translates to
+making it cost some Endurance, because normally it costs none. He is
+vulnerable to mental attacks and Transformations, but these powers are not
+normally available in the Godzilla world. To better represent the real
+Godzilla I'd advise uping his fighting skills and adding some of his
+special tricks, like energy absorption or electro-magnetism. He would also
+have higher Characteristics in general, and a healthy amount of Mental
+Defense and Power Defense. Maybe I'll do another Godzilla some time with
+no care to point value, and concentrate on making him accurate.
+
+History: There are many stories about the origin of Godzilla. Some say he
+is an ancient dinosaur, others say he was a harmless island lizard once.
+It is generally accepted that exposure to radiation from nuclear testing
+caused the mutation known worldwide as Godzilla. Spending most of his time
+hidden on islands, under the sea, or deep within the Earth, no one knows
+where this creature will show up next. He has a propensity for showing up
+in large cities or at power plants, demolishing everything in sight and
+then disappearing. He seems to have a fondness for New York and the island
+of Japan.
+
+When the Seatopians sent the monsters Megalon and Gigan to destroy Japan,
+Godzilla was approached by the robot Jet Jaguar for aid. He agreed and the
+two defeated Megalon and Gigan (Godzilla vs. Megalon).
+
+Powers: Godzilla is a 100 foot tall bipedal reptile who is nearly
+impervious to harm and can fire a devistating cone of fire from his mouth
+several times a day. He can swim and breath under water as well as burrow
+in the ground.
+
+                        Character created by Toho.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                        Last Updated - April, 2002

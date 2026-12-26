@@ -1,0 +1,169 @@
+Name: Darkhawk
+
+Val	Char	Cost
+ 8/35	STR	-2
+10/23	DEX	 0
+10/20	CON	 0
+   10	BODY	 0
+   10	INT	 0
+   18	EGO	16
+10/20	PRE	 0
+   10	COM	 0
+ 2/ 7	PD	 0
+ 2/ 4	ED	 0
+ 2/ 4	SPD	 0
+ 4/11	REC	 0
+20/40	END	 0
+19/38	STUN	 0
+
+Characteristic Rolls: STR: 16-, DEX: 14-, CON: 13-, INT: 11-, EGO: 13-, PER: 11-
+Run: 6", Swim: 2", Jump: 7", Lift: 76 kg / 3200 kg
+
+Cost	Powers	END/Roll
+13	+10 CON,Linked(-1/2),"To Life Support."	
+26	+13 DEX,Linked(-1/2),"To Life Support."	
+
+ 8	EC (10),"Human missle.",Only In Hero ID(-1/4)	
+ a-9	7/7 Armor
+ b-33	20" Flight,Concentrate(-1/4),0 END(+1/2)	0
+ c-14	Life Support,doesn't breathe,doesn't eat/sleep/excrete,safe in vacuum/
+	pressure,safe in radiation,safe in heat/cold, immune to disease	
+
+ 3	5 Flash Defense,Sight Group,Linked(-1/2),"To Life Support."	
+ 3	5 Flash Defense,Hearing Group,Linked(-1/2),"To Life Support."	
+ 3	IR Vision,Linked(-1/2),"To Life Support."	
+ 4	Instant Change,"To Darkhark form.",Concentrate(-1/4)	
+ 3	9 Mental Defense,Linked(-1/2),"To Life Support."
+	
+23	MP (35),Only In Hero ID(-1/4),Concentrate(-1/4)	
+ 2-u    7D6 EB (Fire),"Heat blast"    3
+ 2-u    7D6 EB (Darkness)   3
+ 1-u    7/7 Force Field	  1
+ 2-u    7/7 Force Wall	 3
+ 2-u    2D6 HKA,"Claws",vs physical defense   3
+ 2-u    Invisibility,Sight,no fringe    3
+ 5	+10 PRE,Linked(-1/2),"To Life Support.",Negative uses only.(-1/2)
+ 4	1 BODY Regen,recovery rate: per hour,Linked(-1/2),"To Life Support."	
+10	+6" Running,Only In Hero ID(-1/4)  1
+ 5	+0.7 SPD,Linked(-1/2),"To Life Support."
+27	+27 STR,Only In Hero ID(-1/4),1/2 END(+1/4)   1
+ 6	+6 Telescopic Sense,Sight Group,Linked(-1/2),"To Life  Support."
+ 3	UV Vision,Linked(-1/2),"To Life Support."	
+
+ 2	Radio XMIT/REC,"Avengers ID card.",OAF(-1)	
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Breakfall 14-	
+ 3	Interrogation 13-	
+ 2	Local Police Powers	
+ 3	Navigation 11-	
+ 7	3 Rng Levels,all ranged attacks,Only In Hero ID(-1/4)	
+ 3	Streetwise 13-	
+
+100+	Disadvantages
+15	DNPC,"Family and friends.",incompetent,appear 8-
+10	Distinctive,"Dark space android.",easily concealable,major
+10	Distinctive,"Odd voice in hero ID.",easily concealable,major
+15	Hunted,"Various enemies.",as powerful,non-combat influence,
+	   harsh,appear 8-
+ 5	Psych Lim,"Paranoid about his secret ID.",uncommon,moderate
+15	Psych Lim,"Code vs. killing.",common,strong
+ 5	Rep,"Dark, mysterious hero.",occur 8-
+15	Secret ID,"Chris Powell"
+10	Unluck,2D6
+
+OCV: 8; DCV: 8; ECV: 6; Mental Def.: 9; Phases: 3, 6, 9, 12
+PD/rPD: 14/7;ED/rED: 11/7
+
+Costs:	Char.:	14   	Disad.:	100
+	Powers:	+ 236  	Base:	+ 100
+			Exp.:	+ 50
+	Total:	= 250  	Total:	= 250
+
+''You have invaded the lair of the, uh, Edge-Man. The three youths are in
+my charge. Begone - or pay the price!'' - Darkhawk #1 - March 1991
+
+Real name: Chris Powell
+Other known aliases: Edge-Man, Falconer.
+Occupation: Freelance hero.
+Current group affiliation: New Warriors and Avengers reservist.
+Past group affiliations: New Warriors, Avengers, Queen's Vengeance,
+Defenders.
+Major enemies: Sphinx, Secret Empire.
+First appearance: Darkhawk #1
+Origin: Darkhawk #1
+Description: Chris Powell is a young man standing 5'9'' and weighing 150
+lbs. with brown hair. As Darkhawk he is a blue armored form standing 6'1''
+tall and weighing 180 lbs.
+
+
+Explanation of the conversion: Most records about Darkhawk's powers are
+sadly out of date, reflecting his first armor. He has a new armor now that
+has different abilities, which I tried to reflect. He no longer uses a
+crystal to change forms, he merely concentrates. The two sets of
+Characteristics represent him in human and Darkhawk forms.
+
+History: Chris Powell is the son of lawyer Grace Powell and, police officer
+Mike Powell. While living in New York, Chris's younger brothers ran off to
+the Wonderland amusement part and hid in the fun house after hours. When
+Chris showed up looking for them he discovered his father being paid to
+lay off a certain under world figure. When the boys showed up the while
+thing broke out into chaos and the three brothers his in the fun house.
+While there Chris discovered an amulet, which he thought he could use as a
+weapon, but when he picked it up he changed into Darkhawk. He defeated the
+thugs and saved his family (Darkhawk #1).
+
+He battled the Hobgoblin along side Spider-Man (Darkhawk #2-3). He fought
+Savage Steel (Darkhawk #4) and Portal (Darkhawk #5). He confronted the
+U-Foes along side Captain America and Daredevil (Darkhawk #6). He fought
+Lodestone, who attempted to remove his amulet (Darkhawk #8). He fought
+Savage Steel again, this time along side the Punisher (Darkhawk #9).
+
+Darkhawk allied himself with Spider-Man, the Punisher, Nova and Night
+Thrasher in defeating Midnight, Lynn Church, Thunderball, Sonic, Grasp,
+Chain and the Secret Empire (Amazing Spider-Man #353-358).
+
+He battled assassins from the Foreigners' 1400 club (Darkhawk #10) and
+fought Tombstone, who removed the amulet from his chest (Darkhawk #11).
+
+[New Warriors #22] He then aided Speedball and Namorita against the
+henchmen of the Sea Urchin. The New Warriors asked his help, along with
+Rage, in tracking down Tai and the Folding Circle (New Warriors #22).
+
+He was involved in the rescue of the original New Warriors arranged by
+Hindsight and led by Bandit (New Warriors #48).
+
+Darkhawk and the other New Warriors teamed up with the Thunderbolts, Heroes
+For Hire, Spider-Man, the Swordsman and Magdalene in protecting the city
+from the Elements of Doom II (Thunderbolts #8).
+
+Darkhawk was among the members of the Avengers who were captured by Morgan
+LeFay and mind controlled into becoming her personal guard, the Queen's
+Vengeance. While under her control he went by the name Falconer. He was
+eventually freed and helped defeat her (Avengers III #2-3).
+
+Alongside Speedball, Rage and the Black Cat he unsuccessfully attempted to
+subdue Wolverine who was possessed by an alien and went on a rampage
+(Wolverine #134).
+
+Although Darkhawk was approached by Speedball about rejoining the New
+Warriors full time, Chris decided he's rather stay a local hero (New
+Warriors II #1).
+
+Trivia: Darkhawk was once attacked by Iron Man, who wrongly believed that
+the Darkhawk body used his technology.
+
+Trivia: On the tarot deck used by Doctor Strange, Darkhawk is the Knight of
+Wands.
+
+Powers: Chris has been merged with an alien armor him to change to his
+Darkhawk body at will. This body can fly, project energy blasts, create a
+force wall, turn invisible and has enhanced vision. The Darkhawk body has
+enhanced strength and resistance to harm, heals damage done to it, and has
+claws.
+
+================================================================================
+		Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+		    Last Updated - March, 2001
+

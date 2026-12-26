@@ -1,0 +1,95 @@
+Name: Shocker
+
+Val	Char	Cost
+15/25	STR	5
+23	DEX	39
+25/30	CON	30
+10	BODY	0
+15	INT	5
+15	EGO	10
+10	PRE	0
+10	COM	0
+8/16	PD	3
+5/13	ED	-1
+4	SPD	7
+8	REC	-6
+50	END	-5
+35	STUN	-3
+
+Characteristic Rolls: STR: 12/14-, DEX: 14-, CON: 14/15-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 5", Lift: 200kg/800kg
+
+Cost	Powers	END/Roll
+194	Shcoker Battle Suit; OIF: -½
+(7)	+10 STR; OIF: -½	1
+(7)	+5 CON; OIF: -½
+(5)	+8 PD; OIF: -½
+(5)	+8 ED; OIF: -½
+(20)	Armor (11 PD/9 ED); OIF: -½
+(30)	12d6 Energy Blast: Vibroshock; Range: 0; Versus: PD; No Range: -½; 
+	OIF: -½	6
+(45)	8d6 Energy Blast: Vibron Field; Range: 0; Versus: PD; No Range: -½; 
+	Area Effect (Radius): 5" radius, +1; Personal Immunity: +¼; OIF: -½	9
+(7)	Change Environment: Open Mechanic Locks (2" rad.); Effect: Fixed, +0; 
+	OIF: -½	1
+(11)	Life Support; OIF: -½
+(7)	Need Not Breathe; OIF: -½
+(2)	Life Support: High Pressure/Vacuum; OIF: -½
+(2)	Life Support: Intense Heat/Cold; OIF: -½
+(33)	Tunneling (4" through DEF 14); Tunnels: Left Behind, +0; OIF: -½	1
+(24)	Damage Reduction (Physical, 75% Resistant); Limited Power: Only vs 
+	Sonics/Vibration Attacks: -1; OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+15	+3 level w/Battle suit
+5	+1 level w/Hand to Hand Combat
+3	Lockpicking	14-
+3	Demolitions	11-
+3	Shadowing	11-
+5	Weaponsmith: Exotic (Vibronic) Weapons; Weapon Category: Other	12-
+3	Inventor	12-
+3	Security Systems	12-
+2	Knowledge Skill: Safes/Vaults	11-
+21	Dirty Infighting
+(4)	Punch (OCV +0, DCV +2, 7d6)
+(5)	Roundhouse (OCV -2, DCV +1, 9d6)
+(4)	Low Blow (OCV -1, DCV +1, 2d6 NND)
+(4)	Disarm (OCV -1, DCV +1)
+(4)	Kidney Blow (OCV -2, DCV +0, 1d6+1 HKA)
+3	Streetwise	11-
+2	Professional Skill: Safecracker	11-
+
+100+	Disadvantages
+15	Secret Identity: Herman Schultz
+10	Hunted: Spiderman (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: Police (8-); Capabilities: Less Powerful, 5; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Nasty temper (Common, Moderate)
+15	Psych. Lim.: Supremely Confident (Common, Strong)
+10	Psych. Lim.: Greed (Common, Moderate)
+10	Reputation: Fringe Level Villian (11-)
+10	2d6 Unluck
+156	Other
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 27/11; ED/rED: 22/9
+
+Costs:	Char.:	84	Disad.:	246
+	Powers:	+ 262	Base:	+ 100
+	Total:	= 346	Total:	= 346
+
+Background: A professional killer/enforcer. He is capable but not quite 
+big-league material.
+
+Height: 182cm (6'0"), Weight: 84kg (185 lbs), Sex: Male, Age: 30, Race: Human
+
+Appearance: Cool looking yellow and brown outfit with silver belt and bracers. 
+He'd look even cooler if his costume didn't look like a giant quilt. In his 
+normal Id, I believe that he has brown hair and eyes.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

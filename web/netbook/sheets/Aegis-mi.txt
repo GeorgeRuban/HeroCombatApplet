@@ -1,0 +1,118 @@
+Name: Aegis
+
+Val	Char	Cost
+10	STR	0
+14	DEX	12
+14	CON	8
+10	BODY	0
+10	INT	0
+13	EGO	6
+13	PRE	3
+10	COM	0
+5	PD	3
+5	ED	2
+4	SPD	16
+8	REC	6
+28	END	0
+22	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+12	Armor: Breastplate (8 PD/8 ED); Activation: 11-, -1; OIF: -½; 
+	Hardened: ×1, ¼
+13	Knockback Resistance (-10"); Linked (to Armor slot.): -½
+36	Missile Deflection (All Ranged Attacks, At Anyone, OCV 7); Deflect 
+	Attacks: Normal, +0; Deflection Bonus: 2, 4; OCV: 7; OIF: -½
+
+60	Multipower: Breastplate Enchantments (90-pt reserve); OIF: -½
+u-3	Armor (12 PD/12 ED); Multipower: Fixed Slot; Hardened: ×1, ¼; OIF: -½
+u-4	Force Wall (12 PD/12 ED); Range: 0; Width: 18", +0; Multipower: Fixed 
+	Slot; No Range: -½; Reduced END: Zero, +½; OIF: -½	0
+
+2	Radio Listen and Transmit: Warriors comm badge.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+10	Luck (2d6)
+1	Knowledge Skill: Greek mythology.	8-
+3	Streetwise	12-
+
+100+	Disadvantages
+20	DNPC: Neighborhood kids. (Incompetent, 11-); Skills: Normal, +0
+15	Hunted: by Brooklyn gangs. (11-); Capabilities: Less Powerful, 5; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+5	Rivalry: Nova; Situation: Professional, 5; Position: Equal, +0; Rival: 
+	NPC, +0
+15	Secret Identity: Trey Rollins
+10	Watched: by the greek gods. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 25/20; ED/rED: 25/20
+
+Costs:	Char.:	56	Disad.:	100
+	Powers:	+ 144	Base:	+ 100
+	Total:	= 200	Total:	= 200
+
+Real name: Trey Rollins
+Other known aliases:
+Occupation: Student and hero, former vigilante.
+Current group affiliation: New Warriors, agent of Athena.
+Past group affiliations: None
+Major enemies:
+First appearance: New Warriors #0
+Origin: New Warriors #0
+Description: Trey is a young black man standing 5'11'' weighing 170 lbs. He
+has long dredlocks. He wears a golden breastplate with a medusa head on
+it.
+
+Explanation of the conversion: Aegis has two different Armor powers. The
+first is from that fact that he is wearing a nearly indestructable
+breastplate, which protects his chest. The second is a slot in his
+multipower for when he covers his body with a skin-tight force field. He
+can also create a force wall, but it leaves his body more vulnerble. His
+wall can only be created from his body and move out from it, it cannot not
+be created at a distance.
+
+History: Not much has been revealed about the early
+life of the teenager Trey Rollins. In recent years, he found a breastplate
+and discovered it had magical powers (New Warriors II #0).
+
+Creating an costumed identity for himself based on his familiarity of Greek
+mythology, Rollins, now Aegis, fought street-level crime in his New York
+neighborhood. He earned a reputation as a champion of the downtrodden and
+oppressed.
+
+Later, Aegis joined with other young heroes to stop a rampage of the
+extradimensional Blastaar. The heroes, former members of the New Warriors,
+decided to re-form the team, and Aegis was invited to join with them (New
+Warriors II #1).
+
+At first Trey was reluctant to let them know his secret identity, but he
+eventually learned to trust his team mates. Aegis fought alongside the New
+Warriors in their subsequent adventures.
+
+At one point, the god Hercules confronted Aegis and brought him and the New
+Warriors to Olympus, claiming that Rollins had stolen the breastplate.
+Instead, the goddess Athena revealed that she had placed the breastplate
+where Rollins could find it-- it was a gift and Rollins was her next
+chosen champion, in the line of Jason, Achilles, Theseus, Odysseus, and
+Perseus, who had previously used the breastplate to slay the monster
+Medusa. Rollins accepted his new duty, and the Warriors were returned to
+Earth.
+
+Powers: Trey Rollins has no superhuman powers, but possesses a magical
+breastplate as part of his costume. The breastplate can magically protect
+Rollins from any form of harm, by absorbing energy attacks or acting as a
+force field. Rollins has been able to reflect energy in a desired
+direction. The limits of the breastplate's protection remains unknown, but
+has been able to withstand blows from the god Hercules.
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - February, 2002

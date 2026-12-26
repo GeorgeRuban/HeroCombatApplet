@@ -1,0 +1,76 @@
+Name: Swoop
+
+Val	Char	Cost
+46 	STR 	21 
+18 	DEX 	24 
+36 	CON 	52 
+17 	BODY 	10 
+18 	INT	 8 
+14 	EGO	 8 
+28 	PRE	 8 
+10 	COM	 0 
+21 	PD 	15 
+22 	ED 	15 
+ 6 	SPD 	32 
+13 	REC	 0 
+72 	END	 0 
+51 	STUN	 0 
+
+Characteristic Rolls: STR: 18-, DEX: 13-, CON: 16-, INT: 13-, EGO: 12-, PER: 13-
+Run: 10", Swim: 2", Jump: 6", Lift: 14.5 ton
+
+Cost	Powers	END/Roll
+13 	Growth (x4 mass, +10 STR, -2" KB; +2 BODY/STUN, -1 DCV, +1 PER 
+ 	against); 0 END pers., +1; always on 
+30 	14"x8 NC flight; dino mode only, -1/4 {403 km/h noncombat} 
+11 	20 PD/ED Damage Resistance; 12- act. 
+ 9 	5 PD/ED armor; 12- activation, -3/4 
+ 7 	+10 PRE; only to cause fear, -1/2 
+ 8 	+4" running 
+27 	Transformer package 
+  
+65 	Multipower 
+ 6-u 	8 1/2 d6 EB; expl., +1/2 6 END 
+ 3-u 	4d6+1 HKA v ED; OAF thermal sword, -1; reduced. penetration (3.5 d6 
+	v ED, 3.5 d6 v PD w/ STR), -1/4; robot mode only, -1/4 
+  
+ 4 	+2 w/ flight 
+65 	x25 max range on EB slot, +1/2; 0 END on this advantage; Linked, -1/2 {16 km = 8000"} 
+
+100+	Disadvantages
+15 	Psych: likes to cause fear in battle (com, str) 
+
+OCV: 6; DCV: 5; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 26/25; ED/rED: 27/25
+
+Costs:	Char.:	  193	Disad.:	   15
+	Powers:	+ 248	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 441	Total:	= 115
+
+Background: Enjoys watching enemies scatter before him as he dives down from 
+sky... considers spreading fear his greatest weapon. This Dinobot's kind, 
+good-natured side disguised by his horrifying form... even his comrades shy 
+away. 
+
+Identifying Quote
+"Fear can hit targets unreachable to bullets." 
+
+Powers/Tactics
+Flies at 250 mph...air-to-air missile launcher under each wing fires missiles 
+equivalent of 5000 lbs TNT, 8 mile range. As robot, uses launchers and 
+4000#161# C thermal sword. Fragile wings vulnerable to enemy firepower. 
+
+Appearance
+Swoop is a robotic pterodactyl. 
+
+Writer's Notes
+Swoop's activation rolls on his defenses are lower than most Transformers' to 
+represent his delicate wings, which are less resistant to damage than the 
+glass/tire areas of a "typical" Transformer. 
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Tim Larson (spock@courtave.net); 
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.

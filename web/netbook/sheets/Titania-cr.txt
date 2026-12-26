@@ -1,0 +1,56 @@
+Name: Titania
+
+Val	Char	Cost
+80	STR	70
+18	DEX	24
+45	CON	70
+24	BODY	28
+15	INT	5
+15	EGO	10
+18	PRE	8
+16	COM	3
+40	PD	24
+30	ED	21
+4	SPD	12
+25	REC	0
+90	END	0
+90	STUN	3
+
+Characteristic Rolls: STR: 25-, DEX: 13-, CON: 18-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 16/30", Lift: 1600 ton
+
+Cost	Powers	END/Roll
+20	Modified Characteristic: STR; END: 4; Reduced END: Half, +¼	4
+10	Modified Characteristic: PD; Hardened: ×1, ¼
+7	Modified Characteristic: ED; Hardened: ×1, ¼
+44	Damage Resistance: Body Armor (40 PD/30 ED); Hardened: ×1, ¼
+3	Life Support: High Pressure/Vacuum
+14	Superleap (+14", 30", NC: 60"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 42	3
+6	Knockback Resistance (-3")
+
+Cost	Skills, Talents, Perks	Roll
+15	+3 level w/Hand To Hand
+3	Streetwise	13-
+
+100+	Disadvantages
+15	Secret Identity: Mary MacPharren
+10	Distinctive Features: 6'5" Amazon type Woman; Concealability: 
+	Concealable, 10; Reaction: Noticed and Recognizable, +0
+10	Psych. Lim.: Hates/Fears Spiderman (Uncommon, Strong)
+10	Reputation: Brutish Thug (11-)
+10	2d6 Unluck
+238	Other: Big Girl Bonus
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 40/40; ED/rED: 30/30
+
+Costs:	Char.:	278	Disad.:	293
+	Powers:	+ 122	Base:	+ 100
+			Exp.:	+ 7
+	Total:	= 400	Total:	= 400
+
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

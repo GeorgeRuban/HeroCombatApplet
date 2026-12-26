@@ -1,0 +1,92 @@
+Name: Storm (Ororo Munroe)
+
+Val	Char	Cost
+10	STR	 0 
+22	DEX 	36 
+19 	CON 	18 
+12 	BODY	 4 
+16 	INT	 6 
+13 	EGO	 6 
+19 	PRE	 9 
+18 	COM	 4 
+20 	PD 	18 
+20 	ED 	16 
+ 6 	SPD	28 
+11 	REC 	10 
+58 	END 	10 
+35 	STUN	 8 
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100 kg
+
+Cost	Powers	END/Roll
+60 	Multipower; 1/2 END; incantations 
+u-6 	12d6 EB (lightning I) 
+u-6 	7d6+1 EB; indirect, +3/4 (lightning II) 
+u-2 	22 STR TK; AE cone, +1; only to throw target to ground, -2 (wind blast) 
+u-6	Darkness vs sight group, 5" radius (fog) 
+u-3 	6d6 Entangle; no effect on flying/ leaping, -1/4; full phase, -1/2 (iciness) 
+u-5 	40 STR TK; no punch/ squeeze, -1/4 (vortex) 
+  
+ 5 	Instant Change 
+15 	Sense Disturbances in Nature, 360 Degree 
+ 3 	+1 w/ EBs & Entangle 
+34 	AE radius Linked to vortex MP slot 
+  
+ 8 	EC: weather control 
+ 7-a 	Missile Deflection projectiles at +1; adjacent, +1/2; costs END, -1/2 
+55-b 	Change Environment in 32" radius; any weather-related effect, +1 1/2; 1/2 END, +1/4; incantations, -1/4; full phase to start or change, -1/2 4 END x8 radius; x3 END, -1; full turn, -1/2 
+13-c 	11"x8 NC gliding 
+
+Cost	Skills, Talents, Perks	Roll
+ 7 	Lockpicking, 15- 
+ 3 	Sleight of hand, 13- 
+ 3 	Stealth, 13- 
+17 	Martial arts 
+ 1 	Useable w/ staff 
+ 4 	+1 DC (already added) 
+ 1 	AK: Cairo 11- 
+ 4 	LS: English (c. fl.) 
+
+100+	Disadvantages
+20 	Psych: CVK 
+15 	Psych: Claustrophia (uc,tot) 
+15 	Psych: Must control emotions lest they control her (vc, mod) 
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 20/0; ED/rED: 20/0
+
+Costs:	Char.:	173  	Disad.:	50
+	Powers:	+ 268	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 441	Total:	= 
+
+Background: 
+
+Background/Personality
+Ororo was a thief in the streets of Cairo before being recruited by Charles 
+Xavier to be a member of the X-Men. One of her first missions was to help 
+rescue the original X-Men team. She later became their leader for a time, and 
+then field leader of one team of X-Men. Storm has a strong faith, and is a 
+calm, capable leader. 
+
+Powers/Tactics
+Ororo has a comprehensive control of the weather, and can use it to her 
+fullest advantage. Between her ability to ride the wind currents, and 
+controlling the currents she rides, she can glide nearly indefinitely 
+(although her control is not as good as a true flyer). She tries to remain 
+aloft to be a worse target and fights defensively, so as to injure as little 
+as possible and prevent injury to herself and comrades. 
+
+Notes
+While Storm has a high point total and can create some quite sweeping effects,
+her capacity to do damage is not really any more than other X-Men, simply more
+varied. Likewise, her defenses are not very strong; she tends to go down if 
+someone gets a lucky shot at her. 
+
+
+------------------------------------------------------------------------------
+Write-up copyright © 1996 by Tim Larson (spock@courtave.net). Permission 
+granted to duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------
+

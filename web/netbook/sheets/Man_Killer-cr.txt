@@ -1,0 +1,78 @@
+Name: Man Killer
+
+Val	Char	Cost
+60	STR	50
+15	DEX	15
+30	CON	40
+15	BODY	10
+10	INT	0
+10	EGO	0
+18	PRE	8
+12	COM	1
+28	PD	16
+28	ED	22
+4	SPD	15
+20	REC	4
+60	END	0
+60	STUN	0
+
+Characteristic Rolls: STR: 21-, DEX: 12-, CON: 15-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6/7", Swim: 2", Jump: 12/17", Lift: 100 ton
+
+Cost	Powers	END/Roll
+20	Toughness (Physical, 50%)
+20	Toughness (Energy, 50%)
+14	Damage Resistance (14 PD/14 ED)
+4	Knockback Resistance (-2")
+2	Running (+1", 7", NC: 14"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 3	1
+5	Superleap (+5", 17", NC: 34"); Non-Combat Multiplier: ×2, +0;
+	Non-Combat (MPH): 15	1
+
+Cost	Skills, Talents, Perks	Roll
+2	City Knowledge: New York	11-
+25	+5 level w/HTH Combat
+3	Climbing	12-
+2	Knowledge Skill: Criminal Underworld	11-
+21	Dirty Infighting
+(4)	Punch (OCV +0, DCV +2, 14d6)
+(5)	Roundhouse (OCV -2, DCV +1, 16d6)
+(4)	Low Blow (OCV -1, DCV +1, 2d6 NND)
+(4)	Disarm (OCV -1, DCV +1
+(4)	Kidney Blow (OCV -2, DCV +0, 1d6+1 HKA)
+3	Interrogation	13-
+3	Streetwise	13-
+2	Contact: Masters of Evil; Usefulness: Normal, +0	11-
+2	Contact: Hydra; Usefulness: Normal, +0	11-
+1	Professional Skill: Bartender	8-
+
+100+	Disadvantages
+10	Distinctive Features: Extremely muscular woman; Concealability: 
+	Concealable, 10; Reaction: Noticed and Recognizable, +0
+15	Secret Identity: Wilma/ Katina Luisa Von Horn
+15	Hatred of Men (apparently) (Common, Strong)
+15	Overconfidence (Very Common, Moderate)
+10	Reputation: Thug (11-)
+145	Villain Bonus
+
+OCV: 5; DCV: 5; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 28/14; ED/rED: 28/14
+
+Costs:	Char.:	181	Disad.:	210
+	Powers:	+ 129	Base:	+ 100
+	Total:	= 310	Total:	= 310
+
+Background: Angry and brutal mostly. She seems to have a distaste for men. She 
+has recently shown some acting skill as Wilma the bartender, but really, men 
+tend to believe what they want to about women and I don't know if she would 
+have fooled anyone else.
+
+Height: 195cm (6'5"), Weight: 115kg (253 lbs), Sex: Female, Age: 24, 
+Race: Altered Human
+
+Appearance: Tall powerfully built woman with red-blonde hair and dour 
+expression. She wears a red and gold costume
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

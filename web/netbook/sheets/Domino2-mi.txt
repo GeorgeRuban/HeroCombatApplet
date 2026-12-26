@@ -1,0 +1,170 @@
+Name: Domino II
+
+Val	Char	Cost
+11	STR	 1
+20	DEX	30
+18	CON	16
+13	BODY	 6
+13	INT	 3
+18	EGO	16
+20	PRE	10
+16	COM	 3
+ 8	PD	 6
+ 8	ED	 4
+ 4	SPD	10
+ 6	REC	 0
+36	END	 0
+28	STUN	 0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 12-, EGO: 13-, PER: 12-
+Run: 10", Swim: 5", Jump: 2", Lift: 115 kg
+
+Cost	Powers	END/Roll
+ 8	10" Running									    2
+ 3	5" Swimming									    1
+
+22	MP (45),"Weapons",OAF(-1)	
+ 2-u	6D6 EB,"Explosives.",13-16 Charges(0),Area Effect(+1/2)    0
+ 2-u	2D6 RKA,"Rifle",vs physical defense,33-64 Charges(+1/2)    0
+ 1-u	1D6 RKA,"Throwing blades.",vs physical defense,9-12 Charges (-1/4),
+	Penetrating(+1/2)    0
+
+ 2	Radio XMIT/REC,"Radio Tranciever.",OAF(-1)	
+ 8	4/4 Armor,OIF(-1/2)	
+
+Cost	Skills, Talents, Perks	Roll
+ 1	Acting 8-	
+ 3	Breakfall 13-	
+ 3	Bugging 12-	
+ 3	Climbing 13-	
+ 3	12- Combat Sense	
+ 3	Concealment 12-	
+ 1	Conversation 8-	
+ 3	Criminology 12-	
+ 3	13- Fast Draw	
+ 1	High Society 8-	
+ 3	Interrogation 13-	
+ 3	Lockpicking 13-	
+25	5D6 Luck	
+ 4	Martial Disarm	
+ 4	Martial Dodge	
+ 4	Nerve Strike	
+ 3	Paramedic 12-	
+ 1	Persuasion 8-	
+ 3	Security Systems 12-	
+ 7	Shadowing 13-	
+ 3	Stealth 13-	
+ 3	Streetwise 13-	
+ 3	Tactics 12-	
+ 3	Takedown	
+ 2	TF,Air Vehicles	
+ 2	WF,Small Arms	
+
+100+	Disadvantages
+10	Distinctive,"Detects as a mutant.",easily concealable,major
+10	Distinctive,"Beautiful woman with chalk white skin.", concealable,
+	minor
+20	Hunted,"by various enemies and mutant hunters.",as powerful, non-combat
+	influence,harsh,appear 11-
+20	Normal Stats
+ 5	Psych Lim,"Terribly mysterious.",uncommon,moderate
+10	Psych Lim,"Protective of X-Force.",common,moderate
+15	Psych Lim,"Cocky",common,strong
+10	Rep,"Skilled mercenary.",occur 8-,extreme reputation
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/4; ED/rED: 12/4
+
+Costs:	Char.:	105   	Disad.:	100
+	Powers:	+ 145  	Base:	+ 100
+			Exp.:	+ 50
+	Total:	= 250  	Total:	= 250
+
+Real name: Unrevealed
+Other known aliases: Beatrice
+Occupation: Full time hero.
+Current group affiliation: X-Force
+Past group affiliations: Wild Pack II, Six Pack.
+Major enemies: Hellions III.
+First appearance: X-Force #8 in a flashback.
+Origin:
+Description: Domino II is an atheletic woman with chalk white skin and
+black hair. She stands 5'8'' and weighs 120 lbs. She frequently paints a
+black oval over her left eye.
+
+History: Very little is known about the early life of the woman now known
+as Domino II. Even her original, given name is shrouded in mystery. What
+is known is that she has had a long and distinguished career in many
+fields of covert activity, both as an agent of various organizations and
+governments, and as a freelance mercenary. In one of her earliest recorded
+exploits, Domino II was assigned to bodyguard a man named Milo Thurman, a
+genius prodigy in predicting world events and shifts in the balance of
+power between governments, from terrorists interested in his abilities. In
+the course of this assignment, she and Thurman fell in love. It was
+Thurman who coined her nickname "Domino" (referring to her white skin and
+black dot around her left eye), which became her longtime codename. He
+also called her Beatrice, after a character in his favorite book, Dante's
+Inferno, and she continues to use that alias today in her plainclothes
+identity.
+
+Thurman and Domino II's relationship, however, was destined to be
+short-lived, as a raid by the subversive organization A.I.M. on the
+government facility where Thurman was being held forced Thurman into even
+deeper government cover. His government superiors told Thurman that Domino
+II was dead.
+
+An unspecified amount of time later, Domino II joined the mercenary group
+called the Six Pack. It was here that she met the man known as Cable, and
+developed the beginning of a long and intimate friendship with him. One of
+the clients of the Six Pack was an arms dealer named Tolliver, who was
+actually Cable's estranged (and time-displaced) son Tyler.
+
+Several months later, Cable gathered together a group of young,
+disenfranchised mutant heroes to form the strike team called X-Force. A
+woman purporting to be Domino II helped Cable found the team, and
+participated on several missions with them. In actuality, the real Domino
+II had been taken prisoner months before by Tolliver, as part of a
+vendetta against his father, Cable. Tolliver hired a mutant shapeshifter
+named Vanessa Carlyle, a.k.a. Copycat, to infiltrate X-Force.
+
+The members of X-Force discovered "Domino's" treachery, but not before
+Copycat managed to cause the destruction of X-Force's first base. Cable
+himself freed Domino II from her captivity on Tolliver's estate, and
+through a series of trials and tribulations, Domino II and Cable became,
+in effect for the first time, co-leaders of X-Force.
+
+Domino II participated in the assault on the home of the Gamesmaster in the
+Alps where the Gamesmaster mind controlled Justice into attacking Cable,
+Domino II and Night Thrasher. Domino II knocked him out with a
+neurological scrambler (New Warriors #46).
+
+Domino II remains in her capacity as X-Force's co-leader. Recently, Milo
+Thurman, who still believed Domino II to be dead, and was still in
+government custody, was taken hostage by Donald Pierce and Lady
+Deathstrike, who intended to siphon away Thurman's uncanny instincts and
+knowledge of world trends for Pierce's own purposes. Domino II found out
+about the abduction, and tracked Thurman and the Reavers to Pierce's new
+base in the old "Weapon X" project in Canada. Domino II defeated Pierce
+and Deathstrike, and laid waste to Pierce's base, but was unable to save
+Thurman in time from the fatal effects of Pierce's information transfer
+process. Pierce has apparently managed to siphon off at least a portion of
+Thurman's strategic brilliance into his cybernetic memory banks, but to
+what extent remains to be seen.
+
+Notes: Domino II is not connected to the man named Domino who aided
+Scourge. The mutant shapeshifter called Copycat immitated Domino II for
+over a year.
+
+Powers: Domino II is a mutant with enhanced reflexes and reaction times.
+Domino II also has a mutant ability that appears to be some kind of
+psionic control over probability, thus causing her to have good luck and
+her opponents to have bad luck, but the ability has yet to be fully
+measured or explained.
+
+================================================================================
+		Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+		    Last Updated - March, 2001
+
+
+			    

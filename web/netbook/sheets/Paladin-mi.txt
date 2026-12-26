@@ -1,0 +1,101 @@
+Name: Paladin
+
+Val	Char	Cost
+23	STR	13
+20	DEX	30
+23	CON	26
+19	BODY	18
+13	INT	3
+13	EGO	6
+18	PRE	8
+14	COM	2
+8	PD	3
+8	ED	3
+4	SPD	10
+10	REC	0
+46	END	0
+43	STUN	0
+
+Characteristic Rolls: STR: 14-, DEX: 13-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 5", Lift: 606½kg
+
+Cost	Powers	END/Roll
+10	Armor (5 PD/5 ED); OIF: -½
+40	9d6 Energy Blast; Range: 450; Versus: ED; OAF: -1; Charges: 12, -¼; No 
+	Normal Defense (Power Defence): +1	0
+3	Flash Defense (Sight, 5 pts); OIF: -½
+3	Infrared Vision; OIF: -½
+5	Need Not Breathe; OIF: -½; Limited Power: Only for one hour total 
+	time.: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Breakfall	13-
+3	Criminology	12-
+3	Deduction	12-
+5	Fast Draw	14-
+1	High Society	8-
+8	+4 level w/With stun gun.
+3	Lockpicking	13-
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Strike (OCV +0, DCV +2, 6½d6)
+3	Martial Throw (OCV +0, DCV +1, 4½d6+v/5)
+3	Paramedic	12-
+3	Security Systems	12-
+3	Shadowing	11-
+3	Streetwise	13-
+1	Survival	8-
+3	Tactics	12-
+3	Tracking	12-
+3	Weapon Familiarities
+(2)	Small Arms
+(1)	Vehicle Weapons
+
+100+	Disadvantages
+15	DNPC: Clients (Normal, 11-); Skills: Normal, +0
+5	Distinctive Features: Wears purple armor.; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+15	Hunted: by various enemies. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Heroic (Common, Moderate)
+10	Psych. Lim.: Mercenary (Uncommon, Strong)
+15	Psych. Lim.: Charmer (Very Common, Moderate)
+10	Reputation: Nobel merc. (11-)
+5	Rivalry: with other mercs.; Situation: Professional, 5; Position: 
+	Equal, +0; Rival: NPC, +0
+15	Secret Identity
+10	2d6 Unluck
+10	Watched: by employers. (8-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 13/5; ED/rED: 13/5
+
+Costs:	Char.:	122	Disad.:	120
+	Powers:	+ 128	Base:	+ 100
+			Exp.:	+ 30
+	Total:	= 250	Total:	= 250
+
+Real name: Unknown
+Other known aliases: Paul Dennis.
+Occupation: Hero, mercenary and private investigator.
+Current group affiliation: Occasional ally to the Avengers and Generation
+X.
+Past group affiliations: None.
+Major enemies: King Cobra, Midnight Sons.
+First appearance: Daredevil #150
+Origin: Unrevealed
+Description: Paladin is a muscular man standing 6'2'' tall and weighing 225
+lbs. He has brown hair and brown eyes.
+
+
+Powers: Paladin has enhanced strength and toughness.
+
+Links to other Paladin pages:
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                      Last Updated - September, 2001

@@ -1,0 +1,68 @@
+Name: Nuklon (Albert Julian Rothstein)
+
+Val	Char	Cost	
+40	STR	25
+23	DEX	39
+28	CON	36
+18	BOD	14
+13	INT	3
+13	EGO	6
+25	PRE	15
+10	COM	-
+30	PD	23
+30	ED	24
+5	SPD	17
+13	REC	-
+56	END	-
+50	STN	-
+
+Characteristic Rolls: STR: 17-, DEX: 14-, CON: 15-, INT: 12-, EGO: 12-, PER: 12-
+Run: 9", Swim: 2", Jump: 7", Lift: 6500 kg
+
+Cost	Powers	END/Roll
+7	1 Level Growth, Always On
+30	1/4 Physical & Energy Reduction
+10	10/10 resistant pd/ed
+6	+3" Running
+10	1/2 End on 40 Str [2]
+	
+60	Multipower
+6u	Desolid, 0 End
+4u	3 Levels Growth, 2 Levels Density Increase, 0 End
+
+Cost	Skills, Talents, Perks	Roll	
+5	Jab +1 / +3 Strike 8d6 / 13d6
+4	Punch +0 / +2 Strike +2d6 = 10d6 / 15d6
+5	Kick -2 / +1 Strike +4d6 = 12d6 / 17d6
+4	Block +2 / +2 Block, Abort
+4	Dodge - / +5 Abort
+	
+15	3 Hand to Hand levels
+
+100+	Disadvantages
+20	Psych: Code vs Killing (Common, Total)
+5	Distinctive Features: Huge, Red Mohawk (Concealable, Recognizable)
+10	Psych: Shy (Common, Moderate)
+20	Psych: Overconfident (Very Common, Strong)
+5	Crush: Hippolyta
+212	Boiling Bonus
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 30/10; ED/rED: 30/10
+
+Costs:	Char.:	202   	Disad.:	272
+	Powers:	+ 170	Base:	+ 100
+	Total:	= 372	Total:	= 372
+
+Background: The grandson of Terry Curtis (aka Cyclotron). Nuklon's mother was 
+exposed to radiation as an infant so her son was born with super powers (makes
+sense to me). He was trained by Al Pratt.
+
+His powers seem to have changed since he joined the JLA; this write-up is for 
+his Infinity Inc days only.
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

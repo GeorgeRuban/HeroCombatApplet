@@ -1,0 +1,73 @@
+Name: Timber Wolf (Brin Londo)
+
+Val	Char	Cost 
+110 	STR 	100 
+ 35 	DEX 	 75 
+ 40 	CON 	 60 
+ 19 	BOD 	 18 
+ 15 	INT	  5 
+ 13 	EGO	  6 
+ 20 	PRE 	 10 
+ 16 	COM	  3 
+ 35 	PD 	 12 
+ 35 	ED 	 27 
+  7 	SPD 	 25 
+ 30 	REC	  - 
+ 80 	END	  - 
+ 94 	STUN	  - 
+
+Characteristic Rolls: STR: 31-, DEX: 16-, CON: 17-, INT: 12-, EGO: 12-, PER: 12-
+Run: 11", Swim: 2", Jump: 22", Lift: 100 kton
+
+Cost	Powers	END/Roll
+10 	+5" Running 
+27 	1/2 End Str 11 -> 5 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Acrobatics 16- 
+ 3 	Breakfall 16- 
+ 3 	Stealth 16- 
+ 3 	Interrogation 13- 
+ 3 	Persuation 13- 
+ 3 	Tracking 11- 
+ 3 	Survival: Jungle 11- 
+13 	4 DCV levels, based on Acrobatics Roll 
+24 	3 Combat levels 
+
+	Martial Arts (generic) 
+ 5 	Punch +1 / +3 Strike 22d6 
+ 5 	Kick -2 / +1 Strike + 4d6 = 26d6 
+ 4 	Block +2 / +2 Block, Abort 
+ 4 	Dodge - / +5 Abort 
+ 3 	Throw +0 / +1 Strike +v/5 
+  
+83 	Flight Ring 
+4 	Telepathic Earplugs 
+11 	Transsuit 
+
+100+	Disadvantages
+20 	CVK 
+ 5 	Unusual looks (During some of his career) 
+10 	Psych: Hothead 
+ 5 	Love (Ayla) (unrequited) 
+
+OCV: 12; DCV: 12; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 35/  ; ED/rED: 35/  
+
+Costs:	Char.:	341   	Disad.:	40
+	Powers:	+ 214  	Base:	+ 100
+			Exp.:	+ 406
+	Total:	= 555   Total:	= 555
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+See Rokk for notes on equipment.
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

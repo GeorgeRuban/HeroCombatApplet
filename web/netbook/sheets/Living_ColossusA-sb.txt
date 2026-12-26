@@ -1,0 +1,63 @@
+Name: Living Colossus
+
+Val	Char	Cost	
+30	STR	 5
+20	DEX	30
+23	CON	26
+18	BODY	14
+18	INT	 8
+14	EGO	 8
+23	PRE	13
+14	COM	 2
+20	PD	15
+20	ED	13
+ 5	SPD	20
+ 8	REC	 0
+46	END	 0
+38	STUN	 0
+
+Characteristic Rolls: STR: 15-, DEX: 13-, CON: 14-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 1600 kg
+
+Cost	Powers	END/Roll
+112	15 Levels Growth, 0 End (3,200tons, +75 Str, -15" KB, +15 Bod, +15 
+	Stun, 32" Tall)
+40	+30" Running, +2"/level of growth (-1/2)
+20	+15 pd / +15 ed, +1/level of growth (-1/2)
+20	1/4 Resistant Physical & Energy Reduction Baseond on 8 levels of 
+	Growth (-1/2)
+23	+7 w/HTH OCV, +1/2 levels of growth (-1/2)
+20	+30 Pre, +2/level of growth (-1/2)
+26	1/2 End on 105 Str
+ 7	1 Level growth, always on
+13	2 Levels DI, always on
+20	20/20 Resistant PD/ED
+
+83	Flight Ring
+ 4	Telepathic Earplugs
+11	Transsuit
+
+Cost	Skills, Talents, Perks	Roll
+10	1 Overall level
+10	2 HTH levels
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20(35)/20; ED/rED: 20(35)/20 
+
+Costs:	Char.:	154	Disad.:	
+	Powers:	+ 419	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 573	Total:	= 
+
+Background: An amalgamation of Colossal Boy and It, the Living Colossus. I gave
+him some growth and DI always on, since he seems to be a little big and stony 
+even when just standing around in the background. 
+
+Most of LC's powers are prorated to his growth, For instance, if he has 6 
+levels of growth on, he would have +12" running, +6pd/ed, +3 OCV HTH and +12 
+Pre. 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

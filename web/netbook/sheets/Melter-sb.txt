@@ -1,0 +1,60 @@
+Name: Melter (Bruno Horgan)
+
+Val	Char	Cost
+15 	STR	 5 
+17 	DEX 	21 
+15 	CON 	10 
+12 	BODY	 4 
+18 	INT	 8 
+10 	EGO	 - 
+18 	PRE	 8 
+10 	COM	 - 
+ 8 	PD	 5 
+ 8 	ED	 5 
+ 4 	SPD 	13 
+ 6 	REC	 - 
+30 	END	 - 
+28 	STUN 	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 12-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+ 18 	12/12 Armor, OIF 14- 
+109 	8d6 RKA, Penetrating, 250 charges, OIF, Stun Mod +1, Must be correctly
+	set (-1/4) 
+
+Cost	Skills, Talents, Perks	Roll
+8 	+4 OCV w/Melter   
+3 	Weaponsmith: Energy Weapons 11- 
+6 	Sciences: Radar, Microwaves, Physics 11- 
+3 	Inventer 13- 
+
+100+	Disadvantages
+  
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 20/12; ED/rED: 20/12  
+
+Costs:	Char.:	79   	Disad.:	
+	Powers:	+ 147  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 226  	Total:	= 
+
+Background: 
+
+Bruno Horgan was a weapons manufacturer who blamed Tony Stark for loss of 
+business, so he designed a microwave based "Melter" weapon and went after 
+Stark. In his first few appearances he was a real threat to Iron Man, but 
+over the years he fell way behind in the experience race and is now pretty 
+much a comedy relief villain as far as Iron Man is concerned. He still might 
+menace some 225pt characters, but Scourge offed him.
+
+The "Melter" weapon must be correctly tuned for it to work at all, and is only
+effective against one thing at a time. If he fired at a character but missed 
+and hit a wall, the beam would have no effect.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

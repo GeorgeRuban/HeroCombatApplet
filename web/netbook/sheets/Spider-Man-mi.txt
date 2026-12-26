@@ -1,0 +1,196 @@
+Name: Spider-Man
+
+Val	Char	Cost
+43	STR	33
+26	DEX	48
+21	CON	22
+13	BODY	6
+18	INT	8
+10	EGO	0
+10/18	PRE	0
+10	COM	0
+11	PD	2
+6	ED	2
+6	SPD	24
+13	REC	0
+42	END	0
+46	STUN	0
+
+Characteristic Rolls: STR: 18-, DEX: 14-, CON: 13-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 9/20", Lift: 9½ ton
+
+Cost	Powers	END/Roll
+!2	Damage Resistance (2 PD/2 ED)
+
+5	Elemental Control: Spider powers. (5-pt reserve)
+a-5	Clinging (Clinging STR +0)
+b-6	Superleap (+11", 20", NC: 40"); Non-Combat Multiplier: ×2, +0; Non-
+	Combat (MPH): 49	2
+
+4	Tracking Scent: Spider-Tracers; Limited Power: Only vs those he plants
+	a small device on.: -¾; Concentrate: Throughout & ½ DCV, -½
+
+57	Multipower: Web shooter tricks. (100-pt reserve); Gestures: Instant 
+	Power, -¼; OIF: -½
+u-4	8d6 Entangle (DEF 8); Range: 500; Entangle Damage: Entangle Takes 
+	Damage, +0; Multipower: Fixed Slot; Limited Power: Always dissipates 
+	after one hour.: -¼; Limited Power: One quarter range.: -¼; Charges: 
+	32, +¼; Gestures: Instant Power, -¼; OIF: -½	0
+u-1	1d6 Entangle (DEF 1); Range: 150; Entangle Damage: Entangle Takes 
+	Damage, +0; Stops Sense Group: Sight, 10; Multipower: Fixed Slot; 
+	Limited Power: Does not work if first Entangle is depleted.: -¼; 
+	Reduced END: Zero, +½; Gestures: Instant Power, -¼; OIF: -½	0
+u-1	12" Gliding: Web parachute. (NC: 24"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 54; Multipower: Fixed Slot; Limited Power: Does not 
+	work if first Entangle is depleted.: -¼; Gestures: Instant Power, -¼; 
+	OIF: -½
+u-1	Swinging (+25", NC: 50"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 112; Multipower: Fixed Slot; Limited Power: Does not work if 
+	first Entangle is depleted.: -¼; Gestures: Instant Power, -¼; OIF: -½	5
+u-1	Telekinesis (STR 13); Range: 95; Manipulation: Coarse, +0; Multipower: 
+	Fixed Slot; Limited Power: Only to grab and pull objects.: -½; Limited 
+	Power: Does not work if first Entangle is depleted.: -¼; Gestures: 
+	Instant Power, -¼; OIF: -½	2
+
+5	+8 PRE: Famous costume.; OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	14-
+3	Breakfall	14-
+1	Criminology	8-
+24	Danger Sense (Against All Attacks, Self); Works: Against All Attacks, 
+	+10; Range: Self, +0	13-
+3	Knowledge Skill: Public super heroes.	13-
+2	Professional Skill: Photographer	11-
+3	Science: Chemistry	13-
+3	Stealth	14-
+1	Streetwise	8-
+
+100+	Disadvantages
+5	DNPC: Family and friends. (Normal, 8-); Skills: Useful, -5
+5	Distinctive Features: Guy in colorful suit.; Concealability: Easily, 5;
+	Reaction: Noticed and Recognizable, +0
+20	Hunted: by a multitude of foes. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: In love with Gwen, Black Cat or Mary Jane. (Common, 
+	Strong)
+15	Psych. Lim.: Wise cracking. (Very Common, Moderate)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+20	Psych. Lim.: With great power comes great responsibility. (Common, 
+	Total)
+20	Reputation: The friendly neighborhood Spider-Man! (14-, Extreme)
+5	Rivalry: with the Human Torch II and Flash Thompson.; Situation: 
+	Professional, 5; Position: Equal, +0; Rival: NPC, +0
+15	Secret Identity: Peter Parker
+10	Watched: by the press. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 9; DCV: 9; ECV: 3; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 11/2; ED/rED: 6/2
+
+Costs:	Char.:	145	Disad.:	150
+	Powers:	+ 135	Base:	+ 100
+			Exp.:	+ 30
+	Total:	= 280	Total:	= 280
+
+
+Real name: Peter Parker
+Other known aliases: None
+Occupation: Full time hero and photographer, former student.
+Current group affiliation: Reserve member of the Avengers.
+Past group affiliations: Secret Wars Heroes, Army of the Goddess, Outlaws,
+ally of the Fantastic Four.
+Major enemies: Doctor Octopus, Rhino, Shocker II, Lizard, Green Goblin,
+Sandman, Venom, Carnage.
+First appearance: Amazing Fantasy #15
+Origin: Amazing Fantasy #15
+Description: Peter is a good looking man standing 5'10'' tall and weighing
+165 lbs. He has brown hair and hazel eyes.
+Characteristics
+
+Explanation of the conversion: I reasoned that using his web shooters to
+completely tie up his opponents (the 8D8 Entangle) is the only thing that
+really drains them signifigantly, the other uses, like simple swinging or
+blinding opponents works as long as he still has some Charges left. A
+gamemaster might consider penalizing him a Charge of his Entangle for
+excessive use of the Multipower's other slots.
+
+History: Orphaned when his parents were killed in a plane crash, Peter
+Parker went to live with his Uncle Ben and Aunt May. Although extremely
+bright, his shyness and studious nature often caused him to be branded a
+social outcast.
+
+[Amazing Fantasy #15] Ironically, just such a scholastic pursuit made
+possible Peter's transformation into a wall-crawling, web-slinging
+extrovert. During a public exhibition on radiation, an irradiated arachnid
+fell on his hand, bit him and died. Peter left the demonstration in pain;
+soon he began to manifest strange, spider-like abilities. Rather than put
+his talents to just use, the teenager followed a path dictated by his late
+20th-century upbringing: He created a costume and capitalized on his
+newfound powers to pursue TV stardom as the Amazing Spider-Man. Leaving
+the TV studio after a taping, Peter chose to mind his own business when he
+encountered a burglar fleeing the scene of a robbery. Though he could have
+stopped the man easily enough, Peter allowed him to pass, arrogantly
+believing that it was not his responsibility to chase criminals. He
+returned home only to discover that an intruder had murdered his uncle.
+Learning that police had cornered the hoodlum in a nearby warehouse, Peter
+donned his Spider-Man costume and rushed off to seek vengeance. Employing
+his amazing abilities to capture the burglar, he realized that it was the
+thug he had allowed to escape at the studio. Filled with remorse, Peter
+finally understood that with great power, there must also come great
+responsibility, and he vowed never to shirk his responsibilities again
+(Amazing Fantasy #15).
+
+Ben Parker's death left Peter and Aunt May without a regular source of
+income, save Social Security. Peter attempted to pursue a career in show
+business, but was unable to do so because of a smear campaign mounted
+against Spider-Man by J. Jonah Jameson, influential publisher of the Daily
+Bugle newspaper. Making good on his vow, Peter began to use his powers to
+fight crime. Meanwhile, he would earn a living selling photographs of
+Spider-Man in action to the Bugle. Jameson's attempts to influence the
+public's perception of Spider-Man have waned due to positive word-of-mouth
+support for the wall-crawler's activities.
+
+[Marvel Team-Up #62] Spiderman faced the Super-Skrull alongside Ms. Marvel
+and trapped him in the Van Allen belt (Marvel Team-Up #62).
+
+Peter eventually married Mary Jane Watson.
+
+Peter was among the heroes who were mentally compelled into joining the
+Goddess in her Infinity Crusade (Infinity Crusade #1).
+
+Trivia: In the alternate future depicted in the M2 comic book line Peter
+retired from being a super hero and had a daughter who would become the
+hero Spider-Girl.
+
+Powers: Spider-Man possesses superhuman strength enabling him to lift
+(press) 10 tons. In addition to strength, Spider-Man possesses superhuman
+reflexes and equilibrium, the ability to stick to most surfaces via
+electromagnetic adhesion, and a subconscious danger sense he calls his
+spider-sense. Spiderman can move with superhuman speed, and is somewhat
+more durable then a normal human. He also employs twin web-shooters that
+fire thin strands of web fluid. He has created special tracers which only
+he can track by feeling them with his spider-sense He carries a
+conventional flashlight and camera normally.
+
+Links to other Spider-Man pages:
+
+   o Spider-Man as a 1023 point GURPS character -
+     http://home.earthlink.net/~jeffknight/spiderman.html
+   o http://members.tripod.com/~danzig138/Heroes/Spiderman.htm
+   o http://pc59te.dte.uma.es/cdb/series/marvel/spiderman.htm
+   o http://www.comicboards.com/smb/
+   o http://www.comicsdb.com/characterdetails.asp?Character=Spider%2DMan
+   o http://www.fandomshop.com/comics/cdb/spiderman.html
+   o http://www.geocities.com/Area51/Stargate/5981/spidey-bio.html
+   o http://www.marvel.com/comics/bios/bio_spiderman.html
+   o http://www.otherearths.com/dcfanatics/Characters/profile.asp?fldID=121
+
+
+---------------------------------------------------------------------------
+
+                    Character created by Marvel Comics.
+        Page setup by Mathew R. Ignash - mathewignash@comcast.net.
+                        Last Updated - April, 2002

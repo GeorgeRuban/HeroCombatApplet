@@ -1,0 +1,106 @@
+Name: Impulse
+
+Val	Char	Cost
+10	STR	0
+30	DEX	60
+15	CON	10
+10	BODY	0
+10	INT	0
+10	EGO	0
+10	PRE	0
+12	COM	1
+5	PD	3
+5	ED	2
+9	SPD	50
+15	REC	20
+60	END	15
+23	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 15-, CON: 12-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6/40", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+25	Elemental Control - Speed Force (25-pt reserve)
+a-25	Change Environment - Speed tricks (16" rad.); Effect: Variable, +1	5
+b-33	Force Field (25 PD/25 ED); Linked to running: -½; Reduced END: 
+	Zero, +½	0
+c-25	Desolidification; Reduced END: Half, +¼	2
+135	Multipower (135-pt reserve)
+u-13	Running (+34", 40", NC: 20,000"); Non-Combat Multiplier: ×500, +40; 
+	Non-Combat (MPH): 56,916; Reduced END: Half, +¼	4
+u-9	36" Flight (NC: 9000"); Non-Combat Multiplier: ×250, +35; Reduced END: 
+	Half, +¼; Non-Combat (MPH): 30,132; Only on a surface of some type: -½	4
+	Allows him to "run" on water or up the side of a building, etc, etc.
+
+5	Regeneration (1 BODY/5 hours); Regenerate: Standard, +0
+
+Cost	Skills, Talents, Perks	Roll
+3	Breakfall	15-
+1	Knowledge Skill - The Future	8-
+4	Knowledge Skill: Video Games	13-
+3	Contact: Flash (Wally West); Usefulness: Very, +1	11-
+3	Contact: Max Mercury; Usefulness: Very, +1	11-
+1	Contact: Flash (Jay Garrick); Usefulness: Normal, +0	8-
+
+100+	Disadvantages
+13	Watched by JLA / Red Tornado (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Only Watching: ×½; Punishment: Harsh, 0
+5	Distinctive Features: Big feet and big hair; Concealability: Easily, 5;
+	Reaction: Noticed and Recognizable, +0
+10	Hunted by Thrawne family (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Psych: Action without thought (Very Common, Strong)
+10	Psych: Occasionally just doesn't "get" the fact that he's not living 
+	in a future (or virtual) world). (Uncommon, Strong)
+20	Psych: Code Against Killing (Common, Total)
+5	Phys: Young (Infrequently, Slightly)
+15	Secret Identity: Bart Allen
+
+OCV: 10; DCV: 10; ECV: 3; Mental Def.: 0; Phases: 2, 3, 4, 6, 7, 8, 10, 11, 12
+PD/rPD: 30/25; ED/rED: 30/25
+
+Costs:	Char.:	161	Disad.:	98
+	Powers:	+ 285	Base:	+ 100
+			Exp.:	+ 248
+	Total:	= 446	Total:	= 446
+
+Background: Grandson to Barry Allen (Flash II) after he and and his wife 
+travelled to the 30th century, Bart inherited a mega-metabolic activity along 
+with his super-velocity. That meant that his body grew at a too high speed, 
+looking like a 12 year old boy while he was only 2. The only way of stopping 
+that abnormal growth was to attach him to a virtual reality machine, where he 
+created his own world of fantasy and lived in it, stopping him at 
+
+  Chrono age :2 years old
+  Virtual age :14 years old
+  Physical age : 8 years old
+  Mental age: 14 years old 
+
+Some time later, the machine got disconnected, and Bart would have died as an 
+old man, if not for his grandmother, who took him with her to the 20th century,
+leaving him with Wally West , the current Flash. Wally taught him how to 
+control his powers, slowing his growth, learning to vibe through solid objects,
+running on different surfaces ... Wally believed that he was going to die and 
+wanted Bart to be the new Flash, but as he survived, Bart had to look for a 
+place to live, receiving a new identity and going to Max Mercury's house. 
+Pretending to be his uncle, Max tried to get a normal life for the kid, though 
+Bart thinks that life in Manchester, Alabama, is tooooooo slow for him. 
+
+Bart is now attending the Manchester High School and trying to integrate there,
+for, although his mind is that of a 14 year old boy, living all your life into 
+a virtual world doesn't give you a very precise picture of real life. The most 
+dangerous thing for him is having no sense of risk, since every time he died in
+his virtual world, he could start again, and so, his behaviour is giving Max 
+many headaches 
+
+Bart is also a former Titan, under the leader ship of Arsenal, and is now 
+currently serving as a member of Young Justice. 
+
+Height: 155cm (5'1"), Weight: 46kg (101 lbs), Sex: Male, Age: 14
+Appearance: Bart has brown hair and yellowish eye, and very large feet.
+
+=======================================
+Character write-up by Jonh Desmarais <john.desmarais@attglobal.net>. Character
+copyright and trademark DC Comics

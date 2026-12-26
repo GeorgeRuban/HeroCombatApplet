@@ -1,0 +1,51 @@
+Name: Psimon (Simon Jones)
+
+Val	Char	Cost
+10	STR	0
+14	DEX	12
+15	CON	10
+11	BODY	2
+33	INT	23
+23	EGO	26
+28	PRE	18
+6	COM	-2
+8	PD	6
+8	ED	5
+6	SPD	36
+5	REC	0
+30	END	0
+29	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 16-, EGO: 14-, PER: 16-
+Run: 6", Swim: 2", Jump: 2", Lift: 100 kg
+
+Cost	Powers	END/Roll
+35	Spatial Awareness, 360 degreee "Telekinesis based radar"
+30	Detect: Sense @ Range 360 degree Sentient Beings
+15	20pts Mental Defense
+90	30/30 Forcefield, 0 End
+20	Danger Sense, All attacks in vicinity, In or Out of combat, (Only vs beings with hostile intent, -1/4)
+150	Multipower
+15u	10d6 Ego Blast, 0 End
+15u	20d6 Telepathy, 0 End
+15u	12/12 Forcewall, 0 End, Totally Invisible
+9u	60 Str Telekinesis 0 End
+9u	12d6 Mind Scan 0 End
+
+Cost	Skills, Talents, Perks	Roll
+15	Universal Translator 17-, Must 3x telepathy a Speaker first (-1/2)
+	
+4	Sciences: Physics, Extradimensional Physics, 11-
+20	2 Overall levels
+
+OCV: 5; DCV: 5; ECV: 8; Mental Def.: 20; Phases: 2, 4, 6, 8, 10,12
+PD/rPD: 38/30; ED/rED: 38/30
+
+Costs:	Char.:	136	Disad.:	
+	Powers:	+ 442	Base:	+ 100
+	Total:	= 578  	Total:	= 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

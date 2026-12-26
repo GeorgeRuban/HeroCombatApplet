@@ -1,0 +1,169 @@
+Name: Ryoga
+
+Val	Char	Cost
+30	STR	20
+27	DEX	51
+26	CON	32
+20	BODY	20
+10	INT	0
+18	EGO	16
+20	PRE	10
+20	COM	5
+10	PD	4
+10	ED	5
+5	SPD	13
+15	REC	8
+60	END	4
+60	STUN	12
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 14-, INT: 11-, EGO: 13-, PER: 11-
+Run: 6/8", Swim: 2", Jump: 6/11", Lift: 1600kg
+
+Cost	Powers	END/Roll
+4	Running (+2", 8", NC: 16"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 7	2
+15	Superleap (+5", 11", NC: 88"); Non-Combat Multiplier: ×8, +10; Non-
+	Combat (MPH): 74	1
+25	1d6 Killing Attack (RKA); Range: 185; Autofire: 5 shots, ½; Reduced 
+	END: Zero, +1; OIF - Throwing bandanas: -½	0
+10	Hand-to-Hand Attack (4d6, Total 8d6); Range: 0; Penetrating: +½; OAF - 
+	belt or umbrella: -¾	2
+!3	Stretching (1", NC: 2); Non-Combat Multiplier: ×2, +0; Linked to H-t-H 
+	Attack: -½	1
+35	4d6 Energy Blast (ki bolt); Range: 175; Versus: PD; Double 
+	Knockback: +¾	3
+30	6d6 Energy Blast; Range: 260; Versus: ED; Area Effect (Radius): 2" 
+	radius, +1; Nonselective Target: -¼; Incantation - "shishihokodan": 
+	Instant Power, -¼; Increased END: ×2, -½	10
+20	Damage Reduction (Physical, 50%)
+15	Multiform (P-Chan, the pig); Form: Second, ×2; Difficult to 
+	Dispel: ×4, +½
+
+Cost	Skills, Talents, Perks	Roll
+9	Acrobatics	17-
+9	Breakfall	17-
+9	Stealth	17-
+2	WF: Staves
+9	Survival	14-
+24	+3 level w/All Combat
+10	+1 level w/Overall Level
+50	Martial Arts
+(4)	Martial Block (OCV +2, DCV +2)
+(4)	Martial Disarm (OCV -1, DCV +1)
+(4)	Martial Dodge (OCV --, DCV +5)
+(4)	Martial Escape (OCV +0, DCV +0, STR 45)
+(3)	Martial Grab (OCV -1, DCV -1, STR 40)
+(4)	Martial Strike (OCV +0, DCV +2, 8d6)
+(3)	Martial Throw (OCV +0, DCV +1, 6d6+v/5)
+(3)	Legsweep (OCV +2, DCV -1, 7d6)
+(4)	Fast Strike (OCV +2, DCV +0, 8d6)
+(3)	Sacrifice Throw (OCV +2, DCV +1, 6d6)
+(5)	Defensive Strike (OCV +1, DCV +3, 6d6)
+(4)	Weapon Bind (OCV +1, DCV +0, STR 40)
+(5)	Offensive Strike (OCV -2, DCV +1, 10d6)
+
+100+	Disadvantages
+15	In Love with Akane (Common, Strong)
+10	Oversensative (Common, Moderate)
+10	Critical of own decisions (Common, Moderate)
+15	Honorable, Chivalrous (Common, Strong)
+10	Doesn't want anyone (especially Akane) to leanr of his curse 
+	(Uncommon, Strong)
+5	Distinctive Features - Bandana; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+20	No sense of direction (All the Time, Greatly)
+5	Watched by Ranma (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Only Watching: 
+	×½; Punishment: Harsh, 0
+15	Uncontrolled change (Turns into a pig when drenched with cold water. 
+	Turns back into a boy when drenched with hot water.) (Frequently, 
+	Greatly)
+274	Little piggie bonus
+
+OCV: 9; DCV: 9; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 10/0; ED/rED: 10/0
+
+Costs:	Char.:	200	Disad.:	379
+	Powers:	+ 279	Base:	+ 100
+	Total:	= 479	Total:	= 479
+
+===============================================================================
+
+Name: P-Chan
+
+Val	Char	Cost
+5	STR	-5
+12	DEX	6
+14	CON	8
+20	BODY	20
+10	INT	0
+18	EGO	16
+10	PRE	0
+14	COM	2
+8	PD	7
+5	ED	2
+3	SPD	8
+8	REC	8
+30	END	1
+35	STUN	5
+
+Characteristic Rolls: STR: 10-, DEX: 11-, CON: 12-, INT: 11-, EGO: 13-, PER: 11-
+Run: 6/7", Swim: 2", Jump: 1", Lift: 50kg
+
+Cost	Powers	END/Roll
+2	Running (+1", 7", NC: 14"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 2	1
+9	Hand-to-Hand Attack (bite) (3d6, Total 4d6); Range: 0	1
+13	Shrinking-1 (DCV +2, Height 0 cm/0"); Mass: 0 kg/0.00 lbs; Knockback 
+	Increase: 3; PER Bonus: -2; Reduced END: Zero & Persistent, +1; Always 
+	On: -½	0
+
+42+	Disadvantages
+25	No Hands
+15	Can not talk (All the Time, Slightly)
+10	Distinctive Features - bandana; Concealability: Concealable, 10; 
+	Reaction: Noticed and Recognizable, +0
+10	2d6 Unluck
+
+OCV: 4; DCV: 4 / 6; ECV: 6; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 8/0; ED/rED: 5/0
+
+Costs:	Char.:	78	Disad.:	60
+	Powers:	+ 24	Base:	+ 42
+	Total:	= 102	Total:	= 102
+
+
+
+Appearance: Whether Ryoga is in his black piglet or human form, he is always 
+wearing a yellow bandana.
+
+Background: Ryoga Hibiki was a schoolmate of Ranma's before Ranma left on the 
+training trip.  Ryoga's dislike for Ranma stems from his perception that Ranma
+ran away from a duel they'd arranged. (The fight was to take place at a lot 
+between their houses. Ranma waited for three days, but Ryoga didn't arrive 
+until the fourth day, thanks to his lack of a sense of direction.)
+
+Additionally, Ranma was responsible for Ryoga's curse.  (Ryoga was lost in 
+China shortly after Ranma's 'accident'... Ranma knocked him over the cliff 
+while chasing his father.  He didn't even notice, but Ryoga fell into a 
+Jusenkyo spring... the Spring of Drowned Pig.)
+
+And of course, Ranma also happens to be engaged to the woman Ryoga loves.  This
+makes for a rather strained relationship... but the two are friendly rivals as 
+often as they are enemies. Ryoga would do anything for Akane, but is too shy to
+tell her he loves her.  Akane, meanwhile, sees Ryoga only as a friend, and (in 
+pig form) her beloved pet, P-Chan.
+
+Powers/Tactics:  Ryoga is a master martial artist, but he always seems to be 
+one step behind Ranma, no matter what.  Karate would be a good choice for 
+Ryoga's martial art, with several extra DCs thrown in.  Since the Multiform is 
+as much a disadvantage as an advantage, I left it at 0 cost.  (YOU try getting 
+to hot water when you're a pig.)
+
+John's Note: I changed the multiform was purchased to conform more with the 
+rules.  The multiform is paid for as per normal rules and I added a 
+disadvantage (Unctrolled Change) to give a net cost of zero.
+
+==============================================================
+Hero System writeup by Sarah Himmel (sd@irony.resnet.upenn.edu)
+

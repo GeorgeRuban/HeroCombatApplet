@@ -1,0 +1,66 @@
+Name: Maxima
+
+Val	Char	Cost
+30 	STR 	20 
+23	DEX 	39 
+43 	CON 	66 
+17 	BODY 	14 
+13 	INT	 3 
+23 	EGO 	26 
+28 	PRE 	18 
+20 	COM	 5 
+40 	PD 	34 
+40 	ED 	31 
+ 5 	SPD 	17 
+15 	REC	 - 
+86 	END	 - 
+54 	STUN	 - 
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 18-, INT: 12-, EGO: 14-, PER: 12-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+225 	Multipower - Mental Powers 
+ 22-m 	100 Str Telekinesis 0 End 
+  9-u 	5d6 RKA, 0 End, No KB "Heat Vision" 
+  5-u 	+12d6 Hand Attack, 0 End "Telekinetic Punch" 
+  7-u 	10d6 Telepath, 0 End 
+  6-u 	8d6 Mind Control, 0 End 
+  
+ 75 	30" Flight, 1/2 End [3] 
+ 30 	10/10 Forcefield, 0 End 
+ 13 	Life Support: Self Contained Breath, Pressure, Temperature, Radiation,
+	Based on Forcefield (-1/2) 
+
+Cost	Skills, Talents, Perks	Roll
+  5 	Jab +1 / +3 Strike 12 / 24d6 
+  4 	Punch +0 / +2 Strike +2d6 = 14 / 26d6 
+  5 	Kick -2 / +1 Strike +4d6 = 16 / 28d6 
+  4 	Block +2 / +2 Block, Abort 
+  4 	Dodge - / +5 Abort 
+ 24 	6 Martial Damage Classes 
+  2 	Vehicle Famil: Large & Small Spacecraft 
+  3 	Combat Pilot 14- 
+  3 	Oratory 15- 
+  3 	Interrogation 15-   
+ 20 	2 Overall levels 
+ 16 	2 Combat levels 
+
+100+	Disadvantages
+  
+
+OCV: 8; DCV: 8; ECV: 8; Mental Def.:  ; Phases: 3,5, 8, 10, 12
+PD/rPD: 50/10; ED/rED: 50/10 
+
+Costs:	Char.:	273  	Disad.:	0
+	Powers:	+ 485  	Base:	+ 100
+			Exp.:	+ 658
+	Total:	= 758  	Total:	= 758
+
+Background: 
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

@@ -1,0 +1,68 @@
+Name: Archangel (Warren Worthington III)
+
+Val	Char	Cost
+20 	STR 	10
+23 	DEX 	39 
+23	CON 	26 
+15 	BODY	10 
+15 	INT	15 
+14 	EGO	8 
+23 	PRE	13 
+ 8 	COM 	1 
+10 	PD	6 
+10 	ED	5 
+ 6 	SPD 	7 
+ 9 	REC	- 
+46 	END	- 
+37 	STU	- 
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+140 	Multipower: Wings 
+m-11 	43" Flight, x8 non-combat, 0 End, Not in cramped areas (-1/4) 
+u-11 	30/30 Armor, Usable by Others, Concentrate: 1/2 DCV 
+m-30 	1d6 AP Autofire RKA vs PD, 0 End, No KB, Can Lose Control (-1/4) 
+m-18 	2d6 NND Autofire, 0 End, Linked w/ RKA, Cant Lose Control, Only if RKA does Body (-1/4) def=non-standard chemistry 
+m-22 	1 1/2d6 Dex Drain Autofire, 0 End, Linked w/ RKA, Cant Lose Control, Only if RKA does Body (-1/4) 
+  
+ 80 	4d6 AP HKA, 0 End, No KB, Can Lose Control, 4 1/2d6 w/Str 
+  5 	1/2 End Str [1] 
+  5 	8pts Mental Defense 
+  
+  6 	3/3 Armor, OIF 
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Acrobatics 14-
+  3	Breakfall 14-
+  3	Combat Pilot 14- 
+  3 	Bureacratics 14-
+  3	High Society 14-
+  3	Seduction 14-     
+ 20 	2 Overall levels 
+ 20 	4 Flight levels 
+  8 	4 Levels w/Autofire RKA 
+
+100+	Disadvantages
+ 15 	Distinctive Features: Blue Skin (Major Effort, Major Reaction) 
+ 15 	Hunted: Apocalypse (MP, 8-) 
+ 20 	Hunted: misc mutant haters (AP, NCI, 11-) 
+ 10 	Psych: Grim (com, mod) 
+  5 	Love: Psylocke 
+377 	Blue Bonus 
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 8; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 13(43)/3(33) ; ED/rED: 13(43)/3(33)
+
+Costs:	Char.:	148   	Disad.:	442
+	Powers:	+ 394	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 542	Total:	= 542
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

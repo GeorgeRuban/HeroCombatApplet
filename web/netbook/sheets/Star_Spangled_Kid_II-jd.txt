@@ -1,0 +1,107 @@
+Name: Star Spangled Kid II
+
+Val	Char	Cost
+10	STR	0
+13	DEX	9
+12	CON	4
+10	BODY	0
+13	INT	3
+13	EGO	6
+13	PRE	3
+16	COM	3
+2	PD	0
+2	ED	0
+4	SPD	17
+4	REC	0
+24	END	0
+21	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 11-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+32	Multipower (48-pt reserve); OIF - Cosmic Converter Belt: -½
+m-7	+16 DEX; OIF - Cosmic Converter Belt: -½
+m-6	+38 STR; Reduced END: Half, +¼; OIF - Cosmic Converter Belt: -½	2
+m-7	Armor (increased durability) (16 PD/16 ED); OIF - Cosmic Converter 
+	Belt: -½
+
+Cost	Skills, Talents, Perks	Roll
+20	Comic Book Martial Arts
+(4)	Punch (OCV +0, DCV +2, 4d6)
+(5)	Kick (OCV -2, DCV +1, 6d6)
+(4)	Block (OCV +2, DCV +2)
+(3)	Throw (OCV +0, DCV +1, 2d6+v/5)
+(4)	Dodge (OCV --, DCV +5)
+12	+4 level w/Martial Arts
+7	Acrobatics	14-
+5	Stealth	13-
+3	Sleight of Hand	12-
+1	Small Ground Vehicles
+2	City Knowledge - Blue Valley, Nebraska	11-
+2	City Knowledge - Beverly Hills, California 	11-
+4	Contact - Justice Society; Usefulness: Extremely, +2	11-
+3	Contact - S.T.R.I.P.E.; Usefulness: Very, +1	11-
+2	Contact - Starman (Jack Knight); Usefulness: Very, +1	8-
+2	Contact - Ted Knight; Usefulness: Very, +1	8-
+2	Contact - Young Justice; Usefulness: Very, +1	8-
+2	Knowledge Skill - High School class subjects	11-
+
+100+	Disadvantages
+15	Secret Identity - Courtney Whitmore 
+10	Dependent NPC - Barbabra Dugan(mother) (Normal, 8-); Skills: 
+	Normal, +0
+15	Dependent NPC - Michael Dugan(step-brother)  (Incompetent, 8-); 
+	Skills: Normal, +0
+15	Watched by S.T.R.I.P.E. (Pat Dugan, step-father) (14-); Capabilities: 
+	More Powerful, 15; Non-combat Influence: Extensive, +5; Geographical 
+	Area: Unlimited, -0; Only Watching: ×½; Punishment: Harsh, 0
+15	Overconfidence (Very Common, Moderate)
+5	Young (Infrequently, Slightly)
+
+OCV: 4; DCV: 4; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 18/16; ED/rED: 18/16
+
+Costs:	Char.:	45	Disad.:	75
+	Powers:	+ 119	Base:	+ 100
+	Total:	= 164	Total:	= 175
+
+Height: 165cm (5'5"), Weight: 50kg (110 lbs), Sex: Female
+Appearance: Spunky blonde hair, blue-eyed, teenage girl; wearing a costume 
+that only a teenage girl would think is fashionable.
+
+Background: Courtney Whitmore was a happy go lucky teen who was one of the 
+most popular girls in her Beverly Hills, California high school. Her mother 
+started dating Pat Dugan, a giant of a man and a former Law's Legionnaire 
+known as Stripesy. Courtney disliked this man from the start and her dislike 
+only grew when Pat and her mom decided to get away from the big city insanity 
+and escape to the small town of Blue Valley, Nebraska.
+
+One day, while sneaking through Pat's stuff, trying to make something about 
+his past to make his life miserable, she found an old box full of memorabilia.
+Through the box's contents she learned that he was Stripesy, sidekick to the 
+J.S.A.'s Star Spangled Kid. She also found the original Kid's cosmic converter
+belt and decided she would become the new Star Spangled Kid just to make Pat 
+angry.
+
+Once Courtney started her heroics, she found that she was truly good at being 
+a heroine which only made Pat more frustrated. Thinking that the only way to 
+distract her from being a hero, was to be with her in her new guise, he built 
+a suit of armor to appear as a robot and became a sidekick again. This time, 
+he pretended to be a robot and took on the name S.T.R.I.P.E. As S.T.R.I.P.E.,
+he continuously tries to talk Courtney out of being a super-heroine. Much to 
+his dismay, his pleads only make her want to be the best heroine she can be. 
+Oddly enough, Courtney also tries to get S.T.R.I.P.E. to quit his heroics as 
+much as he tries to stop her. 
+
+WEAPONS & POWERS 
+Courtney's cosmic converter belt gives her enhanced strength, durability, & 
+agility; and other unknown powers. The belt was originally only meant to be 
+used by it's creator, Sylvester Pemberton, the original Star Spangled Kid. 
+The female body makes the belt work differently, in ways yet to be seen. 
+
+Background info from The Star Spangled Kid Website! 
+(http://www.cornhusker.net/~superboy/index.html)
+
+==================================================================
+Hero System writeup by John Desmarais (john.desmarais@attglobal.net)

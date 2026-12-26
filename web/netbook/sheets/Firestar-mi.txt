@@ -1,0 +1,206 @@
+Name: Firestar
+
+Val	Char	Cost
+5	STR	-5
+14	DEX	12
+13	CON	6
+8	BODY	-4
+10	INT	0
+14	EGO	8
+18	PRE	8
+18	COM	4
+4	PD	3
+5	ED	2
+4	SPD	16
+8	REC	8
+26	END	0
+18	STUN	0
+
+Characteristic Rolls: STR: 10-, DEX: 12-, CON: 12-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 1", Lift: 50kg
+
+Cost	Powers	END/Roll
+20	Elemental Control (20-pt reserve); Special Effect: Radiation
+a-32	4d6 Energy Blast; Range: 300; Versus: ED; Special Effect: Radiation; 
+	No Knockback: -¼; Reduced END: Zero, +½; Continuous: +1; Damage 
+	Shield: +½; Special Effect: Radiation	0
+b-14	14" Flight (NC: 56"); Non-Combat Multiplier: ×4, +5; Non-Combat (MPH):
+	83; Special Effect: Radiation; Linked (to EB damage shield.): -½; 
+	Reduced END: Half, +¼; Special Effect: Radiation	1
+
+4	2d6 Energy Blast; Range: 50; Versus: ED; Special Effect: Radiation; 
+	Limited Power: Only in outer space.: -1; No Knockback: -¼	1
+!8	Force Field (4 PD/4 ED); Linked (to EB damage shield): -½; Reduced 
+	END: Zero, +½	0
+3	Life Support: High Radiation; Special Effect: Radiation
+
+70	Multipower (70-pt reserve); Special Effect: Radiation
+u-1	Change Environment (4" rad.); Effect: Fixed, +0; Description: 
+	Microwaves heat; Special Effect: Radiation; Multipower: Fixed Slot; 
+	Special Effect: Radiation	1
+u-3	10d6 Dispel: Disrupt mental powers.; Range: 0; Affects: Any Single 
+	Power of Special Effect, +¼; Special Effect: Radiation; Multipower: 
+	Fixed Slot; No Range: -½; Concentrate: 0 DCV, -½; Area Effect 
+	(Radius): 4" radius, +1; Special Effect: Radiation	7
+u-6	11d6 Energy Blast; Range: 345; Versus: ED; Special Effect: Radiation; 
+	Multipower: Fixed Slot; No Knockback: -¼; Reduced END: Half, +¼; 
+	Special Effect: Radiation	2
+u-4	7d6 Energy Blast; Range: 0; Versus: ED; Special Effect: Radiation; 
+	Multipower: Fixed Slot; No Range: -½; No Knockback: -¼; Area Effect 
+	(Any Area): 4 hexes, +1; Special Effect: Radiation	7
+u-7	4d6 Transform: Electromagnetic pulse (Minor, Limited Class); Range: 
+	350; Cumulative: +½; Description: From electronics object to 
+	non-functional object.; Special Effect: Radiation; Multipower: Fixed 
+	Slot; Special Effect: Radiation	7
+
+8	Armor (4 PD/4 ED); OIF: -½
+2	Radio Listen and Transmit: Avengers ID card.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Federal/National Police Powers
+6	+3 level w/EB
+1	Other Air Vehicles
+
+100+	Disadvantages
+10	Distinctive Features: Red headed hottie in colorful costume.; 
+	Concealability: Easily, 5; Reaction: Always noticed & major 
+	reaction, +5
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+15	Hunted: Enemies and mutant haters. (8-); Capabilities: As Powerful, 
+	10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited,
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+15	Psych. Lim.: In love with Justice II. (Common, Strong)
+10	Psych. Lim.: Afraid to cut loose. (Common, Moderate)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+5	Reputation: Hot mutant Avenger. (8-)
+15	Secret Identity: Angelica Jones
+10	2d6 Unluck
+10	Watched: U.S. government. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/8; ED/rED: 13/8
+
+Costs:	Char.:	58	Disad.:	140
+	Powers:	+ 192	Base:	+ 100
+			Exp.:	+ 10
+	Total:	= 250	Total:	= 250
+
+''I can't wear this - I'm practically falling out of it! What, we join the
+Avengers, and that means they can run our lives - even tell us how to
+dress?'' - Firestar in Avengers III #8, September 1998.
+
+Real name: Angelica Jones
+Other known aliases: Angel, Lady Comet.
+Occupation: Full time hero, former student.
+Current group affiliation: Avengers reserve member.
+Past group affiliations: Avengers, New Warriors, Hellions, Queen's
+Vengeance.
+Major enemies: Psionex, Force of Nature, Sphinx.
+First appearance: X-Men #193
+Origin: Firestar #1
+Description: Angel is an attractive young woman with red hair and green
+eyes. She stands 5'2'' tall and weighs 101 lbs.
+
+Explanation of the conversion: Firestar's Multipower represents the various
+tricks she's pulled with her microwave field, from reheating pizza to
+knocking out electrical devices. The two extra dice of Energy Blast that
+are only usable in space are because she's been shown to be able to tap
+into radiation in space making her own powers increase.
+
+History: After discovering her powers, Angel was sent by her father to the
+Massachusetts Academy and joined the White Queen's Hellions (Firestar #1).
+
+
+She was trained in the use of her powers by the White Queen and met
+Cannonball II at a dance. She got her first kiss from him (Firestar #2).
+
+She was emotionally manipulated into falling in love with and serving
+Empath (X-Men #193).
+
+After learning the truth about the intent of the White Queen she left them
+and returned home (Firestar #4).
+
+She was contacted by Night Thrasher and talked into
+becoming a founding member of the New Warriors alongside Namorita, Nova,
+Marvel Boy II and Speedball. Together they fought Terrax the Tamer (New
+Warriors #1).
+
+The New Warriors then aided Thor in his battle with the Juggernaut (Mighty
+Thor #411-412).
+
+The New Warriors fought the Mad Thinker and his ally Primus (New Warriors
+#4).
+
+They fought Star Thief II, and along side Marvel Boy II and Namorita were
+lunched into space by Stane International. She learned Marvel Boy II's
+secret identity (New Warriors #5).
+
+In space they met up with the Inhumans. She teamed up with Black Bolt and
+Star Thief II in stopping the Stane International rocket filled with toxic
+waste (New Warriors #6).
+
+The Warriors then fought the Force of Nature in a Brazilian Jungle and she
+rescued Speedball's mother (New Warriors #7-9).
+
+The New Warriors were then attacked by the White Queen and her Hellions,
+but the Hellions were defeated (New Warriors #10).
+
+[New Warriors #28] Angel teamed up with Strong Guy of X-Factor II during
+the Infinity Crusade in the heroes assault on Paradise Omega. There she
+confronted Puck of Alpha Fight who was under control of the Goddess and
+defeated him (Web of Spider-Man #106).
+
+Angel participated in the assault on the home of the Gamesmaster in the
+Alps where the Gamesmaster mind controlled her into attacking Cable,
+Domino II and Night Thrasher. Night Thrasher knocked her out with cayenne
+spray (New Warriors #46).
+
+Firestar and the other New Warriors teamed up with the Thunderbolts, Heroes
+For Hire, Spider-Man, Darkhawk, the Swordsman and Magdalene in protecting
+the city from the Elements of Doom II. She was flattered to learn that the
+Thunderbolt's newest member, Jolt II, was a fan of hers (Thunderbolts #8).
+
+Firestar and Justice II were among the heroes who were captured by Morgan
+Le Fay and mind controlled into becoming her personal guard, the Queen's
+Vengeance. While under her control she went by the name Lady Comet. She
+was eventually freed and helped defeat her (Avengers III #2-3).
+
+Justice II and Firestar were accepted as members of the Avengers, which had
+been one of Justice II's long held dreams. Firestar just went along to be
+with him. Dr. Henry Pym, also known as Giant-Man, did a study of her
+powers and came up with a special suit that stimulates her natural
+immunity to radiation so that using her powers wouldn't harm her. In a
+mistaken attempt to rescue Hawkeye from the Thunderbolts she battled
+Songbird and with the Avengers and Thunderbolts battled Dominex (Avengers
+III #12).
+
+Alongside Justice II and the Vision II she unsuccessfully
+attempted to subdue Wolverine when he was possessed by an alien and went
+on a rampage (Wolverine #134).
+
+Justice II and Firestar supposedly retired from active Avengers duty to
+spend quality time together, but were actually sent to spy on the
+religious organization the Triune Understanding.
+
+Note: In the alternate time line depicted in New Warriors #11 to #13
+Firestar was a member of the mutant underground lead by Magneto.
+
+Trivia: The character of Firestar first appeared in the Saturday morning
+cartoon Spider-Man and his Amazing Friends. The show was originally
+supposed to have the Human Torch II in it, but they decided to change him
+to a female character, and Firestar was born.
+
+Powers: Angel has the ability to generate microwave radiation and use it
+for a number of different purposes. Most commonly she uses it to fire
+energy blasts, form a protective aura around herself and to fly. She can
+also use it to disrupt electrical and mental powers. In outer space she
+has proved to be even more powerful then on Earth.
+
+       Character created by Marvel Comics. Picture by Lori McDonald.
+        Page setup by Mathew R. Ignash - mathewignash@comcast.net.
+                       Last Updated - December, 2001
+

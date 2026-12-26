@@ -1,0 +1,154 @@
+Name: Darkseid the Destroyer
+
+Val	Char	Cost
+120	STR	110
+55	DEX	135
+80	CON	140
+32	BODY	44
+50	INT	40
+53	EGO	86
+40	PRE	30
+0	COM	-5
+84	PD	60
+76	ED	60
+7	SPD	5
+40	REC	0
+160	END	0
+132	STUN	0
+
+Characteristic Rolls: STR: 33-, DEX: 20-, CON: 25-, INT: 19-, EGO: 20-, PER: 19-
+Run: 6", Swim: 2", Jump: 24", Lift: 400 kton
+
+Cost	Powers	END/Roll
+6	Life Support
+(3)	Immune to Disease
+(3)	Immune to Aging
+60	Damage Resistance (60 PD/60 ED)
+30	Regeneration (3 BODY/Turn); Regenerate: Standard, +0
+65	Clairsentience: Special - see Omega Effect notes (Normal Sight); 
+        See: Future and Past, +40; Dimensions: Other, +20; Range: 400,000"; 
+        No Conscious Control: -2; Reduced END: Zero, +½	0
+510	Multipower: Special - See Omega Effect Notes (510-pt reserve); Special 
+        Effect: Omega Effect
+u-39	18d6 Energy Blast; Range: 2475; Versus: ED; Multipower: Fixed Slot; 
+        Limited Power: Limited duration continuous power: -¼; Reduced END: Zero, 
+        +½; Uncontrolled: +½; Continuous: +1; Based on EGO Combat Value: vs. 
+        ECV, +1; No Range Penalty: +½; Transdimensional: Single Dimension, +½; 
+        Unrelenting - attack will continue to attempt to hit.: +½; Special 
+        Effect: Omega Effect	0
+u-39	6d6 RKA; Range: 2475; Multipower: Fixed Slot; Limited Power: Limited 
+        duration continuous power: -¼; Reduced END: Zero, +½; Uncontrolled: +½; 
+        Continuous: +1; Based on EGO Combat Value: vs. ECV, +1; No Range 
+        Penalty: +½; Transdimensional: Single Dimension, +½; Unrelenting - 
+        Attack will continue to attempt to hit.: +½; Special Effect: Omega 
+        Effect	0
+u-41	10" Teleportation (Long Range 10,000"); Increased Range: ×1000, +50; 
+        Long Range: 10,000"; Long Range (miles): 12.43; Mass Multiplier: ×8, 
+        +15; Fixed Locations: 0; Floating Locations: 0; Special Effect: Omega 
+        Effect created Boom Tube; Multipower: Fixed Slot; Limited Power: Limited 
+        duration continuous power: -¼; Usable Against Others: ×1 mass, 1; 
+        Uncontrolled: +½; Continuous: +1; Based on EGO Combat Value: vs. ECV, 
+        +1; Transdimensional: Single Dimension, +½; Unrelenting - Attack will 
+        continue to attempt to hit.: +½; Reduced END: Zero, +½; Special Effect: 
+        Omega Effect	0
+u-36	Extra-Dimensional Movement; Dimensions: Any, +20; Time Travel: Single 
+        Date, +20; Mass Multiplier: ×8, +15; Carrying Mass: 400; Special Effect: 
+        Omega Effect created Boom Tube; Multipower: Fixed Slot; Limited Power: 
+        Limited duration continuous power: -¼; Based on EGO Combat Value: vs. 
+        ECV, +1; Continuous: +1; Reduced END: Zero, +½; Usable Against Others: 
+        ×1 mass, 1; Uncontrolled: +½; Transdimensional: Single Dimension, +½; 
+        Unrelenting - Attack will continue to attempt to hit.: +½; Special 
+        Effect: Omega Effect	0
+u-47	14d6 Transform: Resurrect someone he killed via Omega Effect (Major, 
+        Limited Class); Range: 2360; Multipower: Fixed Slot; Reduced END: Zero, 
+        +½; Transdimensional: Single Dimension, +½; Special Effect: Omega 
+        Effect	0
+
+Cost	Skills, Talents, Perks	Roll
+3	Scientist
+2	Science: Biology	19-
+2	Science: Chemistry	19-
+2	Science: Genetics	19-
+2	Science: Physics	19-
+2	Science: Aeronautics	19-
+3	Area Knowledge: Apokolips	19-
+3	High Society	17-
+3	Bureaucratics	17-
+3	Inventor	19-
+3	Oratory	17-
+3	Persuasion	17-
+10	Head of State
+10	+10 level w/For use with Omega-effect; Limited Power: Incremental - see 
+        Omega Effect Notes: -1
+
+100+	Disadvantages
+25	Psych. Lim.: All-consuming lust to find the "Anti-Life Equation" (Very 
+        Common, Total)
+20	Psych. Lim.: Strangely Honorable (Common, Total)
+20	Psych. Lim.: Ruthless (Very Common, Strong)
+15	Hunted: Orion (14-); Capabilities: Less Powerful, 5; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting, 
+        ×1; Punishment: Harsh, 0
+20	Distinctive Features: "Pug Ugly"; Concealability: Concealable, 10; 
+        Reaction: Extreme, +10
+15	Reputation (11-, Extreme)
+1414	Other: Kirby Bonus
+
+OCV: 18; DCV: 18; ECV: 18; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 84/60; ED/rED: 76/60
+
+Costs:	Char.:	705	Disad.:	1529
+	Powers:	+ 924	Base:	+ 100
+	Total:	= 1629	Total:	= 1629
+
+Background: Well, the guy who wrote up Darkseid for the DC Heroes RPG and I 
+didn't agree much on how the big "D" should be written up, so for the most part 
+this came from just "Who's Who" and my own mind. Some, shall we say, liberties 
+were taken when writing this - my only defense is that Darkseid really is a 
+tough spud to quantify.
+
+Height: 228cm (7'6"), Weight: 234kg (515 lbs), Sex: Male, Race: New God
+
+Appearance: A face only a monther could love.  The man looks like a walking 
+granite statue.
+
+Notes
+* Omega Effect Notes (1):  I've deliberately written the Omega Effect rather 
+oddly from a mechanics perspective because it's a perculiar set of effect to 
+write up in the Hero system.  In some ways I'm really not getting much for the 
+points I've spent (but I spent a lot of them).
+
+The way it works per Mark Waid's write-up for Who's Who:  "Darkseid's most 
+terrifying - and unpredictable - power is the ability to project beams from his 
+eyes.  These beams, known as the "Omega Effect," lock on to Darkseid's targt and 
+trace it wherever it goes.  No matter what, it will eventually connect, causing 
+one of several effect..."
+
+* Omega Effect Notes (2):  In the Hero system though, the "will track down the 
+target and eventually hit him" is just not normal so I improvised.  First off 
+the powers are Uncontrolled, Continuous and Unrelenting (new advantage just made 
+up) , so Darkseid doesn't have to continue to pay attention to is after using it 
+and does't have to keep making new attack rolls.
+
+Next, the 10 levels with attack.  Each phase, if the attack misses the target, 
+add one to the OCV and make a new attack roll.  Do this until the attack hits or 
+you've made 10 attempts (if by the time the OCV reaches 28, it still doesn't 
+hit, the target deserves to escape).
+
+* Omega Effect Notes (3):  Other advantage to help emulate the desired effect:  
+      No Range Modifiers and Trans-Dimensional - running away doesn't help.
+      0 ENDurance - at 400+ active points and potentially being burned 10 times 
+         per target, the END usage was just silly.
+
+Unrelenting - just made this one up because Continuous only (normally) kicks in 
+if your attack was successful.  The gist of it is that it is a modifier to a 
+continuous power that allows it to keep trying after missing.
+
+
+
+============================================================================
+My basis for the powers and characteristics is a combination of Mayfair's DC
+Heroes RPG, DC Comic's Who's Who in the DC Universe, and my own twisted mind.
+
+Character write-up by John Desmarais. Copy and use as you will. Comments to 
+John.Desmarais@attglobal.net.net  

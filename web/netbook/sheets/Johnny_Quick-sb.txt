@@ -1,0 +1,66 @@
+Name: Johnny Quick (Johnny Chambers)
+
+Val	Char	Cost
+20 	STR 	10
+23 	DEX 	39
+20 	CON 	20
+13 	BOD 	 6
+15 	INT 	 5
+11 	EGO 	 2
+18 	PRE 	 8
+16 	COM 	 3
+ 8 	PD  	 4
+ 8 	ED  	 4
+ 8 	SPD 	47
+ 8 	REC 	 -
+40 	END 	 -
+33 	STN 	 -
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+275 	Multipower: Superrunning
+u-22 	75" Flight, 0 End, x2^11 non-combat, Only along surfaces (-1/4)
+u-20 	75" Flight, 1/2 End, x2^4 non-combat [7]                               
+                                                                           
+ 60 	Multipower: Superspeed tricks                                          
+u-51 	4d6 Energy Blast vs PD, Autofire, 20 shots, 0 End, AOE hexes,          
+    	Selective, x64 Area (128 hexes), Takes Damage Shields (-1/4),        
+    	Must be able to run to Targets (-1/4) "Run around hitting people"    
+u-6 	Desolid, 0 End "Vibrate"                                               
+u-6 	7 Combat levels                                                        
+u-3 	+6d6 Hand Attack, 0 End                                                
+u-4 	Missile Deflection, All Physical, +12 to Roll, Affects Adjacent Attacks
+u- 54 	10d6 Energy Blast, AOE line, x2 Knock-Back, 0 End, Knock-Back Only (-1)
+
+Cost	Skills, Talents, Perks	Roll                                                                           
+ 20 	+10 levels w/Dive for Cover manuver
+ 30 	+15 levels w/Autofire EB
+  3 	Speed Reading
+  6 	Criminology, Deduction 12-
+  2 	Prof Skill: Photojournalist 11-
+ 10 	1 Overall level
+
+100+	Disadvantages
+ 15 	Secret ID
+  5 	Love: Liberty Belle
+ 20 	Psyche Lim: Code vs Killing (Common, Total)
+ 20 	Psyche Lim: Superpatriot (Common, Total)
+ 15 	Phys Lim: Must say "Xx2(9yz)4a" before using powers (Uncommon, Total)
+545
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 2, 3, 55, 6, 8, 9, 11, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	148   	Disad.: 620
+	Powers:	+ 572  	Base:	+ 100
+	Total:	= 720	Total:	= 720
+
+Background:
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit,
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
+

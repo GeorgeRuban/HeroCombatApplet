@@ -1,0 +1,149 @@
+Name: Turbo
+
+Val	Char	Cost
+6/44	STR	-4
+10/20	DEX	0
+13	CON	6
+8	BODY	-4
+13	INT	3
+10	EGO	0
+13	PRE	3
+16	COM	3
+13	PD	4
+5	ED	2
+4	SPD	10
+12	REC	0
+26	END	0
+37	STUN	0
+
+Characteristic Rolls: STR: 10/18-, DEX: 11/13-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 9", Lift: 57½kg/11 ton
+
+Cost	Powers	END/Roll
+2	Radio Listen and Transmit: Warriors comm badge.; OAF: -1
+
+ 	Torpedo Armor:
+39	Elemental Control (59-pt reserve); Special Effect: Air; OIF: -½
+a-32	8d6 Energy Blast; Range: 0; Versus: PD; Beam Attack: -¼; No Range: -½; 
+	Area Effect (Cone): 18" long, +1; Reduced END: Zero, +½; Double 
+	Knockback: +¾; Special Effect: Air; OIF: -½	0
+b-34	27" Flight (NC: 1728"); Non-Combat Multiplier: ×64, +25; Non-Combat 
+	(MPH): 2,571; Limited Power: Does not work in water or in a vacuum.: 
+	-¼; Reduced END: Zero, +½; Special Effect: Air; OIF: -½	0
+
+19	Armor (7 PD/12 ED); OIF: -½
+3	Detect: Charged Visor (+0 to PER); Time Required: Instant, +2; Range: 
+	Touch, +0; Substance; OIF: -½
+20	+10 DEX; OIF: -½
+3	Discriminatory Sense (Detect); OIF: -½
+3	Flash Defense (Sight, 5 pts); OIF: -½
+11	Hand-To-Hand Attack: Accelerated punch. (3d6, Total 8d6); Range: 0; 
+	OIF: -½; Double Knockback: +¾	2
+3	Instant Change: From blue suit to black suit.; Clothes: One Set, 5; 
+	OIF: -½
+6	Telescopic Sense (Sight, +6 to PER); OIF: -½
+31	+38 STR; OIF: -½; Reduced END: Half, +¼	2
+
+13	Life Support; OIF: -½
+(7)	Need Not Breathe; OIF: -½
+(2)	Life Support: High Pressure/Vacuum; OIF: -½
+(2)	Life Support: High Radiation; OIF: -½
+(2)	Life Support: Intense Heat/Cold; OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Deduction	12-
+2	Spanish (Fluent Conv.); Literacy: Standard, 0
+3	Professional Skill: Reporter	12-
+
+100+	Disadvantages
+10	Distinctive Features: Hot looking woman in skin tight suit.; 
+	Concealability: Easily, 5; Reaction: Always noticed & major reaction, +5
+20	Hunted: Various super villains. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Guilt over Mike's death. (Uncommon, Strong)
+10	Psych. Lim.: Doesn't want to be a full time hero. (Uncommon, Strong)
+15	Psych. Lim.: In love with Nova. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+5	Reputation: Minor hero. (8-)
+15	Secret Identity: Michiko Musahi
+10	2d6 Unluck
+10	Watched: by the media. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 20/7; ED/rED: 17/12
+
+Costs:	Char.:	23	Disad.:	125
+	Powers:	+ 227	Base:	+ 100
+			Exp.:	+ 25
+	Total:	= 250	Total:	= 250
+
+
+''I just know he's gonna hold my elbow and think he's reached second
+base.'' - Mickey dreads her the upcoming date with Robby Baldwin in New
+Warriors #47
+
+Real name: Michiko Musahi
+Other known aliases: Mickey, Torpedo Sue.
+Occupation: Hero and student.
+Current group affiliation: New Warriors.
+Past group affiliations: None
+Major enemies: Cardinal, Sphinx, formerly Volx.
+First appearance: New Warriors #28, but the Torpedo armor she wears first
+appeared in Daredevil #126.
+Origin: New Warriors #73
+Description: Mickey is an attractive woman standing 5'6'' tall and weighing
+120 lbs. She has brown eyes and black hair.
+
+Explanation of the conversion: The two sets of stats represent Mickey
+normally and when she is wearing the Torpedo armor. Her Flight speed was
+based on the entry in TOHOTMU #14 which stated that the Torpedo armor
+could fly at 2500 mph.
+
+History: Michael Jeffries discovered the Torpedo armor
+and thought it just a costume and loaned it to his friend Long Island
+University sophomore Michiko Musashi for a costume party. The party was
+crashed by flying gunmen who had tracked the suit there because it's power
+had been reactivated. Afterwards, Mickey and freshman Mike Jeffries took
+turns using the suit and the identity of Turbo. Mickey first teamed up
+with the New Warriors to capture the Sea Urchin (New Warriors #28).
+
+Being better with the suit Michiko was inducted into the New Warriors while
+hero-happy Mr. Jeffries was made a reserve member. Ironically, journalism
+major Musashi once thought of super-heroics as ''a ridiculous calling'',
+but she didn't want others to suffer for her inactions. She trained in the
+use of her suit under Nova. A major complication, however, was that the
+armor was designed by and for the Dire Wraiths. Once the Wraith queen
+mother Volx saw the suit, she wanted it bad. Volx's scheme to wreak
+vengeance against humanity ended along with her life, but not before she
+donned the armor after killing Mike Jeffries. Mickey got the suit back and
+became a part time member of the New Warriors. She showed up a Four
+Freedom Plaza to help defeat Baron Zemo (Thunderbolts #10).
+
+She aided Nova and Night Thrasher in combating the worldwide disasters
+caused by the weather control machines of the Masters of Evil VI
+(Thunderbolts #25).
+
+After the New Warriors reformed, she changed the appearance of her suit and
+became a full time member. She started dating Nova.
+
+Trivia: Rather then using it to fight crime, when Mickey got the Torpedo
+armor, her first use for it was to go shopping in Paris.
+
+Powers: Mickey has no super powers herself. She is highly trained in the
+operation of the Torpedo armor, which she uses in the identity of Turbo.
+The suit has four collapsible nuclear-powered turbines. The turbines on
+her wrists can fire powerful air gusts or let her throw a hyper-punch,
+while the helmet's visor has telescopic sights, and can detect energy
+patterns and, thanks to modifications made by the Spaceknight Rom,
+shape-shifters. The armor disperses energy attacks, has strength and
+agility enhancing properties. It's appearance can be altered by the will
+of it's user. The suit is able to repair itself when damaged. The suit was
+designed Dire Wraiths not humans in mind, and is much more powerful in
+their hands.
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                       Last Updated - October, 2001

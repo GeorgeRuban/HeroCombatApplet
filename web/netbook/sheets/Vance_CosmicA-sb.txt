@@ -1,0 +1,77 @@
+Name: Vance Cosmic
+
+Val	Char	Cost	
+20	STR	15
+20	DEX	30
+18	CON	16
+12	BODY	 4
+25	INT	15
+14	EGO	 8
+20	PRE	10
+12	COM	 1
+13	PD	 9
+13	ED	 9
+ 5	SPD	20
+ 8	REC	 0
+36	END	 0
+31	STUN	 0
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll
+27	106.25pt Magnetic Control EC
+27-a	56 Str TK, 1/2 End [4] Only vs Metal (+1)
+27-b	43/42 Force Field, 1/2 End [4] Only vs Electric/Magnetic Attacks (-1)
+75-c	20" Flight, 0 End, x16 non-combat (477 mph)
+
+75	20" Flight, x16 Non-combat, Fully Invisible, 0 End IIF Concentrate (0 
+	DCV) Max Speed=100"/seg (-1/4)
+ 8	Hyper Radio listen&tranmit, Distress Signal Only (-1) IIF Telepathic 
+	Earplugs
+ 4	Mind Link, Set Group (Legion), IIF, Max Range=8" (-1) Transsuit
+11	Lifesupport (Self Contained Breathing, Vacuum, Radiation Pressure, 
+	IIF, Not if character takes body (-1/4), 1 Day Max (1-/4)
+
+Cost	Skills, Talents, Perks	Roll
+30	3 Overall levels
+15	6 DCV levels, Only vs Electric/Magnetic Attacks (-1)
+ 3	Persuation 13-
+ 3	High Society 13-
+ 3	Bureaucratics 13-
+ 5	Ancient Earth History (20th Cent) 14-
+ 2	PS: Magno-ball
+ 0	Martial Arts (Kujui)
+ 5	Punch +1 / +3 4d6
+ 5	Kick -2 / +1 8d6
+ 4	Block +2 / +2
+ 4	Dodge - / +5
+ 3	Throw +0 / +1 4d6+v/5
+ 6	Breakfall, Combat Pilot 13-
+ 1	Transport Famil: Small Spacecraft Flight Ring
+
+100+	Disadvantages	
+20	CVK
+ 5	Love (Nikki Jath, from the nightside of Mercury)
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 56/43; ED/rED: 55/42
+
+Costs:	Char.:	137	Disad.:	25
+	Powers:	+ 344	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 481	Total:	= 
+
+Background: An amalgam of Vance Astro (aka Major Victory) and Cosmic Boy. For 
+lack of any evidence to the contrary, I'm giving him only Cosmic Boy's powers, 
+since Phoenetix has TK. 
+
+Hyper Radio is a new power I just made up. It is just like radio, but it is 
+twice as expensive and travels instantaneously over interstellar distances. 
+The flight ring's Max Speed is to keep Legionaire's with high Spd's from 
+outpacing their slower comrades. 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

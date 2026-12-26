@@ -1,0 +1,77 @@
+Name: Nightcrawler
+
+Val	Char	Cost
+20 	STR 	 10
+44 	DEX 	102
+20 	CON 	 20
+15 	BODY 	 10
+18 	INT 	  8
+17 	EGO 	 14
+25 	PRE 	 15
+ 6 	COM 	 -2
+10 	PD  	  6
+10 	ED  	  6
+ 8 	SPD 	 26
+ 8 	REC 	  -
+40 	END 	  -
+35 	STUN 	  -
+
+Characteristic Rolls: STR: 13-, DEX: 18-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 4", Lift:  400 kg
+
+Cost	Powers	END/Roll
+10 	linging 20 Str
+    
+60 	0" T-Port 1/2 End [3], Needs Ego Roll if below 1/2 Stun (-1/4)
+ 2 	x4 Mass, Costs End, x10 End [5/10]
+20 	x16 Range(.59 miles)
+ 3 	x2 Range, horizontal only (1.19 miles) (-1/2)
+ 4 	x2 Range, north-south only (2.38 miles) (-1/4)
+ 1 	x2 Range, Costs End, x10 End [5]
+50 	10d6 NND Does Body, No Rng, x2 End Cost defense=Super Dense Body or 
+        Non-skintight forcefield
+
+ 5 	8pt Mental Defense
+ 5 	Extra Limb
+
+Cost	Skills, Talents, Perks	Roll
+	Martial Arts (generic)
+ 4 	Punch     +0 / +2 Strike+2d6=8d6
+ 5 	Kick      -2 / +1 Strike+4d6=10d6
+ 4 	Block     +2 / +2 Block, Abort
+ 3 	Throw     +0 / +1 Strike+v/5
+ 4 	Dodge      - / +5 Abort
+ 4 	Disarm    -1 / +1 Disarm, +10 Str
+ 8 	2 Martial Damage Classes
+ 1 	Weapon Element: Fencing weapons
+
+15	Acrobatics, Breakfall, Climbing, Contortionist, Stealth 18-
+ 6 	High Society, Seduction 14-
+ 4 	Language: English (German native)
+ 3 	Paramedics 13-
+ 6 	Mechanics, Electronics 11-
+ 4 	PS: Trapeze, Tightrope
+10 	1 Overall level
+
+100+	Disadvantages
+ 25 	Distinctive Features (not concealable, abject fear)
+ 20 	Hunted As Powerful, NCI, 11- (misc mutant haters)
+ 20 	Psyche: Swashbuckler
+
+OCV: 15; DCV: 15; ECV: 6; Mental Def.: 0; Phases: 2, 3, 5, 6, 8, 9, 11, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	216   	Disad.:	65
+	Powers:	+ 241	Base:	+ 100
+			Exp.:	+ 290
+	Total:	= 456	Total:	= 456
+
+Background: 
+
+Notes: To get the true Nightcrawler, add this power:
+20 Invisibility vs Normal Vision, 0 End Persistant, Only in shadows (+1)
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit,
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

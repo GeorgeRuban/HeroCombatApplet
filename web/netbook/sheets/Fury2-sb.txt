@@ -1,0 +1,69 @@
+Name: Fury (Hippolyta "Hippo" Trevor)
+
+Val	Char	Cost
+85	STR	75
+26	DEX	48
+30	CON	40
+14	BOD	8
+18	INT	8
+13	EGO	6
+20	PRE	10
+26	COM	8
+25	PD	8
+25	ED	19
+5	SPD	14
+23	REC	-
+60	END	-
+72	STN	-
+
+Characteristic Rolls: STR: 26-, DEX: 14-, CON: 15-, INT: 13-, EGO: 12-, PER: 13-
+Run: 11", Swim: 2", Jump: 27", Lift: 3200 ton
+
+Cost	Powers	END/Roll
+15	15/15 resistant pd/ed
+6	Life Support: Pressure, Temperature
+10	Multipower
+1u	+5" run = 11"
+1u	+10" superleap = 27"
+
+21	1/2 End Str[4]
+
+Cost	Skills, Talents, Perks	Roll	
+5	Jab +1 / +3 Strike 17d6
+3	Throw +0 / +1 Strike +v/5
+4	Punch +0 / +2 Strike + 2d6 = 19d6
+4	Block +2 / +2 Block, Abort
+4	Dodge - / +5 Abort
+3	M Grab -1 / -1 Grab, +10 Str = 95 STR
+4	Escape +0 / +0 +15 Str vs Grab = 100 STR
+	
+6	Breakfall, Riding (Horse) 14-
+2	Famil: Melee Weapons
+	
+16	2 Combat levels
+10	2 HTH levels
+
+100+	Disadvantages
+20	Psych: Code vs Killing (Common, Total)
+20	Psych: Overconfident (Very Common, Strong)
+20	Psych: Impatient (Very Common, Strong)
+5	Love: Hector
+10	Public ID
+5	Enraged when fighting for revenge (Common, 8-/14-)
+189	Foster mother bonus
+ 
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 25/15; ED/rED: 25/15
+
+Costs:	Char.:	244   	Disad.:	269
+	Powers:	+ 115	Base:	+ 100
+	Total:	= 369	Total:	= 369
+
+Background: The daughter of the Golden Age Fury. Her defenses are a little 
+lacking, but her combination of strength and martial arts training give her a 
+pretty good offense.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

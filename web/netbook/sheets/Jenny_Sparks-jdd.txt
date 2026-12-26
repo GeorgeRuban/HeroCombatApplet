@@ -1,0 +1,196 @@
+Name: Jenny Sparks
+
+Val	Char	Cost
+13	STR	3
+15	DEX	15
+15	CON	10
+12	BODY	4
+17	INT	7
+18	EGO	16
+15	PRE	5
+14	COM	2
+6	PD	3
+6	ED	3
+4	SPD	15
+6	REC	0
+50	END	10
+27	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 12-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 151½kg
+
+Cost	Powers	END/Roll
+3	Immune to Aging
+3	Immune to Disease
+100	Multipower - Electrical Powers (100-pt reserve)
+u-10	13d6 Energy Blast - Standard electrical blast; Range: 485; Versus: ED;
+	 Reduced END: Half, +¼; Personal Immunity: +¼	4
+u-10	16d6 Energy Blast - High power electrical blast; Range: 500; Versus: 
+	ED; Personal Immunity: +¼	10
+u-25	22d6 Energy Blast - Lightning from the sky; Range: 825; Versus: ED; 
+	Personal Immunity: +¼; Indirect (from sky): Same Location & Fires 
+	Away, +¼; Extra Time: 1 turn, -1; Concentrate: Throughout & 0 
+	DCV, -1	16
+u-10	8d6 Energy Blast - Multi-forked electrical blast; Range: 500; Versus: 
+	ED; Reduced END: Half, +¼; Personal Immunity: +¼; Area Effect 
+	(Radius): 6" radius, +1	4
+u-10	8d6 Energy Blast - Interior electrical jangling; Range: 500; Versus: 
+	ED; Reduced END: Half, +¼; Personal Immunity: +¼; No Normal 
+	Defense: +1	4
+u-9	5d6 Energy Blast - Mult-forked interior electrical jangling; Range: 
+	435; Versus: ED; Reduced END: Half, +¼; Personal Immunity: +¼; No 
+	Normal Defense: +1; Area Effect (Radius): 6" radius, +1	4
+u-7	20d6 Aid - Trickle release of electrical energy (Fade/turn, Max. 120); 
+	Range: 0; Affects: Single Power, +0; On for electrically powered 
+	things: Seriously, -½	10
+u-8	20d6 Suppress Endurance (END=Electricity); Range: 500; Affect: Single 
+	Power, +0; Only vs END which can be construed as electrical or bio-
+	electrical energy: Slightly, -¼	10
+u-8	10d6 Suppress Endurance (END=Electricity); Range: 500; Affect: Single 
+	Power, +0; Only vs END which can be construed as electrical or bio-
+	electrical energy: Slightly, -¼; Area Effect (Radius): 5" 
+	radius, +1	10
+u-4	10" Teleportation (Long Range 160,000"); Increased Range: ×16000, +70; 
+	Long Range: 160,000"; Long Range (miles): 198.83; Mass Multiplier: ×1, 
+	+0; Fixed Locations: 0; Floating Locations: 0; Only while in 
+	Electrical entity form: Seriously, -½; Must have am unbroken 
+	conductive path to follow (ie. wire): Half, -1	2
+u-6	36" Flight (NC: 72"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	107; Reduced END: Half, +¼; Only while in Electrical entity form: 
+	Seriously, -½	4
+20	Elemental Control (20-pt reserve)
+a-12	Armor (0 PD/30 ED); Only vs. electrical attacks: Half, -1
+b-15	10d6 Absorption vs electrical attacks to END (Fade/turn, Max. 60); 
+	Affects: Single Power, +0; Only vs electrical attacks: Half, -1
+c-20	Desolidification (Electrical entity form)	4
+
+Cost	Skills, Talents, Perks	Roll
+3	Traveler
+1	Area Knowledge: USA	11-
+1	Area Knowledge: Britain	11-
+1	Area Knowledge: Earth	11-
+1	Area Knowledge: Multiverse	11-
+3	Bribery	12-
+3	Bureaucratics	12-
+3	Combat Driving	12-
+3	Concealment	12-
+3	Criminology	12-
+3	Deduction	12-
+3	Electronics	11-
+3	Interrogation	12-
+24	Commando Training
+(4)	Boxing Cross (OCV +0, DCV +2, 4½d6)
+(3)	Aikido Throw (OCV +0, DCV +1, 2½d6+v/5)
+(4)	Karate Chop (OCV -2, DCV +0, 1d6+1 HKA)
+(5)	Choke (OCV -2, DCV +0, Grab, 2d6 NND)
+(4)	Judo Disarm (OCV -1, DCV +1
+(4)	Kung Fu Block (OCV +2, DCV +2
+3	Paramedic	12-
+3	Streetwise	12-
+3	Survival	11-
+2	History	11-
+1	Contact: misc member of SPB community; Usefulness: Normal, +0	8-
+1	Contact: misc member of SPB community; Usefulness: Normal, +0	8-
+1	Contact: misc member of SPB community; Usefulness: Normal, +0	8-
+
+100+	Disadvantages
+15	Psych: Antisocial (Common, Strong)
+15	Psych: Compelled to "Save the World" (Common, Strong)
+15	Psych: Idealist (Common, Strong)
+5	DF: Jaded and world-weary; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+15	Reputation (11-, Extreme)
+15	Hunted by various past enemies (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Hunted by enemies of The Authority and Stormwatch (11-); Capabilities: 
+	As Powerful, 10; Non-combat Influence: Extensive, +5; Geographical 
+	Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Watched by United Nations (11-); Capabilities: As Powerful, 10; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Only Watching: ×½; Punishment: Harsh, 0
+15	Phys: Dies at the end of the century (Infrequently, Fully)
+
+OCV: 5; DCV: 5; ECV: 6; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 6/0; ED/rED: 36/30
+
+Costs:	Char.:	93	Disad.:	125
+	Powers:	+ 349	Base:	+ 100
+			Exp.:	+ 217
+	Total:	= 442	Total:	= 442
+
+Background: Jenny Sparks' was born in London on January 1, 1900. She has not 
+aged since 1919 when the doors to the 'Sliding Earth' opened and she was 
+'changed'. 
+
+Jenny Sparks 'adventured' from the '20s to the '80s, with various teams, 
+fighting crimes and righting wrongs. Eventually, the death of the Sliding 
+Earth, various setbacks and the death of her last group in the 1970s proved 
+too much for her and she embarked on a decade long drinking binge. Until Henry 
+Bendix recruited her for his 'hard-line' Stormwatch. An acquaintance from her 
+previous adventures, Bendix managed to convince Jenny to join with the promise 
+that this time, they would change the world - for the better.
+
+As shown in recent issues, Jenny still retains some ties with British 
+Intelligence (at least her rank is still active), and has been married a 
+number of times. Her first husband, the Albionite Lorenzo, is currently under 
+guard in the R.A.F. Special Isolation Unit at Rendelsham.
+
+Jenny Sparks joined Stormwatch Black as its leader - a position she was 
+personally uncomfortable with - and excelled at the covert operations the team 
+specialized in. Her new position did not go unnoticed. Her past association 
+with The High meant she was familiar with his habits and plans - and her 
+position with Stormwatch meant that she'd be in opposition to those plans. 
+Blind was sent to kill her, but she narrowly escaped, discovering that both 
+the Changers and Stormwatch fall far from the ideals they supposedly represent. 
+
+Sparks managed to return to Skywatch where she confronted Bendix, learning his 
+true nature. He escaped by cutting power to the entire station, killing the 
+occupants of the cryogenic lockdown and teleporting away. With his absence, 
+Jenny was forced to assume command of Skywatch and the operation against the 
+Changers. Most are dead, killed by a Hammerstrike launched by Bendix, but the 
+High remains.A former friend, whose only crime was to yearn for a Finer World. 
+An idealist forced to live in our reality. Driven to the brink of insanity by 
+the failure of his plans, he took off from the ashes of his base on a direct 
+course for Skywatch. Jenny, with no way to communicate with him, and a station 
+full of people to protect, orders the Storm Door raised. The High is killed on 
+impact with the force field.
+
+After the dissolution of Stormwatch, Jenny was the one who rallied her team 
+and used the contacts they had developed to form The Authority. She leads 
+because "some one has to be left to save the world."
+
+Jenny Sparks has total mastery of electricity. She can convert her entire self 
+into an electrical entity (see below), disrupt the flow of electricity in any 
+mechanical or organic object (i.e. your brain) and generate powerful 
+electrical blasts as an offensive maneuver. It seems with enough electrical 
+systems in close proximity, Jenny can expand her electrical 'presence' to a 
+size of several hundred feet. (I'm assuming she needed the formation of Albion 
+fighters to project her image).
+
+She is apparently resistant to the effects of alcohol and tobacco and is in 
+the same physical condition she was when she was 19, having stopped aging 
+since then. As a 99 year old adventuress, she obviously has significant 
+experience in dealing with the unlikely and has numerous contacts throughout 
+the SPB community on a global basis.
+
+Jenny Sparks is at heart, an idealist. She may seem jaded and world-weary, but 
+these are the outward symptoms of the malaise that has affected her since she 
+realized she couldn't change the world. But maybe now she can.
+
+Note : Jenny Sparks was the 'Spirit of the 20th Century'. A Hundred year 
+defense mechanism against the owner of the Earth. Having completed her task, 
+by Killing God, Jenny's time simply ran out. 
+
+==============================================================================
+Disclaimer : All characters mentioned within are copyright Wildstorm-DC-Comics,
+and are used without their permission. 
+
+Character write-up by John Desmarais <john.desmarais@attglobal.net> for The
+Great Net Book of Real Heroes <http://www.sysabend.org/champions/gnborh>
+
+Much background information on characters found at:
+          The Carrier - Headquarters for The Authority
+          <http://silverspires.com/authority/>
+
+

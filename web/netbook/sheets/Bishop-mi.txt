@@ -1,0 +1,169 @@
+Name: Bishop
+
+Val	Char	Cost
+18/38	STR	8
+14	DEX	12
+13	CON	6
+13	BODY	6
+13	INT	3
+13	EGO	6
+18	PRE	8
+12	COM	1
+7	PD	3
+5	ED	2
+4	SPD	16
+8	REC	2
+26	END	0
+29	STUN	0
+
+Characteristic Rolls: STR: 13/17-, DEX: 12-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 8", Lift: 303kg/4850½kg
+
+Cost	Powers	END/Roll
+18	Elemental Control: Energy battery. (18-pt reserve)
+a-42	12d6 Absorption: To END Reserve (Fade/turn, Max. 72); Affects: Single 
+	Power, +0
+b-9	Armor (0 PD/24 ED); Limited Power: Only up to amount rolled for 
+	absorption.: -½; Linked (to Absorption): -½
+c-28	12d6 Energy Blast; Range: 300; Versus: ED; Increased END: ×2, -½	12
+
+12	END Reserve (120 END, 0 REC/turn); Recovery Rate: turn
+5	Mental Defense (8 pts); Add to Total
+6	+20 STR; Doesn't Affect Figured: -½; Affects Figured: No; Increased 
+	END: ×5, -2	10
+8	Armor (4 PD/4 ED); OIF: -½
+2	Radio Listen and Transmit; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Basic Strike (OCV +1, DCV +0, 9½d6)
+3	Demolitions	11-
+3	Interrogation	13-
+1	Shi'ar (Basic Conv.); Literacy: Standard, 0
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+3	Navigation	11-
+3	Paramedic	12-
+3	Security Systems	12-
+3	Streetwise	13-
+3	Survival	11-
+3	Systems Operation	12-
+3	Tactics	12-
+3	Tracking	12-
+3	Transport Familiarities
+(2)	Space Vehicles
+(1)	Other Air Vehicles
+2	Small Arms
+
+100+	Disadvantages
+20	Accidental Change: Energy Blast goes off randomly if END reserve 
+	fills. (14-)
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+10	Distinctive Features: Big black man with tattoo on face.; 
+	Concealability: Concealable, 10; Reaction: Noticed and Recognizable, +0
+20	Hunted: By mutant haters and enemies of the X-Men. (11-); 
+	Capabilities: As Powerful, 10; Non-combat Influence: Extensive, +5; 
+	Geographical Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: 
+	Harsh, 0
+20	Normal Characteristic Maxima
+15	Psych. Lim.: Protects innocents. (Common, Strong)
+15	Psych. Lim.: Humorless. (Very Common, Moderate)
+15	Psych. Lim.: In love with Storm or whoever this week. (Common, Strong)
+10	Reputation: Bad-ass mutant. (11-)
+5	Rivalry: With other touch guys.; Situation: Professional, 5; Position:
+	Equal, +0; Rival: NPC, +0
+10	2d6 Unluck
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 11/4; ED/rED: 33/28
+
+Costs:	Char.:	73	Disad.:	150
+	Powers:	+ 177	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Lucas Bishop
+Other known aliases: None
+Occupation: Adventurer, former police officer in an alternate future.
+Current group affiliation: X-Men
+Past group affiliations: Xavier's Security Enforcers (squad leader)
+Major enemies: Apocalypse, Magneto, the Sentinels.
+First appearance: Uncanny X-Men #282
+Origin:
+Description: Lucas is a muscular 6'6'' tall 275 pound black man with brown
+eyes and hair. He usually wears his hair long and has a beard. He has a
+black M tattooed over his right eye. When he uses his mutant powers his
+eyes sometimes glow red.
+
+Explanation of the conversion: Bishop's Endurance Reserve powers his Energy
+Blast. The special effect of the blast changes with whatever type of
+energy he last stored, he has no control over it. Since there have been
+several accounts of Bishop displaying superhuman strength, I decided to
+give him a power that allows him to channel his Endurance Reserve into
+enhanced Strength as well.
+
+History: The mutant soldier named Lucas Bishop grew to adulthood in a dark
+and desolate world roughly 70 years into Earth's future. Following the
+abolition of mutant slavery, the heirs to the legacy of the X-Men
+established the peacekeeping organization known as Xavier's Security
+Enforcers. Adherents to Professor Charles Xavier's dream for peaceful
+coexistence between Homo sapiens and Homo superior, the agency's founders
+believed mutants could police themselves. In pursuit of time-manipulating
+mutant criminal Trevor Fitzroy, Bishop and his XSE lieutenants traveled
+back to our present.
+
+Stranded in the past, they tracked their mark into the midst of a fray
+between the X-Men and the Sentinels, government-created, mutant-hunting
+androids. Confronted with the legends of his youth, Bishop's first
+reaction was disbelief. He and his compatriots battled the X-Men
+ferociously, seeking to expose what they thought to be an uncanny
+deception. Bishop's troops were slain, and he was badly injured, during
+the deadly clash that ensued. Only through the X-Men's intervention did
+Bishop survive.
+
+Finally coming to terms with his time-tossed condition, Bishop was honored
+when Professor Xavier invited him to join the team whose members he had
+idolized since childhood. Bishop found new purpose with the X-Men,
+standing with the outlaw adventurers in defense of a world inching toward
+the brink of genetic war. Initially uneasy with Bishop's presence, the
+X-Men soon came to realize he was a devoted disciple of Xavier's
+philosophy.
+
+Although a zealous follower of the example set forth by Xavier, Bishop felt
+duty-bound to apprehend Fitzroy and the mutant criminals the convict had
+unleashed upon an unsuspecting world. Even the X-Men's interference proved
+insufficient to prevent him from executing the escapees. The only mutant
+to continuously elude Bishop was Fitzroy, whose temporal abilities enabled
+him to remain one step ahead of his dogged pursuer.
+
+Plagued by reoccurring nightmares of Fitzroy, Bishop resigned from the
+X-Men to dedicate himself once more to the pursuit of his arch-nemesis.
+Drawn by the villain into a possible apocalyptic future, Bishop learned
+Fitzroy had transformed the war-ravaged world to suit his own twisted
+ends, and that he planned to ascend to godhood by becoming one with the
+temporal energies that control all time. Bishop gathered a small mutant
+task force focused on a single goal: quashing Fitzroy's mad scheme.
+
+Bishop defeated Fitzroy before the criminal could complete his mad quest.
+However, the price of victory was great: Bishop's sister, Shard,
+sacrificed her life so that her brother finally could put an end to his
+hated foe. Moments after the sky-shearing battle had been won, Bishop,
+filled to bursting with chronal energy, was ripped from that reality.
+Spiraling through the time stream, he emerged in the present day and
+reunited with the X-Men. A short time later, Bishop and a small band of
+mutants led by the weather-manipulating Storm left the safety of their
+Westchester mansion in search of the diaries of the blind mutant seer
+known as Destiny.
+
+Powers: Lucas has a number of mutant powers. He can absorb and rechannel
+energy. In addition, he can channel stored energy into enhanced strength.
+As a member of the XSE, Bishop received military training and is versed in
+the Shi'ar language.
+
+Lucas wears an armored costume and radio goggles. He often carries a
+variety of conventional and high tech weapons, and has a fondness for
+energy pistols and rifles.
+
+                    Character created by Marvel Comics.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                         Last Updated - July, 2002
+

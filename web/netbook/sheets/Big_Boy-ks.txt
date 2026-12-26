@@ -1,0 +1,146 @@
+Name:  Big Boy
+
+Val	Char	Cost
+13	STR	3
+15	DEX	15
+13	CON	6
+14	BODY	8
+13	INT	3
+11	EGO	2
+10	PRE	
+14	COM	2
+ 5	PD	2
+ 3	ED	
+ 3	SPD	5
+ 6 	REC	
+26	END	
+28	STUN	
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run:  4", Swim:  2", Jump:  2-1/2", Lift: 150 kg
+
+Cost	Powers	END/Roll
+10	25% Physical Damage Reduction
+
+Cost	Skills, Talents, Perks	Roll
+	Martial Arts
+5	Boxing Hook (Offensive Strike), -2 OCV, +1 DCV, STR+4D6, Strike
+4	Boxing Cross (Martial Strike), +2 DCV, STR+2D6, Strike
+4	Boxing Block (Martial Block), +2 OCV, +2 DCV, Block, Abort
+3	Wrestling Take Down (Sacrifice Throw), +2 OCV, +1 DCV, STR; you fall, 
+	opponent falls
+3	Wrestling Hold (Martial Grab), -1 OCV, -1 DCV, Grab, +10 STR for hold 
+	only
+3	Breakfall 11-
+3	Climbing 12-
+3	Combat Driving:  Go-Kart 12-
+3	Computer Programing 12-
+3	Concealment 12-
+3	Conversation 11-
+3	Criminology 12-
+3	Deduction 12-
+3	Electronics 11-
+1	AK:  United States 8-
+4	KS: Go-Kart Racing, Rock Climbing, SCUBA Diving, Skiing 8- each
+3	Mechanics 11-
+3	Oratory 11-
+1	Paramedic 8-
+3	Stealth 12-
+3	Transport Familiarity:  Skis, SCUBA Gear, Small Spacecraft
+5	Perk:  Well-Off
+10	+1 Overall Level
+
+75+	Disadvantages
+10	Distinctive Looks:  Obese, Always Wears Red-Checked Overalls
+10	Reputation 11-:  Spokesman for International Burger Chain
+15	Psych. Limit.:  Must Do The Right Thing, common, strong
+10	Watched 11-:  Shoney Corporation
+ 5	DNPC 11-:  Dolly (girl sidekick), normal, useful skills
+ 5	Professional Rival:  Shoney Bear
+ 4	-2" Running (4" Total)
+ 1	Quirk:  Hamburger Addict
+
+OCV:   5; DCV:   5; ECV:  4; Mental Def.:  0; Phases: 4, 8, 12
+PD/rPD:   5/0  ; ED/rED:   3/0  
+
+Costs:	Char.:	46 	Disad.:	60
+	Powers:	+ 89 	Base:	+ 75
+			Exp.:	+ 
+	Total:	= 135 	Total:	= 135
+
+Source:  "The Adventures of Big Boy," circa 1956, promotional comic book
+
+Background:
+
+Big Boy is the archetypal All-American Boy, following in the footsteps of Jack 
+Armstrong, Terry Lee, and Frank and Joe Hardy.  He's an "A" student as well as 
+a natural athlete, equally capable of building a radio set from scratch or 
+tackling an adult thug.  His duties as spokesman for an international 
+restaurant chain enable him to travel extensively and indulge his passion for 
+extreme sports.
+
+His desire to always do the Right Thing, whatever it happens to be in the given
+circumstances, frequently thrusts him into adventure -- and into conflict with 
+less principled adults.  In the process of promoting events such as blood 
+drives and the Special Olympics, Big Boy has also thwarted smugglers, exposed
+dishonest junior sporting league officials, rescued marooned cosmonauts, and 
+clobbered gangsters attempting to extort money from small businesses.
+
+Dolly has been his best friend since kindergarten and accompanies him on many 
+of his adventures.  Their interactions range from platonic affection to sibling
+rivalry.  Although Big Boy sometimes dismisses her as "just a girl," it is 
+often Dolly who discovers the clue essential to wrapping up a mystery.
+
+Powers and Abilities:
+
+While his physical abilities are well within the norm for adult humans, Big 
+Boy is much stronger and tougher than an average grade-schooler.  His bulk 
+effectively gives him a level of Density Increase and makes him resistant 
+to (non-killing) physical damage.  Big Boy's ability to maintain his grades 
+while adventuring and the swiftness with which he picks up technical skills 
+also indicates above-average intelligence.
+
+I can see Big Boy growing up to become a Doc Savage-variety low-powered 
+Brick With Brains.  For an adult Big Boy (Big Man?), keep his base 
+characteristics within or near normal maximums but add a couple levels of 
+Density Increase to enhance his strength.  He would probably improve and 
+broaden his martial arts, vehicle, and technology skills.  He might also 
+pick up the skill enhancer Traveler and some location knowledges.  After 
+years of ethical disagreements, he may have parted ways with the Corporation 
+and be Hunted.  At the very least, the Corporation would want to smear his 
+reputation.  It's hard to guess where his relationship with Dolly may have 
+gone.  Depending on the GM's preference, she could be still just a friend, 
+an old flame, his wife, his ex-wife, or the Corporate assassin trying to bump 
+him off.
+
+Disadvantages:
+
+Big Boy's squeaky cleanness is both a boon and curse to the Corporation.  
+He's trusted by the public, but he applies the same standards of righteousness
+to his employers as he does to the crooks he's confronted.  A near-scandal 
+involving the actor who portrays Shoney Bear on television commercials was 
+resolved in a tense meeting behind closed doors.  Since then, Big Boy and 
+Shoney Bear have disliked each other, and the Corporation keeps a close -- if 
+covert -- eye on its star spokesman.
+
+Height:    cm (4' 8"), Weight:   kg (187 lbs), Sex:    Male, Race: Caucasian
+
+Appearance: 
+
+Despite his trademark girth, Big Boy is a cheery bundle of energy who loves 
+outdoor individual sports.  He's somewhere between the ages of 8 and 12, has 
+wide blue eyes, and dark brown hair with a cowlick above his forehead.  (He 
+looked like an anime character before anime was cool.)  He always wears a 
+white short-sleeved shirt and red-checked overalls.
+
+Trivia:
+
+"The Adventures of Big Boy" has been written by Manfred Bernhard since its 
+inception.  Issue No. 2 was drawn by Sub-Mariner creator Bill Everett.  In 
+1996, corporate marketing executives decreed that Big Boy slim down to make 
+him fit in with the current fitness craze, although his corpulence has never 
+prevented him from being exceptionally active.  A larger-than-life-sized 
+fiberglass statue of the classic chubby Big Boy can be purchased online for 
+$5,000.  A 12" plastic Big Boy bank costs $10.
+======================
+Hero System write-up by Kevin Scrivner

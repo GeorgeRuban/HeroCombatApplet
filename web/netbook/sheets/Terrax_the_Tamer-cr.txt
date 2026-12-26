@@ -1,0 +1,144 @@
+Name: Terrax the Tamer (Alternate, Chad version)
+
+Val	Char	Cost
+75/100	STR	65
+28	DEX	54
+75	CON	130
+30	BODY	40
+15	INT	5
+35	EGO	50
+35	PRE	25
+8	COM	-1
+50/55	PD	35
+50/55	ED	35
+6	SPD	22
+30	REC	0
+150	END	0
+150	STUN	44
+
+Characteristic Rolls: STR: 24/29-, DEX: 15-, CON: 24-, INT: 12-, EGO: 16-, PER: 12-
+Run: 6", Swim: 2", Jump: 20", Lift: 800 ton/25 kton
+
+Cost	Powers	END/Roll
+127	Cosmic Axe; OAF: -1
+(90)	4d6 Cosmic Axe (HKA) (Total 8d6); Range: 0; Reduced END: Zero, +½	0
+(30)	Elemental Control: Cosmic Engergy Control (30-pt reserve)
+a-60	12d6 Cosmic Energy Emission (Energy Blast); Range: 450; Versus: ED; 
+	Variable Special Effects: Any, +½	9
+b-15	Damage Reduction (Energy, 75% Resistant); Limited Power: Half, -1
+c-30	4d6 Disintigration (RKA); Range: 300	6
+d-30	Force Wall (12 PD/12 ED); Range: 300; Width: 12", +0	6
+15	Elemental Control: Herald of Galactus Powers (15-pt reserve)
+a-35	Damage Resistance (50 PD/50 ED)
+b-23	Density Increase-5 (×32 mass); Mass: 2,624 kg/5,773 lbs; Extra PD: +5;
+	Extra ED: +5; Extra STR: +25; Knockback: -5"; Reduced END: Zero & 
+	Persistent, +1; Always On: -½	0
+c-15	Life Support (total)
+d-15	Faster-Than-Light Travel (1000 LY/Year)
+e-125	Clairsentience: Life Detection (Detect); See: Present, +0; 
+	Dimensions: Current, +0; Range: 1,600,000,000"	14
+18	Detect: Life (+4 to PER); Time Required: Instant, +2; Range: 
+	Ranged, +5
+5	Infrared Vision
+5	Ultraviolet Vision
+125	Earth Control (Multipower) (125-pt reserve)
+m-20	Dustcloud (Darkness) (Normal Sight, Sight, 7" radius); Range: 500; 
+	Personal Immunity: +¼	10
+m-24	12d6 Earthquake (Energy Blast); Range: 0; Versus: PD; Area Effect 
+	(Radius): 12" radius, +1; Increased Area: ×2, +¼; Nonselective 
+	Target: -¼; Personal Immunity: +¼; No Range: -½	13
+m-18	Earth Elementals (Summon) (2 275-point creatures); Range: 0; Summon: 
+	Single Type, +0	9
+m-21	5d6 Entangle (DEF 5); Range: 525; Entangle Stops Sight: Sense Group, 
+	+10; Explosion (Extended Area +1"/DC): +¾	10
+m-12	24" Flight (NC: 48"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 107; Usable By Others: Simultaneous Use, +½; Usable by Others 
+	Number: 1, +0; Usable by Others Number: ½, +-¼; Area Effect 
+	(One-hex): 4 hex(es), +½; Increased Area: ×4, +½; Focus: Obvious 
+	Accessible, -1	5
+m-31	15d6 Ground Wave (Energy Blast); Range: 655; Versus: PD; Area Effect 
+	(One-hex): 2 hex(es), +½; Increased Area: ×2, +¼	13
+
+Cost	Skills, Talents, Perks	Roll
+24	+3 level w/All Combat
+9	+3 level w/Cosmic Axe
+10	+2 level w/HTH Combat
+3	Climbing	15-
+2	Weapon Familiarity (Unarmed Combat & Clubs, Common Melee Weapons)
+7	Navigation	13-
+3	Knowledge Skill: Military Etiquette (Alien Though)	12-
+2	Knowledge Skill: Military Tactics	11-
+22	Brawling
+(4)	Disarm (OCV -1, DCV +1)
+(4)	Kidney Blow (OCV -2, DCV +0, 1d6+1 HKA)
+(4)	Low Blow (OCV -1, DCV +1, 2d6 NND)
+(1)	Martial Arts Weapons; Unarmed Combat: +0; Axes, Maces, Picks: +1
+(4)	Punch (OCV +0, DCV +2, 22d6)
+(5)	Roundhouse (OCV -2, DCV +1, 24d6)
+3	Astrogation	12-
+2	Astronomy	11-
+
+100+	Disadvantages
+20	Distinctive Features: Alien Stone Being with bad Attitude.; 
+	Concealability: Concealable, 10; Reaction: Extreme, +10
+10	Enraged: If Tricked or thwarted (11-, 11-); Circumstances: Common, +10
+20	Greedy (Very Common, Strong)
+15	Arrogant, Spoiled, and Confrontational (Common, Strong)
+10	Vengeful (Uncommon, Strong)
+20	Overconfidence (Very Common, Strong)
+15	Reputation: Former Herald of Galactus (11-, Extreme)
+10	Public Identity: Tyos the Terrible
+10	Rivalry: Other Heralds of Galactus; Situation: Professional, 5; 
+	Position: Equal, +0; Rival: PC, +5
+10	Hunted: Morg (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: New Warriors (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+975	Villain Bonus
+
+OCV: 9; DCV: 9; ECV: 12; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 55/50; ED/rED: 55/50
+
+Costs:	Char.:	504	Disad.:	1125
+	Powers:	+ 721	Base:	+ 100
+	Total:	= 1225	Total:	= 1225
+
+Appearance: Hair: Stone Gray, Eyes: White (No Pupils)
+Terrax looks like an oversized dwarf. He is thick limbed, strong, has a beard 
+but no hair, and his skin has a stone like quality in look and feel. He wears 
+a blue tabbard with metallic red trim, including shoulder armor, and 
+guantlets. His boots are red with yellow braces at the top and he wears a 
+yellow belt.
+
+Background: Terrax began his life as Tyros the Terrible. He was the absolute 
+dictator of a far off world known as Terran. He longed for nothing more than 
+what he had and was content. Then Galactus found him. In need of a new 
+Herald, Galactus sent the Fantastic Four to Terran to subdue the monarch. 
+Then he gave Tyros the power cosmic. Tyros' area of control was the earth 
+and stone. Dubbed Terrax the Tamer by his new lord and master, Tyros began 
+his rocky and short career as a Herald. Willful from the beginning, Terrax 
+eventually made such as nusiance of himself that Galactus terminated his 
+service (the hard way). Terrax's body was found by Dr. Doom who used him in 
+his own diabolical way. This resulted in his apparent death. Terrax was 
+reformed and by Genetech on at least two occasions and then left to the 
+stars. He joined the Silver Surfer and other former Heralds of Galactus 
+against Morg, the current holder of the title. Morg's use of a cosmic axe 
+upset Terrax as he felt that the new Herald was stealing his schtick. In the 
+end Galactus removed some of Morg's power and then Terrax defeated him in 
+combat and slew him. He took Morg's Axe to replace his own. 
+
+Even more recently, Terrax found a planet where a statue of a being that bore 
+a striking resemblance to himself marked the grave of the "Stone God" 
+Malkeoth. Entering the tomb, Terrax battled a ghostly shade of the dead God 
+and absorbed his power. Primmed and easily a match for his rival Norin Radd, 
+the Silver Surfer, Terrax is now flying about the universe, picking fights 
+and taking anything that strikes his fancy.
+
+============================
+Hero System writeup by Chad Riley
+
+Height: 199cm (6'6"), Weight: 82/2624kg (180 lbs/5,773 lbs), Sex: Male, Age: 75, Race: Terran/Herald of Galactus
+
+

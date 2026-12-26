@@ -1,0 +1,68 @@
+Name: Flatman
+
+Val	Char	Cost
+10	STR	0
+15	DEX	15
+25	CON	30
+15	BODY	10
+20	INT	10
+11	EGO	2
+13	PRE	3
+12	COM	1
+10	PD	8
+10	ED	5
+4	SPD	15
+10	REC	6
+80	END	15
+40	STUN	7
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 14-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+30	Elemental Control: Elastic Body (30-pt reserve)
+a-20	Desolidification: Mallable Flat Body; Cannot Move through Solid 
+	Objects: -½; Reduced END: Zero, +½	0
+b-45	Stretching (10", NC: 20); Non-Combat Multiplier: ×2, +0; Reduced END: 
+	Zero, +½	0
+c-31	Missile Deflection (Bullets, At Attacker, OCV 8); Deflect Attacks: 
+	Adjacent, +½; Deflection Bonus: 3, 6; OCV: 8
+d-30	Damage Reduction (Physical, 75% Resistant)
+e-12	+40 STR: Entrapment; Doesn't Affect Figured: -½; Limited Power: Only 
+	for Grabs/Holds - doesn't do damage: -1; Reduced END: Zero, +½	0
+20	Knockback Resistance (-10")
+12	Hand-To-Hand Attack: Big Fist Attack (4d6, Total 6d6); Range: 0	1
+5	Damage Resistance (5 PD/5 ED)
+
+Cost	Skills, Talents, Perks	Roll
+3	Deduction	13-
+9	Forensic Medicine	16-
+3	Paramedic	13-
+3	Systems Operation	13-
+1	Biochemistry	11-
+2	Biology	13-
+1	Genetics	11-
+2	Medicine	13-
+1	Pharmacology	11-
+2	Science: Chemistry	13-
+1	Science: Mathematics	11-
+3	Scientist
+
+100+	Disadvantages
+15	Distinctive Features: Flat, Man; Concealability: Concealable, 10; 
+	Reaction: Always noticed & major reaction, +5
+15	Secret Identity: Dr Ventura
+10	Flat (Frequently, Slightly)
+20	Code Against Killing (Common, Total)
+10	Responsible, self sacrificing (Common, Moderate)
+5	Reputation: Second Stringer Hero (8-)
+188	Flat Bonus
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 10/5; ED/rED: 10/5
+
+Costs:	Char.:	127	Disad.:	263
+	Powers:	+ 236	Base:	+ 100
+	Total:	= 363	Total:	= 363
+
+

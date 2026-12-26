@@ -1,0 +1,89 @@
+Name: Man of War
+
+Val	Char	Cost
+50 	STR 	40 
+26 	DEX 	48 
+25 	CON 	30 
+20 	BODY 	20 
+13 	INT	 3 
+14 	EGO	 8 
+25 	PRE 	15 
+12 	COM	 1 
+15 	PD	 5 
+10 	ED	 5 
+ 5 	SPD 	14 
+15 	REC	 - 
+50 	END	 - 
+58 	STUN	 - 
+
+Characteristic Rolls: STR: 19-, DEX: 14-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 10", Lift: 25 ton
+
+Cost	Powers	END/Roll
+11 	1d6 EHKA (flaming sword) Armor Piercing, requires OAF (any) sword 
+15 	+3 in HTH 
+ 7 	+10 PRE for leadership only 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Acrobatics 14-
+ 3	Oratory 14- 
+ 3 	Breakfall 14-
+ 3	Climbing 14- 
+ 4 	Tactics 13-
+ 4	Combat Pilot 14- 
+ 2 	KS: Astronomy 11- 
+
+100+	Disadvantages
+15 	Secret ID: Clay Carter 
+10 	Hunted: Fracas (cyborg brother) 8- 
+10 	Reputation: Leader of Protectors 11- 
+ 5 	Rivalry: Ferret 
+ 5 	Rivalry: Amazing Man 
+15 	Psych: Patriotic, but disillusioned 
+15 	Psych: Protective of Innocents 
+15 	Psych: Driven by Justice 
+ 5 	Psych: Falling in love with Marcia Beckworth (the new Nightmask) 
+55	Protectors Package
+        (25)  Hunted: Minions of the Great Question (11-); Capabilities: More
+              Powerful, 15; Non-combat Influence: Extensive, +5; Geographical
+              Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+        (15)  Watched: U. S. Government (14-); Capabilities: More Powerful, 
+              15; Non-combat Influence: Extensive, +5; Geographical Area: 
+              Unlimited, -0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+        (15)  Reputation: Public fully aware or no-kill clause (14-)
+
+OCV: 9; DCV: 9; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 15/0; ED/rED: 10/0
+
+Costs:	Char.:	189   	Disad.:	150
+	Powers:	+  79	Base:	+ 100
+			Exp.:	+ 18
+	Total:	= 268	Total:	= 268
+
+Background: "Clay Carter was a college student when the American Embassy in 
+Tehran was seized and its occupants taken hostage. Spurred by his loathing 
+for this action against the United States, he looked for some way whereby he 
+could serve his country. Amazingly, he was seemingly visited by the spirit of 
+the ancient Roman god of war, Mars. Mars imbued Carter with powers that were 
+derived from the planets. Armed with these newfound abilities, Carter assumed 
+the guise of Man of War. Whether or not this visit actually occurred has 
+never been established. Clay Carter swears to this day that it is the truth, 
+and as a result of the incident, he has become an amateur astronomer in order 
+to study the planets from which his powers supposedly derive."
+                                                  - Protectors Handbook
+
+Shortly after he gained his powers, his brother (driven by the need to get 
+out of Clay's shadow) went to Cuba to assist in the revolution that occurred 
+shortly after Castro's mysterious assassination. His brother was presumed 
+dead in an explosion, but was rebuilt by the Kill Corps (see Ferret and 
+Toxin) to be an agent of theirs. The recent fight between the two brothers 
+has shaken Clay's patriotism. Also, he has yet to learn any of his powers 
+aside from physical prowess and the flaming sword.
+
+
+
+Writer's Notes:  No package deal bonus was taken, since I feel those should 
+only be for Heroic level characters.
+
+===============================================================================
+Character write-up by by Dave Van Domelen (dvandom@magnus.acs.ohio-state.edu)

@@ -1,0 +1,137 @@
+Name: Photon
+
+Val	Char	Cost
+10	STR	0
+18	DEX	24
+18	CON	16
+10	BODY	0
+13	INT	3
+10	EGO	0
+13	PRE	3
+16	COM	3
+6	PD	4
+6	ED	2
+4	SPD	12
+6	REC	0
+36	END	0
+24	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+45	Elemental Control: Electromagnetic spectrum control. (45-pt reserve)
+a-45	Desolidification; Vulnerability: Drains, Transfers and Transforms.; 
+	Armor Piercing: 1, +½; Reduced END: Zero, +½; Variable Special 
+	Effects (Electromagnetic spectrum.): +¼	0
+b-118	11d6 Energy Blast; Range: 960; Versus: ED; No Knockback: -¼; Useabl 
+	while desol.: +2; Reduced END: Half, +¼; Variable Special Effects 
+	(Electromagnetic spectrum.): +¼	9
+c-76	21" Flight (NC: 84000"); Non-Combat Multiplier: ×4000, +55; 
+	Non-Combat (MPH): 124,992; Reduced END: Half, +¼	2
+
+16	Life Support; Linked (to Desol.): -½
+(7)	Need Not Breathe; Linked (to Desol.): -½
+(3)	Doesn't Eat, Excrete or Sleep; Linked (to Desol.): -½
+(2)	Life Support: High Pressure/Vacuum; Linked (to Desol.): -½
+(2)	Life Support: High Radiation; Linked (to Desol.): -½
+(2)	Life Support: Intense Heat/Cold; Linked (to Desol.): -½
+
+27	Multipower (40-pt reserve); Concentrate: Throughout & ½ DCV, -½
+u-2	Images (Normal Sight, Sight, 1" radius); Range: 0; Observer PER 
+	Penalty: 0, +0; Special Effect: Light; Multipower: Fixed Slot; Limited
+	Power: Only to make duplicates of herself.: -½; No Range: -½; Area 
+	Effect (Radius): 2" radius, +1; Concentrate: Throughout & ½ DCV, -½	4
+u-1	Faster-Than-Light Travel (1 LY/Year); Multipower: Fixed Slot; 
+	Concentrate: Throughout & ½ DCV, -½
+
+8	Armor: UMF costume. (4 PD/4 ED); OIF: -½
+2	Radio Listen and Transmit: Avengers ID card.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Bureaucratics	12-
+3	Criminology	12-
+3	Deduction	12-
+3	Federal/National Police Powers
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Strike (OCV +0, DCV +2, 4d6)
+3	Martial Throw (OCV +0, DCV +1, 2d6+v/5)
+3	Navigation	11-
+2	Professional Skill: Policeman	11-
+3	Streetwise	12-
+2	Small Arms
+3	Transport Familiarities
+(2)	Air Vehicles
+(1)	Boats
+
+100+	Disadvantages
+10	DNPC: Family (Normal, 8-); Skills: Normal, +0
+5	Distinctive Features: Wears a black and white costume.; 
+	Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+20	Hunted: By various enemies of the Avengers. (11-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+10	Reputation: Powerful hero. (11-)
+15	Secret Identity: Monica Rambeau
+10	2d6 Unluck
+20	Vulnerability: to Drain, Surpress and Transfer. (2× Effect); Attack: 
+	Common, +10
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 10/4; ED/rED: 10/4
+
+Costs:	Char.:	67	Disad.:	125
+	Powers:	+ 376	Base:	+ 100
+			Exp.:	+ 218
+	Total:	= 443	Total:	= 443
+
+Real name: Monica Rambeau
+Other known aliases: Captain Marvel II, Daystar.
+Occupation: Hero and adventurer, former harbor patrol officer and shipping
+company executive.
+Current group affiliation: Reserve member of the Avengers.
+Past group affiliations: Avengers, Secret Wars Heroes, Queen's Vengeance.
+Major enemies: Nebula, Dracula, Moonstone II, Wrecking Crew.
+First appearance: Amazing Spider-Man Annual #16
+Origin: Amazing Spider-Man Annual #16
+Description: Monica is an athletic black woman standing 5'10'' tall and
+weighing 130 lbs. She has brown eyes and black hair.
+
+
+History: Monica was a harbor patrol officer who gained superhuman powers
+when exposed to extradimensional energies while battling Ernesto Ramirez
+(Amazing Spider-Man Annual #16).
+
+She took the heroic name of Captain Marvel II and became an Avengers
+trainee (Avengers #227) and then was granted full Avengers status
+(Avengers #231).
+
+Captain Marvel II was among the super heroes of earth who were transported
+to Battleworld by the Beyonder (Marvel Super Heroes Secret Wars #1-12).
+
+Captain Marvel II changed her name to Photon when Genis, the son of the
+first Captain Marvel, wanted use that identity.
+
+Photon was among the members of the Avengers who were
+captured by Morgan LeFay and mind controlled into becoming her personal
+guard, the Queen's Vengeance. While under her control Monica went by the
+name Daystar (Avengers III #2-3).
+
+Photon was among the reserve Avengers who responded to Quasar III's call
+for assistance in investigating the destruction of a Rigelian outpost
+world. She traveled with Thor and Moondragon to the outpost world and met
+up with Tigra and Starfox, where they found the only survivor to be the
+wounded Jack of Hearts. Together they fought a Servator of the Infinities
+(Avengers Infinity #1).
+
+Powers: Monica has the ability to transform her body into a any type of
+electromagnetic energy she can imagine. In her energy form she can fly and
+is immaterial. She can fire bolts of energy of any type the she can turn
+into, in both human and energy form.
+
+                    Character created by Marvel Comics. 
+         Page setup by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - November, 2001
+

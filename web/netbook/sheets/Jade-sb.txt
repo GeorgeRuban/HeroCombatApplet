@@ -1,0 +1,62 @@
+Name: Jade (Jennie Lynn Hayden)
+
+Val	Char	Cost		
+15	STR	5
+20	DEX	30
+18	CON	16
+10	BOD	-
+18	INT	8
+17	EGO	14
+18	PRE	8
+22	COM	6
+8	PD	5
+8	ED	4
+4	SPD	10
+7	REC	-
+36	END	-
+27	STN	-
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200 kg
+
+Cost	Powers	END/Roll
+38	Elemental Contol: Green Magic Energy 75pts
+30	10d6 Energy Blast vs Pd 0 End, not vs Plant Matter (-1/4)
+30	5d6 Entangle, 0 End, not vs Plant Matter (-1/4)
+30	25/25 Forcefield, 0 End not vs Plant Matter (-1/4)
+38	25" Flight, 0 End
+	
+176	80pt Cosmic Power Pool Not vs Plant Matter (-1/4)
+
+5	Mind Link w/Obsidian
+	
+Cost	Skills, Talents, Perks	Roll
+3	Acting 11-
+20	+4 w/Elemental Control
+
+100+	Disadvantages
+20	Psych: Code vs Killing (Common, total)
+10	Distinctive Features: Green Skin (Major Effort to Conceal, Recognizable)
+5	Crush: Henry
+15	Psych: Protective towards Todd (Common, Strong)
+15	Psych: Seeks attention/fame (Common, Strong)
+15	Psych: Non-aggressive (Common, Strong)
+296	Bonus
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 33/25; ED/rED: 33/25
+
+Costs:	Char.:	106   	Disad.:	376
+	Powers:	+ 370	Base:	+ 100
+	Total:	= 476	Total:	= 476
+
+Background: The daughter of Golden Age Green Lantern.
+
+Although she could do almost anything with her Power Pool she usually uses it 
+to increase the power of her forcefield, or of whatever attack she happens to 
+be using.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

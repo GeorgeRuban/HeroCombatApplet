@@ -1,0 +1,109 @@
+Name: Black Canary
+
+Val	Char	Cost
+20	STR	10
+29	DEX	57
+18	CON	16
+12	BODY	4
+20	INT	10
+14	EGO	8
+18	PRE	8
+26	COM	8
+8	PD	4
+8	ED	4
+7	SPD	31
+8	REC	0
+36	END	0
+31	STUN	0
+
+Characteristic Rolls: STR: 13-, DEX: 15-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6/7", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+93	8d6 Energy Blast; Range: 0; Versus: ED; No Normal Defense (flash def vs 
+	hearing or hard ear cover): +1; Reduced END: Zero, +½; Area Effect 
+	(Cone): 20" long, +1; No Range: -½	0
+7	Flash Defense (Hearing, 5 pts); Area Effect (Cone): 4" long, +1; 
+	Increased Area: ×4, +½; Reduced END: Zero, +½; Linked to NND: -½; No 
+	Range: -½
+17	2d6 Energy Blast (Does Body); Range: 0; Versus: ED; No Normal Defense 
+	(flash def vs hearing or hard ear cover): +1; Reduced END: Zero, +½; 
+	Area Effect (Cone): 5" long, +1; No Range: -½; Linked to larger 
+	NND: -½	0
+2	Running (+1", 7", NC: 14"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 5	1
+
+Cost	Skills, Talents, Perks	Roll
+3	Professional Skill: Florist	13-
+3	Concealment	13-
+3	Criminology	13-
+3	Deduction	13-
+3	Breakfall	15-
+3	Climbing	15-
+3	Stealth	15-
+3	Conversation	13-
+3	Interrogation	13-
+3	Streetwise	13-
+45	Martial Arts
+(16)	+4 DC for Martial Attacks
+(4)	Punch (OCV +0, DCV +2, 10d6)
+(5)	Jab (OCV +1, DCV +3, 8d6)
+(4)	Escape (OCV +0, DCV +0, STR 55)
+(5)	Kick (OCV -2, DCV +1, 12d6)
+(4)	Block (OCV +2, DCV +2)
+(3)	Throw (OCV +0, DCV +1, 8d6+v/5)
+(4)	Dodge (OCV --, DCV +5)
+24	+3 level w/All Combat
+
+OCV: 10; DCV: 10; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	160	Disad.:	0
+	Powers:	+ 218	Base:	+ 100
+	Total:	= 378	Total:	= 100
+
+Background: Alter Ego: Dinah Laurel Lance 
+Occupation: Crime Fighter. Formerly a Florist. Formerly a fashon designer. 
+Marital Status: Single. Craig Windrow (ex-husband/divorced) 
+Known Relatives: Dinah Drake Lance/ nickname: "Diana" (Mother-deceased), 
+    Larry Lance (father-deceased), Richard Drake (grandfather-deceased)
+Group Affiliations: Justice Society of America (Active); Oracle (Primary 
+    Field Agent); Justice League of America (Reserve - former founding member
+    of the Justice League of America); Justice League International 
+    (disbanded) 
+Base of Operations: Worldwide. Currently lives in Gotham City. Formerly of 
+    Seattle. Formerly of Star City. 
+Current Status: Active. 
+
+Height: 162cm (5'4"), Weight: 52kg (114 lbs), Sex: Female
+Appearance: Eyes: Blue-Grey 
+Hair: Natural Brunette. Dyed blonde. (Formerly used to wear blond wigs) 
+
+First Appearance (of original Black Canary - Historical): Flash Comics #86
+   (August, 1947) 
+Modern First Appearance: Justice League of America #75 (November, 1969) 
+Retconned as Black Canary II: Detective Comics #554 (September, 1985) 
+
+HISTORY 
+
+Dinah Laurel Lance was the daughter of Gotham City detective Larry Lance and 
+Dinah Drake Lance. Her father had worked with her grandfather... police 
+detective Richard Drake. Her mother was a former member of the Justice Society
+of America who fought crime as the original Golden Age Black Canary in the 
+late 1940s and 1950s.
+
+SPECIAL POWERS AND WEAPONS 
+
+Dinah was born with the ability to produce a Sonic Scream that can cause 
+physical damage to others. She was born with an extra ligaments in her throat 
+that was activated by her metagene. She is a superb athlete, acrobat, and 
+detective. Black Canary is also an expert at various Martial Arts. 
+
+=======================================
+This character write-up created to fit the scope of E. Davis's 'The Justice 
+League of Alabama' campaign and does not necessarily represent an accurate 
+reflection of the character as portrayed in the comics.
+
+Character write-up by Elliott Davis <Egyptoid@aol.com>
+
+

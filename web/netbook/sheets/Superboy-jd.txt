@@ -1,0 +1,124 @@
+Name: Superboy
+
+Val	Char	Cost
+15	STR	5
+13	DEX	9
+15	CON	10
+12	BODY	4
+13	INT	3
+15	EGO	10
+15	PRE	5
+16	COM	3
+6	PD	3
+6	ED	3
+5	SPD	27
+10	REC	8
+30	END	0
+28	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+36	Elemental Control - Tactile TK (36-pt reserve)
+a-36	Force Field (25 PD/11 ED); Reduced END: Zero & Persistent, +1	0
+b-45	30" Flight (NC: 120"); Non-Combat Multiplier: ×4, +5; Non-Combat 
+        (MPH): 223; Reduced END: Half, +¼	3
+c-54	Telekinesis (STR 63); Range: 0; Manipulation: Coarse, +0; Reduced END:
+        Half, +¼; No Range: -½	4
+d-53	5d6 Killing Attack (RKA); Range: 0; Reduced END: Half, +¼; No 
+        Range: -½; Only vs. "rigid" object: Half, -1; Area Effect (Any 
+        Area): 9 hexes, +1	7
+e-54	6d6 Energy Blast - Shockwave; Range: 450; Versus: ED; Explosion 
+        (Extended Area +1"/DC): +¾; Reduced END: Half, +¼; Hole in the Middle:
+        Fixed Size, +¼; Double Knockback: +¾	4
+f-26	Force Wall (15 PD/9 ED); Range: 0; Width: 15", +0; Reduced END: Half, 
+        +¼; No Range: -½	3
+g-39	Missile Deflection (All Ranged Attacks, None, OCV 19); Deflect 
+        Attacks: Adjacent, +½; Deflection Bonus: 15, 30; OCV: 19
+5	Regeneration (1 BODY/5 hours); Regenerate: Standard, +0
+
+Cost	Skills, Talents, Perks	Roll
+3	Contact - Superman; Usefulness: Very, +1	11-
+2	Contact - Young Justice; Usefulness: Normal, +0	11-
+2	Contact - Robin (of 'Batman and' fame); Usefulness: Very, +1	8-
+3	Contact - Project CADMUS; Usefulness: Very, +1	11-
+1	Contact - Steel; Usefulness: Normal, +0	8-
+2	Contact - Sam Makoa, head of Honolulu S.C.U.; Usefulness: Very, +1	8-
+20	Comic Book Martial Arts
+(4)	Punch (OCV +0, DCV +2, 5d6)
+(5)	Kick (OCV -2, DCV +1, 7d6)
+(4)	Block (OCV +2, DCV +2
+(3)	Throw (OCV +0, DCV +1, 3d6+v/5)
+(4)	Dodge (OCV --, DCV +5
+2	City Knowledge: Metropolis	11-
+2	City Knowledge - Honalulu	11-
+2	Area Knowledge - CADMUS	11-
+1	Language - Kryptonian (Basic Conv.); Literacy: Standard, 0
+
+100+	Disadvantages
+15	Secret Identity - Carl Krummet
+15	Susceptibility to (of all things) Kryptonite (3d6 STUN/Minute); 
+        Condition: Uncommon, +5
+5	Psych: Graduated from the Han Solo school of action without thought 
+        (Uncommon, Moderate)
+10	Psych: Thinks he's irresitable to women (Uncommon, Strong)
+20	Psych: Code Against Killing (Common, Total)
+15	Psych: Overconfidence (Very Common, Moderate)
+10	Phys: Arrested aging (Frequently, Slightly)
+15	Hunted by Black Zero (a Hypertime duplicate) (8-); Capabilities: More 
+        Powerful, 15; Non-combat Influence: None, +0; Geographical Area: 
+        Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Hunted by Knockout (jilted ex-girlfiend sorta) (8-); Capabilities: As 
+        Powerful, 10; Non-combat Influence: None, +0; Geographical Area: 
+        Unlimited, -0; Actions: Hunting, ×1; Punishment: Mild, -5
+10	Watched by JLA / Red Tornado (8-); Capabilities: More Powerful, 15; 
+        Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+        Only Watching: ×½; Punishment: Harsh, 0
+10	Watched by DOE (8-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+5	Watched by Mack Harlin, Ilupani High School truant officer (8-); 
+        Capabilities: Less Powerful, 5; Non-combat Influence: Extensive, +5; 
+        Geographical Area: Unlimited, -0; Only Watching: ×½; Punishment: 
+        Harsh, 0
+5	Dependent NPC  -Tana Moon (girlfriend) (Normal, 8-); Skills: Useful, -5
+15	Reputation - Wears the 'S' (14-)
+5	Vulnerability - PRE attacks and related skills from attractive 
+        women (1½× Effect); Attack: Uncommon, +5
+
+OCV: 4; DCV: 4; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 31/25; ED/rED: 17/11
+
+Costs:	Char.:	90	Disad.:	160
+	Powers:	+ 388	Base:	+ 100
+			Exp.:	+ 218
+	Total:	= 478	Total:	= 478
+
+Background: Superboy was one of the four costumed figures who claimed to be 
+Superman after the Man of Steel had been killed by the creature known as 
+Doomsday. Believing himself to be a clone of Superman, Superboy escaped from 
+Project Cadmus with the help of the Newsboy Legion and attempted to pick up 
+where Superman had left off. The Metropolis Kid did his best to protect his 
+adopted city, until the real Superman returned. 
+
+Superman, allied with Superboy, Supergirl, Green Lantern, Steel, and the 
+Eradicator (the last two of whom also having claimed to be the Man of Steel), 
+destroyed Engine City, a massive device of destruction, formed from in the 
+wreckage of Coast City. Superboy finest hour came when he saved Metropolis 
+from destruction at the hands of Mongul and the Cyborg Superman (Hank 
+Henshaw), when a missle launched from Engine City was to strike Metropolis. 
+Shortly thereafter, Superboy learned that he was not, in fact, a clone of 
+Superman, but of the director of the Cadmus Project, Paul Westfield. 
+
+Height: 171cm (5'7"), Weight: 59kg (130 lbs), Sex: Female, Age: 1, 
+Race: Human clone
+
+Appearance: Black hair, blue eyes.  Wears a derivative of Superman's costume 
+with a black leather kacket over it (no cape) and miroed sunglasses.
+
+======================================
+Character write-up by John Desmarais <john.desmarais@attglobal.net>.  
+Character copywrite and trademark DC Comics.
+
+

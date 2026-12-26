@@ -1,0 +1,127 @@
+Name: Blade
+
+Val	Char	Cost
+23	STR	13
+23	DEX	39
+23	CON	26
+12	BODY	 4
+13	INT	 3
+18	EGO	16
+18	PRE	 8
+12	COM	 1
+ 8	PD	 3
+ 8	ED	 3
+ 5	SPD	17
+10	REC	 0
+46	END	 0
+36	STUN	 0
+
+Characteristic Rolls: STR: 14-, DEX: 14-, CON: 14-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 5", Lift: 606kg
+
+Cost	Powers	END/Roll
+ 5	+0 Detect,make into sense,Desc: Vampires	
+ 8	25% Damage Reduction (PD),Not vs. silver.(-1/4)	
+ 5	9 Mental Defense	
+ 5	5 Power Defense	
+ 5	Range,Detect	
+ 6	1 BODY Regen,recovery rate: per hour	
+
+ 8	4/4 Armor,OIF(-1/2)	
+
+22	MP (45),OAF(-1)	
+ 1-u    2" Change Environment,Desc: UV light.,0 END Persistent(+1)    0
+ 1-u    9D6 EB,"Anti-vampire chemical explosives.",13-16 Charges(0), Only vs. 
+	vampires.(-3/4)	    0
+ 2-u    9D6 EB,"Silver pellet shotgun.",7-8 Charges(-1/2)     0
+ 2-u    2D6 HKA,"Sword",vs physical defense,No Knockback(-1/4),0 END(+1/2)   0
+ 1-u    1D6 RKA,"Silver knives.",vs physical defense,13-16 Charges (+1/2),
+	recoverable	  0
+ 1-u    1D6 RKA,"Silver bullet guns.",vs physical defense,17-32 
+	Charges(+1/4)	  0
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Acrobatics 14-	
+ 3	Breakfall 14-	
+ 4	Fast Strike	
+ 3	Interrogation 13-	
+ 3	KS: Vampire lore. 12-,(INT based)	
+ 1	Lang: Russian	
+ 4	Martial Dodge	
+ 3	Martial Throw	
+ 3	Stealth 14-	
+ 3	Streetwise 13-	
+ 3	Survival 11-	
+ 3	Tracking 12-	
+ 6	WF,Common Melee,Common Missile,Small Arms	
+ 3	Weaponsmith 11-	
+
+100+	Disadvantages
+15	Berserk,"When he goes without serum for days.",uncommon, occur 14-,
+	recover 14-
+ 5	DNPC,"Doctor",normal,useful skills,appear 8-
+10	Distinctive,"Adept",easily concealable,major
+10	Hunted,"by authorities.",less powerful,non-combat influence,harsh,
+	appear 8-
+10	Hunted,"by vampires.",as powerful,harsh,appear 8-
+15	Psych Lim,"Overconfident",common,strong
+15	Psych Lim,"In love with girlfriend.",common,strong
+20	Psych Lim,"Hates vampires.",common,total
+10	Rep,"Daywalker and vampire hunter.",occur 8-,extreme reputation
+10	Unluck,2D6
+
+OCV: 8; DCV: 8; ECV: 6; Mental Def.: 9; Phases: 3, 5, 8, 10, 12
+PD/rPD: 12/4; ED/rED: 12/4  
+
+Costs:	Char.:	133   	Disad.:	120
+	Powers:	+ 117  	Base:	+ 100
+			Exp.:	+ 30
+	Total:	= 250  	Total:	= 250
+
+
+''You better wake up. The world you live in is nothing but a sugarcoated
+topping! There is another world beneath it, and if you want to survive it
+you better learn how to pull the trigger!'' - Blade
+
+Real name: Eric (last name unrevealed)
+Other known aliases: Daywalker
+Occupation: Vigilante
+Current group affiliation: None
+Past group affiliations: None
+Major enemies: Vampires of the world.
+First appearance: Blade
+Origin: Blade
+Description: Blade is an athletic black man standing 6'2'' tall and
+weighing 180 lbs. He has brown eyes and black hair.
+
+Explanation of the conversion: The Berserk Blade has is more of a
+bloodlust. If he goes without his serum for over a day he starts to crave
+human blood, and will eventually attack innocent people to get it.
+
+History: Blade's mother was bitten and killed by the vampire Deacon Frost
+when she was pregnant with him. Although she died the doctors were able to
+save the baby. The vampire enzymes that had entered into the mother had
+filtered into the baby's blood causing a bizarre mutation to occure. As
+the boy grew up he displayed vampire-like qualities, but was not a true
+vampire. He healed quickly, craved blood and had enhanced physical
+abilities, but was not immortal nor was he hurt by sunlight. The boy
+eventually ran away and grew up wild on the streets where he was found by
+a man named Abraham Whistler, who hunted vampires. Abraham was able to
+learn what happened to the boy and raised him as a son and naming him
+Blade. Abraham treated the boy's condition as best he could, trying to
+surpress his vampire side. As Blade grew up he took on the role as vampire
+hunter and Abraham made weapons for him in his battle.
+
+Blade eventually saved Doctor Karen Jensen from a vampire attack. She aided
+in treating his condition after Abraham was killed by vampires. Now the
+two of their wage a never ending war against vampires around the world.
+
+Powers: Blade heals more quickly then normal with almost no scarring. He is
+faster and stronger then a normal human being. He is resistant to mind
+control and transformation into a vampire. He has developed an uncanny
+skill to tell if someone is a vampire on sight no matter how they try to
+hide it. He is a highly skilled fighter.
+
+			Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+			    Last Updated - March, 2001

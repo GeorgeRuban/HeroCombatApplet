@@ -1,0 +1,109 @@
+                          Ultraman for Champions
+
+Real name: Shin Hayata/Ultraman
+Other known aliases: Utra
+Occupation: Hero and investigator.
+Current group affiliation: Science Patrol
+Past group affiliations:
+Major enemies: The Baltans
+First appearance: Ultra Operation #1 (aka Ultraman vs. Bemlar)
+Origin: Ultra Operation #1 (aka Ultraman vs. Bemlar)
+Description: Hayata is a physically fit Japanese man who wears an orange
+Science Patrol uniform and white helmet. As Ultraman he is 100 feet tall,
+and is silver with red trim.
+
+Characteristics
+
+13/78     STR      3
+   20     DEX     30
+   18     CON     16
+10/23     BODY     0
+   13     INT      3
+   14     EGO      8
+13/23     PRE      3
+   14     COM      2
+    4     PD       1
+    4     ED       0
+    4     SPD     10
+    8     REC      2
+   36     END      0
+26/39     STUN     0
+Characteristics Cost: 78
+
+Powers, Skills and Equipment
+
+25     EC (31),"Ultraman powers!",IIF(-1/4)     
+10a)   5" Flight,x4K Non-Combat,Incantation(-1/4),Gestures(-1/4),x3     
+        Increased End Cost(-1),Linked(-1/2),"to Growth."            3
+17b)   13 LVLS Growth (stats already included),1 Charges(-3/4),     
+        continuing,duration: 5 minutes                              0
+13c)   14/14 Armor,1 Charges(-3/4),continuing,duration: 5 minutes,     
+        Linked(-1/2),"to Growth.",x2 Hardened(+1/2)     
+69d)   15D6 EB,Gestures(-1/4),9-12 Charges(-1/4),Only In Hero ID     
+        (-1/4),No Knockback(-1/4),+1/2 Variable Advantage(+1 1/2)   0
+ 2     Instant Change,IIF(-1/4),Gestures(-1/4),1 Charges(-3/4),     
+        continuing,duration: 5 minutes     
+ 9     Life Support,doesn't breathe,safe in vacuum/pressure,safe in     
+        radiation,safe in heat/cold,immune to disease,IIF(-1/4),1     
+        Charges(-3/4),continuing,duration: 5 minutes,Linked(-1/2),     
+        "to Growth."     
+ 4     +10 PRE,IIF(-1/4),1 Charges(-3/4),continuing,duration: 5     
+        minutes,Linked(-1/2),"to Growth."     
+ 3     Combat Piloting 13-     
+ 3     Grappling Throw     
+ 4     Martial Escape     
+ 5     Off Strike     
+ 3     Systems Operation 12-     
+ 2     TF,Boats,Small Spaceships     
+ 1     WF,Pistols     
+ 2     Radio XMIT/REC,"Radio pin.",OAF(-1)     
+Powers Cost: 172
+
+Disadvantages
+
+Base Points: 100
+15     Distinctive,"Silver space giant.",easily concealable,extreme
+20     DNPC,"People of Japan.",normal,appear 14-
+15     Hunted,"By various space monsters.",as powerful,harsh,appear
+        11-
+10     Psych Lim,"Joker.",common,moderate
+15     Psych Lim,"Secretive about powers.",very common,moderate
+15     Psych Lim,"Overconfident",common,strong
+20     Rep,"Ultra hero.",occur 14-,extreme reputation
+ 5     Rivalry,"Members of the Science Patrol.",professional
+15     Secret ID,"Hayata"
+10     Unluck,2D6
+10     Watched,"by Captain Mura.",as powerful,non-combat influence,
+        harsh,appear 11-
+Disadvantages Total: 150
+
+Experience Spent: 0
+Total Points: 250
+
+Explanation of the conversion: Hayata is a skilled normal with the ability
+to use his Beta Capsule to turn into Ultraman for three minutes. I decided
+that capsule only represents an Inobvious Inaccessible Focus, since he
+keeps it hidden and only takes it out to activate. Once activated you
+can't see it or take it from him, so it's not Obvious or Accessible.
+
+History: Science Patrolman Hayata was killed when his ship collided with
+that of Ultraman, who was an alien officer from Nebula M-78 who was
+chasing an escaped radioactive monster named Bemlar. Ultraman was so sorry
+for killing Hayata he decided to give his own life to restore Hayata. He
+gave Hayata the Beta Capsule, which would allow Hayata to assume the form
+of Ultraman in times of need. Hayata was able to confront the monster and
+defeated it (Ultra Operation #1).
+
+Since then he has had to assume the form of Ultraman many times to defeat
+monsters from Earth and outer space.
+
+Trivia: On the Ultraman television show, the part of Shin Hayata is played
+by actor Susumu Kurobe and the part of Ultraman is played by Bin Furuya.
+
+Powers: Once per day Hayata change to the form of Ultraman for three
+minutes. In this form he is 40 meters tall, can fly, create a variety of
+energy blasts and survive in space.
+
+                   Character created by Eiji Tsubaraya.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                       Last Updated - October, 2002

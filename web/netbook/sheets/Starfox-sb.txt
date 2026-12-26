@@ -1,0 +1,81 @@
+Name: Starfox (Eros)
+
+Val	Char	Cost	
+48	STR	38
+26	DEX	48
+33	CON	46
+25	BOD	30
+23	INT	13
+20	EGO	20
+20	PRE	10
+22	COM	6
+25	PD	15
+25	ED	18
+5	SPD	14
+17	REC	-
+66	END	-
+66	STN	-
+
+Characteristic Rolls: STR: 19-, DEX: 14-, CON: 16-, INT: 14-, EGO: 13-, PER: 14-
+Run: 6", Swim: 2", Jump: 10", Lift: 19 ton
+
+Cost	Powers	END/Roll
+160	50" Flight, 0 End, x8 Non-Combat
+14	15/15 Resistant Pd/Ed
+	
+5	Flash Defense
+5	Power Defense
+5	9pt Mental Defense
+7	1/2 End Str [1]
+6	Conversation, Persuation 13-
+9	Seduction, 16-
+3	Navigation (space) 11-
+6	Sciences: Physics, Computer Design, Genetics 11-
+	
+50	75 pt Multipower "Pleasure Power" Only for calming/causing 
+        pleasure (-1/2)
+5u	10d6 Mind Control, 0 End
+5u	5d6 Mind Control, 0 End, AOE Radius, x4 area (10" R)
+	
+8	Life Support: Self-Contained Breathing (Maximum 30 min, -1/4)
+18	Life Support: Pressure, Radiation, Temperature, Disease, Aging,
+        Doesn't Eat/Excrete
+
+4	Radio Listen/Transmit IIF (Avenger's Comm Card)
+	
+Cost	Skills, Talents, Perks	Roll
+6	Psionic Familiarities: Mind Control/Conversation, Mind 
+        Control/Persuasion, Mind Control/Seduction Martial Arts
+5	Jab +1 +3 Strike= 9 1/2 d6
+5	Kick -2 +1 Strike+4d6= 13 1/2 d6
+4	Block +2 +2 Block, Abort
+4	Dodge - +5 Abort
+3	Throw +0 +1 Strike+v/5
+	
+40	4 Overall levels
+5	Avenger's Clearance
+
+100+	Disadvantages
+15	Hunted: Thanos (MP, 8-)
+5	Distinctive Feature: Goofy Hairstyle (Easily Concealable, Is Recognized)
+15	Psych: Avoids Violence (com, str)
+15	Psych: Always on the Make (com, str)
+10	Public ID
+472	Eternal Titan Bonus
+
+OCV: 9; DCV: 9; ECV: 7; Mental Def.: 9; Phases: 3, 5, 8, 10, 12
+PD/rPD: 25/15; ED/rED: 25/15
+
+Costs:	Char.:	258   	Disad.:	532
+	Powers:	+ 382  	Base:	+ 100
+	Total:	= 640  	Total:	= 
+
+
+Even with 5d6, Starfox can usually match most people's Ego and get them to do things they are inclined to do anyways: "Stop! Let me explain!" 
+I'm figuring you can take the 5pt Doesn't Eat, Sleep or Excrete and take either the Eat/Excrete or the Sleep portion for 3pts instead of getting the whole thing for 5. 
+Psionic Familiarities are from The Ultimate Mentalist. Go buy it. 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

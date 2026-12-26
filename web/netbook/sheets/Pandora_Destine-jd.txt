@@ -1,0 +1,65 @@
+Name: Pandora Destine
+
+Val	Char	Cost
+10	STR	0
+13	DEX	9
+10	CON	0
+10	BODY	0
+13	INT	3
+13	EGO	6
+10	PRE	0
+14	COM	2
+4	PD	2
+10	ED	8
+3	SPD	7
+4	REC	0
+20	END	0
+20	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 11-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+3	Immune to Aging
+63	15d6 Energy Blast; Range: 470; Versus: ED; Reduced END: Half, +¼; 
+	Powers only work if brother is nearby.: -½	3
+
+Cost	Skills, Talents, Perks	Roll
+12	+6 level w/Energy Blast
+
+100+	Disadvantages
+15	Shy (Very Common, Moderate)
+10	Only plays superhero because of her brother (Common, Moderate)
+15	Secret Identity
+
+OCV: 4; DCV: 4; ECV: 4; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 4/0; ED/rED: 10/0
+
+Costs:	Char.:	37	Disad.:	40
+	Powers:	+ 78	Base:	+ 100
+	Total:	= 115	Total:	= 140
+
+Background: aka Imp
+
+Pandora and his twin brother are part of the Destine family, born of the 
+union of a human Middle-Age warrior, who seems to be invulnerable and unable 
+to die, and a djinn (genie). All members of the clan used to show their 
+powers after adolescence, but the fact of being twins made Rory and Pandora 
+show them quite earlier, although they only work ok when together. Each one 
+can also extract power from the other. They where raised by Walter (elder 
+brother) pretending to be his uncle and Flo (very elder sister) pretending to 
+be her grandma to make them have a normal childhood, but thinking they were 
+mutants, they began to fight the crime (between school and homework) hiding 
+treir activies from their tutors. Later, they discovered the family secret 
+after a crisis (ClanDestine#1 to #5) 
+
+Appearance: Pandora is blonde and has blue eyes. She is around 13 and looks 
+her age. She is thin, skinny even.
+
+===============================================================
+Hero System write-up by John Desmarais (john.desmarais@attglobal.net)
+Use as you please, but leave this note attached.
+
+
+
+

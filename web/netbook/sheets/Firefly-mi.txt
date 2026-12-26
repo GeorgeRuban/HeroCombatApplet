@@ -1,0 +1,86 @@
+Name: Firefly
+
+Val	Char	Cost
+10	STR	 0
+18	DEX	24
+14	CON	 8
+10	BODY	 0
+10	INT	 0
+14	EGO	 8
+18	PRE	 8
+14	COM	 2
+ 8	PD	 6
+ 8	ED	 5
+ 4	SPD	12
+ 5	REC	 0
+28	END	 0
+22	STUN	 0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 11-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+25	EC (25),"Firefly powers."	
+a-22	3D6 EB (Fire),Not under water or in a vacuum.(-1/4),Continuous(+1),
+	0 END Persistent(+1),Damage Shield(+1/2)	0
+b-20	8D6 EB,"Fireballs",Not under water or in a vacuum.(-1/4),1/2 
+	END(+1/4)    2
+c-75	5 LVLS Shrinking(64mm,3.2g,+10 DCV,+15 KB),0 END Persistent(+1)	  0
+d-14	20" Flight,Winged flight.(-1/4),Only In Hero ID(-1/4),No	
+	   non-combat multiplier.(-1/4),1/2 END(+1/4)    2
+
+ 3	Life Support (Fire),safe in heat/cold	
+
+ 8	4/4 Armor,"Protective costume.",OIF(-1/2)	
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Breakfall 13-	
+ 4	2 Levels: with fireballs.	
+ 3	Shadowing 11-	
+
+100+	Disadvantages
+10	Distinctive,"Pixie-like hero ID.",easily concealable,major
+10	Distinctive,"Mutant",easily concealable,major
+20	Hunted,"by various enemies.",as powerful,non-combat influence,harsh,
+	appear 11-
+20	Normal Stats
+15	Psych Lim,"Bully",very common,moderate
+15	Psych Lim,"Underconfident",common,strong
+20	Psych Lim,"Code vs. killing.",common,total
+10	Public ID,"Matthew Storm"
+ 5	Rep,"Flaming hero.",occur 8-
+ 5	Rivalry,"With other men for women's affections.",romantic
+10	Unluck,2D6
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/4; ED/rED: 12/4 
+
+Costs:	Char.:	73   	Disad.:	140
+	Powers:	+ 177  	Base:	+ 100
+			Exp.:	+ 10
+	Total:	= 250  	Total:	= 250
+
+Real name: Matthew Storm
+Other known aliases: None
+Occupation: Hero and adventurer.
+Current group affiliation: Avengers.
+Past group affiliations: None.
+Major enemies: Sentinels, Moleculon, Malfator.
+First appearance: What If II #114
+Origin: What If II #114.
+Description: Matthew is a thin teenager with dark hair.
+
+History: After the Beyonder died the heroes and villains he had brought to
+Battleworld were stranded there. A few years later Wasp and the Human
+Torch II had a son, and named him Matthew Storm. When he learned Vincent
+Von Doom was going to try to take over the world, Matthew joined up with
+his friends in forming a new Avengers group to defeat him. Lead by
+Crusader III, Matthew joined Bravado, Torrent and Mustang.
+
+Powers: Firefly has a combination of the powers both of his parents have.
+He can shrink down in size and fly on insect-like wings, as well as
+surround himself with a flaming aura and shoot fireballs.
+
+	 		Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+			    Last Updated - April, 2001

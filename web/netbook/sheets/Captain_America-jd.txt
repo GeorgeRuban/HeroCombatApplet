@@ -1,0 +1,109 @@
+Name: Captain America
+
+Val	Char	Cost
+20	STR	10
+21	DEX	33
+20	CON	20
+16	BODY	12
+18	INT	8
+20	EGO	20
+20	PRE	10
+18	COM	4
+10	PD	6
+8	ED	4
+4	SPD	9
+8	REC	0
+40	END	0
+36	STUN	0
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6/9", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+6	Armor (3 PD/3 ED); OIF - chain mesh costume: -½
+6	Running (+3", 9", NC: 18"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 9	2
+24	Multipower (60-pt reserve); OAF - Shield: -1; Requires Skill Roll: -½
+u-2	8d6 Energy Blast - Throw Shield; Range: 200; Versus: PD; OAF - 
+	Shield: -1; Requires Skill Roll: -½	4
+u-2	5d6 Energy Blast - Throw shield at multiple targets; Range: 280; 
+	Versus: PD; Area Effect (Any Area): 3 hexes, +1; Selective Target: 
+	+¼; OAF - Shield: -1; Requires Skill Roll: -½	6
+u-2	12 level(s) with  DCV; OAF - Shield: -1; Requires Skill Roll: -½
+u-2	Missile Deflection (All Ranged Attacks, None, OCV 12); Deflect 
+	Attacks: At Range, +1; Deflection Bonus: 5, 10; OCV: 12; OAF - 
+	Shield: -1; Requires Skill Roll: -½
+u-1	Hand-to-Hand Attack (Shield Bash) (4d6, Total 8d6); Range: 0; OAF - 
+	Shield: -1; Requires Skill Roll: -½	1
+
+Cost	Skills, Talents, Perks	Roll
+21	Shield Tricks - This is the skill roll for the Shield MP	22-
+24	Commando Training
+(4)	Boxing Cross (OCV +0, DCV +2, 6d6)
+(3)	Aikido Throw (OCV +0, DCV +1, 4d6+v/5)
+(4)	Karate Chop (OCV -2, DCV +0, 1d6+1 HKA)
+(5)	Choke (OCV -2, DCV +0, Grab, 2d6 NND)
+(4)	Judo Disarm (OCV -1, DCV +1)
+(4)	Kung Fu Block (OCV +2, DCV +2)
+16	+2 level w/All Combat
+10	+2 level w/HTH Combat
+6	+2 level w/Martial Arts
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Climbing	13-
+3	Combat Driving	13-
+3	Combat Piloting	13-
+3	Paramedic	13-
+3	Systems Operation	13-
+3	Tactics	13-
+
+100+	Disadvantages
+20	Superpatriot (Common, Total)
+15	Always Obeys Orders of Superiors (Very Common, Moderate)
+15	Secret Identity - Private Steve Rogers
+15	Hunted by Red Skull (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Hunted by Baron Zemo (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Hunted by Agent Axis (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Watched by US Government / Army (11-); Capabilities: More Powerful, 
+	15; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Only Watching: ×½; Punishment: Mild, -5
+15	Reputation (14-)
+
+OCV: 7; DCV: 7; ECV: 7; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 13/3; ED/rED: 11/3
+
+Costs:	Char.:	136	Disad.:	120
+	Powers:	+ 146	Base:	+ 100
+			Exp.:	+ 62
+	Total:	= 282	Total:	= 282
+
+Height: 188cm (6'2"), Weight: 109kg (240 lbs), Sex: Male
+Appearance: Blond hair, blue eyes, "perfect physical specimen".  Red, white 
+and blue outfit, with a star on the chest. Red cuffed boots. Face mask w/ 
+blue cover on the head, and an "A" 
+
+Background: Cap was born during the Depression to hard working parents. The 
+young Steve Rogers grew up with very strong ideals--to put it mildly--and 
+when World War II broke out he was eager to serve his country. Unfortunately, 
+Steve was what you might call sickly and the Army listed him as 4F (Army 
+lingo for unfit to serve). Still eager to help, Steve volunteered to be the 
+guinea pig to try out the government's new Super-Soldier Serum. It was 
+invented by Dr. Erskine (who went by the code-name Dr. Reinstein). The serum 
+worked, turning Steve into the perfect physical specimen-Captain America! 
+Sadly a Nazi saboteur broke in during Steve's transformation and murdered 
+Dr. Erskine. Steve avenged the doctor and served the country as Captain 
+America. 
+
+Note: This is the WWII era "perfect physical specimen Captain America" not 
+the later "super human or near super human" verson portrayed in modern comics.
+
+============================================================
+Hero System writeup by John Desmarais (john.desmarais@attglobal.net)
+
+

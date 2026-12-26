@@ -1,0 +1,84 @@
+Name:  Queen Frostine
+
+Val	Char	Cost
+10  	STR	
+14  	DEX	12
+13  	CON	6
+13  	BODY	6
+10  	INT	
+14  	EGO	8
+15  	PRE	5
+18  	COM	4
+ 5  	PD	3
+ 3  	ED	
+ 3 	SPD	6
+ 5  	REC	
+26  	END	
+25  	STUN	
+
+Characteristic Rolls: STR:   11-, DEX:   12-, CON:   12-, INT:   11-, EGO:   12-, PER:   11-
+Run:  6", Swim:  2", Jump:   2", Lift: 100 kg
+
+Cost	Powers	END/Roll
+
+15	Multipower:  Snowflake Staff, -1 limit OAF
+ 1	ultra - "Blizzard," Flash vs. Sight Group 6d6 - 3 END
+ 1	ultra - "Winter Chill," Change Environment 6" Radius, Create Cold - 3 END
+ 1	ultra - "Cold Blast," EB 6d6 - 3 END
+ 1	ultra - "Permafrost," Entangle 3d6 - 3 END
+
+ 2	Life Support:  Can Withstand Intense Cold
+
+Cost	Skills, Talents, Perks	Roll
+
+ 3	Bureaucratics 12-
+ 3	High Society 12-
+ 2	AK:  Candy Land 11-
+ 2	AK:  Ice Cream Sea 11-
+ 2	Marine Navigation 11-
+ 3	Oratory 12-
+ 2	PS:  Sailor 11-
+ 2	PS:  Warrior Queen 11-
+ 3	Tactics 11-
+ 4	Transport Fam.:  Small and Large Rowed and Wind-Powered Boats
+ 6	Weapon Fam.:  Common Melee and Missile Weapons, Ship-Mounted Weapons
+ 5	+1 Level with HTH Combat
+ 3	+1 Level with Staff
+10	Perk:  Head of State
+
+75+	Disadvantages
+
+15	Psychological Limit:  Icy Demeanor, common, strong
+15	Public ID
+10	Distinctive Features:  White Hair, Amazingly Buxom, concealable with effort, major reaction (lust)
+ 5	Unluck 1d6
+
+OCV:   5 (6 with HTH Combat); DCV:   5; ECV:  5; Mental Def.:  0; Phases: 4, 8, 12
+PD/rPD:   5/0  ; ED/rED:   3/0  
+
+Costs:	Char.:	50   	Disad.:	45
+	Powers:	+ 71   	Base:	+ 75
+			Exp.:	+ 1
+	Total:	= 121   Total:	= 121
+
+Background: 
+
+Queen Frostine originally ruled the northern and eastern portions of what is now Candy Land from her palace on the shores of the Ice Cream Sea.  Proud and stern, her icy heart was softened by King Kandy's wooing.  Their kingdoms united when they wed, and under the warmth of Kandy's love she became a gracious and compassionate ruler. The Queen and Princess Lolly were vacationing at the seashore when Candy Castle vanished.  Grieving over the loss of her husband, Frostine was further devastated when her daughter turned up missing after going in search of the King.  Now alone and desperate to avert anarchy in the realm, Frostine has begun to revert to her former cold demeanor.  She will tend to blame outsiders for her husband's disappearance.  The player-characters will have to work hard to earn her trust.  One way of doing this will be to find and restore Lolly to her mother.
+
+The Queen is typically accompanied by a squad of Gingerbread Guardsmen and allows them to do her bloodletting for her.  However, she is a dangerous combatant on her own, even without the Snowflake Staff.  If the adventurers are captured and brought before her, Frostine will permit them to give an account of themselves.  She won't be overly patient with them.  If she discovers they have been less than truthful with her, the player-characters will find themselves in the dungeon or worse.
+
+Powers and Abilities:
+
+Frostine is a capable general, soldier, and sailor.  As herditary ruler of the northern realms, she also possesses the Snowflake Staff, a magical artifact that enables her to control the forces of winter.  With it she can blind an opponent with swirling snow, encase him in ice, blast him with icy winds, or lower the temperature in a given area to well below freezing.  The staff is just a stick to anyone else.
+
+Disadvantages:
+
+Her grief and pride are hindering the Queen's ability to handle the crises she finds herself facing.  Her beauty has attracted the unwanted attention of Lord Licorice.
+
+Height:    cm (5' 2"), Weight:   kg (137 lbs), Sex:    Female, Race: Caucasian
+
+Appearance: 
+
+Queen Frostine is a small, delightfully buxom woman whose long, white hair has frosty blue highlights.  Although her smile can dimple her cheeks and shine as brightly as sunlight glittering on ice, she's capable of being haughty and grim.  Frostine's crown appears to be composed of icicles.  Her thick, flowing gown is white on blue, like ice upon the sea.  She carries the Snowflake Staff as her badge of office, which appropriately is topped by a large carven snowflake.
+==========
+Hero System write-up by Kevin Scrivner.  Candy Land and its associated characters are trademarks for Milton-Bradley.

@@ -1,0 +1,102 @@
+Name: Thing
+
+Val	Char	Cost
+80/85	STR	70
+20	DEX	30
+40	CON	60
+16	BODY	12
+13	INT	3
+15	EGO	10
+18	PRE	8
+5	COM	-2
+34/35	PD	18
+29/30	ED	21
+5	SPD	20
+24	REC	0
+80	END	0
+80	STUN	4
+
+Characteristic Rolls: STR: 25/26-, DEX: 13-, CON: 17-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/7", Swim: 2", Jump: 17", Lift: 1600 ton/3200 ton
+
+Cost	Powers	END/Roll
+32	Damage Resistance (35 PD/30 ED)
+!7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+        ED: +1; Extra STR: +5; Knockback: -1"; Reduced END: Zero & Persistent, 
+        +1; Always On: -½	0
+5	Flash Defense (Unusual Senses, 5 pts)
+12	Life Support
+        (3)	Need Not Breathe; Costs END: -½; Increased END: ×5, -2	5
+        (3)	Intense Heat/Cold
+        (3)	High Pressure/Vacuum
+        (3)	High Radiation
+5	Power Defense (5 pts)
+2	Running (+1", 7", NC: 14"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 4	1
+85	Modified Characteristic: STR; Area Effect (Cone): 17" long, +1	17
+
+Cost	Skills, Talents, Perks	Roll
+1	Bribery	8-
+5	CK: New York	14-
+11	Combat Piloting	17-
+1	Gambling	8-
+3	KS: Yancy Street	12-
+2	KS: Aunt Petunia Sayings	11-
+4	KS: Aviation	13-
+1	KS: Sports	8-
+3	Mechanics	11-
+9	Navigation	14-
+1	Oratory	8-
+1	PERK: Int Driver's License
+2	PERK: Local Police Powers
+1	PERK: Passport
+1	PERK: Weapon Permit
+5	PS: Test Pilot	14-
+1	Seduction	8-
+3	Streetwise	13-
+3	Systems Operation	12-
+2	TF: Ground Vehicles
+2	TF: Space Vehicles
+2	TF: Water Vehicles
+2	WF: Small Arms
+25	+5 level w/HTH Combat
+
+100+	Disadvantages
+20	DF: Rocky Hide; Concealability: Concealable, 10; Reaction: Extreme, +10
+15	DNPC: Alicia Masters (Normal, 11-); Skills: Normal, +0
+25	HUN: Dr. Doom (11-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	HUN: Wizard (8-); Capabilities: As Powerful, 10; Non-combat Influence: 
+        Extensive, +5; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; 
+        Punishment: Harsh, 0
+10	HUN: Puppet Master (8-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting, 
+        ×1; Punishment: Harsh, 0
+5	PHY: Rocky Hide (Infrequently, Slightly)
+20	PSY: Hates Body (Very Common, Strong)
+15	PSY: Brash street attitude (Very Common, Moderate)
+15	PSY: Code Against Killing (Common, Strong)
+10	P-ID: Ben Grimm
+15	REP: Member of FF (14-)
+10	RIV: Human Torch; Situation: Professional, 5; Position: Equal, +0; Rival: 
+        PC, +5
+200	Hero Bonus
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 35/35; ED/rED: 30/30
+
+Costs:	Char.:	254	Disad.:	375
+	Powers:	+ 239	Base:	+ 100
+			Exp.:	+ 18
+	Total:	= 493	Total:	= 493
+
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

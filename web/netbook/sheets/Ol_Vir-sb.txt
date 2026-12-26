@@ -1,0 +1,70 @@
+Name: Ol Vir
+
+Val	Char	Cost
+140 	STR 	130 
+ 41 	DEX	 93 
+ 50 	CON	 80 
+ 25 	BODY	 30 
+ 18 	INT	  8 
+ 17 	EGO 	 14 
+ 25 	PRE 	 15 
+ 10 	COM	  - 
+ 90 	PD 	 62 
+ 90 	ED 	 80 
+  8 	SPD 	 29 
+ 38 	REC	  - 
+100 	END	  - 
+120 	STUN	  - 
+
+Characteristic Rolls: STR: 37-, DEX: 17-, CON: 19-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 28", Lift: 6400kton
+
+Cost	Powers	END/Roll
+131 	Multipower 
+ 12-u 	7d6 RKA, 1/2 End, no KB (Heat Vision) 
+  7-u 	8 1/2d6 EB, AOE Line (8 Hex) x2 KB 1/2 End, KB Only (-1) 
+  
+175 	70" Flight 1/2 End 
+ 38 	x16,000c FTL   
+ 90 	Full Resistant Pd & Ed 
+ 67 	Full Hardened Resistant Pd & Ed 
+ 30 	Full Life Support 
+ 25 	20pts Hardened Flash Def 
+  5 	Lack of Weakness 
+ 12 	10pts Hardened Flash Def (vs Hearing group) 
+  
+ 20 	Targeting Sense Hearing 
+ 30 	+10 to Perception Rolls 
+  5 	IR 
+  5 	UV 
+ 15 	x100,000 Microscope Vision 
+  3 	Ultrasonic Hearing 
+ 45 	x32,000 Telescope Vision 
+ 10 	High Range Radio Hearing 
+ 36 	1/2 End Str 
+  
+Cost	Skills, Talents, Perks	Roll
+ 10 	Eidetic Memory 
+
+100+	Disadvantages
+
+
+OCV: 41; DCV: 41; ECV: 6; Mental Def.: 0; Phases: 2, 3, 5, 6, 8, 9, 11, 12
+PD/rPD: 90/90; ED/rED: 90/90  
+
+Costs:	Char.:	541   	Disad.:	0
+	Powers:	+ 771  	Base:	+ 100
+			Exp.:	+ 1212
+	Total:	= 1312 	Total:	= 1312
+
+Background: 
+
+He's no Mon-El, but he is still a pretty dangerous little fanatic. At least he
+was up to the point where Darkseid got tired of him and turned him into a 
+little pile of dust. 
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+

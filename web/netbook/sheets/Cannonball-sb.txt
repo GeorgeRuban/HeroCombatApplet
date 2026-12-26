@@ -1,0 +1,56 @@
+Name: Cannonball (Sam Guthrie)
+
+Val	Char	Cost
+18 	STR	 8 
+18 	DEX 	24 
+18 	CON 	16 
+13 	BODY	 6 
+18 	INT	 8 
+14 	EGO	 8 
+20 	PRE 	10 
+14 	COM	 2 
+ 8 	PD	 4 
+ 8 	ED	 4 
+ 5 	SPD 	22 
+ 8 	REC	 - 
+36 	END	 - 
+31 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 4", Lift: 303kg
+
+Cost	Powers	END/Roll
+ 67 	Elemental Control: Biochemical Propulsion 135 active 
+ 54 	45" Flight, 0 End, Must make Ego Roll to turn (-1/4) 
+157 	75/75 Forcefield, 0 End   
+  5 	8pts Mental Defense 
+  6 	3/3 Armor, OIF 
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Paramedics 13-   
+ 16 	2 Combat levels 
+  6 	2 Levels w/Move-throughs & Move-bys 
+ 18 	9 Levels vs Move-Through velocity penalties 
+
+100+	Disadvantages
+ 20 	Hunted: Misc Mutant Haters (AP, NCI, 11-) 
+ 20 	Hunted: Externals (MP, NCI, 8-) (I think this plot has been dropped) 
+ 20 	Psych: Wants to Prove himself as an X-Man (VC, str) 
+ 15 	Psych: Code vs Killing (com, str) 
+  5 	Love: Boom-Boom 
+264 	Hillbilly Bonus 
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 8; Phases: 3, 5, 8, 10, 12
+PD/rPD: 87/78; ED/rED: 87/78
+
+Costs:	Char.:	112   	Disad.:	344
+	Powers:	+ 332	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 444	Total:	= 444
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

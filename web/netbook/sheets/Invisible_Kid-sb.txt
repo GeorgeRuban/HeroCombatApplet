@@ -1,0 +1,78 @@
+Name: Invisible Kid (Lyle Norg)
+
+Val	Char	Cost
+20 	STR 	10 
+20 	DEX 	30 
+18 	CON 	16 
+12 	BODY	 4 
+30 	INT 	20 
+14 	EGO	 8 
+18 	PRE	 8 
+16 	COM	 3 
+ 8 	PD	 4 
+ 8 	ED	 4 
+ 6 	SPD 	30 
+ 8 	REC	 - 
+36 	END	 - 
+31 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 15-, EGO: 12-, PER: 15-
+Run: 6", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll
+45 	Invisibility vs Normal Sight, No Fringe, 0 End 
+  
+Cost	Skills, Talents, Perks	Roll
+ 5 	Jab +1 / +3 Strike 
+ 4 	Punch +0 / +2 Strike +2d6 
+ 4 	Dodge - / +5 Abort 
+ 3 	M Grab -1 / -1 Grab, +10 Str 
+ 3 	Throw +0 / +1 Strike +v/5 
+  
+ 3 	Scientist 
+ 1 	Science: Chemistry 11-
+ 1 	Science: Biochemistry 11-
+ 1 	Science: Biophysics 11-
+ 1 	Science: Genetics 11-
+ 1 	Science: Mutagenics 11-
+ 1 	Science: Astrophysics 11-
+ 1 	Science: Mathematics 11-
+ 1 	Science: Physics 11-
+ 3 	Criminology 15- 
+ 3 	Deduction 15- 
+ 3 	Inventor 15- 
+ 3 	Paramedic 15- 
+20 	+4 w/Int based skills 
+24 	+8 2/Chemistry, Biochemistry, Mutagenics 
+20 	2 Overall levels 
+
+83 	Flight Ring 
+ 4 	Telepathic Earplugs 
+11 	Transsuit 
+
+100+	Disadvantages
+
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	137   	Disad.:	
+	Powers:	+ 250  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 387  	Total:	= 387
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+This guy never developed much of a personality until well after his death. I 
+hope his post re-boot incarnation has better luck.
+
+See Rokk for notes on equipment.
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

@@ -1,0 +1,126 @@
+Name: Charcoal
+
+Val	Char	Cost
+ 8/43	STR	-2
+   14	DEX	12
+10/24	CON	 0
+11/12	BODY	 2
+   13	INT	 3
+   14	EGO	 8
+10/20	PRE	 0
+   10	COM	 0
+ 7/13	PD	 5
+ 7/10	ED	 5
+    3	SPD	 6
+ 4/13	REC	 0
+20/48	END	 0
+20/43	STUN	 0
+
+Characteristic Rolls: STR: 18-, DEX: 12-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 8", Swim: 2", Jump: 8", Lift: 76kg / 9.5 ton
+
+Cost	Powers	END/Roll
+14	7/7 Armor,Linked(-1/2),"To Shape Shift."	
+19	+14 CON,Linked(-1/2),"to Shapeshifting"	
+20	EC (20),"Energy being."	
+13a)	20" Flight (Fire),Linked(-1/2),"to Energy Blast Damage Shield"	4
+20b)	Shape Shift,"Any vaguely humanoid form made of carbon.", limited group 
+	of shapes,0 END Persistent(+1)	  0
+
+ 7	1 LVLS Growth (stats already included),Linked(-1/2),"to	
+	   Shapeshifting",0 END Persistent(+1)				 0
+ 4	Life Support,safe in heat/cold,immune to disease,Linked	
+	   (-1/2),"to Shapeshifting"	
+
+40	MP (50),"Carbon shapeshifting",Only In Hero ID(-1/4)	
+ 4-u	10D6 EB (Fire)								   5
+ 4-u	5D6 EB (Fire),Damage Shield(+1/2),0 END(+1/2)		  0
+ 1-u	10/10 Force Field,14- Activation(-1/2),x1 Hardened(+1/4) 2
+ 2-u	2D6 HKA,"Diamond shard hands",vs physical defense	   3
+ 2-u 	3" Stretching,0 END(+1/2)						  0
+
+ 6	+10 PRE,Linked(-1/2),"to Shapeshift",Only for negative uses.(-1/4)	
+ 7	1 BODY Regen,Linked(-1/2),"to Shapeshift"
+ 4	8" Running	2
+24	+30 STR,Only In Hero ID(-1/4)	3
+ 7	Tracking Scent,Can only track pieces of himself.(-1/2)	
+
+ 7	4/4 Armor,OIF(-1/2),Only in normal ID.(-1/4)	
+ 3	Radio XMIT/REC,"Costume radio.",OIF(-1/2)	
+
+Cost	Skills, Talents, Perks	Roll
+ 3	1 Levels: EB, Haymaker and Move By.,tight group	
+
+Disadvantages
+
+100+	Disadvantages
+15	Distinctive,"Big humanoid lump of carbon in hero ID.",easily
+		concealable, extreme
+10	Hunted,"By police and The Jury.",as powerful,non-combat influence,
+		mild, appear 8-
+10	Physical Lim,"He's big and heavy in hero ID.",infrequently, greatly
+10	Psych Lim,"Hates to be ignored or under estimated by opponents.",
+		uncommon, strong
+10	Psych Lim,"Code vs. killing.",uncommon,strong
+15	Psych Lim,"Attached to Jolt.",common,strong
+10	Rep,"Runs with former criminals.",occur 8-,extreme reputation
+15	Secret ID,"Charlie Buringame"
+10	Unluck,2D6
+ 5	Watched,"by the Avengers.",more powerful,mild,appear 8-
+
+OCV: 5; DCV: 4; ECV: 5; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 20/7; ED/rED: 17/7
+
+Costs:	Char.:	39	Disad.:	110
+	Powers:	+ 211	Base:	+ 100
+			Exp.:	+ 40
+	Total:	= 250	Total:	= 250
+
+Real name: Charlie Buringame
+Other known aliases: The Burning Man. He has impersonated Man-Ape.
+Occupation: Free-lance hero and student, former terrorist.
+Current group affiliation: Thunderbolts
+Past group affiliations: Liberation Forces of America
+Major enemies: Liberation Forces of America, U.S. Agent, Jury, Masters of
+Evil VI.
+First appearance: Thunderbolts #19
+Origin: Thunderbolts #24
+Description: In human form Charlie is a young man with dark skin, brown
+eyes and no hair (probably shaven). He is 5'7'' tall and weighs 135 lbs.
+in human form. In the form of Charcoal, Charlie is a hulking humanoid made
+of carbon with glowing eyes and sharp protrusions on his elbows and knees.
+
+Explanation of the conversion: Charlie wears an unstable
+molecule costume in humans form which is absorbed into his body in hero
+form, which is why the Armor is both OIF and Only in normal ID.
+
+History: Charlie's father became a member of the Imperial Forces of America
+and during a medical exam by their scientists, it was discovered that
+Charlie had the potential to gain super powers. Under the direction of
+Arnim Zola he has turned into the super-human Charcoal the Burning Man
+(recounted in Thunderbolts #24). He fought for the Imperial Forces for a
+little while out of loyalty to his father. With them they succeeded to
+take over a small town until confronted by the Thunderbolts (Thunderbolts
+#19). Shortly after confronting the Thunderbolts Charlie decided to join
+them in their quest to redeem themselves and become heroes. Using his
+tracking ability he followed a bit a coal broken off in Hawkeye's pack to
+the temporary headquarters of the Thunderbolts. After initial apprehension
+he convinced Hawkeye that he really wanted to become a hero. He has aided
+them in facing the U.S. Agent and the Jury who were hired to capture the
+Thunderbolts and then helped them track down the Masters of Evil VI.
+
+Since joining the Thunderbolts, Charlie has become very close to his
+teammate Jolt and began attending school with her under a false name at a
+school near the Thunderbolts headquarters.
+
+Powers: Charlie is able to change from his human form to one
+made of pure carbon. Once in this form he is able to manipulate his body
+to create a number of superhuman abilities. He can change the shape and
+structure of his body from soft coal to diamond hardness, form shields and
+weapons and create flame. He can fly like a rocket when he covers himself
+in flame. He can track any broken piece of himself at any distance. In his
+carbon form Charlie is superhumanly strong and durable.
+
+		Character created by Marvel Comics. 
+   Conversion to Champions rules by Mathew R. Ignash - mignash@rust.net.
+		   Last Updated - February, 2001

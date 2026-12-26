@@ -1,0 +1,219 @@
+Name: M II
+
+Val	Char	Cost
+43	STR	33
+20	DEX	30
+20	CON	20
+10	BODY	0
+18	INT	8
+20	EGO	20
+18	PRE	8
+20	COM	5
+13	PD	4
+9	ED	5
+4	SPD	10
+13	REC	0
+40	END	0
+42	STUN	0
+
+Characteristic Rolls: STR: 18-, DEX: 13-, CON: 13-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6/20", Swim: 2", Jump: 9", Lift: 9½ ton
+
+Cost	Powers	END/Roll
+15	Armor (5 PD/5 ED)
+3	Immune to Disease
+20	Mental Defense (24 pts); Add to Total
+5	Ultraviolet Vision
+
+60	Multipower (60-pt reserve)
+u-6	20" Flight (NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	60; Multipower: Fixed Slot; Reduced END: Zero, +½	0
+u-3	Running (+14", 20", NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): 42; Multipower: Fixed Slot	4
+
+50	Multipower (62-pt reserve); Concentrate: ½ DCV, -¼
+u-5	10d6 Mind Control; Communication: Telepathic, +¼; Multipower: Fixed 
+	Slot; Concentrate: ½ DCV, -¼	6
+u-5	12d6 Telepathy; Multipower: Fixed Slot; Concentrate: ½ DCV, -¼	6
+
+Cost	Skills, Talents, Perks	Roll
+3	Computer Programming	13-
+3	Deduction	13-
+10	Eidetic Memory
+3	Electronics	11-
+3	High Society	13-
+0	Algerian (Native Accent); Literacy: Standard, 0
+4	English (Native Accent); Literacy: Standard, 0
+3	Lockpicking	13-
+3	Security Systems	13-
+3	Speed Reading
+
+100+	Disadvantages
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+15	Distinctive Features: Beautiful and well endowed Algerian woman.; 
+	Concealability: Concealable, 10; Reaction: Always noticed & major 
+	reaction, +5
+20	Hunted: Mutant haters and various villains. (11-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Overconfident (Common, Strong)
+15	Psych. Lim.: Snob (Common, Strong)
+10	Reputation: Stuck up mystery mutant with a convoluted past. (8-, 
+	Extreme)
+5	Rivalry: Wants to lead Generation X.; Situation: Professional, 5; 
+	Position: Equal, +0; Rival: NPC, +0
+15	Secret Identity: Monet St. Croix
+5	1d6 Unluck
+15	Watched: by the White Queen and Banshee. (14-); Capabilities: More 
+	Powerful, 15; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7; ECV: 7; Mental Def.: 24; Phases: 3, 6, 9, 12
+PD/rPD: 18/5; ED/rED: 14/5
+
+Costs:	Char.:	143	Disad.:	125
+	Powers:	+ 207	Base:	+ 100
+			Exp.:	+ 125
+	Total:	= 350	Total:	= 350
+
+
+''Often imitated, never duplicated.'' Monet describes herself in Generation
+X #48, February 1999.
+
+Real name: Monet St. Croix
+Other known aliases: Penance
+Occupation: Student and hero.
+Current group affiliation: Generation X
+Past group affiliations: None
+Major enemies: Phalanx, Emplate
+First appearance: Generation X #1 (as Penance)
+Origin:
+Description: Monet is an exceptional looking young Algerian woman of 5'7''
+tall and weighing 125 lbs. She has black hair and brown eyes.
+
+History: The daughter of the rich and eccentric Ambassador St.
+Croix, Monet was a spoiled child. She was "daddy's little girl", Cartier
+favoring the over-achieving Monet over older brother, Marius, and younger
+twin sisters, Nicole and Claudette. Being spoiled, Monet was, naturally,
+arrogant and pompous. Tragically, it has been revealed that Marius was, in
+fact, responsible for their mother's death. When his mutant power first
+manifested, and his mother tried comforting him, Marius instead supped on
+her and killed her, knowing full well what he was doing. Marius was, of
+course, then kicked out of the house by their father, and did not come
+back for quite some time.
+
+Everything seemed to be fine in the St. Croix residence, until the day
+Marius, who had seemingly just come from another dimension and altered
+himself physically, asked Monet to join him on his quest to conquer the
+world. Monet, having no desire at all to rule the world, declined Marius'
+"offer", in fact, she went a little too far, and teased him about his
+appearance. Finally having enough of his sister's big mouth and attitude,
+Marius transformed Monet, apparently through magical means, into a
+red-skinned, untouchable, mute creature, unable to use her own mutant
+powers. From that moment on, Marius referred to his sister as "Penance",
+Monet's own sort of penance for her 'holier-than-thou' attitude.
+
+The second after Monet's transformation into Penance, the twins - Nicole
+and Claudette - walked in on Marius and the red creature. Angry that
+Marius returned home despite their father's protest, the twins used their
+powers to banish their brother to another dimension. As Marius was being
+transported to that other dimension, he told Penance to come with him, as
+he is the only one capable of reverting her back to her original body.
+Penance agreed, and came with Marius to the other dimension. However,
+Penance never was reverted back to Monet. Instead, Marius, now calling
+himself Emplate, used his very sister as his meal, feasting on her genetic
+marrow for energy.
+
+Back at home, the twins were left confused as to who the red creature was
+with their brother. They did, however, know that Monet had mysteriously
+gone missing. Afraid their father would break down, and the household
+would fall apart, the twin sisters merged bodies and replicated Monet.
+Everything about the twins' version of Monet was like normal, including
+her physical body, personality, and powers. Everything would have been
+perfect, if it weren't for Claudette's autism. Since both the twins'
+personalities were combined, Claudette's autism would sometimes take
+effect, leaving "Monet" in catatonic stupors.
+
+Concerned of his favorite daughter's constant "black-outs", Cartier St.
+Croix enrolled 'Monet' in Xavier's School for Gifted Youngsters. While the
+Monet-twins happily studied at the Academy, the true Monet was suffering
+as Emplate's main sustenance. In fact, Marius fed off of Penance so much
+that he permanently gained her physical attributes, spiky hair and claws.
+Penance ended up suffering at the hands of Emplate for several years
+before Gateway would rescue her, and bring her to Generation X. Unable to
+communicate, the physically deprived and drained Penance was a complete
+enigma to Generation X, with Penance was just as riddled by her
+surroundings.
+
+Months after the arrival of Penance, Emplate returned to the Academy to
+reclaim his meal. Extremely angry that he has been deprived of his main
+sustenance, he and his newly formed Hellions stormed Generation X. While
+there, he revealed to Generation X that 'Monet' is really his sister.
+Unfortunately for Emplate, Generation X, with the help of Bishop, defeated
+him and saved Penance.
+
+Later on, it was finally revealed that 'Monet' was truly Nicole and
+Claudette in disguise. While in a battle with Prime Sentinels, 'Monet' was
+blasted by a Sentinel, and buried under a pile of debris. When teammate
+Synch cleared off the rocks, he did not find *one* M, but two! However,
+despite their cover being blown, the twins still did not explain why they
+masqueraded as Monet in the first place.
+
+It would be soon after the twins' revelation that Emplate came back to
+terrorize the young mutants. During the battle, the twins merged with
+Emplate, creating a new persona, called M-Plate. When the three of them
+separated, they knew each others' secrets... including what really
+happened to the true Monet St. Croix! The twins kept the secret for a
+short time, though Synch eventually found out when he accidentally synched
+with the twins' telepathy and found out their secrets. Everett managed to
+convince Nicole to finally reveal the secret of Penance, and the entire
+truth, to the rest of the team.
+
+Immediately after Nicole revealed to Generation X who Penance really was,
+the twin sisters merged back together to form "M". Using their combined
+powers, the twins somehow switched bodies with Penance, leaving the twins
+in the Penance body, and Monet in her own, true body. At long last, Monet
+St. Croix was herself again! However, that left the twins trapped in
+Penance's body for quite awhile. It wasn't until Jubilee caused an
+explosion which, once again, separated the twins from each other, and left
+the Penance body to become its own being.
+
+Recently, Cartier St. Croix finally visited his three daughters in
+Massachusetts, after having heard that Marius was severely injured. He
+also wanted to see his daughters, and make amends with them for having
+neglected them for so long. However, his way of showing he cared and
+listened to Monet's needs was to transfer her out of the Academy!
+Apparently, Monet had been telling her father how she hated being in the
+Massachusetts Academy, so he transferred her to another exclusive boarding
+school in the Swiss Alps. Monet seemed to be adapting fine to her new
+school, but she soon found out that the headmaster there was really a
+vampire, who was responsible for a number of deaths in the school. Monet
+quickly defeated him, and the school was burned down. After, M had a
+choice to go to any school she wanted, but she chose to return to the
+Massachusetts Academy, where she continues to stay today.
+
+Currently, Monet and fellow teammate Everett have started seeing each other
+romantically, despite Jubilee's understandable objections. However, their
+relationship will not last long at all Since Everett's death, Monet is no
+longer focused in her training sessions, and has lashed out at opponents
+during battle. Although the other members of Generation X seemed to have
+moved on already, Monet is still feeling the pain of Everett's death.
+However, the why's and how's of Everett's death remains to be answered.
+
+Note: In the 1996 Generation X film the
+part of Monet St. Croix was played by Amarilis, who also played Patty
+Gilbert on the television series Sweet Valley High.
+
+Powers: M is a mutant who possesses various superhuman powers including
+superhuman strength and invulnerability, the ability to fly, high level
+telepathic powers, resistance to mental powers and superhumanly acute
+night vision. She also possesses extraordinary intelligence, although it
+is unclear whether it reaches superhuman levels. Monet also seems to have
+an uncanny ability to study a target and discover it's weaknesses. Since
+no detailed research has been done into Monet's powers she may well
+possess others.
+
+                    Character created by Marvel Comics.
+         Page setup by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - December, 2001

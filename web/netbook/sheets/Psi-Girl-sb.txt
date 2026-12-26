@@ -1,0 +1,82 @@
+Name: Psi-Girl (Bhetsi Ardeen)
+
+Val	Char	Cost
+15 	STR 	 5 
+20 	DEX 	30 
+15 	CON 	10 
+11 	BODY	 2 
+34 	INT 	24 
+28 	EGO 	36 
+18 	PRE 	 8 
+24 	COM 	 7 
+10 	PD 	 7 
+10 	ED 	 7 
+6 	SPD 	30 
+6 	REC 	 0 
+30 	END 	 0 
+27 	STUN 	 0 
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 16-, EGO: 15-, PER: 16-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll 
+106 	Multipower 
+u-11	17d6 Telepathy 1/2 End [5] 
+u-6 	10d6 Mind Control 
+u-3 	7d6 Ego Blast, x3 End [21] 
+u-7 	8d6 Ego Blast, No Rnage 1/2 End [4] "Psychic Dagger" 
+  
+19 	25pts Mental Defense 
+80 	+20pts Mental Defense, Usable on Others @ Range AOE Radius, x16 
+        Radius (32") 
+75 	12d6 Mind Scan 1/2 End [3] 
+20 	Danger Sense All Attacks in Vicinity, In or Out of Combat, (Only vs 
+        Hostile Intent -1/4) 
+
+75 	20" Flight, x16 Non-combat, Fully Invisible, 0 End IIF Concentrate (0 
+        DCV) Max Speed=100"/seg (-1/4) Flight Ring 
+8 	Hyper Radio listen&tranmit, Distress Signal Only (-1) IIF Telepathic 
+        Earplugs 
+4 	Mind Link, Set Group (Legion), IIF, Max Range=8" (-1) Transsuit 
+11 	Lifesupport (Self Contained Breathing, Vacuum, Radiation Pressure, IIF, 
+        Not if character takes body (-1/4) 1 Day Max (1-/4) 
+
+Cost	Skills, Talents, Perks	Roll
+30 	3 Overall levels 
+
+
+100+	Disadvantages
+20 	Psyche: Code Vs Killing
+ 5 	Psyche: Love Interest: Vance Cosmic 
+ 5 	Psyche: Love Interest: Lectron 
+20 	Psyche: Won't read teammate`s minds 
+ 5 	Psyche: Aloof 
+ 5 	Distinctive Features (Purple Hair) 
+
+OCV: 7; DCV: 7; ECV: 9; Mental Def.: 25; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 10/0; ED/rED: 10/0 
+
+Costs:	Char.:	  166 	Disad.:	   60
+	Powers:	+ 456 	Base:	+ 100
+	Total:	= 622  	Total:	= 
+
+Notes:
+
+An amalgam of Saturn Girl and Psylocke. I used Saturn Girl's write-up and added 
+Psylocke's "Psychic Dagger". I just made up her name. 
+
+Hyper Radio is a new power I just made up. It is just like radio, but it is 
+twice as expensive and travels instantaneously over interstellar distances. 
+
+The flight ring's Max Speed is to keep Legionaire's with high Spd's from 
+outpacing their slower comrades. 
+
+Her Danger sense works by telepathically sensing hostile intent, so she would 
+not be able to detect a time bomb (unless the guy who planted it was standing 
+nearby for her to sense. 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
+

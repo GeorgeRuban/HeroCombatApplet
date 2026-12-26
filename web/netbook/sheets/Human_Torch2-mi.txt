@@ -1,0 +1,156 @@
+Name: The Human Torch II
+
+Val	Char	Cost   
+10	STR	 0
+18	DEX	24
+20	CON	20
+10	BODY	 0
+10	INT	 0
+14	EGO	 8
+18	PRE	 8
+18	COM	 4
+ 6	PD	 4
+ 6	ED	 2
+ 4	SPD	12
+ 6	REC	 0
+40	END	 0
+25	STUN	 0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+ 3	4/0 Armor,Does not work in a vacuum or in water.(-1/4),Linked(-1/2),
+	"to RKA Damage Shield."	
+ 9	0/13 Armor,Only vs. fire.(-1)	
+
+20	EC (Fire) (25),Does not work in a vacuum or in water.(-1/4)	
+a-13	13D6 EB,"Nova burst.",No Range(-1/2),Costs END(-1/2),1 Charges(-2),
+	Concentrate(-1),0 DCV,constant concentration, Extra Time(-1/2),
+	Explosion(+1/2)		  10
+b-14	20" Flight (Fire),Linked(-1/2),"to RKA Damage Shield.",1/2 
+	END(+1/4)	 2
+c-18	1D6 RKA (Fire),No Knockback(-1/4),Continuous(+1),0 END Persistent(+1),
+	Damage Shield(+1/2)	 0
+
+ 5	8 Mental Defense	
+
+48	MP (Fire) (60),Does not work in a vacuum or in water.(-1/4)	
+ 1-u	4" Change Environment,Desc: Change temperature.	1
+ 3-u	4D6 EB (Fire),"Flame cages and walls.",Concentrate(-1/2),constant 
+	concentration,Continuous(+1),Area Effect(+1),any area	 6
+ 5-u	12D6 EB	    6
+ 1-u	-0 Images (Fire),Sight Group,x8 Increased Area,Images must be made 
+	out of flames.(-1)	3
+ 4-u	9D6 Suppress (Fire),vs SFX (one power),Concentrate(-1/4)	6
+
+Cost	Skills, Talents, Perks	Roll
+ 4	KS: Public super humans. 12-,(INT based)	
+ 2	Local Police Powers	
+ 1	Paramedic 8-	
+ 3	Persuasion 13-	
+ 3	Systems Operation 11-	
+ 1	Tactics 8-	
+ 2	TF,Small (Cars),Other Air Vehicles	
+ 8	4/4 Armor,"Unstable molecule costume.",OIF(-1/2)	
+
+100+	Disadvantages
+15	Distinctive,"Flaming figure.",easily concealable,extreme
+ 5	Enraged,"If his friends are hurt.",uncommon,occur 11-,recover 14-
+20	Hunted,"By numerous villains.",as powerful,non-combat influence,
+	harsh,appear 11-
+20	Normal Stats
+15	Psych Lim,"Loves Crystal, Frankie, Alicia, Lyja or whoever.",common,
+	strong
+15	Psych Lim,"Cocky attitude.",common,strong
+20	Psych Lim,"Code vs. killing.",common,total
+10	Public ID,"Jonathan Storm"
+20	Rep,"Famous super hero.",occur 14-,extreme reputation
+ 5	Rivalry,"with the Thing, Iceman, Spiderman and others.",professional
+ 5	Watched,"by the media.",as powerful,non-combat influence,mild,appear 8-
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 6(10)/(4); ED/rED: 6(19)/13
+
+Costs:	Char.:	82   	Disad.:	150
+	Powers:	+ 168  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 250  	Total:	= 250
+
+
+''Now I know why I've been feeling so warm! Look at me!! They've affected
+me too! When I get excited I can feel my body begin to blaze! I'm lighter
+then air!! I can fly!! Look... I can fly!! - Johnny's reaction to cosmic
+rays in Fantastic Four #1
+
+Real name: Jonathan Lowell Spencer Storm
+Other known aliases: Johnny
+Occupation: Full time hero, former auto mechanic, race car driver and
+student.
+Current group affiliation: Fantastic Four
+Past group affiliations: Fantastic Force, Secret Wars Heroes.
+Major enemies: Doctor Doom, Frightful Four, Skrulls, Galactus.
+First appearance: Fantastic Four #1
+Origin: Fantastic Four #1
+Description: Johnny is 5'10'' tall and weighs 170 lbs. He has blue eyes and
+blonde hair.
+
+Explanation of the conversion:
+
+History: Jonathan Storm, the second of two children born to a physician and
+his wife, grew up comfortably on Long Island. But a trip to California to
+visit his sister, Susan, forever altered Johnny's life. Sue's fiancé,
+aeronautical engineer Reed Richards, was building a starship capable of
+interstellar travel. When the government threatened to cut off its partial
+funding of the project, Richards decided to make an immediate test flight;
+Sue and Johnny insisted on accompanying Richards and his friend, pilot
+Benjamin Grimm.
+
+In space, the starship unexpectedly encountered intense radiation, which
+caused the crew to abort the flight and the craft to crash to Earth.
+
+Once back on Earth, the foursome discovered they'd been mutagenically
+altered by the cosmic rays. Ben was transformed into the orange
+stone-skinned Thing. Reed became the elastic bodied Mister Fantastic. Sue
+gained the ability to become invisible to the naked eye and became the
+Invisible Girl. Johnny gained powers over fire and became the Human Torch
+II. Richards convinced the others that the four of them should use their
+newfound powers for the good of humanity as members of a team he named the
+Fantastic Four.
+
+Over the years Johnny has dated Crystal, Nova II and Lyja (in the guise of
+Alicia Masters).
+
+Trivia: Johnny took his battle name from the first Human Torch, an android
+hero of World War II who had powers over flame similar to those Johnny
+developed.
+
+Trivia: In the alternate future depicted in What If II #114 Johnny married
+and had a son with Avengers member the Wasp and named him Matthew Storm.
+This son became the hero known as Firefly, having the shrinking power of
+his mother and the flame powers of his father.
+
+Powers: The Human Torch II, who possesses the mental ability to control
+ambient heat energy, can transform his body into living flame upon
+command. In this state, Storm can fly and expel bolts of fire in varying
+degrees of intensity, up to a super-charged nova-blast. His uniforms and
+clothing are made of unstable molecules, which enable him to flame on
+without damaging them in any way.
+
+Links to other Human Torch II pages:
+
+   o http://community.webtv.net/fiasco001/HumanTorchII
+   o http://members.tripod.com/~danzig138/Heroes/HumanTorch.htm
+   o http://www.fandomshop.com/comics/cdb/torch.html
+   o http://www.marvel.com/comics/characters/humantorch.html
+   o http://www.samruby.com/Heroes/HumanTorch/torch.htm
+   o http://www.sigma.net/ozbot/marvelhandbook/efghi/htorch2.htm
+
+
+---------------------------------------------------------------------------
+
+			Character created by Marvel Comics.
+		  Page setup by Mathew R. Ignash - mignash@rust.net.
+			    Last Updated - April, 2001
+
+

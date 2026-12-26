@@ -1,0 +1,59 @@
+Name: Esper Lass (Meta Ulnoor)
+
+Val	Char	Cost
+10 	STR	 0 
+15 	DEX 	15 
+13 	CON	 6 
+10 	BODY	 - 
+33 	INT 	23 
+28 	EGO 	36 
+18 	PRE	 8 
+24 	COM	 7 
+ 8 	PD	 6 
+ 8 	ED	 5 
+ 6 	SPD 	35 
+ 5 	REC	 - 
+26 	END	 - 
+22 	STUN	 - 
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 16-, EGO: 15-, PER: 16-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+106 	Multipower 
+  6-u 	10d6 Telepathy 1/2 End 
+ 11-u 	17d6 Mind Control 1/2 End 
+  6-u 	10d6 Mind Scan 1/2 End 
+ 10-u 	8d6 Ego Blast 1/2 End 
+  
+ 25 	31pts Mental Defense 
+
+Cost	Skills, Talents, Perks	Roll
+ 20 	Danger Sense All Attacks in Vicinity, In or Out of Combat, (Only vs 
+	Hostile Intent -1/4) 
+ 10 	+2 w/Multipower 
+ 16 	2 Combat levels 
+
+100+	Disadvantages
+ 20 	Arrogant 
+ 20 	Bad Temper 
+
+OCV: 5; DCV: 5; ECV: 9; Mental Def.: 31; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	141   	Disad.:	40
+	Powers:	+ 210 	Base:	+ 100
+			Exp.:	+ 211
+	Total:	= 351  	Total:	= 351
+
+Background: 
+
+This one is a real bad egg. She organized the so-called Legion of Super 
+Rejects. When that didn't work out she persuaded Magno Lad and Micro Lad to 
+join the Legion of Super Villains with her. She acts as the team's discipline
+officer and keeps some of the weak-willed members of the team in line. 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

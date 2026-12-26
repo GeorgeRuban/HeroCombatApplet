@@ -1,0 +1,72 @@
+Name: Shatterstar 
+
+Val	Char	Cost
+20 	STR 	10 
+38 	DEX 	84 
+23 	CON 	26 
+10 	BODY	 - 
+18 	INT	 8 
+14 	EGO	 8 
+20 	PRE 	10 
+16 	COM	 3 
+ 8 	PD	 4 
+ 8 	ED	 3 
+ 8 	SPD 	32 
+ 9 	REC	 - 
+46 	END	 - 
+32 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 15-, CON: 14-, INT: 13-, EGO: 12-, PER: 13-
+Run: 9", Swim: 2", Jump: 7", Lift: 400kg
+
+Cost	Powers	END/Roll
+ 6 	+3" Running = 9" 
+ 3 	+3" Leap = 7" 
+ 5 	1/2 End Str 2 -> 1 
+ 6 	Regeneration: 1 Body/Hour 
+ 5 	8pt Mental Defense 
+  
+37 	Multipower: Swords, 75 active points, OAF 
+u-4 	3d6+1 Armor Piercing HKA, 0 End, 4d6 w/Str 
+u-4 	1 1/2d6 Armor Piercing Autofire (2 shots) HKA, 0 End (2d6 w/ Str) 
+u-1 	+2d6 Hand Attack, 0 End 
+  
+ 6 	3/3 Armor OIF 
+
+Cost	Skills, Talents, Perks	Roll
+ 5 	Jab +1 / +3 Strike 
+ 4 	Punch +0 / +2 Strike +2d6 = 
+ 5 	Kick -2 / +1 Strike +4d6 = 
+ 4 	Disarm -1 / +1 Disarm, +10 Str 
+ 4 	Dodge - / +5 Abort 
+16 	4 Damage Classes 
+  
+ 3 	Acrobatics 17- 
+ 3 	Breakfall 17- 
+ 3 	Stealth 17- 
+ 9 	Electronics 14- 
+ 4 	Science Skills: Communications, Audio/Visual Equipment 11-    
+32 	4 Combat Levels 
+
+100+	Disadvantages
+ 10 	Alien Physiology (Can be detected by medical tests, cannot be aided by
+        some medical means) 
+ 15 	Hunted: Misc Mutant Haters (AP, 11-) 
+  5 	Psych: Unfamiliar with Earth (unc, mod) 
+ 15 	Psych: Overconfident (com, str) 
+212 	Mysterious Lineage Bonus 
+
+OCV: 14; DCV: 14; ECV: 5; Mental Def.: 8; Phases: 2, 3, 5, 6, 8, 9, 11, 12
+PD/rPD: 11/3; ED/rED: 11/3
+
+Costs:	Char.:	188   	Disad.:	257
+	Powers:	+ 169	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 357	Total:	= 357
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

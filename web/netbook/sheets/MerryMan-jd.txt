@@ -1,0 +1,77 @@
+Name: MerryMan
+
+Val	Char	Cost
+8	STR	-2
+8	DEX	-6
+8	CON	-4
+7	BODY	-6
+20	INT	10
+15	EGO	10
+10	PRE	0
+10	COM	0
+5	PD	3
+6	ED	4
+3	SPD	12
+4	REC	0
+16	END	0
+15	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 11-, CON: 11-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Skills, Talents, Perks	Roll
+25	Karate
+(4)	Punch (OCV +0, DCV +2, 3½d6)
+(5)	Kick (OCV -2, DCV +1, 5½d6)
+(4)	Block (OCV +2, DCV +2
+(4)	Chop (OCV -2, DCV +0, 1d6 HKA)
+(4)	Disarm (OCV -1, DCV +1
+(4)	Escape (OCV --, DCV +5
+3	Acrobatics	11-
+3	Breakfall	11-
+5	Money (Well Off)
+
+100+	Disadvantages
+15	Secret Identity: Myron Victor
+15	Phys: Myopic (Frequently, Greatly)
+20	Psych: Code Against Killing (Common, Total)
+20	Psych: Feel obligated to be a superhero (from a long line of 
+	superhoeres) (Very Common, Strong)
+
+OCV: 3; DCV: 3; ECV: 5; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 5/0; ED/rED: 6/0
+
+Costs:	Char.:	21	Disad.:	70
+	Powers:	+ 36	Base:	+ 100
+	Total:	= 57	Total:	= 170
+
+Height: 170cm (5'7"), Weight: 44½kg (98 lbs), Sex: Male, Age: 22
+Appearance: He wears a purple jester's outfit, complete with little bells 
+that jingle as he moves. He also wears glasses. 
+
+Background: Myron Victor, living in Cosmopolis though soon to move to 
+Megalopolis, being the son of the Patriot (looks a bit like Uncle Sam) and 
+Lady Liberty (not to be confused with any of a dozen other characters by that 
+name), was convinced to become a superhero, joning a group of other children 
+of superheroes from the Freedom Brigade (Thus, sort of an early version of 
+Infinity Inc. was formed). His parents believe in his skills at judo and 
+karate, which have been exagerrated by their sumo friend, Toho. Complaining 
+that he'd be nothing but a fifth wheel, Myron is told that sometimes a fifth 
+wheel can be useful... like a spare tire on a car. Besides, all of Merryman's 
+ancestors for a 150 years have been crimefighters, so he was obligated to 
+become one. 
+
+After forming the I5 (whose name he suggested), he later began a romance with 
+Dumb Bunny. 
+
+Quote: (Commenting on why he wore a fool's motley) "... if I'm going to 
+humiliate myself in public, I might as well dress appropriately for the 
+occasion".
+
+Modified 6-Sep-2001 to incorporate suggestions from Bob Greenwade
+
+=======================================
+Champions adaptation by John Desmarais <john.desmarais@attglobal.net>
+for no good reason.
+
+

@@ -1,0 +1,95 @@
+Name: Tarik the Mute
+
+Val	Char	Cost
+10 	STR	 - 
+13 	DEX	 9 
+15 	CON	10 
+12 	BODY	 4 
+23 	INT 	13 
+14 	EGO	 8 
+18 	PRE	 8 
+ 8 	COM 	-1 
+ 8 	PD	 6 
+ 8 	ED	 5 
+ 4 	SPD 	17 
+ 5 	REC	 - 
+30 	END	 - 
+25 	STUN	 - 
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Tactics 14- 
+ 2 	PS: Coach 11- 
+ 2 	Persuasion 13- 
+61 	Follower: Servitor Robot, 179 point base 
+
+100+	Disadvantages
+
+
+OCV: 4; DCV: 4; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	79   	Disad.:	0
+	Powers:	+ 68   	Base:	+ 100
+			Exp.:	+ 47
+	Total:	= 147  	Total:	= 147
+
+Background: 
+
+Tarik the Mute lived most of his life as a regular guy, Tarik the Non-Mute. 
+One day he was hit by a stray shot when some Science Police were stopping 
+some criminals. He was outfitted with a mechanical voice box but became 
+embittered. He organized the Legion of Supervillains and blackmailed Colossal
+Boy into revealing the LSH's training secrets. He programmed his robot servant
+to assassinate Colossal Boy's parents after his death. 
+
+-------------------------------------------------------------------------------
+
+Name: Servitor Robot
+
+Val	Char	Cost
+25 	STR 	 15 
+18 	DEX 	 24 
+ 0 	CON 	-20 
+13 	BODY	  6 
+10 	INT	  - 
+18 	PRE	  8 
+ 0 	COM	 -5 
+15 	PD	 30 
+15 	ED	 45 
+ 4 	SPD	 12
+ 0 	REC 	-10 
+ 0 	END	  - 
+
+Characteristic Rolls: STR: 14-, DEX: 13-, CON: 9-, INT: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 5", Lift: 800kg
+
+Cost	Powers	END/Roll
+45 	Automation: Take no Stun 
+45 	15/15 Resistant PD/Ed 
+
+Cost	Skills, Talents, Perks	Roll
+ 4 	Lang: Interlac 
+
+179+	Disadvantages
+ 25 	Distinctive Features: Goofy looking robot 
+ 
+
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; Phases: 3, 6, 9, 12
+PD/rPD: 15/15; ED/rED: 15/15  
+
+Costs:	Char.:	105   	Disad.:	25
+	Powers:	+ 94  	Base:	+ 179
+			Exp.:	+ 
+	Total:	= 199  	Total:	= 204
+
+-------------------------------------------------------------------------------
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

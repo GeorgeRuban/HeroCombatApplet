@@ -1,0 +1,137 @@
+Name: Warpath
+
+Val	Char	Cost
+53/58	STR	43
+28	DEX	54
+25	CON	30
+15	BODY	10
+13	INT	3
+18	EGO	16
+18	PRE	8
+14	COM	2
+12/13	PD	1
+12/13	ED	7
+5	SPD	12
+16	REC	0
+50	END	0
+55	STUN	0
+
+Characteristic Rolls: STR: 20/21-, DEX: 15-, CON: 14-, INT: 12-, EGO: 13-, PER: 19-
+Run: 6/30", Swim: 2", Jump: 12", Lift: 38 ton/76 ton
+
+Cost	Powers	END/Roll
+5	Elemental Control: Flying brick! (5-pt reserve)
+a-10	Armor (5 PD/5 ED)
+b-3	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Always On: -½; Reduced END: Zero & Persistent, +1	0
+
+21	Enhanced Perception (all) (+7 to PER)
+5	Mental Defense (9 pts); Add to Total
+
+63	Multipower: Movement powers. (63-pt reserve)
+u-6	30" Flight (NC: 60"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	112; Multipower: Fixed Slot	6
+u-6	Running (+24", 30", NC: 60"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 89; Multipower: Fixed Slot; Reduced END: Half, +¼	3
+10	Tracking Scent
+3	Ultrasonic Hearing
+5	Ultraviolet Vision
+2	Radio Listen and Transmit; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Climbing	15-
+3	Concealment	12-
+5	Apache (Imitate Dialects); Literacy: Standard, 0
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Strike (OCV +0, DCV +2, 13½d6)
+3	Martial Throw (OCV +0, DCV +1, 11½d6+v/5)
+3	Navigation	11-
+3	Survival	11-
+3	Tracking	12-
+1	Quarterstaff
+
+100+	Disadvantages
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+15	Distinctive Features: 7'2" Apache Indian; Concealability: Concealable, 
+	10; Reaction: Always noticed & major reaction, +5
+20	Hunted: by mutant hating groups (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Big and heavy. (Infrequently, Slightly)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+15	Psych. Lim.: In love with Siryn. (Common, Strong)
+5	Reputation: Mutant hero strongman. (8-)
+5	Rivalry: with other bricks.; Situation: Professional, 5; Position: 
+	Equal, +0; Rival: NPC, +0
+15	Secret Identity: James Proudstar
+10	2d6 Unluck
+5	Watched: By Domino II and Professor X. (11-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: None, +0; Geographical Area: 
+	Unlimited, -0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 9; DCV: 9; ECV: 6; Mental Def.: 9; Phases: 3, 5, 8, 10, 12
+PD/rPD: 18/5; ED/rED: 18/5
+
+Costs:	Char.:	186	Disad.:	120
+	Powers:	+ 171	Base:	+ 100
+			Exp.:	+ 137
+	Total:	= 357	Total:	= 357
+
+Real name: James Proudstar
+Other known aliases: Thunderbird II
+Occupation: Full time hero, former student.
+Current group affiliation: X-Force
+Past group affiliations: Hellions
+Major enemies: Juggernaut, Mutant Liberation Front, Hellions III.
+First appearance: New Mutants #16
+Origin: Classic X-Men #3
+Description: James is a muscular 7'2'' tall 350 lbs. Apache man in his mid
+20's.  
+
+
+History: James is the younger brother of John Proudstar,
+Thunderbird of the X-Men who died during one their missions. James, who
+later developed similar powers, took the identity Thunderbird and joined
+the Hellions in an attempt to get vengeance of Professor X, who James
+blamed for his brother's death (New Mutants #16). After coming to his
+senses about the White Queen and the Hellions, James went back to the
+reservation where his family lived. He had given up on the idea of being a
+costumed adventurer, good or evil, until Cable approached him to join the
+new team he was building, called X-Force. James declined at first but when
+he returned home to the reservation, he discovered that it had been
+completely wiped out. With nowhere to turn, James accepted Cable's offer.
+
+He adopted the name Warpath, rather than going by his brother's codename,
+Thunderbird, as he had while with the Hellions, in hopes that he could
+bury the past. Warpath has proven himself to be an invaluable member of
+X-Force, supplying a great deal of raw power and speed. During a
+confrontation with the Juggernaut, X-Force was joined by Thereas Rourke,
+a.k.a Siryn. James and Theresa eventually developed a relationship. James
+participated in the assualt on the home of the Gamesmaster in the Alps
+where he was attacked by Sena Blaze. He was saved from her when Speedball
+II blocked her attack with his kinetic field (New Warriors #46).
+
+He recently underwent a surge of self-confidence, during which he left the
+team briefly and traveled with a young woman named Risque. Risque betrayed
+Warpath by drugging him and delivering him to a mutant called Sledge.
+Sledge later informed Proudstar that a member of his tribe, Michael
+Whitecloud, had not died in the massacre. Sledge offered to give him to
+Proudstar for a fee. Proudstar accepted since Whitecloud is the only
+member of the tribe to know the truth about the massacre. The price
+Warpath has agreed to pay has not yet been revealed.
+
+Powers: James has developed in powers greatly over the years. Initially as
+a member of the Hellions he was a slightly taller then average teenage boy
+who had light body armor and class 10 super human strength. Since joining
+X-Force he has continually grown taller and more powerful. He has also
+discovered new facits of his mutation, like enhanced speed and senses. He
+has out run cars on the highway and can fight invisible opponents in hand
+to hand combat with little difficulty. Recently James has developed the
+ability to fly.
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                        Last Updated - April, 2001
+

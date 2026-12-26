@@ -1,0 +1,60 @@
+Name: Beetle (Abner Jenkins)
+
+Val	Char	Cost
+15 	STR	 5 
+18 	DEX 	24 
+19 	CON 	18 
+12 	BODY	 4 
+18 	INT	 8 
+13 	EGO	 6 
+18 	PRE	 8 
+10 	COM	 - 
+ 5 	PD	 2 
+ 5 	ED	 1 
+ 5 	SPD 	32 
+ 7 	REC	 - 
+38 	END	 - 
+30 	STUN 	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+ 50 	25/25 Armor, OIF 
+  7 	15 Str Clinging OIF 
+ 13 	Life Support: Breathing, Pressure, Radiation, Temperature, OIF 
+  6 	+13 Str, Doesn't Add to figured, OIF [1 from reserve] 
+ 46 	16d6 Energy Blast, OIF No KB [8 from reserve] "Electro Bite" 
+ 36 	27" Flight, OIF [5 from reserve] 
+ 32 	80 End, 40 Rec End Battery, OIF (for Str, EB & Flight)   
+ 23 	5 Combat Levels, OIF, Only vs Pre-programmed opponents (-1/4) 
+  4 	6pts Flash Def, OIF 
+  7 	High Range Radio Hearing, OIF 
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Inventor 13- 
+  3 	Mechanics 11- 
+  3 	Electronics 11- 
+  3 	Scientist 
+  4 	Sciences: Metallurgy, Aeronautics, Computer Design, Micromotors 11-   
+ 20 	2 Overall levels 
+
+100+	Disadvantages
+ 20 	Normal Characteristic Max 
+ 10 	Public ID 
+238 	Embarrassing First Name: Abner (VC, total) 
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 
+PD/rPD: 30/25; ED/rED: 30/25  
+
+Costs:	Char.:	108   	Disad.:	268
+	Powers:	+ 260 	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 368  	Total:	= 368
+
+Background: 
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

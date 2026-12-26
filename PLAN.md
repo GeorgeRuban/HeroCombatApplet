@@ -81,6 +81,9 @@ Original steps:
 
 - Port the remaining five parsers (Deejay, NetscapeDeejay, HtmlHero,
   Heromaker, HeroCreator).
+- ~~Read the [Great Net Book of Real HEROs](http://www.sysabend.org/champions/gnborh/)'s
+  text sheets~~ (`parser/netBook.ts`; all of them are in the Net Book roster). Not its
+  few HTML sheets.
 - Import modern Hero Designer files.
 - Actions the original marks unimplemented: Block, area-effect
   (`TARGET_HEX`) attacks.

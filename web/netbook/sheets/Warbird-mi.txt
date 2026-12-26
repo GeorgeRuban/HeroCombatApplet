@@ -1,0 +1,211 @@
+Name: Warbird
+
+Val	Char	Cost
+55	STR	45
+20	DEX	30
+23	CON	26
+10	BODY	0
+13	INT	3
+14	EGO	8
+18	PRE	8
+18	COM	4
+12	PD	1
+10	ED	5
+4	SPD	10
+16	REC	0
+46	END	0
+50	STUN	0
+
+Characteristic Rolls: STR: 20-, DEX: 13-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 11", Lift: 50 ton
+
+Cost	Powers	END/Roll
+27	Armor (9 PD/9 ED)
+
+22	Elemental Control: Energy absorber and redirector. (22-pt reserve)
+a-18	9d6 Absorption: Effect goes to Stun and Endurance. (Fade/turn, Max. 
+	54); Affects: Single Power, +0; Limited Power: Not vs. magic 
+	energy.: -¼
+b-33	11d6 Energy Blast; Range: 275; Versus: ED	5
+c-37	27" Flight (NC: 108"); Non-Combat Multiplier: ×4, +5; Non-Combat 
+	(MPH): 161	5
+
+10	Mental Defense (13 pts); Add to Total
+2	Radio Listen and Transmit: Avengers ID card.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Combat Piloting	13-
+7	Combat Sense	14-
+3	Flying Tackle (OCV +0, DCV -1, 11+v/5)
+3	Federal/National Police Powers
+2	Knowledge Skill: Alien races of the Marvel universe.	11-
+3	Knowledge Skill: Kree	12-
+5	Kree (Native Accent); Literacy: Literate (if not standard), 1
+4	Martial Disarm (OCV -1, DCV +1)
+3	Martial Throw (OCV +0, DCV +1, 11d6+v/5)
+3	Navigation	11-
+2	Professional Skill: Magazine editor.	11-
+3	Science: Biochemistry	12-
+3	Security Systems	12-
+3	Stealth	13-
+3	Streetwise	13-
+3	Survival	11-
+3	Tactics	12-
+4	Transport Familiarities
+(2)	Air Vehicles
+(2)	Space Vehicles
+2	Small Arms
+
+100+	Disadvantages
+5	Distinctive Features: Hot blonde babe.; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+15	Hunted: Various enemies. (8-); Capabilities: As Powerful, 10; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Psych. Lim.: Mild code vs. killing. (Uncommon, Moderate)
+10	Psych. Lim.: Alcholic (Uncommon, Strong)
+10	Psych. Lim.: Strongly dislikes Rogue. (Uncommon, Strong)
+15	Psych. Lim.: Depressed about her recent drop of powers. (Common, 
+	Strong)
+5	Reputation: Recovering alcholic. (8-)
+15	Secret Identity: Carol Danvers
+10	2d6 Unluck
+5	Watched: by the US government. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 13; Phases: 3, 6, 9, 12
+PD/rPD: 21/9; ED/rED: 19/9
+
+Costs:	Char.:	140	Disad.:	95
+	Powers:	+ 211	Base:	+ 100
+			Exp.:	+ 156
+	Total:	= 351	Total:	= 351
+
+Real name: Carol Susan Jane Danvers
+Other known aliases: Binary, Ms. Marvel, Lady Marvel.
+Occupation: Full time hero.
+Current group affiliation: Avengers
+Past group affiliations: Starjammers, Queen's Vengeance, ally to the X-Men.
+Major enemies: Brood, Count Nefaria, formerly Rogue.
+First appearance: Marvel Super Heroes #13
+Origin:
+Description: Carol is an attractive woman standing 5'11'' tall and weighing
+120 lbs. She has blonde hair and blue eyes.
+
+
+History: Carol enlisted in the United States Air
+Force at an early age, with her specialty in Intelligence work. She worked
+alongside her partner Michael Rossi, and met Logan sometime in this
+period. When she left the Intelligence field she went to work for Cape
+Canaveral as chief of security, and was on-hand when the Kree agent known
+as Captain Marvel came to Earth. Although she suspected Mar-Vell's cover
+identity as a spy, she felt an equal trust and romantic attraction for
+him. It was during a battle with Colonel Yon-Rogg that she was
+accidentally irradiated by a Kree device called the Psyche-Magnitron. It
+is believed that this device altered her based on her wish to become
+Captain Marvel's equal. Although not specifically designed to work with
+humans, the device altered her genetic signature , augmenting her
+physiology to super-human levels, enabling her to fly, and giving her a
+seventh sense. It altered her genetic structure making her a hybrid of the
+best attributes of human and kree and granted her the technical knowledge
+of a Kree military officer.
+
+When these powers manifested themselves, she adopted the
+costumed identity of Ms. Marvel, and fought crime and super-powered
+villains in New York city while working as a freelance magazine
+writer/editor (Ms. Marvel #1).
+
+From there she faced such note worthy opponents as A.I.M., the Destructor
+and the Doomsday Man (Ms. Marvel #2-4).
+
+She came to trade blows with the Vision II (Ms. Marvel #5) fought off
+Grotesk (Ms. Marvel #6) and was captured by A.I.M. and mind controlled by
+M.O.D.O.K. (Ms. Marvel #7).
+
+She got a rematch with A.I.M. and M.O.D.O.K. and faced off with Death-Bird
+(Ms. Marvel #10).
+
+Ms. Marvel faced the Super-Skrull alongside Spider-Man
+and trapped him in the Van Allen belt (Marvel Team-Up #62).
+
+She met the Beast and Scarlet Witch while hunting for the Tiger Shark
+because he kidnapped Namorita (Ms. Marvel #16).
+
+She joined the Avengers and with them faced the Absorbing
+Man (Avengers #184)
+
+Along side the Avengers she faced the the Elements of Doom
+(Avengers #188) and the Grey Gargoyle (Avengers #191).
+
+She fell under the mental domination of Marcus Immortus, who impregnated
+her against her will, she gave birth to a child that was Marcus Immortus
+himself (Avengers #200).
+
+Freed of his control, Carol retired as Ms. Marvel after encountering the
+Brotherhood of Evil Mutants II where she fought Rogue. Rogue's mutant
+powers unwittingly drained away most of Carol's powers and memories.
+Professor X was able to restore most of the memories, but she was left
+with just her augmented genotype. Rogue went on to developed a multiple
+personality disorder with one of the personalities being based on the
+memories of Carol Danvers!
+
+Some time later, Carol was kidnapped by the Brood, and
+subjected to a beam whose effect was to activate and accellerate her
+augmented genetic potential, turning her into the cosmic-powered Binary
+(Uncanny X-Men #164).
+
+She was among the X-Men and Starjammers when they captured and saved
+Professor X from becomming host to a Brood Queen by cloning him a new body
+and transplanting his mind into it (Uncanny X-Men #167).
+
+Not feeling any particular attachment for the people or places in her
+restored memories. She left Earth to pursue adventures with the
+Starjammers. She eventually came to exchange blows with Quasar III during
+Operation Galatic Storm (Quasar #33).
+
+When Empress Lilandra recalled the nega-bomb that was headed
+for Kree space, Binary was assigned to retrive it. The ship carrying the
+bomb came through the stargate near Earth's sun causing it to become
+unstable. After a brief battle with Her and Quasar III Carol abandoned her
+mission to stop the bomb in order to save the sun and the Earth. She was
+nearly died saving the sun was taken by Quasar III to the Avengers mansion
+to recover (Quasar #34).
+
+When the Starjammers came to get her she decided to remain on Earth and
+visit her parents and friends (Avengers #351).
+
+Carol was among the members of the Avengers who were
+captured by Morgan Le Fay and mind controlled into becoming her personal
+guard, the Queen's Vengeance. While under her control she went by the name
+Lady Marvel. She was eventually freed and helped defeat her (Avengers III
+#2-3).
+
+She eventually decided to return to the Avengers wearing her third Ms.
+Marvel uniform and the name Warbird. This is when she noticed that she had
+trouble accessing her Binary powers. She helped the Avengers in recovering
+a crashed plane from Project Pegasus, but was opposed by the Squadron
+Supreme, who were being mind controlled by the Corruptor. In the fray she
+faced Hyperion, but was soundly defeated when she couldn't become Binary
+(Avengers III #5).
+
+This led to taking solice in drinking, until being removed from active
+Avengers status because of a drinking problem. She currently can only
+access her Ms. Marvel powers.
+
+After quitting the Avengers for a time and dealing with her drinking
+problems she rejoined the Avengers. She started dating the Vision II.
+
+Note: Carol is in no way connected with Ms. Marvel II, who was Sharon
+Ventura, an occasional member of the Fantastic Four.
+
+Powers: Warbird is superhumanly strong and durable and can fly. She can
+absorb energy emit a blast of energy from her hands. When she was Binary
+she could survive in deep space and her other powers were augmented with
+the power of a small sun. She used to display a super-sense that warned
+her of danger and the ability to change into her heroic costume at will,
+but these powers seem to have faded.
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - October, 2001

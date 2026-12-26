@@ -1,0 +1,142 @@
+Name: Smasher
+
+Val	Char	Cost
+59	STR	49
+18	DEX	24
+22	CON	24
+14	BODY	8
+13	INT	3
+14	EGO	8
+20	PRE	10
+20	COM	5
+19	PD	7
+19	ED	15
+4	SPD	12
+16	REC	0
+44	END	0
+55	STUN	0
+
+Characteristic Rolls: STR: 21-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/10", Swim: 2", Jump: 12", Lift: 87 ton
+
+Cost	Powers	END/Roll
+33	Armor (11 PD/11 ED)
+9	Life Support
+(3)	Life Support: High Radiation
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+6	Regeneration (1 BODY/hour); Regenerate: Standard, +0
+8	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 12	2
+2	Radio Listen and Transmit: Communication device.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+10	Luck (2d6)
+3	Federal/National Police Powers
+3	Acrobatics	13-
+3	Persuasion	13-
+8	+1 level w/All Combat
+
+100+	Disadvantages
+15	DNPC: Daughter (Incompetent, 8-); Skills: Normal, +0
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+15	Distinctive Features: Beautiful blonde woman with killer figure.; 
+	Concealability: Concealable, 10; Reaction: Always noticed & major 
+	reaction, +5
+5	Berserk: If her daughter is hurt. (11-, 14-, Enraged Only); 
+	Circumstances: Uncommon, +5
+15	Hunted: By various enemies. (11-); Capabilities: As Powerful, 10; Non-
+	combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Reduced sense of touch. (Infrequently, Slightly)
+10	Psych. Lim.: Homebody who is excited by super heroing. (Common, 
+	Moderate)
+10	Psych. Lim.: Constantly happy personality. (Common, Moderate)
+15	Psych. Lim.: In love with Dragon. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Public Identity: Jennifer Murphy
+10	Reputation: Famous S.O.S. strong woman. (11-)
+10	Watched: by the U.S. government. (14-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 30/11; ED/rED: 30/11
+
+Costs:	Char.:	165	Disad.:	150
+	Powers:	+ 85	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Jennifer Murphy, formerly Jennifer Wilson.
+Other known aliases: None.
+Occupation: Unknown, former federal agent, housewife and cheerleader.
+Current group affiliation: None
+Past group affiliations: Was a member of S.O.S.
+Major enemies: Darklord
+First appearance: Savage Dragon: Sex & Violence #1
+Origin:
+Description: Jennifer is a very attractive woman standing 5'9'' and
+weighing 145 lbs. She has blonde hair and blue eyes.
+
+
+Explanation of the conversion: Smasher is a pretty straight forward
+strong-woman.
+
+History: Jennifer Wilson was born on December 9, 1972 in Racine, Wisconsin.
+After graduation, Jennifer married her high school sweetheart, Kevin
+Murphy. He seemed nice and she thought that was all that mattered. He was
+a football star, she was a cheerleader. It seemed perfect. It was a while
+before he started hitting Jennifer.
+
+Kevin worked for his dad as an electrician, hated it, and he'd take his
+frustration out on her.
+
+Jennifer thought having a child might help but when they had a daughter
+that they named Angelica it only seemed to make matters worse.
+
+One day, it stopped hurting. Jennifer didn't know why. She thought she was
+just blocking out the pain, that she was numb to it. It wasn't until later
+that she realized that these were the first signs of dormant mutant powers
+being triggered. It frustrated Kevin that she wasn't reacting the way she
+used to. It wasn't as satisfying as it had been.
+
+One day, in frustration, he tried to
+take it out on Angel. When Jennifer tried to protect her child she hit
+him. His head exploded. The rest of Jennifer's superpowers had kicked in.
+
+There was a trial. A man known only as Grundy tried to pin a string of
+murders on Jennifer that a vigilante supervillain known as Guillotine had
+committed. Officer Dragon of the Chicago Police stood by her through the
+ordeal. He found the real murderer and arrested her. The charges were
+dropped against Jennifer and she was reunited with her daughter Angel
+(Savage Dragon: Sex & Violence #1-3).
+
+A few months afterwards, following the failed Martian Invasion of Earth,
+Dragon was recruited by the U.S. government to head up a superhuman strike
+force to prevent other major catastrophes. Jennifer, code named Smasher,
+accepted his offer to join the team, called Special Operations
+Strikeforce. So adept at using her vast strength in physical combat, she
+quickly sped her way through recruit training to become a core member of
+the team.
+
+On the team's first major mission, Smasher and Dragon were marooned on and
+later escaped the doomed planet Darkworld, and on a several-month long
+odessey found their way to a bizarre planet where they did battle with
+mythological Gods. Eventually, Dragon and Smasher were returned to Earth
+and to her daughter.
+
+Dragon and Smasher then started dating and were married.
+
+Smasher was believed killed, but the death was actually faked. She had been
+kidnapped by the Darklord and ended up being mentally controlled into
+serving him.
+
+Powers: Jennifer is a mutant who possesses vast superhuman strength. She is
+capable of lifting (pressing) approximately 90 tons. She is very nearly
+impervious to flame. She has seemingly impenetrable skin, inhuman stamina
+and endurance, and an accelerated healing ability.
+
+                     Character created by Eric Larsen.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - November, 2001

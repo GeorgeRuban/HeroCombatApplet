@@ -1,0 +1,96 @@
+Name: Mighty Man
+
+Val	Char	Cost
+20 	STR 	10 
+18 	DEX 	24 
+20 	CON 	20 
+20 	BODY 	20 
+13 	INT	 3 
+14 	EGO	 8 
+20 	PRE 	10 
+16 	COM	 3 
+10 	PD	 6 
+10 	ED	 6 
+ 4 	SPD 	12 
+ 8 	REC	 - 
+40 	END	 - 
+40 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6-16", Swim: 2", Jump: 4", Lift: 400 kg - 400 ton
+
+Cost	Powers	END/Roll
+50 	Size Powers MP 
+u-5 	5 levels of growth, persistent 
+u-4 	3 levels of shrinking, 0END 
+  
+17 	+25 STR linked to Growth (+5 per level); still affects figured 
+17 	1/2 END on 70 STR 
+ 7 	+10 PRE linked to Growth (+2 per level) 
+13 	+10" running linked to Growth (+2" per level) 
+20 	+10 PD/ED armor linked to Growth (+2 rPD/rED per level) 
+30 	Shapeshift: Any Human form, 0 END 
+ 6 	+2 to all PER rolls 
+ 3 	+2 Telescopic Sight 
+
+Cost	Skills, Talents, Perks	Roll
+2 	PS: Painter 11- (Hobby) 
+2 	PS: Whatever job, if any, he held after Brinkston to be able to live
+	in such a nice middle class home in DC. 11- 
+24	Protectors Package
+	(8)  HRRH IIF collar (if playing early adventures, add a 15- Burnout)
+	     (High Range Radio Hearing? Presumably Radio Listen and Transmit?)
+	(3)  Federal Police Powers
+	(1)  Passport
+	(2)  Contact: Phillip Reinhardt, government liason/leader 11-
+	(2)  Contact: President Brian O'Brien 11-
+	(5)  Contribution to the USS Jefferson, the Protectors' base
+	(2)  AK: Washington DC 11-
+	(1)  Familiarity: Team tactics and maneuvers
+
+100+	Disadvantages
+15 	Secret ID: Scott Pearson 
+10 	DNPC: Wife Rebekah, Competent, 8- 
+15 	DNPC: Unnamed son, Incompetent, 8- 
+10 	Psych: Reluctance to fight 
+15 	Psych: Love of USA (like Patriotism, but not quite) 
+15 	Psych: Protective of Innocents (esp his family) 
+10 	Psych: Code vs Killing 
+ 5 	Psych: Last of his race (mild alienation, mostly gone) 
+ 5 	Rivalry: Witch (he'd like to see her behind bars) 
+10 	1.5x STUN from attacks which affect his heightened senses (sight, hearing) 
+55	Protectors Package
+        (25)  Hunted: Minions of the Great Question (11-); Capabilities: More
+              Powerful, 15; Non-combat Influence: Extensive, +5; Geographical
+              Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+        (15)  Watched: U. S. Government (14-); Capabilities: More Powerful, 
+              15; Non-combat Influence: Extensive, +5; Geographical Area: 
+              Unlimited, -0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+        (15)  Reputation: Public fully aware or no-kill clause (14-)
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 10(20)/0(10); ED/rED: 10(20)/0(10)
+
+Costs:	Char.:	122   	Disad.:	165
+	Powers:	+ 200	Base:	+ 100
+			Exp.:	+ 57
+	Total:	= 322	Total:	= 322
+
+Background:  "While exploring an isolated region of northern Canada, Prof. 
+Richard Pearson stumbled upon a hidden valley in which rested a lost city. 
+The inhabitants were a race of giants, and only one of them survived. Pro. 
+Pearson 'adopted' the giant youth, who stood 12 feet tall, and brought him to 
+the United States. A colleague of Pearson's, Dr. Francis Hilldale attempted 
+an experiment that would shrink that giant to normal size. As the result of 
+that experiment, Scott Pearson found that he could alter his size at will, 
+whether growing to a height of 20 feet or shrinking to the size of a doll. 
+The last surviving member of a lost race, he is in many ways a true 'alien'. 
+Yet of all the Protectors, he bears the greatest love for his adopted home 
+country." - Protectors Handbook
+
+
+Writer's Notes:  No package deal bonus was taken, since I feel those should 
+only be for Heroic level characters.
+
+===============================================================================
+Character write-up by by Dave Van Domelen (dvandom@magnus.acs.ohio-state.edu)

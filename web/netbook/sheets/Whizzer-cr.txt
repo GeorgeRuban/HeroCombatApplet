@@ -1,0 +1,101 @@
+Name: Whizzer
+
+Val	Char	Cost
+15	STR	5
+39	DEX	87
+25	CON	30
+13	BODY	6
+18	INT	8
+14	EGO	8
+18	PRE	8
+16	COM	3
+18	PD	15
+18	ED	13
+9	SPD	41
+9	REC	2
+50	END	0
+50	STUN	16
+
+Characteristic Rolls: STR: 12-, DEX: 17-, CON: 14-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6/21", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+15	Elemental Control: Speed Powers (15-pt reserve)
+a-35	Running (+15", 21", NC: 168"); Non-Combat Multiplier: ×8, +10; 
+	Non-Combat (MPH): 402; Reduced END: Half, +¼	2
+b-50	20" Flight: Running on any surface (NC: 1280"); Non-Combat 
+	Multiplier: ×64, +25; Non-Combat (MPH): 4,285	4
+c-75	8d6 Energy Blast: Multi Opponent Strike; Range: 450; Versus: PD; Area 
+	Effect (Cone): 10" long, +1; Selective Target: +¼	9
+d-25	Hand-To-Hand Attack: hyper punches (6d6, Total 7½d6); Range: 0; 
+	Autofire: 10 shots, ¾; Reduced END: Half, +½	2
+3	Damage Resistance: costume (5 PD/5 ED); OIF: -½
+30	Missile Deflection (All Ranged Attacks, None, OCV 13); Deflect 
+	Attacks: Adjacent, +½; Deflection Bonus: 0; OCV: 13
+6	Life Support; OIF: -½
+(2)	Life Support: High Pressure/Vacuum; OIF: -½
+(2)	Life Support: High Radiation; OIF: -½
+(2)	Life Support: Intense Heat/Cold; OIF: -½
+5	Instant Change; Clothes: One Set, 5
+12	Enhanced Perception (Normal Sight, +6 to PER)
+
+Cost	Skills, Talents, Perks	Roll
+9	+3 level w/"Running" Powers
+40	+20 level w/Dive for Cover
+5	+1 level w/Hand to Hand Combat
+20	+10 level w/Turn Mode
+3	Breakfall	17-
+3	Bureaucratics	13-
+3	High Society	13-
+3	Interrogation	13-
+3	Persuasion	13-
+3	Streetwise	13-
+
+100+	Disadvantages
+10	DNPC: Madaline (wife) (Normal, 11-); Skills: Useful, -5
+15	DNPC: Tina (daughter) (Incompetent, 8-); Skills: Normal, +0
+15	Hunted: Enemies (11-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Attracted to Arcanna (Common, Strong)
+10	Psych. Lim.: Protective of Family (Common, Moderate)
+10	Phys. Lim.: Requires Lots of food (3x) (Frequently, Slightly)
+10	Reputation: Worlds Fastest (11-)
+15	Secret Identity: Stanley Stewert
+
+OCV: 13; DCV: 13; ECV: 5; Mental Def.: 0; Phases: 2, 3, 4, 6, 7, 8, 10, 11, 12
+PD/rPD: 18/5; ED/rED: 18/5
+
+Costs:	Char.:	242	Disad.:	100
+	Powers:	+ 348	Base:	+ 100
+			Exp.:	+ 390
+	Total:	= 590	Total:	= 590
+
+Height: 180cm (5'11"), Weight: 82kg (180 lbs), Sex: Male, Age: 32, 
+Race: Altered Human
+
+Appearance: White hair, Blue Eyes. Wears a series of glaringly bad uniforms, 
+the current one is black and orange and has been referred to (by his wife no 
+less) as looking like a road sign.
+
+Background: Origin/History: While running alone on a country road, Stanley 
+Stewart passed through a dense, luminescent fogbank. When Stewart emerged 
+from the fogbank, he discovered that he could alter his perception of time so 
+that the world appeared to be in slow motion. Every day after that Stewart
+found that he could run faster and farther than the previous day. Six weeks 
+after running through the fogbank, Stewart broke the sound barrier while on 
+a 200 mile sprint. It was at that point that Stewart decided to become a 
+costumed crimefighter. Madeline had to talk him out of using the name "The 
+Boomer". When he returned to Earth-S he found his wife and daughter held 
+hostage by the Blue Eagles, wounded in the crash he didn't feel up to the 
+task of saving them, they were rescued by members of the Night Hawks. He 
+joined the others in battling against the New World Order.
+
+
+Information adapted from S Michael Martin's Squadron Supreme Web page. Check 
+it out, it is very very good.
+
+============================
+Hero System writeup by Chad Riley
+
+

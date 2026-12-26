@@ -1,0 +1,73 @@
+Name: Kalibak the Cruel
+
+Val	Char	Cost
+105	STR	95
+38	DEX	84
+65	CON	110
+32	BODY	44
+20	INT	10
+33	EGO	46
+25	PRE	15
+6	COM	-2
+81	PD	60
+73	ED	60
+5	SPD	2
+34	REC	0
+130	END	0
+118	STUN	0
+
+Characteristic Rolls: STR: 30-, DEX: 17-, CON: 22-, INT: 13-, EGO: 16-, PER: 13-
+Run: 6", Swim: 2", Jump: 21", Lift: 50 kton
+
+Cost	Powers	END/Roll
+6	Life Support
+(3)	Immune to Disease
+(3)	Immune to Aging
+60	Damage Resistance (60 PD/60 ED)
+45	Multipower: BETA-CLUB (90-pt reserve); OAF: -1
+u-4	18d6 Energy Blast; Range: 450; Versus: PD; Multipower: Fixed Slot; 
+        OAF: -1	9
+u-4	9d6 Energy Blast; Range: 450; Versus: PD; Multipower: Fixed Slot; Area 
+        Effect (Any Area): 5 hexes, +1; OAF: -1	9
+u-4	9d6 Energy Blast; Range: 450; Versus: PD; Multipower: Fixed Slot; Area 
+        Effect (Cone): 9" long, +1; OAF: -1	9
+u-1	Hand-To-Hand Attack: Using beta-club as a club.  Add dice to normal STR 
+        damage. (6d6, Total 27d6); Range: 0; Multipower: Fixed Slot; Reduced END: 
+        Zero, +½; OAF: -1	0
+15	END Reserve: END for Beta-club (300 END, 1 REC/turn); Recovery Rate: 
+        turn; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Persuasion	14-
+25	+5 level w/Hand to Hand
+6	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Common Missile Weapons
+(2)	Small Arms
+3	Area Knowledge: Apokolips	13-
+2	Contact: Darkseid's Elite; Usefulness: Normal, +0	11-
+2	Contact: Darkseid; Usefulness: Normal, +0	11-
+10	Resistance (+10 to EGO Rolls)
+3	Fast Draw	17-
+ 	EQUIPMENT
+
+100+	Disadvantages
+20	Psych. Lim.: Not self motivated - must have orders. (Very Common, Strong)
+15	Psych. Lim.: Braggart (Very Common, Moderate)
+25	Phys. Lim.: Deliberately cruel (All the Time, Fully)
+15	Psych. Lim.: Will attack Orion or Lightray on sight (Uncommon, Total)
+15	Psych. Lim.: Never surrenders (Uncommon, Total)
+10	Reputation: Ferocious evil twit (8-, Extreme)
+517	Other: Kirby Bonus
+
+OCV: 13; DCV: 13; ECV: 11; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 81/60; ED/rED: 73/60
+
+Costs:	Char.:	524	Disad.:	617
+	Powers:	+ 193	Base:	+ 100
+	Total:	= 717	Total:	= 717
+
+
+============================================================================
+My basis for the powers and characteristics is a combination of Mayfair's DC Heroes RPG, DC Comic's Who's Who in the DC Universe, ad my own twisted mind.
+Character write-up by John Desmarais. Copy and use as you will. Comments to John.Desmarais@attglobal.net

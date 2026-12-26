@@ -1,0 +1,82 @@
+Name: Tiger Shark
+
+Val	Char	Cost
+75	STR	65
+20	DEX	30
+28	CON	36
+18	BODY	16
+10	INT	0
+17	EGO	14
+18	PRE	8
+12	COM	1
+25	PD	10
+20	ED	14
+5	SPD	20
+21	REC	0
+56	END	0
+70	STUN	0
+
+Characteristic Rolls: STR: 24-, DEX: 13-, CON: 15-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2/11", Jump: 15", Lift: 800 ton
+
+Cost	Powers	END/Roll
+20	1d6+1 HKA: Razor Teeth (Total 2½d6); Range: 0; Versus: PD	2
+15	Damage Resistance: Body Resistance (15 PD/15 ED)
+20	Damage Reduction: Toughness (Physical, 50%)
+14	Life Support: Aquatic Life
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+(5)	Breathe in Unusual Environment
+9	Swimming (+9", 11", NC: 22"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 33	2
+
+Cost	Skills, Talents, Perks	Roll
+2	Knowledge Skill: Swimming	11-
+2	Professional Skill: Diver	11-
+2	Professional Skill: Swimmer	11-
+2	Contact: Masters Of Evil (current); Usefulness: Normal, +0	11-
+6	+2 level w/Underwater Combat
+10	+2 level w/Hand To Hand Combat
+
+100+	Disadvantages
+25	Distinctive Features: Looks like a Frickin' Shark!; Concealability: 
+	Not Concealable, 15; Reaction: Extreme, +10
+10	Enraged: Easily (11-, 11-); Circumstances: Common, +10
+10	Hunted: Namor the Submariner (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: Stingray (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Bloodthirsty (Common, Strong)
+15	Self Centered (Common, Strong)
+10	Vengeful (Uncommon, Strong)
+15	Requires immersion in Salt water or suffers massive dehydration 
+	(Infrequently, Fully)
+10	Public Identity
+10	Reputation: Viscious Beast (11-)
+86	Villain Bonus
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 25/15; ED/rED: 20/15
+
+Costs:	Char.:	214	Disad.:	216
+	Powers:	+ 102	Base:	+ 100
+	Total:	= 316	Total:	= 316
+
+Background: Todd Arliss was an olympic hopeful, a powerful swimmer. He dove 
+into the water to rescue a drowning man but was crippled in the process. 
+Embittered he agreed to let Dr. Dorcas turn hum into a human Tigershark. He 
+fought Namor a few times, then started fighting with Stingray because the hero 
+married his sister. He's mutated into a fierce beast.
+
+Height: 200cm (6'7"), Weight: 115kg (253 lbs), Sex: Male, Age: 30, 
+Race: Altered Human
+
+Appearance: Looks like a great white shark really I think. Wears a blue and 
+orange suit. Claws, red eyes, big fin on the back of his head.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

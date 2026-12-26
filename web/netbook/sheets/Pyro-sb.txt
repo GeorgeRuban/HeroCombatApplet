@@ -1,0 +1,66 @@
+Name:  Pyro (St John Allerdyce)
+
+Val	Char	Cost
+18 	STR	 8 
+17 	DEX 	21 
+15 	CON 	10 
+10 	BODY	 0 
+13 	INT	 3 
+11 	EGO	 2 
+18 	PRE	 8 
+12 	COM	 1 
+ 8 	PD	 4 
+ 8 	ED	 5 
+ 5 	SPD	23 
+ 7 	REC	 0 
+30 	END	 0 
+27 	STUN	 0 
+
+Characteristic Rolls: STR: 13-, DEX: 12-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 4", Lift: 303kg
+
+Cost	Powers	END/Roll
+ 37 	4d6 RKA, No KB, OIF, 32ch Reduced by Range "Flamethrower" 
+150 	18d6 Energy Blast, Continuous, 0 End, No KB Based on Available Fire 
+	(-1/4) 
+ 77 	60 Str TK, 0 End, Based on Available Fire (-1/4), Linked w/EB 
+
+Cost	Skills, Talents, Perks	Roll
+16 	2 Combat Levels 
+10 	+5 OCV w/EB-TK 
+ 2 	Prof Skills: Journalist 11- 
+ 2 	Prof Skills: Novelist 11- 
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/0; ED/rED: 8/0  
+
+Costs:	Char.:	   85	Disad.:	
+	Powers:	+ 294 	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 379	Total:	= 
+
+Background: 
+
+Notes:
+Pyro's usual technique is to grab his opponent with talons of fire. The 
+energy blast has been bought 'continuous' so he can just keep burning people 
+after the initial grab. 
+
+The "Based on Available Fire" simulates the way he controls available fire, 
+but does not produce it herself. Here's a rough guide to what he can do with 
+various levels of flame: 
+
+	Candle		2d6 energy blast   8 Str TK
+	Torch	 	8d6    "     "    25  "  "
+	Bonfire        12d6    "     "    38  "  "
+	Flamethrower   20d6    "     "    60  "  "
+
+He can't do better than 20d6 no matter how much fire is available. 
+
+How come Black Queen gets a -1 for the same limitation? Because she doesn't 
+carry a flamethrower everywhere she goes. If she did, it would only be worth 
+a -1/4. 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1998 by Sam Bell(sam@shonen.Eng.Sun.COM). Permission 
+granted to duplicate and transmit, as long as this note is not removed.

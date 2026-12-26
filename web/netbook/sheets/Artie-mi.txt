@@ -1,0 +1,153 @@
+Name: Artie
+
+Val	Char	Cost
+3	STR	-7
+15	DEX	15
+11	CON	2
+10	BODY	0
+10	INT	0
+23	EGO	26
+13	PRE	3
+6	COM	-2
+8	PD	7
+8	ED	6
+3	SPD	5
+3	REC	0
+22	END	0
+18	STUN	0
+
+Characteristic Rolls: STR: 10-, DEX: 12-, CON: 11-, INT: 11-, EGO: 14-, PER: 11-
+Run: 6", Swim: 2", Jump: 1", Lift: 38kg
+
+Cost	Powers	END/Roll
+30	Elemental Control: Telepath (30-pt reserve); Special Effect: Mutant 
+	Powers
+a-47	8d6 Mental Illusions; Limited Power: Only to create picture bubbles.: 
+	-½; Reduced END: Zero, +½; Area Effect (Radius): 6" radius, +1; 
+	Special Effect: Mutant Powers	0
+b-20	8d6 Mind Control: Mind Lock - Do and think nothing.; Communication: 
+	Telepathic, +¼; Single Command Only: -½; Reduced END: Half, +¼; 
+	Special Effect: Mutant Powers	2
+c-30	8d6 Mind Scan; Attack Roll Bonus: 4, 8; Number of Minds: 10,000,000; 
+	Reduced END: Half, +¼; Special Effect: Mutant Powers	2
+
+10	Mental Defense (15 pts); Add to Total
+13	Shrinking-1 (DCV +2, Height 0 cm/0"); Mass: 0 kg/0.00 lbs; Knockback 
+	Increase: 3; PER Bonus: -2; Always On: -½; Reduced END: Zero & 
+	Persistent, +1	0
+23	Shape Shift: Image Inducer (Limited Group); IAF: -½; Fragile Focus: -¼;
+	Reduced END: Zero & Persistent, +1	0
+
+Cost	Skills, Talents, Perks	Roll
+3	Concealment	11-
+5	Disguise	12-
+3	Flying Tackle (OCV +0, DCV -1, ½+v/5)
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Escape (OCV +0, DCV +0, STR 18)
+3	Stealth	12-
+
+100+	Disadvantages
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+10	Distinctive Features: Pink skin, hairless, white eyes.; Concealability:
+	Easily, 5; Reaction: Always noticed & major reaction, +5
+20	Hunted: Various mutant hating groups. (8-); Capabilities: More 
+	Powerful, 15; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Phys. Lim.: Mute (Infrequently, Greatly)
+15	Phys. Lim.: Minor (Frequently, Greatly)
+15	Phys. Lim.: Small (Frequently, Greatly)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+15	Psych. Lim.: Shy (Common, Strong)
+15	Psych. Lim.: Best of friends with Leech. (Common, Strong)
+10	2d6 Unluck
+15	Watched: by White Queen and Banshee. (14-); Capabilities: More 
+	Powerful, 15; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 5; DCV: 5 / 7; ECV: 8; Mental Def.: 15; Phases: 4, 8, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	55	Disad.:	150
+	Powers:	+ 195	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Arthur Maddicks
+Other known aliases: Artie
+Occupation: Student.
+Current group affiliation: Generation X.
+Past group affiliations: X-Terminators II.
+Major enemies:
+First appearance: X-Factor #2
+Origin: X-Factor #3
+Description: Artie is a young boy with pink skin, no hair and solid white
+eyes. He is 4'2'' tall and weighs 67 lbs.
+
+Explanation of the conversion: I had to base Artie's powers on observations
+of feats he has accomplished in early issued of X-Factor. Later issues of
+Generation X never made use of any power of his besides making psionic
+holograms.
+
+History: Dr. Carl Maddicks was the head geneticist for the
+Brand Corporation. Secretly, Dr. Maddicks was also employed by the
+subversive organisation known as the Secret Empire. While working at
+Brand, Dr. Henry McCoy, the Beast, had ingested a chemical which caused
+him to mutate into a fur-covered form. The Secret Empire had wanted Dr.
+Maddicks to steal this chemical, and as punishment for his failure to do
+so, they shot him and left him to die. Unknown to them he was found and
+taken to a hospital. He recovered and took a new job at Ryan Research,
+where his son Arthur joined him.
+
+When Artie turned eleven, his mutant powers first manifested, changing his
+features and rendering him mute. Carl Maddicks became determined to change
+his son back to normal, and so kidnapped Dr. McCoy in order to force the
+Beast to help him (X-Factor #2). By leaving his notes on Artie's condition
+with the Beast in his cell at Ryan and scanning his thoughts Dr. Maddicks
+was able to make a chemical which was supposed to reverse Artie's
+mutation. Dr. Maddicks decided to try out this chemical on the Beast
+first, but before he had the opportunity, X-Factor came to save their
+teammate. At the same time the security forces of Ryan were coming and Dr.
+Maddicks asked X-Factor to take Artie with them, as he feared for the
+boy's life because of his freakish look. He remained behind to act as a
+distraction, and was shot dead by the security forces (X-Factor #3).
+
+Artie was now in X-Factor's charge and being trained in his mutant powers
+by them. A short time later, one of his fellow training companions, Rusty
+Collins, was wounded by the Freedom Force, and taken into the Morlocks'
+tunnels by the young Morlock girl, Skids. Artie followed him to make sure
+that he was all right, leaving a message for X-Factor (X-Factor #8).
+Unfortunately, while Artie was in the tunnels the Marauders staged their
+attack on the Morlocks. He met Leech and Caliban, two of the Morlocks and
+the three decided to try to find X-Factor. In the end, this succeeded, and
+Artie and Leech became not only training companions, but also the best of
+friends.
+
+The two young friends were after a short time enrolled into the St. Simons
+school where they met Wiz Kid, a young student, who also happened to be a
+mutant (X-Terminators #1). Both Artie and Leech were kidnapped by demons
+during the course of what was known as Inferno, and were rescued by their
+former training partners, the New Mutants and the Wiz Kid. Together with
+the Wiz Kid, they decided to go back to school (X-Factor #40).
+
+Some time later, the Gene Nation kidnapped Artie and Leech, stating that
+they were out to kill all former Morlocks (Generation X #5). It is still
+unclear, however, why they decided to kidnap Artie. Generation X, whose
+co-leader, the White Queen, was out to enrol the two friends into Xavier's
+school for gifted youngsters, came to their rescue. Artie and Leech now
+began living at Xavier's mansion, spending a lot of time outdoors in their
+treehouse. They were joined there by Franklin Richards, the son of Mister
+Fantastic and the Invisible Woman of Fantastic Four, after his parents had
+vanished during a fight with Onslaught. During Generation X's fight with
+Black Tom Cassidy, the Man-Thing, sensing Franklin's enormous powers, felt
+that it was necessary to save the young boy from the villain. He, along
+with Artie and Leech, were transported to another dimension (Generation X
+#25).
+
+Powers: Artie is a mutant with a variety of telepathic abilities. He can
+read the minds of those around him, project psionic holograms and stun
+opponents with his mind. Since he seems incapable of speech he generally
+communicates with his holograms.
+
+                    Character created by Marvel Comics.
+         Page setup by Mathew R. Ignash - mathewignash@yahoo.com.
+                      Last Updated - September, 2001

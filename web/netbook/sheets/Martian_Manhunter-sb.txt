@@ -1,0 +1,80 @@
+Name: Martian Manhunter (J'onn J'onzz)
+
+Val	Char	Cost	
+100	STR	90
+23	DEX	39
+53	CON	86
+20	BODY	20
+28	INT	18
+23	EGO	26
+23	PRE	13
+12	COM	1
+45	PD	25
+45	ED	34
+5	SPD	17
+31	REC	-
+106	END	-
+97	STUN	-
+
+Characteristic Rolls: STR: 29-, DEX: 14-, CON: 20-, INT: 15-, EGO: 14-, PER: 15-
+Run: 6", Swim: 2", Jump: 20", Lift: 25 Kton
+
+Cost	Powers	END/Roll
+185	60" Flight, x256 non-combat, 1/2 End [6]
+60	Desolid, 0 End
+25	Invisibility vs Normal Sight 1/2 End [1]
+60	Shapechange - Any Form, 0 End, Persistant
+75	12" Stretching, x8 Non-combat [3]
+75	12d6 Telepathy 1/2 end [3]
+27	Life Support: All except Disease
+20	20/20 resistant pd/ed
+5	Lack of Weakness
+5	10pts Mental Defense
+24	8 levels telescopic vision
+20	N-Ray Vision (can't penetrate dense material (lead))
+25	1/2 End Str [5]
+125	8d6+1 RKA, 1/2 End [6] No KB (Martian Vision)
+
+Cost	Skills, Talents, Perks	Roll
+3	Computer Programming 15-
+3	Concealment 15-
+3	Criminology 15-
+3	Deduction 15-
+3	Forensic Medicine 15-
+3	Paramedic 15-
+3	Oratory 14-
+3	Bureacratics 14-
+3	Interrogation 14-
+3	Streetwise 14-
+3	Scientist 11-
+1	Physics 11-
+1	Chemistry 11-
+1	Biology 11-
+3	Stealth 14-
+2	Transport Famil: Small Spacecraft
+2	Prof Skill: Military Leader 11-
+3	Disguise 11-
+4	Language: English (Martian native)
+30	3 Overall levels
+
+100+	Disadvantages
+20	Vulnerable: 2x Stun from fire (psychosomatic)
+20	Psych: Fear of Fire
+15	Unusual looks
+20	CVK
+
+OCV: 8; DCV: 8; ECV: 8; Mental Def.: 10; Phases: 3, 5, 8, 10, 12
+PD/rPD: 45/20; ED/rED: 45/20  
+
+Costs:	Char.:	369   	Disad.:	75
+	Powers:	+ 811  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 1180 	Total:	= 
+
+I can't remember J'onn using his Martian Vision since the Crisis. 
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

@@ -1,0 +1,64 @@
+Name: Lazon (Chey-Nu)
+
+Val	Char	Cost
+15 	STR	 5 
+26 	DEX 	48 
+18 	CON	16 
+12 	BODY	 4 
+15 	INT	 5 
+11 	EGO	 2 
+20 	PRE 	10 
+14 	COM	 2 
+ 8 	PD	 5 
+ 8 	ED	 4 
+ 6 	SPD 	24 
+ 7 	REC	 - 
+36 	END	 - 
+29 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 14-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+129 	75" Flight, 0 End, x8 non-combat, no turn mode(-1/4), no 
+	momentum(-1/4), beam 
+100 	12d6 AP Energy Blast, 0 End, AOE Hex, Continuous, Personal Immunity, 
+	No Rng, No KB, Linked w/Flight 
+ 81 	5d6 Flash, 0 End, AOE Hex, Continuous, No Rng, Linked w/Flight 
+  
+ 15 	Flash Defense
+ 10 	Fast as Light travel 
+ 37 	+50 Resistant ED, Only vs light attacks (-1) 
+ 20 	Full Life Support, based on Flight 
+
+Cost	Skills, Talents, Perks	Roll
+ 40 	+20 Lightning reflexes (Acts at 46 Dex) 
+
+100+	Disadvantages
+
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	125   	Disad.:	0
+	Powers:	+ 432  	Base:	+ 100
+			Exp.:	+ 457
+	Total:	= 557  	Total:	= 557
+
+Background: 
+
+Here's a weird one. He turns to light and then flys by people, burning and 
+blinding them. Since damage shields don't affect people you do move-bys 
+against I had to make it a continuous attack against his own hex so as he 
+moves around other people will be affected. A much simpler way to do this 
+would be to have him do ordinary move-bys and say they go against ED instead 
+of PD because of his special effects. 
+
+The "no turn mode" limit means he only gets to turn 60 degrees once per phase.
+The "no momentum" limit means he gets no velocity add from flight for 
+move-throughs and move-bys. 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

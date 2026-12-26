@@ -1,0 +1,152 @@
+Name:  B-Ko
+
+Val	Char	Cost
+48	STR 	-2
+20	DEX 	 3
+23	CON 	 6
+10	BODY 
+33	INT 	23
+11	EGO 	 2
+12	PRE 	 2
+20	COM 	 2
+15	PD	 1
+11	ED
+ 6	SPD 	 9
+14	REC 
+50	END 	 2
+47	STUN	 1
+
+Characteristic Rolls: STR: 19-, DEX: 13-, CON: 14-, INT: 16-, EGO: 11-, PER: 16-
+Run: 7", Swim: 3", Jump: 10", Lift: 19 ton
+
+Cost	Powers	END/Roll
+7	Elemental Control (10)-power suit; OIF           
+a-20	+40 STR                     
+b-11	+9 DEX                      
+c-7	+10 CON                      
+d-13	+3 SPD                      
+e-9	+5 PD; +6 ED; 15 PD/11 ED Damage Resistance                     
+f-7	LS: self-contained, pressures, radiation, temperatures
+g-9	Combat Reflexes Package (see notes*)
+h-22	6d6 EB; AE hex, +1/2; Autofire x5, +1/2; [30c]x5 clips, +1/2; 1/2 DCV, 
+	-1/4; full phase, -1/2; full power only, -1/2; missile attack, -1/4            
+i-23	17"x6 NC Flight; 1/2 END, +1/4; full phase to engage, -1/4  1 END           
+                                   
+ 2	+5 COM; OIF suit              
+ 5	Instant change                 
+                          
+ 1	+1" swimming  
+ 2	+1" running
+
+Cost	Skills, Talents, Perks	Roll
+ * 	Acrobatics 13-  
+ * 	Breakfall 13- 
+ *	Comic Book Martial Arts
+	(4)	Punch (OCV +0, DCV +2, 11½d6)
+	(5)	Kick (OCV -2, DCV +1, 13½d6)
+	(4)	Block (OCV +2, DCV +2
+	(3)	Throw (OCV +0, DCV +1, 9½d6+v/5)
+	(4)	Dodge (OCV --, DCV +5
+
+10	Wealthy
+ 3	Scholar
+ 3	Scientist    
+ 3	Jack of all Trades    
+ 7	Inventor 16-  
+ 1	Electronics 11-
+ 1	Mechanic 11-
+ 1	Weaponsmith: slugthrower 8-
+ 1	Weaponsmith: energy  8-  
+ 1	Computer Programming 8-
+ 1	Security Systems 8-
+ 1	Systems Operations 8-
+ 1	Bugging 8-
+ 3	TF: ground & air veh. 
+ 0	AK: London 8-
+ 0	Lang: English            
+ 1	AK: Japan 8-  
+ 5	Lang: Japanese           
+ 1	KS: Japanese culture 8-
+ 3	High Society 11-
+ 5	PS: Scientist 20-  
+ 6	SS: Science 20-  
+ 2	SS: Powersuit Design 16-
+ 2	SS: Mathematics 16-  
+ 1	SS: Systems Design 11-
+ 1	SS: Dimen. Physics 11-
+
+100+	Disadvantages
+10	Dist feat: cute (con)
+15	Psych lim: stubborn, determined (c,s)
+15	Psych lim: self-centred (c,s)
+10	Psych lim: curious (c,mod)
+ 5	Psych lim: holds grudges (uc,m)
+ 5	Psych lim: maniacal super-scientist (uc,mod)
+10	Rivalry: ? (p&r)
+20	Mystery Disad
+10	DNPC: ? (norm, 11-)
+ 5	Watched: father (Less, NCI, mild, 11-)
+ 8	Watched: major corporations (As, NCI, 8-)
+ 8	Watched: authorities (As, NCI, 8-)
+10	Vuln: x2 from cuteness based attacks (uc)
+10	Rep: spoilt rich kid
+ 5	Phys Lm: unfit without suit (inf, sl)
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 20/15; ED/rED: 15/11
+
+Costs:	Char.:	49   	Disad.:	146
+	Powers:	+ 202  	Base:	+ 100
+			Exp.:	+ 5
+	Total:	= 251  	Total:	= 246
+
+Background/Personality:Her full name is B-Ko Daitokuji. She has blue/violet
+hair, and usually looks rather elegant. Her father is head of the multi-
+billion pound Daitokuji Corporation which produces all sorts of vehicles, as
+well as vehicles, armour, and weapons for the military. B-Ko is at the very
+least an engineering genius.
+
+B-Ko has secretly built a power suit of full superhero grade, which looks
+like a skimpy, black, high-tech bathing costume with tinted helmet, knee-
+length black boots, and covered forearms (with missile thrower). The
+technology used in the power suit is far beyond the normal Earth level.
+
+Identifying Quote:
+
+Powers/Tactics:  B-Ko's Power Suit resembles a hi-tech bathing suit. It is
+constructed from a series of Virtual Force Circuits which make intimate
+use of hyper-space and sub-space, in a way almost no-one in the world but
+B-Ko would understand; it is possible the suit has extensions there
+weighing several tonnes. All the systems are mentally controlled, and
+the suit is almost an extension of her body. The Flight System involves a
+pair of stubby wings deploying from the back and the Missiles require her
+to stop and aim them.  Note that the suit's defences fully protect any
+amount of hair hanging out the bottom of the helmet. The suit is summoned
+to replace any current clothing by B-Ko making a gesture of ripping her
+garb off, starting at the left shoulder with the right hand.
+
+*Combat Reflexes gives the suit's wearer acrobatics, breakfall, and classic
+comic book martial arts.  These are all fully integrated with the wearer's
+reflexes and so use the total DEX, rather than just the suit's.
+
+The missile system always fires 5 missile bursts, with 6 bursts per clip;
+there are 5 replacement clips.  All the clips do is supply the precisely
+controlled bursts of power to "summon" the missiles up from sub-space,
+there are thousands in storage there. Note that as the attacks are area
+effect only a DCV 3 hex needs to be hit, making 3 hits at short range quite
+common. A 6D6 attack has been chosen as this won't usually kill even
+normals (on average 5 hits on one would be needed, they won't normally
+even bleed) but it will break-up and damage all but the toughests non-
+living targets (more than brick/wood) and the STUN from multiple hits
+should be noticable to all but the toughests living ones.
+
+Flight System works by dimensional balancing, and requires a half phase
+to activate (which involves stubby wings deploying).  The system is capable
+of carrying anything B-Ko's STR allows her to lift.
+
+Writer's Notes:  This is B-ko, a character from Project-Ako, a light hearted
+near future spoof of almost all the other anime.
+
+=============================================================================
+Write-up by Rory O. McLean (rory@mrrl.lut.ac.uk)
+

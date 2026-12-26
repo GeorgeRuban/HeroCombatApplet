@@ -1,0 +1,131 @@
+Name: Iceman
+
+Val	Char	Cost
+13	STR	 3
+18	DEX	24
+18	CON	16
+13	BODY	 6
+10	INT	 0
+14	EGO	 8
+13	PRE	 3
+14	COM	 2
+ 7	PD	 4
+ 8	ED	 4
+ 4	SPD	12
+ 8	REC	 2
+36	END	 0
+29	STUN	 0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 11-, EGO: 12-, PER: 11 -
+Run: 6", Swim: 2", Jump: 3", Lift: 152kg
+
+Cost	Powers	END/Roll
+ 9	EC (Cold) (9)	
+ a-7	6/6 Armor,Only In Hero ID(-1/4)	
+ b-9	10" Flight (Cold),Must be within reasonable range of ground support.
+	(-1/4)	  2
+
+ 5	Instant Change	
+ 3	Life Support,safe in heat/cold	
+ 5	8 Mental Defense	
+
+80	MP (80)	
+ 1-u	6D6 Aid,use optional healing rules,Concentrate(-1/2),0 DCV, Self 
+	only.(-1/2)	3
+ 3-u	32" Change Environment,Desc: Cold	3
+ 2-u	Desolid,"Melting",cannot pass thru solids,Vulnerability:Heat,
+	Concentrate(-1/2),constant concentration	4
+ 4-u	8D6 EB (Cold),vs physical defense      4
+ 5-u	8D6 Entangle (Ice),stops sense,has one body	8
+ 1-u	4/4 Force Field,"Extra thick ice coating."	1
+ 1-u	3D6 HA,"Giant ice fists."	1
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Breakfall 13-	
+ 3	Bureaucratics 12-	
+16	2 Levels,all combat	
+ 2	PS: Accountant 11-	
+ 7	4/4 Armor,OIF(-1/2),Only in normal ID.(-1/4)	
+
+100+	Disadvantages
+10	Distinctive,"Mutant",easily concealable,major
+10	Distinctive,"Ice form.",easily concealable,major
+20	Hunted,"by various mutant haters and enemies.",as powerful, non-combat
+	influence,harsh,appear 11-
+20	Normal Stats
+15	Psych Lim,"Code vs. killing.",common,strong
+15	Psych Lim,"In love with Infectia, Opal or Rogue.",common, strong
+15	Psych Lim,"Joker",very common,moderate
+10	Rep,"Mutant hero.",occur 8-,extreme reputation
+ 5	Rivalry,"with the Human Torch II.",professional
+15	Secret ID,"Robert Drake"
+ 5	Unluck,1D6
+10	Watched,"by Professor X.",more powerful,non-combat influence,mild,
+	appear 11-
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 13/6; ED/rED: 14/6
+
+Costs:	Char.:	84   	Disad.:	150
+	Powers:	+ 166  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 250  	Total:	= 250
+
+
+Real name: Robert Drake
+Other known aliases: Bobby
+Occupation: Adventurer and hero, former mutant hunter, accountant and
+student.
+Current group affiliation: X-Men
+Past group affiliations: Defenders, X-Factor, X-Terminators, Champions.
+Major enemies: Magneto, Apocalypse, Shadow King, Juggernaut.
+First appearance: X-Men #1
+Origin: X-Men #44-46
+Description: Bobby is an athletic man standing 5'8'' tall and weighing 145
+lbs. He has brown eyes and hair.    
+
+Explanation of the conversion: When he makes a wall of ice he doesn't use
+Force Wall, he just pours his Entangle into an empty hex, filling it up
+with ice.
+
+History: Bobby Drake discovered his mutant ability during his early teens,
+but kept it secret from everyone except his parents. When bullies attacked
+Drake and his girlfriend, the mutant temporarily encased one of the young
+thugs in ice. Believing Drake a menace, the townspeople formed a lynch
+mob. This prompted the local sheriff to take Drake into custody for the
+boy's own protection. Sent by Professor Charles Xavier, the X-Man Cyclops
+broke into Drake's cell. The lynch mob caught the two mutants, but
+Professor X used his mental powers to stop the townspeople and erase their
+memories of Drake's abilities. A grateful Drake then accepted Xavier's
+invitation to join the X-Men.
+
+Although he was the comedian of the group, Drake always pulled his weight
+and coordinated with rest of the team. After a newly assembled squad of
+X-Men rescued Xavier's original students, Iceman and the other founding
+members left the fold, except for Cyclops, who stayed on. He joined the
+Defenders. Shortly after the demise of the Defenders, Drake joined the
+other original X-Men to form X-Factor. During this period, the Asgardian
+trickster Loki increased Iceman's powers. Some time later, Drake returned
+to the X-Men.
+
+Realizing he has not yet achieved his full potential, Iceman continues to
+experiment with his abilities and push himself beyond his previous limits.
+
+Trivia: The character of Iceman appeared in the television series
+Spider-Man and His Amazing Friends and in the X-Men film.
+
+Powers: Iceman is able to lower his external and internal body temperature,
+thereby radiating intense cold. In addition, he can transform himself into
+ice at will and freeze any moisture in the air around him, thus forming
+slides, shields, bats and other objects. He also is immune to sub-zero
+temperatures. He has recently learned to utilized his powers in more
+imaginative ways then he had realized were possible. This includes
+enhancing his frame with ice armor, giving himself oversized fists,
+melting his body and reforming it, and healing from damage he gained in
+ice form.
+
+			Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+			   Last Updated - April, 2001
+
+			   

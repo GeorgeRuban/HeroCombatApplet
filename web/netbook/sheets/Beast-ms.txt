@@ -1,0 +1,118 @@
+Name: Beast
+
+Val	Char	Cost
+40	STR	30
+33	DEX	69
+25	CON	30
+13	BODY	6
+20	INT	10
+15	EGO	10
+15	PRE	5
+12	COM	1
+25	PD	17
+20	ED	15
+7	SPD	27
+13	REC	0
+50	END	0
+50	STUN	4
+
+Characteristic Rolls: STR: 17-, DEX: 16-, CON: 14-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6/9", Swim: 2", Jump: 8/20", Lift: 6400kg
+
+Cost	Powers	END/Roll
+!9	CE: Strong Pheromones (1" rad.); Effect: Fixed, +0; Reduced END: Zero &
+        Persistent, +1; Invisible: Two Sense Groups, +¾; Always On: -½	0
+7	Clinging (Clinging STR +0); Costs END: -½	1
+7	Damage Resistance (10 PD/5 ED)
+5	+1 HKA (Claws) (Total ½d6); Range: 0	1
+5	Mental Defense (8 pts)
+6	Running (+3", 9", NC: 18"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 16	2
+12	Superleap (+12", 20", NC: 40"); Non-Combat Multiplier: ×2, +0; Non-
+        Combat (MPH): 62	2
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	16-
+3	Ambidexterity
+1	Animal Handler	8-
+2	AK: New York	11-
+3	Breakfall	16-
+3	Bureaucratics	12-
+3	Climbing	16-
+3	Computer Programming	13-
+5	Cramming
+3	Criminology	13-
+3	Deduction	13-
+3	Forensic Medicine	13-
+1	Gambling	8-
+3	KS: Mutant Studies	13-
+2	KS: Scientific Community	11-
+1	KS: Known Superhumans	8-
+19	Linguist
+(3)	Linguist
+(2)	Cantonese (Completely Fluent w/accent); Literacy: Standard, 0
+(2)	Dutch (Completely Fluent w/accent); Literacy: Standard, 0
+(2)	French (Completely Fluent w/accent); Literacy: Standard, 0
+(2)	German (Completely Fluent w/accent); Literacy: Standard, 0
+(2)	Italian (Completely Fluent w/accent); Literacy: Standard, 0
+(2)	Japanese (Completely Fluent w/accent); Literacy: Standard, 0
+(2)	Russian (Completely Fluent w/accent); Literacy: Standard, 0
+(2)	Spanish (Completely Fluent w/accent); Literacy: Standard, 0
+3	PS: Scientist	13-
+14	Scientist
+(3)	Scientist
+(4)	Chemistry	15-
+(2)	Biochemistry	13-
+(2)	Genetics	12-
+(2)	Bacteriology	12-
+(1)	Research	11-
+3	Speed Reading
+3	Stealth	16-
+1	Systems Operation	8-
+2	TF: Air Vehicles
+1	TF: Cars
+5	+1 level w/HTH Combat
+
+100+	Disadvantages
+20	DF: Harry & Blue; Concealability: Concealable, 10; Reaction: 
+        Extreme, +10
+5	DF: Scans as a Mutant; Concealability: Easily, 5; Reaction: Noticed and 
+        Recognizable, +0
+25	HUN: Brotherhood of Evil Mutants (14-); Capabilities: More Powerful, 15; 
+        Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+        Actions: Hunting, ×1; Punishment: Harsh, 0
+20	HUN: Sentinals (8-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+20	PSY: Code Against Killing (Common, Total)
+15	PSY: Loyal to X-Men (Common, Strong)
+15	PSY: Strong Sense of Humor (Very Common, Moderate)
+5	RIV: Dr. Henry Pym; Situation: Professional, 5; Position: Equal, +0; 
+        Rival: NPC, +0
+15	S-ID: Hank McCoy
+5	1d6 Unluck
+10	VUL: Electricity (1½× STUN); Attack: Common, +10
+8	WAT: Professor X (8-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Only Watching: 
+        ×½; Punishment: Harsh, 0
+100	Hero Bonus
+
+OCV: 11; DCV: 11; ECV: 5; Mental Def.: 8; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 25/10; ED/rED: 20/5
+
+Costs:	Char.:	224	Disad.:	263
+	Powers:	+ 144	Base:	+ 100
+			Exp.:	+ 5
+	Total:	= 368	Total:	= 368
+
+Height: 183cm (6'0"), Weight: 160kg (352 lbs)
+
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

@@ -1,0 +1,180 @@
+Name: Ant-Man II
+
+Val	Char	Cost
+10	STR	0
+14	DEX	12
+14	CON	8
+12	BODY	4
+13	INT	3
+11	EGO	2
+14	PRE	4
+10	COM	0
+6	PD	4
+6	ED	3
+4	SPD	16
+8	REC	6
+28	END	0
+24	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+6	Elemental Control: Insect powers. (9-pt reserve); OIF: -½
+a-6	Armor (6 PD/6 ED); OIF: -½
+b-9	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	30; Linked (to Shrinking): -½; Limited Power: Flies on an ant.: -¼; 
+	Reduced END: Zero, +½; OIF: -½	0
+c-74	Shrinking-6 (DCV +12, Height 0 cm/0"); Mass: 0 kg/0.00 lbs; Knockback 
+	Increase: 18; PER Bonus: -12; Reduced END: Zero & Persistent, +1; 
+	OIF: -½	0
+
+3	Infrared Vision; OIF: -½
+9	Life Support; OIF: -½
+(7)	Need Not Breathe; OIF: -½
+(2)	Life Support: High Pressure/Vacuum; OIF: -½
+
+40	Multipower (60-pt reserve); OIF: -½
+u-4	6d6 Energy Blast: Insect attack.; Range: 300; Versus: PD; Multipower: 
+	Fixed Slot; No Normal Defense (Life Support): +1; OIF: -½	6
+u-4	6d6 Energy Blast: Fire Ant Aura; Range: 300; Versus: ED; Special Effect: 
+	Fire; Multipower: Fixed Slot; Damage Shield: +½; Reduced END: Zero, +½; 
+	OIF: -½	0
+u-2	10d6 Energy Blast: Stingers; Range: 250; Versus: ED; Beam Attack: -¼; 
+	Special Effect: Electricity; Multipower: Fixed Slot; Charges: 16, +0; No 
+	Knockback: -¼; OIF: -½	0
+u-4	5d6 Flash: Blind with insects. (Normal Sight, Sight); Range: 300; 
+	Multipower: Fixed Slot; OIF: -½	6
+u-1	8d6 Mind Control; Communication: Telepathic, +¼; Multipower: Fixed Slot; 
+	Limited Power: Only vs. insects.: -2; OIF: -½	5
+u-3	Summon (1 100-point creatures); Range: 0; Summon: Single Type, +0; 
+	Creature: Giant ant.; Multipower: Fixed Slot; OIF: -½	5
+u-2	8d6 Telepathy; Multipower: Fixed Slot; Limited Power: Only vs. insects.: 
+	-2; Reduced END: Zero, +½; OIF: -½	0
+u-2	2d6 Transform: Shrinking Gas (Major, Single Object); Range: 0; 
+	Cumulative: +½; Description: Shrink things.; Multipower: Fixed Slot; 
+	Charges: 32, +¼; No Range: -½; OIF: -½	0
+
+3	Radio Listen and Transmit; OIF: -½
+4	Telescopic Sense (Sight, +4 to PER); OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Computer Programming	12-
+3	Electronics	11-
+3	Systems Operation	12-
+3	Weaponsmith: Energy Weapons; Weapon Category: Energy Weapons	11-
+
+100+	Disadvantages
+5	Distinctive Features: Silly costume.; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+15	DNPC: Cassie Lang, daughter. (Incompetent, 8-); Skills: Normal, +0
+10	Hunted: By various villains. (8-); Capabilities: As Powerful, 10; Non-
+	combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+15	Psych. Lim.: Scientific curiosity. (Very Common, Moderate)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Public Identity: Scott Lang
+10	Reputation: Minor hero. (11-)
+10	2d6 Unluck
+
+OCV: 5; DCV: 5 / 17; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/6; ED/rED: 12/6
+
+Costs:	Char.:	62	Disad.:	115
+	Powers:	+ 188	Base:	+ 100
+			Exp.:	+ 35
+	Total:	= 250	Total:	= 250
+
+Real name: Scott Lang
+Other known aliases:
+Occupation: Freelance hero, former thief.
+Current group affiliation: None
+Past group affiliations: Fantastic Four, Heroes for Hire, ally to the
+Avengers.
+Major enemies:
+First appearance: Marvel Premiere #47
+Origin:
+Description: Scott is a pleasant looking fellow standing 6' tall and
+weighing 180 lbs. He has blue eyes and reddish-blonde hair.
+
+
+Explanation of the conversion: Ant-Man II's flight is when he flies on the
+back of a flying ant. He never seems to be able to have trouble getting a
+flying any anywhere he goes, although he can't use one in a vacuum or
+under water.
+
+History: Unable to support his family through conventional means,
+electronics expert Scott Lang turned his talents to burglary. Apprehended,
+Lang furthered his studies in prison. After his early release for good
+behavior, he was hired to work in the design department at Stark
+International, the corporation owned by Tony Stark, a.k.a. the armored
+Avenger known as Iron Man. When his daughter was diagnosed with a serious
+congenial heart condition, Lang sought the aid of surgeon Erica Sondhiem,
+only to learn she was being held prisoner at Cross Technological
+Enterprises. Company President Darren Cross required her expertise to
+correct his own heart condition and was unwilling to wait in line for her
+unique services.
+
+Desperate to save his daughter, Lang again resorted to burglary. He broke
+into the New Jersey home of Dr. Henry Pym, known to the world as the
+diminutive hero called Yellowjacket, and stole the scientist's original
+Ant-Man costume and several canisters of shrinking gas. Pym observed the
+theft and followed Lang to Cross Technological Enterprises, curious to
+discover his intentions. Garbed as Ant-Man, Lang rescued Sondhiem. He
+planned to return the Ant-Man paraphernalia to its owner, but Pym let him
+keep the costume, provided he put it to lawful use.
+
+Since adopting the guise of Ant-Man II, Lang has gotten small on several
+occasions to assist Iron Man, Earth's other super heroes and the
+authorities, although he considers himself a part-time crimefighter.
+Following a hostile takeover of Stark International, Lang resigned out of
+respect to Stark and opened his own electronics store. When elastic
+inventor Reed Richards was believed dead by his wife and teammates, Lang
+joined a new incarnation of the fabled Fantastic Four under Invisible
+Woman's leadership. A fountain of intellect and invention, he served as a
+valued stand-in for Mr. Fantastic. Lang shared a number of adventures with
+the team of superhuman adventurers, until Richards returned from his
+other-dimensional exile.
+
+Following a battle with the sentient psionic menace known as Onslaught, the
+planet's greatest costumed champions were shunted into an alternate
+reality. In a world without heroes, Ant-Man again answered the call to
+action. Jim Hammond, the World War II-era Human Torch, recruited Lang as
+an operative for Heroes for Hire Inc. With the support of Oracle Inc., the
+corporation owned by Prince Namor, the Atlantean Sub-Mariner, Heroes for
+Hire set out to fill the void left by the world's missing heroes... for a
+price. Lang made himself known to his teammates during a mission to the
+Eastern European nation of Symkaria.
+
+Lang's shrinking powers proved especially useful when Hammond, a robot,
+malfunctioned and became inert. Ant-Man II entered the android's body and
+destroyed the virus that had infected his advanced cybernetic systems. The
+members of Heroes for Hire went their separate ways when Namor saw fit to
+diffuse Oracle Inc., but Lang stands ready to shrink to the occasion when
+duty calls, alone or alongside his former teammates, the Fantastic Four.
+
+Trivia: Scott was once cloned by the Master of the World. The clone was
+given equipment similar to Scott's went by the name Stinger IV.
+
+Trivia: In the alternate future of he M2 comic book series Scott's daughter
+became a member of the Avengers as Stinger V.
+
+Powers: Co-opting the technology of Dr. Henry Pym, the original Ant-Man,
+Scott Lang can shrink and effect similar changes in other people and
+objects. Ant-Man's cybernetic helmet grants him the ability to communicate
+telepathically with insects, incorporates sound-amplification technology
+that allows normal-sized humans to register his muted speech, contains a
+retractable Plexiglas face shield and houses a limited air supply.
+Ant-Man's arsenal also includes belt canisters of reducing and enlarging
+gas. In addition, he possesses electronic, glove-mounted "stingers" based
+on those Pym wore as Yellowjacket. The helmet has a number of sensory
+capabilities, including telescopic sights and infrared vision. He had also
+rigged his suit to emit a body wide flaming aura, which he refers to as
+his fire-ant power. He has used his enlarging gas to make a single giant
+ant which he then controls mentally as an attack animal.
+
+                    Character created by Marvel Comics.
+            Conversion to Champions rules by Mathew R. Ignash -
+                        mathewignash@comcast.net.
+                         Last Updated - July, 2002

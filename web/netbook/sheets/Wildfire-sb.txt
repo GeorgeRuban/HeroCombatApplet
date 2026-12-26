@@ -1,0 +1,110 @@
+Name: Wildfire (Drake Burroughs) Containment Suit Form
+
+Val	Char	Cost
+113 	STR	103 
+ 26 	DEX	 48 
+ 93 	CON 	166 
+ 27 	BODY	 34 
+ 20 	INT	 10 
+ 13 	EGO	  6 
+ 25 	PRE	 15 
+ 10 	COM	  - 
+ 50 	PD	 27 
+ 50 	ED	 31 
+  6 	SPD	 24 
+ 42 	REC	  - 
+186 	END	  - 
+131 	STUN 	  - 
+
+Characteristic Rolls: STR: 32-, DEX: 14-, CON: 28-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 23", Lift: 151.5 kton
+
+Cost	Powers	END/Roll 
+187 	75" Flight 1/2 End [7] 
+ 40 	x32,000c FTL   
+ 30 	Full Life Support 
+202 	27d6 Energy Blast, 0 End 
+ 10 	+4d6 Energy Blast, 0 End, Triggers Multiform (-2)   
+ 50 	50/50 resistant 
+ 12 	10pt hard Flash def 
+ 10 	10pt Power def 
+  5 	Lack of Weakness   
+ 98 	Multiform: 489pt Anti-Energy Form 
+
+Cost	Skills, Talents, Perks	Roll
+  2 	Science: Physics 11- 
+  2 	Science: Propulsion systems 11- 
+ 18 	+6 w/energy blast 
+
+ 83 	Flight Ring 
+
+
+100+	Disadvantages
+ 20 	Psych: Rash, Brash 
+ 20 	CVK 
+ 15 	Accidental Change: 14- If Drake is hit with an attack doing more than 
+	27 Body his containment suit might rupture and he is stuck in 
+	Anti-Energy form. Note that AP attacks and attacks done after a 
+	successful find weakness roll would only need to do more than 14 body. 
+	Also, some NNDs that do body might rupture the suit (GM's discretion). 
+  5 	Semi-unrequited love (Dawnstar) 
+1053 	Anti-Energy bonus 
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 50/50; ED/rED: 50/50  
+
+Costs:	Char.:	464   	Disad.:	60
+	Powers:	+ 749  	Base:	+ 100
+			Exp.:	+ 1053
+	Total:	= 1113 	Total:	= 1113
+
+--------------------------------------------------------------------------------
+
+Name: Wildfire (Drake Burroughs) Anti-Energy Form
+
+Val	Char	Cost
+10 	STR	 - 
+26 	DEX 	48 
+10 	CON	 - 
+27 	BODY 	34 
+20 	INT 	10 
+13 	EGO	 6 
+25 	PRE 	15 
+10 	COM	 - 
+ 2 	PD	 - 
+ 2 	ED	 - 
+ 6 	SPD 	24 
+ 4 	REC	 - 
+20 	END 	 - 
+37 	STUN	 - 
+
+Characteristic Rolls: STR: 11-, DEX: 14-, CON: 11-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 2", Lift: 100 kg
+
+Cost	Powers	END/Roll
+225 	75" Flight 0 End 
+ 40 	x32,000c FTL 
+ 53 	Desolid: 0 End Persistant Always On 
+ 30 	Full Life Support 
+
+Cost	Skills, Talents, Perks	Roll
+  4 	Science: Physics, Propulsion systems 11- 
+
+100+	Disadvantages
+
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 2/ ; ED/rED: 2/  
+
+Costs:	Char.:	137   	Disad.:	
+	Powers:	+ 352  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 489  	Total:	= 489
+
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

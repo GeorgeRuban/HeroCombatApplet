@@ -1,0 +1,144 @@
+Name: Smasher
+
+Val	Char	Cost
+85	STR	75
+21	DEX	33
+43	CON	66
+21	BODY	22
+15	INT	5
+15	EGO	10
+23	PRE	13
+20	COM	5
+35	PD	18
+35	ED	26
+5	SPD	19
+26	REC	0
+90	END	2
+90	STUN	4
+
+Characteristic Rolls: STR: 26-, DEX: 13-, CON: 18-, INT: 12-, EGO: 12-, PER: 15-
+Run: 6", Swim: 2", Jump: 17", Lift: 3200 ton
+
+Cost	Powers	END/Roll
+65	Super Senses
+(9)	Enhanced Perception (all) (+3 to PER)
+(5)	Infrared Vision
+(9)	Microscopic Vision (×1000)
+(9)	Telescopic Sense (Sight, +6 to PER)
+(10)	Tracking Scent
+(3)	Ultrasonic Hearing
+(5)	Ultraviolet Vision
+(5)	Discriminatory Sense (Smell)
+(5)	Flash Defense (Sight, 5 pts)
+(5)	Flash Defense (Hearing, 5 pts)
+55	Imperial Guard Flight Ring; IIF: -¼
+(3)	Radio Hearing
+(20)	Mind Link: Other Guardsmen/Tactical Command; Minds: Related Group, +10; 
+        Number of Minds: 32, +25; Distance: Any, +5; Dimension: Current, +0; 
+        Link with: Those with Mind Link, -1
+(20)	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0	2
+(3)	Absolute Time Sense
+(3)	Bump of Direction
+(20)	Universal Translator	12-
+40	Supersonic Flight (Mach 4, 3,000 MPH)	4
+35	Damage Resistance (35 PD/35 ED)
+30	Life Support (total)
+30	15" Flight (NC: 30"); Non-Combat Multiplier: ×2, +0	3
+30	Damage Reduction: Toughened Flesh (Physical, 50% Resistant)
+30	Damage Reduction: Toughened Flesh (Energy, 50% Resistant)
+20	Regeneration (1 BODY/Turn); Regenerate: From Death, +20; Doesn't Work 
+        on the Plane of Olympus: Seriously, -½
+15	Mental Defense (18 pts)
+6	Knockback Resistance (-3")
+5	Power Defense (5 pts)
+5	Lack of Weakness (-5 to Roll)
+
+Cost	Skills, Talents, Perks	Roll
+2	Aeronautics	11-
+2	Air Vehicles
+2	Area Knowledge: Shi'ar Space	11-
+17	Boxing
+(5)	Jab (OCV +1, DCV +3, 17d6)
+(5)	Hook (OCV -2, DCV +1, 21d6)
+(4)	Block (OCV +2, DCV +2)
+(3)	Clinch (OCV -1, DCV -1, STR 95)
+20	+4 level w/HTH Combat
+3	Breakfall	13-
+3	Bureaucratics	14-
+2	City Knowledge: Imperial Capital	11-
+3	Combat Piloting	13-
+3	Criminology	12-
+3	Deduction	12-
+3	Forensic Medicine	12-
+4	Greek (Native Accent); Literacy: Standard, 0
+2	Ground Vehicles
+3	High Society	14-
+20	Imperial Guardsman Training/Perks (16)
+!(1)	Paramedic	11-
+(5)	Imperial Guardsman
+(5)	Money (Well Off)
+(1)	Interrogation	8-
+(2)	Knowledge Skill: Imperial Guard 	11-
+(2)	Knowledge Skill: Shi'ar Law	11-
+2	Knowledge Skill: Lore (Kree)	11-
+2	Knowledge Skill: Lore (Shi'ar Military)	11-
+2	Knowledge Skill: Lore (Xandar)	11-
+2	Knowledge Skill: Shi'ar Politics	11-
+4	Kree (Native Accent); Literacy: Standard, 0
+3	Navigation	11-
+0	Shi'ar (Native Accent); Literacy: Standard, 0
+2	Space Vehicles
+2	Vehicle Engineer	11-
+2	Water Vehicles
+4	Xandaran (Native Accent); Literacy: Standard, 0
+
+100+	Disadvantages
+10	Hunted: Enemies of Shi'ar (8-); Capabilities: As Powerful, 10; Non-
+        combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	Distinctive Features: Human Looking Fellow; Concealability: 
+        Concealable, 10; Reaction: Always noticed & major reaction, +5
+15	Hunted: Godkiller (8-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+20	Honorable (Common, Total)
+10	Vengeful (Uncommon, Strong)
+15	Overconfidence (Very Common, Moderate)
+5	Brutish, Loves combat (Uncommon, Moderate)
+15	Doesn't like the "weak" (Common, Strong)
+15	Reputation: Famous Guardsman (11-, Extreme)
+5	Rivalry: Commando; Situation: Professional, 5; Position: Equal, +0; 
+        Rival: NPC, +0
+15	Secret Identity: Olympian Demigod
+15	Reputation: Imperial Guardsman (11-, Extreme)
+15	Watched: Imerial Command (14-); Capabilities: More Powerful, 15; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 18; Phases: 3, 5, 8, 10, 12
+PD/rPD: 35/35; ED/rED: 35/35
+
+Costs:	Char.:	298	Disad.:	155
+	Powers:	+ 483	Base:	+ 100
+			Exp.:	+ 526
+	Total:	= 781	Total:	= 781
+
+Background: Smasher has been on the Imperial Guard longer than any of the 
+current members (including Gladiator). Although he much preferred the previous 
+Praetor (leader) he has served with distinction under Gladiator. He seems to 
+enjoy combat alot and tends to be harsh in criticizing those he considers 
+"weak".
+
+I altered Smasher to fit my campaign, Smasher became an Olympian (I think he 
+was a copy of Ultra boy originally).
+
+Height: 198cm (6'6"), Weight: 227¼kg (500 lbs), Sex: Male, Race: unknown
+
+Appearance: Smasher appears to be a human male. This could mean that he is a 
+pink skinned Kree, a Xandarian, or any one of the Human looking races. He 
+doesn't seem to be from Earth (can't speak any Earth language; or won't) and he 
+hasn't been very forthcoming of his past. He is a prime phyisical specimin 
+approaching Quasar in power and strength. 
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

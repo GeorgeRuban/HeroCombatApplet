@@ -1,0 +1,92 @@
+Name: Dominic Destine
+
+Val	Char	Cost
+15	STR	5
+31	DEX	63
+10	CON	0
+12	BODY	4
+18	INT	8
+18	EGO	16
+18	PRE	8
+14	COM	2
+3	PD	0
+2	ED	0
+4	SPD	-1
+5	REC	0
+20	END	0
+25	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 15-, CON: 11-, INT: 13-, EGO: 13-, PER: 25-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+36	Enhanced Perception (all) (+12 to PER)
+3	Microscopic Vision (×10)
+30	Telescopic Sense (Sight, +10 to PER)
+10	Tracking Scent
+3	Ultrasonic Hearing
+5	Ultraviolet Vision
+5	Infrared Vision
+3	Immune to Aging
+
+Cost	Skills, Talents, Perks	Roll
+3	Acting	13-
+3	Breakfall	15-
+3	Acrobatics	15-
+3	Disguise	11-
+3	Forensic Medicine	13-
+3	Lip Reading	11-
+7	Deduction	15-
+5	Professional Skill: Stage Magician	15-
+3	Professional Skill: Detective	13-
+3	Shadowing	11-
+3	Tactics	13-
+21	Martial Arts
+(4)	Strike (OCV +0, DCV +2, 5d6)
+(5)	Back Kick (OCV +1, DCV +3, 3d6)
+(4)	Nerve Pinch (OCV -1, DCV +1, 2d6 NND)
+(4)	Escape (OCV +0, DCV +0, STR 30)
+(4)	Chop (OCV -2, DCV +0, 1d6+1 HKA)
+3	Combat Sense	13-
+3	Bump of Direction
+5	Defense Maneuver
+35	Find Weakness; Attack Type: Group, +10	14-
+
+100+	Disadvantages
+5	Distinctive Features: Pale greenish-yellow skin and feiry red hair; Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+30	Vulnerability to all sense affecting attacks (2× Effect); Attack: Very Common, +15
+15	Irratable (Common, Strong)
+10	Glory hound (Uncommon, Strong)
+15	Easily overwhealmed by sensory input (Infrequently, Fully)
+20	Mad at his father (Adam) (Common, Total)
+
+OCV: 10; DCV: 10; ECV: 6; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 3/0; ED/rED: 2/0
+
+Costs:	Char.:	105	Disad.:	95
+	Powers:	+ 201	Base:	+ 100
+			Exp.:	+ 111
+	Total:	= 306	Total:	= 306
+
+Background: aka Vex
+
+Dom is part of the Destine family, all sons and daugthers to Adam, a Middle 
+Age Warrior blessed/doomed with eternal life, and a female djinn that Adam 
+rescued from a Sorcerer during the Crusades. The result of this marriage was 
+that all the brothers and sisters got superpowers when growing to adolescence. 
+They also got an incredibly long life as well, and since they weren't willing 
+to be discovered, Newton, one of the members, developed a protocol to give 
+them all secret identities and allow them to live like normal human beings. In 
+the case of Dom, his power consists of extremely developed senses, which turn 
+him into the best detective of the world, but are also very painful for him, 
+since he feels everything multiplied by ten. Due to this, after working for a 
+while as Vex, a magician, and seeing his brother Vincent's death, he retired 
+to live alone in a little isle, until the members of the clan were attacked by 
+strange creatures. Dom is a bit wild and bad tempered, but a darn good guy 
+after knowing him. he has friends as famous as Dr Strange or Namor. 
+
+===============================================================
+Hero System write-up by John Desmarais (john.desmarais@attglobal.net)
+Use as you please, but leave this note attached.
+
+

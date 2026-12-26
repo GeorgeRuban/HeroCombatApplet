@@ -1,0 +1,62 @@
+Name: Sun Boy (Dirk Morgna)
+
+Val	Char	Cost
+20 	STR 	10 
+17 	DEX 	21 
+18 	CON 	16 
+12 	BODY	 4 
+18 	INT	 8 
+14 	EGO	 8 
+18 	PRE	 8 
+20 	COM	 5 
+10 	PD	 6 
+15 	ED 	11 
+ 5 	SPD 	23 
+ 8 	REC	 - 
+36 	END	 - 
+31 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 12-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll 
+107 	15d6 Energy Blast, AOE Cone (16"/side), 0 End, No Rng, No KB 
+ 87 	7d6 Flash, AOE Cone (15"/side), 0 End, No Rng, Linked w/eb 
+ 37 	+50 resistant ed, Only vs Flame/Radiation attacks (-1) 
+  6 	Life Support vs Heat & Radiation 
+ 15 	15pts Flash Def 
+  
+Cost	Skills, Talents, Perks	Roll
+ 20 	2 Overall levels 
+  2 	Science: Radiation 11-
+  2 	Science: Biophysics 11-
+  7 	Seduction 15- 
+  3 	Conversation 13- 
+  
+ 83 	Flight Ring 
+  4 	Telepathic Earplugs 
+ 11 	Transsuit 
+
+See Rokk for notes on equipment.
+
+100+	Disadvantages
+ 20 	CVK 
+ 10 	Psyche Lim: Babe Hound (Common, Moderate) 
+374 	Experience 
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 10/  ; ED/rED: 15/  
+
+Costs:	Char.:	120   	Disad.:	30
+	Powers:	+ 384  	Base:	+ 100
+			Exp.:	+ 374
+	Total:	= 504  	Total:	= 504
+
+Background: 
+
+-------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

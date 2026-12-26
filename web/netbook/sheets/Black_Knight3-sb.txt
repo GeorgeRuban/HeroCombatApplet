@@ -1,0 +1,90 @@
+Name: Black Knight III (Dane Witman)
+Val	Char	Cost
+20	STR	10
+20	DEX	30
+19	CON	18
+13	BOD	6
+20	INT	10
+17	EGO	14
+20	PRE	10
+14	COM	2
+8	PD	4
+8	ED	4
+5	SPD	20
+8	REC	-
+38	END	-
+33	STN	-
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+12	12/12 Armor OIF "Ebon Blade"
+45	4d6 HKA, 0 End, SOAF, No KB 56d+1 w/Str
+24	Armor Piercing on 5d6+1 HKA, Only vs Magic (-1/2), SOAF, No KB
+11	5 DCV levels, Only vs Magic Ranged Attacks (-1/2), SOAF
+84	20d6 Suppress vs All Magic Powers (+2), 0 End, SOAF, No Rng Only vs 
+        Effects (-1/2)
+
+4	Radio Listen/Xmit IIF (Avengers Comm Card)
+
+Cost	Skills, Talents, Perks	Roll	
+3	Riding, Combat Pilot 13-
+6	Sciences: Physics, Magnetics, Anti-Gravity 11-
+6	Mechanics, Electronics 11-
+	
+20	2 Overall levels
+20	4 levels w/Sword
+31	Vehicle: Atomic Steed (157pts)
+5	Avengers Clearance
+4	Radio Listen/Xmit IIF (Avengers Comm Card)
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/12; ED/rED: 20/12
+
+Costs:	Char.:	128   	Disad.:	
+	Powers:	+  271 	Base:	+ 100
+	Total:	=  399 	Total:	= 
+
+
+Name: Atomic Steed
+Val	Char	Cost
+17	STR	7
+10	BOD	-
+1	SIZ	-
+12	DEF	20
+20	DEX	30
+5	SPD	20
+
+Characteristic Rolls: STR: 12-, DEX: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 264kg
+
+Cost	Powers	END/Rol
+73	29" Flight, x16 non-combat
+7	High Range Radio Listen/Xmit
+
+OCV: 7; DCV: 7; ECV: -; Mental Def.: -; Phases: 3, 5, 8, 10, 12
+PD/rPD: 12/12; ED/rED: 120/12
+
+Costs:	Char.:	77   	Disad.:	
+	Powers:	+  80 	Base:	+ 157 (vehicle)
+	Total:	=  157 	Total:	= 
+
+Notes:
+When he is not using the Ebon Blade, Dane has an energy sword: 30 6d6 NND 0 End,
+No Range OAF
+
+The Ebon Blade's suppress only works vs Effects (Force Walls, Illusions, etc) 
+not against beings.
+
+The Atomic Steed's DEF does not protect the rider (-1/2).
+
+SOAF = Semi-Obvious Accessable Focus; Dane can preform a lengthly (out-of-
+combat) ritual that will bring the Ebon blade back to him, so while it can be 
+taken away during combat he doesn't have to worry about the blade being stolen.
+SOAF is a -3/4 limitation.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

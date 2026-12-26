@@ -1,0 +1,89 @@
+Name: Kid Flash
+
+Val	Char	Cost
+0/10	STR	-10
+29	DEX	57
+18	CON	16
+10	BODY	0
+10	INT	0
+10	EGO	0
+15	PRE	5
+16	COM	3
+10	PD	8
+10	ED	6
+7	SPD	31
+7	REC	2
+36	END	0
+25	STUN	1
+================================================================================
+Characteristic Rolls: STR: 9/11-, DEX: 15-, CON: 13-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 2", Lift: 25kg/100kg
+
+Cost	Powers	END/Roll
+25	Elemental Control (25-pt reserve)
+a-25	8d6 Energy Blast; Range: 250; Versus: ED; Reduced END: Half, +¼	2
+b-40	30" Flight (NC: 60"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	156; Only on a surface: -¼; Reduced END: Half, +¼	3
+c-43	Telekinesis (STR 30); Range: 450; Manipulation: Coarse, +0; Area Effect
+	(Radius): 5" radius, +1; Must run around area: -½	9
+d-25	Desolidification; Reduced END: Half, +¼	2
+25	Invisibility (Normal Sight, Sight); Reduced END: Half, +¼; Must make at
+	least a half move: -½	1
+5	5" Flight (NC: 10"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	26; Only up or down: -1	1
+12	+10 STR; Reduced END: Half, +¼	1
+
+Cost	Skills, Talents, Perks	Roll
+12	+6 level w/Running
+
+100+	Disadvantages
+15	Secret Identity: Wally West
+10	Vulnerability to EGO Attacks (2× STUN); Attack: Uncommon, +5
+10	Vulnerability to biological attacks (1½× STUN); Attack: Common, +10
+15	In Love with Raven (Common, Strong)
+15	Conservative (Common, Strong)
+20	Hunted by Hive (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Hunted by Terminator (8-); Capabilities: More Powerful, 15; Non-combat
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Dependent NPC: Mom (Incompetent, 8-); Skills: Normal, +0
+10	Dependent NPC: Dad (Normal, 8-); Skills: Normal, +0
+
+OCV: 10; DCV: 10; ECV: 3; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 10/0; ED/rED: 10/0
+
+Costs:	Char.:	119	Disad.:	125
+	Powers:	+ 212	Base:	+ 100
+			Exp.:	+ 106
+	Total:	= 331	Total:	= 331
+
+Background: 
+
+Editor's Notes:  The character as I originally received it from Mike Orsoe 
+(94fa095@viking.dvc.edu) was from a 1983 issue of Chaosium's _Different Worlds_
+magazine.  I assume the characters in the article were written to be current 
+for that time.  Unfortunately, they were also written for an older edition of 
+the Champions game, and none of the powers had points listed, only a point 
+total for the character.  So what I've done is take the character and buy 
+everything as closely as was possible to the original. This was complicated 
+somewhat by the fact that I've never played Champions prior to 4th edition. 
+I've retained the original values for the character disads in certain cases 
+(which should be obvious) because not enough info is given to determine how 
+much they are worth.
+
+No BODY score was listed, I assumed 10.
+The sense group for Invisibility is a guess.
+Vulnerability to Ego Attacks -- Should be worth at least 20, what do you think?
+ -- Mike
+Psych Lim Conservative -- This is a disad? -- Mike
+
+Mike's Notes:  This is one of the more dubious conversions. According to the 
+new rules he could not buy running as flight(at least I don't think he can) 
+only next to a surface.  He's gotta buy running and clinging. Also bear in 
+mind that at this time Wally could run at the speed of light.  He didn't 
+really do that in combat, but he did run faster than the 30" listed here.  
+Nevertheless, here he is for all the list to see. Enjoy.
+
+

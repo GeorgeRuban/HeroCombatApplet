@@ -1,0 +1,63 @@
+Name: Fire
+
+Val	Char	Cost
+13	STR	3
+18	DEX	24
+15	CON	10
+11	BODY	2
+18	INT	8
+14	EGO	8
+20	PRE	10
+26	COM	8
+10	PD	7
+10	ED	7
+5	SPD	22
+6	REC	-
+30	END	-
+26	STUN	-
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 151kg
+
+Cost	Powers	END/Roll
+45	90pt Fire EC
+a-36	12d6 Energy Blast, 0 End, No KB
+b-36	9d6 Damage Shield, 0 End, No KB
+c-45	20/40 Force Field, 0 End, No KB
+d-50	30" Flight, 0 End, x4 non-combat
+	
+5	Flash Defense
+
+Cost	Skills, Talents, Perks	Roll
+2	Prof Skill: Singer
+9	Bugging, Paramedics, Concealment 13-
+9	High Society, Seduction, Streetwise 13-
+	
+5	Jab +1 / +3 Strike 4 1/2 d6
+4	Punch +0 / +2 Strike +2d6 = 6 1/2 d6
+5	Kick -2 / +1 Strike +4d6 = 8 1/2 d6
+4	Block +2 / +2 Block, Abort
+4	Dodge - / +5 Abort
+8	2 Martial Damage Classes
+	
+20	2 Overall levels
+8	Combat level
+4	+2 w/Energy Blast
+
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 30/20; ED/rED: 50/40
+
+Costs:	Char.:	109   	Disad.:	
+	Powers:	+ 299  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 408  	Total:	= 408
+
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

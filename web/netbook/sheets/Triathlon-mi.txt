@@ -1,0 +1,119 @@
+Name: Triathlon
+
+Val	Char	Cost
+28	STR	18
+28	DEX	54
+28	CON	36
+13	BODY	6
+13	INT	3
+10	EGO	0
+18	PRE	8
+16	COM	3
+8	PD	2
+8	ED	2
+6	SPD	22
+12	REC	0
+56	END	0
+41	STUN	0
+
+Characteristic Rolls: STR: 15-, DEX: 15-, CON: 15-, INT: 12-, EGO: 11-, PER: 15-
+Run: 6/23", Swim: 2", Jump: 6", Lift: 1212½kg
+
+Cost	Powers	END/Roll
+9	Enhanced Perception (all) (+3 to PER)
+34	Running (+17", 23", NC: 46"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 76	5
+6	Telescopic Sense (Sight, +4 to PER)
+8	Armor (4 PD/4 ED); OIF: -½
+2	Radio Listen and Transmit: Avengers ID card.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	15-
+1	Acting	8-
+3	Breakfall	15-
+4	Fast Strike (OCV +2, DCV +0, 7½d6)
+3	Federal/National Police Powers
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+3	Martial Throw (OCV +0, DCV +1, 5½d6+v/5)
+3	Oratory	13-
+3	Stealth	15-
+1	Streetwise	8-
+1	Other Air Vehicles
+
+100+	Disadvantages
+5	DNPC: Triunes (Normal, 8-); Skills: Useful, -5
+5	Distinctive Features: Guy in red and green outfit.; Concealability: 
+	Easily, 5; Reaction: Noticed and Recognizable, +0
+20	Hunted: Various villains and enemies. (11-); Capabilities: As Powerful,
+	10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Psych. Lim.: Vocal anti-drug and steroid advocate. (Uncommon, Moderate)
+10	Psych. Lim.: Man of action. (Common, Moderate)
+10	Psych. Lim.: Devout advocate of Triune Understanding. (Uncommon, Strong)
+10	Psych. Lim.: Sees racism everywhere, and says so! (Uncommon, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Public Identity: Delroy Garrett Jr.
+10	Reputation: Triune Avenger. (11-)
+5	Rivalry: Iron Man; Situation: Professional, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+10	2d6 Unluck
+10	Watched: By the Triunes. (14-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 9; DCV: 9; ECV: 3; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 12/4; ED/rED: 12/4
+
+Costs:	Char.:	154	Disad.:	130
+	Powers:	+ 96	Base:	+ 100
+			Exp.:	+ 20
+	Total:	= 250	Total:	= 250
+
+Real name: Delroy Garrett Jr.
+Other known aliases: None
+Occupation: Hero and adventurer, former Olympic athlete.
+Current group affiliation: Avengers, Triunes.
+Past group affiliations: None.
+Major enemies: Moses Magnum, Pagan, Kulan Gath, The Maggia, Count Nefaria,
+Taskmaster.
+First appearance: Avengers III #8
+Origin: Unrevealed
+Description: Delroy is a tall athletic black man who wears a red, green,
+black and white costume with gold trim.
+
+History: Delroy Garrett Jr. was an Olympic sprinter who was kicked out when
+he was discovered to be using steroids. He then found the Triune
+Understanding. He claims they helped unlock the amazing power inside him.
+He first hit the hero scene when the Avengers responded to a distress call
+from the Kennedy Airport and were confronted by Moses Magnum and his men.
+Triathlon showed up on the scene when the Avengers were loosing and helped
+turn the tide. He aided Captain America against Silverclaw, who Magnum was
+blackmailing into helping him (Avengers III #8).
+
+Triathlon returned to the public eye in Calleyville, Texas with the opening
+of the new headquarters of the Triune Understanding, where he displayed
+his acrobatic prowess to the crowd and pushed the church to the people
+attending. The Avengers were tracking Lord Templar, and tracked his
+energies to the Triune headquarters, where Triathlon met with them, until
+Pagan attacked. Triathlon and the Avengers fought Pagan, but were unable
+to take him until Lord Templar showed up and defeated Pagan by himself.
+Templar left with Pagan, the Avengers unable to stop him (Avengers III
+#15).
+
+Triathlon then accompanied the head of the Triune Understanding to the
+Avengers headquarters to talk with them, when some protestors were
+preparing to attack the headquarters with a rocket launcher. Triathlon
+spotted the attackers and took them out. The Avengers federal security
+liason then suggested that they make Triathlon a member, and although Iron
+Man had objections, Triathlon accepted and alongside the She-Hulk replaced
+the departing Captain America and Thor (Avengers III #27).
+
+Powers: Triathlon has three times the strength and speed of a top human
+athlete. It is said his senses are three times as sensitive as a human and
+he can sprint to over 100 miles per hour.
+
+                    Character created by Marvel Comics.
+         Page layout by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - October, 2001

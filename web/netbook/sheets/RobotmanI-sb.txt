@@ -1,0 +1,66 @@
+Name: Robotman (Dr Robert Crane)
+
+Val	Char	Cost
+45 	STR 	35
+23 	DEX 	39
+30 	CON 	40
+15 	BOD 	10
+28 	INT 	18
+17 	EGO 	14
+23 	PRE 	13
+ 8 	COM 	-1
+33 	PD  	24
+33 	ED 	24
+ 5 	SPD 	17
+13 	REC 	 -
+60	END 	 -
+48	STN 	 -
+
+Characteristic Rolls: STR: 18-, DEX: 14-, CON: 15-, INT: 15-, EGO: 12-, PER: 15-
+Run: 23", Swim: 2", Jump: 9", Lift: 12.5ton
+
+Cost	Powers	END/Roll
+13 	2 Levels Density Increase, Always On                      
+45 	+17" Running = 23", 1/2 End [2]                           
+11 	1/2 End Str [2]                                           
+20 	20/20 Resistant Pd/Ed                                     
+ 5 	Flash Defense                                             
+18 	6 Levels Telescope Vision (x64 range)                     
+24 	Life Support: Temp, Pressure, Eat, Self Contained, Disease
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Inventor 15-                                              
+ 6 	Mechanics, Electronics 11-                                
+ 6 	Scientist, Metallurgy, Robotics, Micromotors 11-          
+                                                             
+ 5 	Jab    +1 +3 Strike      = 10d6                           
+ 4 	Hook   -2 +0 Strike +4d6 = 14d6                           
+ 4 	Cross  +0 +2 Strike +2d6 = 12d6                           
+ 4 	Block  +2 +2 Block, Abort                                 
+ 4 	Clinch -1 -1 Grab, +10 Str = 60 Str
+
+20 	2 Overall levels
+
+100+	Disadvantages
+ 25 	Distinctive Features: Rivets, Not concealable, Extreme Reaction
+ 15 	Psyce Lim: Code vs Killing (Common, Strong)
+ 15 	Psyche Lim: Overconfident (Common, Strong)
+ 15 	Psyche Lim: Wants Old Body Back (Common, Strong)
+ 20 	Psyche Lim: Superpatriot (Common, Total)
+250 	Robobonus
+
+OCV: 8; DCV: 8; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 33/20; ED/rED: 33/20
+
+Costs:	Char.:	223   	Disad.: 315
+	Powers:	+ 192  	Base:	+ 100
+	Total:	= 415  	Total:	= 415
+
+Background:
+Dying from a gunshot wound, Dr Crane has his brain transplanted into a
+robotic body of his own design.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit,
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

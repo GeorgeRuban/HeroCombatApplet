@@ -1,0 +1,125 @@
+Name: Energizer
+
+Val	Char	Cost
+1	STR	-9
+14	DEX	12
+20	CON	20
+6	BODY	-8
+13	INT	3
+13	EGO	6
+13	PRE	3
+14	COM	2
+8	PD	8
+8	ED	4
+4	SPD	16
+4	REC	0
+40	END	0
+17	STUN	0
+
+Characteristic Rolls: STR: 9-, DEX: 12-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2/4", Jump: 0", Lift: 28½kg
+
+Cost	Powers	END/Roll
+10	Armor (4 PD/4 ED); Only in Hero ID: -¼
+10	END Reserve (100 END, 0 REC/turn); Recovery Rate: turn
+13	END Reserve (0 END, 20 REC/turn); Recovery Rate: turn; Limited Power: 
+	Only recovers when she disintigrates or deflects stuff.: -½
+4	Instant Change; Clothes: One Set, 5; Incantation: Instant Power, -¼
+30	Missile Deflection (All Ranged Attacks, None, OCV 10); Deflect Attacks:
+	Normal, +0; Deflection Bonus: 5, 10; OCV: 10
+13	Shrinking-1 (DCV +2, Height 0 cm/0"); Mass: 0 kg/0.00 lbs; Knockback 
+	Increase: 3; PER Bonus: -2; Always On: -½; Reduced END: Zero & 
+	Persistent, +1	0
+2	Swimming: Swim fins on underwater costume. (+2", 4", NC: 8"); Non-
+	Combat Multiplier: ×2, +0; Non-Combat (MPH): 6; Only in Hero ID: -¼	1
+
+15	Life Support; Only in Hero ID: -¼
+   	Need Not Breathe; Only in Hero ID: -¼
+   	Life Support: High Pressure/Vacuum; Only in Hero ID: -¼
+   	Life Support: High Radiation; Only in Hero ID: -¼
+   	Life Support: Intense Heat/Cold; Only in Hero ID: -¼
+
+60	Multipower (60-pt reserve)
+u-1	3d6 Aid (Fade/turn, Max. 18); Range: 0; Affects: Single Power, +0; 
+	Multipower: Fixed Slot; Concentrate: Throughout & 0 DCV, -1; Extra 
+	Time: full phase, -½	1
+u-5	7d6 Energy Blast; Range: 260; Versus: ED; Multipower: Fixed Slot; 
+	Autofire: 5 shots, ½	5
+u-5	7d6 Energy Blast; Range: 260; Versus: ED; Multipower: Fixed Slot; 
+	Explosion (Extended Area +0"/DC): +½	5
+u-3	2d6 RKA: Disintigrating touch.; Range: 0; Versus: PD; Multipower: 
+	Fixed Slot; No Knockback: -¼; No Range: -½; Penetrating: +½; Reduced 
+	END: Zero, +½	0
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	12-
+3	Computer Programming	12-
+9	+3 level w/Energy Blasts.
+4	Martial Escape (OCV +0, DCV +0, STR 16)
+3	Stealth	12-
+
+100+	Disadvantages
+10	Accidental Change: Fires random powerballs if END reserve is full. (11-)
+5	Distinctive Features: Brightly colored costume.; Concealability: 
+	Easily, 5; Reaction: Noticed and Recognizable, +0
+20	Distinctive Features: Glows when has more then 10 in END reserve.; 
+	Concealability: Concealable, 10; Reaction: Extreme, +10
+20	Hunted: Various villains. (8-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+15	Phys. Lim.: Minor (Frequently, Greatly)
+10	Psych. Lim.: Baby of the group. (Common, Moderate)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+5	Rivalry: Siblings; Situation: Professional, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+15	Secret Identity: Katie Power
+10	Watched: by her parents. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5 / 7; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/4; ED/rED: 12/4
+
+Costs:	Char.:	57	Disad.:	150
+	Powers:	+ 193	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+Real name: Katie Power
+Other known aliases: Starstreak, Counterweight II.
+Occupation: Student and adventurer.
+Current group affiliation: Power Pack.
+Past group affiliations: She was turned down when she asked to join the New
+Warriors.
+Major enemies: Snarks
+First appearance: Power Pack #1
+Origin: Power Pack #1
+Description: Katie is little girl with blonde hair.
+
+Explanation of the conversions: The Incantation to activate her Instant
+Change is saying "Costume On" or "Costume Off".
+
+History: Katie was granted her power by a dying Kymelian,
+along with her sister and two brothers. For a while she switched powers
+with the accelerations powers of her sister Julie and became Starstreak.
+Later she switched powers to the gravity powers originally held by her
+brother Alex and became Counterweight II. Eventually she regained her
+original powers over matter and energy.
+
+When Speedball was reorganizing the New Warriors he asked Katie's brother
+Alex is rejoin them. Although Alex refused Katie offered to join them, but
+Speedball declined (New Warriors II #1).
+
+Powers: As Energizer Katie can turn matter into energy then fire that
+energy in the form of her power balls. When she charges up her power she
+glows. She can intercept incoming attacks and convert them into energy.
+With concentration she is able to heal herself and others.
+
+Katie was given a suit by the Kymelians that she can summon at will from
+another dimension. It acts as insulation and minor body armor, and can
+optionally come equiped for under-sea and outerspace survival when needed.
+
+                    Character created by Marvel Comics.
+            Page setup by Mathew R. Ignash - mignash@rust.net.
+                       Last Updated - October, 2001

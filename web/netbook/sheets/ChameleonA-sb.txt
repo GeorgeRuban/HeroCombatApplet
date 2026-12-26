@@ -1,0 +1,83 @@
+Name: Chameleon [Amalgam]
+
+Val	Char	Cost
+20	STR	10
+23	DEX	39
+20	CON	20
+12	BODY	4
+28	INT	18
+15	EGO	10
+20	PRE	10
+10	COM	0
+15	PD	11
+15	ED	11
+6	SPD	27
+8	REC	0
+40	END	0
+32	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 14-, CON: 12-, INT: 15-, EGO: 12-, PER: 15-
+Run: 6", Swim: 2", Jump: 4/14", Lift:  400kg / 6400kg
+
+Cost	Powers	END/Roll
+30	1/4 Physical & Energy Reduction
+40	Shapeshift, Any Form, 0 End, Persistant
+13	Detect Life Forms, Discriminatory, at Range
+180	Multipower
+12m	20/20 Armor 1u Extra Limbs
+4m	50 Str Cling 1u 10pts Flash Def
+1u	Active Sonar 8m 20" Flight
+1u	Discrim Smell 4m 20" Gliding
+1u	+3 Vision 12m 40pt HKA @ 0 End
+1u	+3 Hearing 3u Full Life Support
+1u	IR Vision 4m +10" Running
+1u	UV Vision 6m 6" Stretching
+2m	+10" Leap 6m +30 Pre
+1u	360 degree Vision 2m 10" Swimming
+1u	Tracking Scent 8m 8" 8def Tunneling
+4m	+20 Str 1u Ultrasonic Hearing
+12m	8 levels Growth 0 End
+24m	8 levels Shrinking, 0 End
+	
+60	30pt Cosmic Power Pool, Only to mimic known creatures (-1/2)
+
+83	Flight Ring
+4	Telepathic Earplugs
+11	Transsuit
+
+Cost	Skills, Talents, Perks	Roll
+12	Acting, Bribery, Conversation, Streetwise 12-
+27	Bugging, Concealment, Criminology, Cryptography, Deduction, Forensic 
+        Medicine, Paramedic, Security Systems, Tracking 15-
+6	Climbing, Stealth 14-
+9	Disguise 14-
+40	4 Overall levels
+0	Martial Arts (generic)
+4	Punch - +2 +2d6
+4	Block +2 +2 abort
+4	Dodge - +5 abort
+3	Throw 0 +1 str+v/5
+4	Disarm -1 +1 str+10 disarm
+
+
+100+	Disadvantages	
+20	CVK
+10	Unusual Looks (Very Easily Concealable, Major Prejudice)
+15	Rep (Durlan) 14-
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 15(35)/0(20) ; ED/rED: 15(35)/0(20)
+
+Costs:	Char.:	  160 	Disad.:	   45
+	Powers:	+ 600  	Base:	+ 100
+	Total:	= 760  	Total:	= 145
+
+Notes:
+An amalgamation of Chameleon Boy and the Chameleon. By mixing & matching 
+multipower slots and the power pool you should be able to simulate most life 
+forms in the galaxy. 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

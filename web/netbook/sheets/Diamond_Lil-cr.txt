@@ -1,0 +1,58 @@
+Name: Diamond Lil
+
+Val	Char	Cost
+25	STR	15
+13	DEX	9
+60	CON	100
+27	BODY	34
+8	INT	-2
+10	EGO	0
+13	PRE	3
+14	COM	2
+8	PD	3
+8	ED	-4
+4	SPD	17
+17	REC	0
+120	END	0
+70	STUN	0
+
+Characteristic Rolls: STR: 14-, DEX: 12-, CON: 21-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 5", Lift: 800kg
+
+Cost	Powers	END/Roll
+186	Invulnerability: (Armor) (62 PD/62 ED)
+25	Power Defense (25 pts)
+10	Regeneration (1 BODY/Turn); Regenerate: Standard, +0
+75	3d6+1 Diamond Hard Nails: (Killing Attack (HTH)) (Total 4d6+1); 
+	Range: 0; Armor Piercing: 1, +½	7
+3	Life Support: High Pressure/Vacuum
+3	Life Support: High Radiation
+3	Life Support: Intense Heat/Cold
+
+Cost	Skills, Talents, Perks	Roll
+15	+3 level w/HTH Combat
+3	Climbing	12-
+2	Knowledge Skill: Omega Flight	11-
+
+100+	Disadvantages
+10	Bitter about life (Common, Moderate)
+15	In Love with Madison Jeffries (Common, Strong)
+20	Overconfidence (Very Common, Strong)
+20	Hunted: Alpha Flight (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Watched: Roxxon Oil (14-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+	Watching: ×½; Punishment: Harsh, 0
+15	Reputation: Indestructable (11-, Extreme)
+307	Villain Bonus
+
+OCV: 4; DCV: 4; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 70/62; ED/rED: 70/62
+
+Costs:	Char.:	177	Disad.:	402
+	Powers:	+ 325	Base:	+ 100
+	Total:	= 502	Total:	= 502
+
+===============================================================================
+Chad Riley <chadriley01@sprynet.com>

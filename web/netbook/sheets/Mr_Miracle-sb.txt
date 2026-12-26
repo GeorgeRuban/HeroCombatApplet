@@ -1,0 +1,77 @@
+Name: Mr Miracle (Scott Free)
+
+Val	Char	Cost
+25 	STR 	15 
+32 	DEX 	66 
+20 	CON 	20 
+15 	BODY 	10 
+28 	INT 	18 
+18 	EGO 	16 
+20 	PRE 	10 
+16 	COM	 3 
+15 	PD 	10 
+15 	ED 	11 
+ 8 	SPD 	38 
+ 9 	REC	 - 
+40 	END	 - 
+38 	STUN	 - 
+
+Characteristic Rolls: STR: 14-, DEX: 15-, CON: 13-, INT: 15-, EGO: 13-, PER: 15-
+Run: 6", Swim: 2", Jump: 5", Lift: 800KG
+
+Cost	Powers	END/Roll
+10 	14 points Mental Defense 
+77 	37" Flight, 0 End, x4 non-combat "Flying Disks" 
+ 7 	Clinging, OIF "Suction Cups" 
+17 	25" Swinging, OIF "Swing Line" 
+ 9 	Detect Life, Discriminatory, @ Range, OIF "Life Sensor" 
+15 	Darkness vs Normal Sight, 3" Radius, OIF, 4ch/1 turn duration 
+  
+45 	112.5pt Multipower, OIF, 4charges each 
+ 4-u 	10d6 Explosion, x 2 Knockback "Bombs" 
+ 3-u 	16d6 Energy Blast, No Knockback "Electric Shocker" 
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Acrobatics 15- 
+ 3	Breakfall 15- 
+ 3	Climbing 15- 
+ 3	Contortionist 15- 
+ 3	Lockpicking 15- 
+ 3	Sleight of Hand 15- 
+ 3	Stealth 15- 
+ 3 	Concealment 15- 
+ 3 	Criminology 15- 
+ 3	Deduction 15- 
+ 3 	Paramedics 15- 
+ 3 	Security Systems 15- 
+ 3 	Oratory 13- 
+ 3 	Conversation 13- 
+ 5 	Knowledge Skill: Traps 14- 
+
+ 5 	Punch +1 / +3 Strike 
+ 5 	Kick -2 / +1 Strike + 4d6 
+ 4 	Block +2 / +2 Block, Abort 
+ 4 	Dodge - / +5 Abort 
+ 3 	Throw +0 / +1 Strike +v/5 
+16 	4 Martial Damage Classes 
+30 	3 Overall levels 
+15 	+5 w/Contortionist, Lockpicking, Security Systems   
+ 5 	Resistance (+5 ego roll) 
+
+100+	Disadvantages
+
+
+OCV: 11; DCV: 11; ECV: 6; Mental Def.: 14; Phases: 2, 3, 5, 6, 8, 9, 11, 12
+PD/rPD: 15/  ; ED/rED: 15/  
+
+Costs:	Char.:	217  	Disad.:	0
+	Powers:	+ 318  	Base:	+ 100
+			Exp.:	+ 435
+	Total:	= 535  	Total:	= 535
+
+Background: 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

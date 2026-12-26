@@ -1,0 +1,104 @@
+Name: Joey Finkleberry
+
+Val	Char	Cost
+100	STR	90
+14	DEX	12
+23	CON	26
+10	BODY	0
+10	INT	0
+10	EGO	0
+8/23	PRE	-2
+10	COM	0
+20	PD	0
+20	ED	15
+4	SPD	16
+25	REC	0
+46	END	0
+72	STUN	0
+
+Characteristic Rolls: STR: 29-, DEX: 12-, CON: 14-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 20", Lift: 25 kton
+
+Cost	Powers	END/Roll
+56	Armor (15 PD/15 ED); Hardened: ×1, ¼
+5	Lack of Weakness (-5 to Roll)
+12	Life Support
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: High Radiation
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+10	+15 PRE: Ultra scary rep.; Limited Power: Negative uses only.: -½
+
+Cost	Skills, Talents, Perks	Roll
+2	Knowledge Skill: Comic books.	11-
+8	+1 level w/All Combat
+
+100+	Disadvantages
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: Always noticed & major reaction, +5
+5	Berserk: When made fun of. (8-, 11-, Enraged Only); Circumstances: Uncommon, +5
+5	Phys. Lim.: Near sighted. (Infrequently, Slightly)
+5	Psych. Lim.: Polite (Uncommon, Moderate)
+10	Psych. Lim.: Overconfident (Uncommon, Strong)
+25	Psych. Lim.: Feels guilty over his past crimes. (Very Common, Total)
+10	Public Identity: Joey Finkleberry
+20	Reputation: Powerful brick. (14-, Extreme)
+10	2d6 Unluck
+10	Watched: by the U.S. government. (14-); Capabilities: As Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 35/15; ED/rED: 35/15
+
+Costs:	Char.:	157	Disad.:	110
+	Powers:	+ 93	Base:	+ 100
+			Exp.:	+ 40
+	Total:	= 250	Total:	= 250
+
+''Yessss! Winner and undisputed champion of the world - Joey Finkleberry!
+Yayyyy! I'm the strongest one there is! No one can beat me!'' - Joey gets
+intoxicated by his new found powers after knocking out Mighty Man II in
+Freak Force #10
+
+Real name: Joey Finkleberry
+Other known aliases: None
+Occupation: Former student.
+Current group affiliation: Ally of Freak Force.
+Past group affiliations: None
+Major enemies: Frightening Force
+First appearance: Freak Force #10
+Origin: Freak Force #10
+Description: Joey is an awkward looking teenage boy with brown hair who
+weighs 90 lbs. He wears glasses.
+
+Explanation of the conversion: Joey is a pretty simple brick. He's a rather
+unskilled normal except for his strength and invulnerability. Because of
+his reputation as the strongest man alive, Joey can frighten almost any
+super-villain into giving up.
+
+History: Joey was picked on at school by his fellow classmates as well as his 
+teachers. His father was abusive and a neighborhood dog always bit him in the 
+ass. Until one day when he woke up with super-powers. With the strength of a 
+thousand men, Joey went to school seeking revenge by killing everyone. Freak 
+Force tried to stop him, but they too were no match for him. Officer Dragon 
+eventually talked him down and convinced him to give up (Freak Force #10).
+
+When the villain Bludgeon tried to take over the city of Chicago no hero
+could stop him. Rapture of Freak Force asked Joey to help. Joey asked
+Bludgeon to surrender and when he refused Joey flicked his fingers and
+decapitated Bludgeon (Freak Force #15).
+
+Joey spent his time in the Stronghold prison without incident until Frightening 
+Force attacked the prison and tried to break free all the super criminals there. 
+Joey stopped the break out by walking out of his cell and telling all the super 
+criminals to get back in their cells. Although Joey assisted Freak Force in 
+battling Frightening Force, Frightening Force member Negate removed Joey's 
+powers. This caused a massive explosion which left a powerless Joey in the 
+hospital (Freak Force II #3).
+
+Powers: Joey is a mutant with vast superhuman strength, the limits of which
+have never been gauged. He is also seemingly invulnerable to harm. Only
+the power-damping villain Negate has ever hurt Joey.
+
+                     Character created by Eric Larsen.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - December, 2001
+

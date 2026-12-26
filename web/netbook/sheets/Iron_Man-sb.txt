@@ -1,0 +1,107 @@
+Name: Iron Man (Anthony Stark)
+
+Val	Char	Cost
+18 	STR 	 8
+20 	DEX 	30
+18 	CON 	16
+14 	BODY 	 8
+23 	INT 	13
+17 	EGO 	14
+18 	PRE 	 8
+18 	COM  	 4
+ 8 	PD  	 4
+ 8 	ED  	 4
+ 5 	SPD 	20
+ 8 	REC 	 -
+36 	END 	 -
+32 	STUN 	 -
+
+Characteristic Rolls: STR: 13/19/29-, DEX: 13-, CON: 13-, INT: 14-, EGO: 12-, PER: 14-
+Run: 16", Swim: 2", Jump: 4/10/20", Lift: 303kg / 19ton / 19kton
+
+Cost	Powers	END/Roll
+ 17 	+30 Str, Doesn't Add, OIHID [3b]
+ 18 	+6 Body, +10 Pre OIHID
+ 96	 32/32 Armor, Hardened, OIHID
+ 48 	1/2 Resistant Physical & Energy Damage Reduction, OIHID
+ 18 	Life Support: Self Contained, Pressure, Temp, Rad,Disease, OIHID
+  4 	5pts Lack of Weakness, OIHID
+  6 	10pt Flash Def, OIHID, lets 1 point through (-1/2)
+ 91 	Multipower, OIHID
+  9-u 	33" Flight, 0 End, x16 non-combat (985mph) "Boot Jets"
+  3-u 	+10" Running, 0 End on 16" of Running  "Skates"
+
+  2 	Bump of Direction, OIHID "Gyroscopic Guidance System"
+
+102 	Multipower: 120pts OIHID, +20pts x5 End OIHID
+ 10-u 	16d6 Energy Blast, +4d6 [10b] "Repulsors"
+  9-u 	13 1/2d6 Energy Blast, Variable Special Effects, No KB O End
+      	+2d6 EB, VSE, No KB, x5 End [10b] "Uni-beam"
+  4-u 	12d6 Entangle, 1 Body Only, 2ch "Freon Pellets"
+
+  4 	End Battery: 40 End, 1 rec, OIHID
+ 13 	6d6 Energy Absorb to End Battery, Only vs Heat/Cold Attacks (-1)
+    	OIHID  "Thermocouples"
+ 47 	4d6 Energy Absorb, Absorbs into Attack Multipower and Str (+2),
+    	-5pts/5 minutes (+1/2), +20 Max, Only vs Elec, OIHID
+ 13 	+50 Str, OIHID, Doesn't Add, x5 End [25b]
+
+  3 	IR Vision, OIHID, Not on by default (-1/4)
+  3 	UV Vision, OIHID, Not on by default (-1/4)
+  2 	Ultrasonic Hearing, OIHID, Not on by default (-1/4)
+  7 	x1000 Microscope Vision, OIHID
+  7 	x1000 Telescope Vision, OIHID
+ 20 	Radar, 360 degrees, OIHID
+  8 	High Range Radio, OIHID
+
+ 16 	Change Environment: 4" Radius, OIHID "Searchlight"
+ 17 	Change Environment: 16" Radius, OIHID, No Rng "Voice Amplifier"
+
+  4 	Radio Listen/Transmit IIF (Avenger's Comm Card)
+
+Cost	Skills, Talents, Perks	Roll
+  3	Bugging, 14-
+  3	Computer Programming, 14-
+  3	Cryptography,14- 
+  3	Deduction,14-
+  3	Inventor, 14-
+  3	Security Systems, 14-
+  3	Tactics, 14-
+  3	Bureacratics,13- 
+  3	High Society, 13-
+  3	Seduction, 13-
+  3 	Mechanics, 11-
+  3	Electronics 11-
+  6 	Weaponsmith: Lasers, Plasma, Sonics, Exo-skeletal armor 11-
+  3 	Scientist
+  1	SS: Metallurgy, 11-
+  1	SS: Computers, 11-
+  1	SS: Robotics, 11-
+  1	SS: Micromotors,11-
+  1	SS: Magnetism, 11-
+  1	SS: Physics, 11-
+  3 	Lang: French
+ 10 	+2 w/Sciences
+ 40 	4 Overall levels
+ 15 	Filthy Rich
+  5 	Avenger's Clearance
+
+100+	Disadvantages
+  5 	DNPC "Random Stark Employees", Normal, Useful Skills, 8-
+ 15 	Distinctive Features, Not Concealable
+ 10 	Hunted: The Mandarin, As Powerful, 8-
+ 10 	Hunted: Roxxon Corp, Less Powerful, NCI, 8-
+ 15 	Phys Lim: If End Battery is Empty, suit locks up, Infreq, Fully
+ 10 	Phys Lim: Loses 1 power when takes body (GM's choice), Infreq, Greatly
+ 15 	Psyche Lim: Alcoholic, Infreq, Total
+ 15 	Secret ID
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 40/32; ED/rED: 40/32
+
+Costs:	Char.:	  129 	Disad.:	   95
+	Powers:	+ 704  	Base:	+ 100
+			Exp.:	+ 638
+	Total:	= 833  	Total:	= 833
+
+Background: 

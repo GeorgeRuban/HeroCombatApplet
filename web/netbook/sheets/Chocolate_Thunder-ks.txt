@@ -1,0 +1,176 @@
+Name:  Chocolate Thunder
+
+Val	Char	Cost
+20	STR	10
+21	DEX	36
+15	CON	10
+14	BODY	8
+23	INT	16
+13	EGO	6
+18	PRE	8
+14	COM	2
+10	PD	8
+ 8	ED	5
+ 4	SPD	9
+ 7	REC	
+30	END	
+32	STUN	
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 12-, INT: 14-, EGO: 12-, PER: 14-
+Run: 10", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll
+
+22	6D6 EB, +1/2 adv Explosion, +1/4 adv Time Delay, +1/2 adv Armor 
+	Piercing, -1 limit OAF Throwing Stars, -1 limit 4 Charges
+7	6PD, 6ED Armor, -1 limit Activates 11-, -1/2 limit OIF Kevlar Vest
+5	Flash DEF, -1 limit OAF Sunglasses
+8	+4" Running (Total 10")
+
+Cost	Skills, Talents, Perks	Roll
+
+	Kung Fu Maneuvers
+4	Punch (Martial Strike), +2 DCV, STR+2D6, Strike
+4	Block (Martial Block), +2 OCV, +2 DCV, Block, Abort
+3	Throw (Martial Throw), +1 DCV, STR + v/5; opponent falls
+4	Disarm (Martial Disarm), -1 OCV, +1 DCV, Disarm; +10 STR to Roll
+4	Dodge (Martial Dodge), +5 DCV, Dodge, Affects all attacks, Abort
+
+	Other Maneuvers
+5	Jiu-jitsu Choke Hold (Choke Hold), -2 OCV, Grab, 2D6 NND (not vs. neck 
+	armor, life support)
+4	Jiu-jitsu Escape (Martial Escape), +15 STR vs. Grabs
+5	Karate Kick (Offensive Strike), -2 OCV, +1 DCV, STR+4D6, Strike
+4	Karate Chop (Killing Strike), -2 OCV, 1/2D6 HKA
+5	Ninjitsu Back Kick (Defensive Strike), +1 OCV, +3 DCV, STR Strike
+4	Ninjitsu Nerve Pinch (Nerve Strike), -1 OCV, +1 DCV, 2D6 NND (not vs. 
+	armor, Lack of Weakness)
+3	Aikido Hold (Martial Grab), -1 OCV, -1 DCV, Grad, +10 STR for hold 
+	only (not damage)
+
+3	Acrobatics 13-
+3	Breakfall 13-
+3	Climbing 13-
+3	Computer Programing 14-
+3	Concealment 14-
+3	Conversation 13-
+3	Deduction 14-
+7	Demolitions 13-
+5	Electronics 12-
+3	Interrogation 13-
+3	Inventor 14-
+3	Scholar
+2	KS:  People of Brick City 12-
+2	KS:  Kung Fu 12-
+1	KS:  Jiu-jitsu 11-
+1	KS:  Karate 11-
+1	KS:  Ninjitsu 11-
+1	KS:  Aikido 11-
+2	AK:  New Jericho 11-
+2	CK:  Brick City 11-
+5	Mechanics 12-
+3	Oratory 13-
+3	Persuasion 13-
+3	Scientist
+1	Metallurgy 11-
+1	Chemistry 11-
+1	Physics 11-
+5	Shadowing 12-
+3	Stealth 13-
+3	Streetwise 13-
+8	Weaponsmith 12-:  Slugthrower, Energy, Missile, Muscle-powered
+2	Familiar with Common Melee Weapons
+6	+2 Levels with Kung Fu
+10	+2 Levels with Hand-to-Hand Combat
+2	Contact 11-:  Regina Foster, reporter, New Jericho Times
+2	Contact 11-:  Detective Harlem Jones, New Jericho PD
+
+100+	Disadvantages
+
+15	Secret ID:  Kevin King, college student, community activist
+20	Normal Characteristics Maximums
+20	Guardian of Brick City, total
+15	Distrusts Authorities, common, strong
+15	Code vs. Killing, common, strong
+10	Reputation 11-: Mysterious Protector/Vigilante
+15	DNPC 8-:  Jamaica Isley, incompetent (child)
+25	Hunted 11-:  King Solomon's gang, more powerful, NCI
+15	Hunted 8-:  The Police, more powerful
+71	One Bad Mutha Bonus
+
+OCV:	7; DCV:	7; ECV:  4; Mental Def.:  0; Phases: 3, 6, 9, 12
+PD/rPD:	10/6  ; ED/rED:	8/6  
+
+Costs:	Char.:	118 	Disad.:	150
+	Powers:	+ 203	Base:	+ 100
+			Exp.:	+ 71
+	Total:	= 321  	Total:	= 321
+
+Source:  "Chocolate Thunder," Gettosake Entertainment, 2002 (online animated 
+comic book); www.gettosake.com
+
+Background: 
+
+Engineering student Kevin King's interest in the martial arts took a more 
+serious turn when his father, a community activist, was shot by police during 
+civil unrest in New Jericho's blue collar Brick City district.  He returned 
+from college to find his old neighborhood in the grip of drug lord "King" 
+Solomon Brown and practically abandoned by city authorities.  Feeling betrayed 
+by the system, Kevin vowed to clean up the streets himself.  He began 
+intensive athletic training under the guidance of his Uncle Abdul, going so 
+far as to study with Shaolin monks.  His scientific training enabled him to 
+create weapons and tools with which to fulfill his mission.  King then began 
+patrolling the neighborhood at night.
+
+His first major victory was the rescue of eight-year-old Jamaica Isley from 
+kidnappers.	Isley told New Jericho Times reporter Regina Foster that her 
+unknown savior had "come down on those goons like chocolate thunder."  The
+grateful girl filled the sidewalks and walls near her apartment with murals 
+and graffiti praising the mysterious hero.  To King's chagrin, her childish 
+name was adopted by the public, and he's been Chocolate Thunder ever since.
+
+Powers and Abilities:
+
+Kevin King has no paranormal abilities.  He is, however, a gadgeteering genius 
+and a superb athlete.  He's armed himself with crime-fighting gizmos of his 
+own design.  Familiar with 17 martial arts styles, he has specialized in 
+Shaolin-variety Kung Fu.  King's most potent weapon against crime, however, 
+may be his excellent knowledge of and rapport with the common people of Brick 
+City.
+
+Disadvantages:
+
+Jamaica Isley continues to be a headache for Chocolate Thunder.  She's decided 
+that her hero needs a sidekick, so she's begun sneaking out at night to try to 
+locate him.  Whether he's a hero or not depends on whom you ask.  Brick City 
+residents are quick to praise the man who prevented them from being mugged and 
+who captured the thugs who smashed their windows if they failed to pay for 
+"protection."  Police Commissioner Duke Stratton, however, condemns what he 
+calls "an unpardonable outbreak of lawlessness."  Fortunately for King, the 
+policemen who still patrol the borough are few and are inclined to be 
+sympathetic as long as he doesn't flagrantly violate the law.  King Solomon, 
+however, resents those who interfere with his operations, has spies everywhere,
+and has more than one city official on his payroll.  It is rumored that he 
+recently has acquired henchmen who possess unnatural abilities.
+
+Height:	cm (6' 1"), Weight: kg (192 lbs), Sex: Male, Race: Black
+
+Appearance: 
+
+Kevin King is a taciturn man in his mid- to late twenties with close-cropped 
+hair and the lithe build of a gymnast or lightweight boxer.  When he does 
+speak, he's capable of rousing oratory or quiet persuasion depending on the 
+circumstances.  He does most of his talking to the young people of Brick City, 
+encouraging them toward responsibility and self-reliance.  When he encounters 
+members of King Solomon's drug ring, he lets his fists do the talking.
+
+Chocolate Thunder began his crime-fighting career clad in a yellow and black 
+armored bodysuit resembling a diver's wetsuit and carrying a backpack full of 
+devices.  He quickly found this encumbering and now contents himself with his 
+utility belt and a bulletproof vest beneath his street clothes.  His vigilante
+"costume" consists of a red pullover sweater with a stylized fist logo on the 
+chest, dark slacks, a pair of wraparound sunglasses, and fingerless leather 
+gloves.
+
+==========
+Hero System write-up by Kevin Scrivner

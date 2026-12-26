@@ -11,6 +11,7 @@ npm install
 npm run dev      # http://localhost:5173
 npm test         # golden + unit tests
 npm run build    # static site in dist/
+npm run netbook  # rebuild the Net Book roster from netbook/sheets
 npm run benchmark  # how much Optimal Attack helps (about a minute)
 ```
 
@@ -20,13 +21,15 @@ npm run benchmark  # how much Optimal Attack helps (about a minute)
 |---|---|
 | `src/engine/hero.ts` | Character model: characteristics, costs, powers |
 | `src/engine/parser/samBell.ts` | Sam Bell text writeup parser (and writer) |
+| `src/engine/parser/netBook.ts` | Great Net Book of Real HEROs text sheet parser, including Creation Workshop wording |
 | `src/engine/combat/powersParser.ts` | Turns power text into attacks, defenses, movement, skill levels |
 | `src/engine/combat/*` | Combat engine: actions, damage, `CombatHero`, `Combat`, narration |
 | `src/engine/java.ts` | Java 1.1 semantics the port relies on (float math, `charAt` exceptions, `StringTokenizer`...) |
 | `src/engine/rng.ts` | All dice go through here; seedable for replays/tests |
 | `src/app/arena.ts` | Controller: roster, the two combatant panels, the fight (mirrors the applet's event handling) |
 | `src/components/*` | React UI |
-| `public/data/*.txt` | Character files (Sam Bell writeups) |
+| `public/data/*.txt` | Character files: Sam Bell's writeups, and `netbook.txt`, which is built (don't edit it) |
+| `netbook/` | Great Net Book sheets as downloaded, the site's index of them, and the script that combines them |
 
 ## Fidelity to the original
 

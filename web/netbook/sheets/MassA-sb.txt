@@ -1,0 +1,74 @@
+Name: Mass (Thom-27)
+
+Val	Char	Cost	
+43	STR	23
+20	DEX	30
+38	CON	56
+20	BODY	20
+13	INT	 3
+14	EGO	 8
+20	PRE	10
+10	COM	 0
+20	PD	11
+20	ED	11
+ 5	SPD	20
+16	REC	 0
+76	END	 0
+58	STUN	 0
+
+Characteristic Rolls: STR: 18-, DEX: 13-, CON: 17-, INT: 12-, EGO: 12-, PER: 12-
+Run: 7", Swim: 2", Jump: 7", Lift: 9.5 ton
+
+Cost	Powers	END/Roll
+  7	1 level Density Increase, Always On
+ 11	1/2 End Cost Str [2]
+
+157	275pt Gravity Multipower, Down Only (-1/2) Max Str equals weight of target+50 Str (-1/4)
+u-16	110 Str Telekinesis, 0 End , Invisible to All
+u-16	78 Str Telekinesis, 0 End, Invisible to All, AOE hexes (8 hex)
+	
+ 83	Flight Ring
+  4	Telepathic Earplugs
+ 11	Transsuit
+
+
+Cost	Skills, Talents, Perks	Roll
+  5	Jab +1 / +3 Strike 12 1/2d6
+  4	Punch +0 / +2 Strike +2d6 = 14 1/2d6
+  4	Block +2 / +2 Block, Abort
+  3	M Grab -1 / -1 Grab, +10 Str = 73 Str
+ 16	4 Martial Damage Classes
+  2	Prof SKill: Soldier 
+  3	Weaponsmith (Energy Handguns) 11-
+  2	+1" Running
+  3	Climbing 13-
+  3	Stealth 13-
+  3	Breakfall 13-
+  2	PS: Astronomer
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/0; ED/rED: 20/0
+
+Costs:	Char.:	192	Disad.:	
+	Powers:	+ 355	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 547	Total:	= 
+
+Background: An amalgamation of Charlie-27 and Star Boy. 
+Example of Gravity Power: Thom-27 uses his AOE Gravity power on some hexes 
+containing a Normal Human (10 Str to lift), a Pineapple (-20 to lift), a big 
+motorcycle (23 Str to lift) and a Truck (35 Str to lift). Everything becomes 
+1000 times heavier (+50 Str), so the man is held down with a 60 str TK, the 
+Pineapple with 30 str, and the motorcycle with 73. The truck is too big to get 
+the full effect, and is only held down with a 78 str TK. If he switched to the 
+other slot he could hold down the truck with 85 Str Tk. 
+
+This isn't a very good way to do most 'gravity field' powers, since by normal 
+champs rules new objects entering Thom's AOE aren't affected, but I think he 
+acts upon objects on an individual basis, and new objects entering the area 
+wouldn't be affected unless he took a phase to do so. 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

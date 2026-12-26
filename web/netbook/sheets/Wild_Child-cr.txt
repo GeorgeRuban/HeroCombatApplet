@@ -1,0 +1,63 @@
+Name: Wild Child
+
+Val	Char	Cost
+15	STR	5
+23	DEX	39
+25	CON	30
+14	BODY	8
+10	INT	0
+13	EGO	6
+15	PRE	5
+10	COM	0
+10	PD	7
+10	ED	5
+6	SPD	27
+18	REC	20
+50	END	0
+35	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 14-, CON: 14-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+5	Infrared Vision
+10	Tracking Scent
+10	Power Defense (10 pts)
+20	Regeneration (2 BODY/Turn); Regenerate: Standard, +0
+20	1d6+1 Claws/Teeth: (Killing Attack (HTH)) (Total 2d6+1); Range: 0      2
+
+Cost	Skills, Talents, Perks	Roll
+25	+5 level w/HTH Combat
+3	Breakfall	14-
+3	Climbing	14-
+5	Stealth	15-
+3	Shadowing	11-
+7	Survival	13-
+5	Tracking	12-
+
+100+	Disadvantages
+13	Enraged when he feels insulted (14-, 11-); Circumstances: Common, +10
+15	Distinctive Features: Feral; Concealability: Concealable, 10; Reaction:
+	Always noticed & major reaction, +5
+20	Hunted: Alpha Flight (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: Sabertooth (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting,
+	×1; Punishment: Harsh, 0
+15	Watched: Roxxon Oil (14-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+	Watching: ×½; Punishment: Harsh, 0
+15	Secret Identity: Unknown
+20	Feral, animalistic (Very Common, Strong)
+60	Villain Bonus
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 10/0; ED/rED: 10/0
+
+Costs:	Char.:	152	Disad.:	168
+	Powers:	+ 116	Base:	+ 100
+	Total:	= 268	Total:	= 268
+
+===============================================================================
+Chad Riley <chadriley01@sprynet.com>

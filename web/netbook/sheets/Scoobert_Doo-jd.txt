@@ -1,0 +1,86 @@
+Name: Scoobert "Scooby-doo" Doo
+
+Val	Char	Cost
+15	STR	5
+16	DEX	18
+13	CON	6
+13	BODY	6
+15	INT	5
+15	EGO	10
+5	PRE	-5
+14	COM	2
+3	PD	0
+3	ED	0
+3	SPD	4
+6	REC	0
+26	END	0
+28	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/11", Swim: 2", Jump: 3/8", Lift: 200kg
+
+Cost	Powers	END/Roll
+8	Running (+5", 11", NC: 22"); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): 11; Only when frightened: Seriously, -½	2
+5	Superleap (+5", 8", NC: 16"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 11	1
+10	Tracking Scent
+
+Cost	Skills, Talents, Perks	Roll
+3	Climbing	12-
+3	Disguise	11-
+4	+2 level w/Dodge
+3	Concealment	12-
+1	English (yes, he talks and reads - don't ask) (Basic Conv.); 
+	Literacy: Standard, 0
+3	Stealth	12-
+
+50+	Disadvantages
+20	Coward (Common, Total)
+20	Compulsive Eater (Common, Total)
+5	DF: A dog who asks like a person; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+10	Limited Fine Manipulation and Walking Upright ability (only work on 
+	11-) (Frequently, Slightly)
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 3/0; ED/rED: 3/0
+
+Costs:	Char.:	51	Disad.:	55
+	Powers:	+ 40	Base:	+ 50
+	Total:	= 91	Total:	= 105
+
+Height: 121cm (4'0"), Weight: 32kg (70 lbs), Sex: Male, Age: 7, 
+Race: Great Dane
+Appearance: A big, goofy looking, Great Dane.
+Standard Clothing: Teal Collar With Diamond Shaped Dog Tag 
+
+Background: 
+
+Likes: Scooby Snacks, Pizza, Ice Cream 
+Dislikes: Ghosts, Witches, Monsters, Demons 
+Trademark Statement: "Scooby-Dooby-Doooo!" 
+
+Everyone's favorite Great Dane. He's got a nose for clues and a nose for good 
+food. Scooby is very hip, very fast, and very talented. He's a master of 
+disguise. He's a talented sandwhich maker. He's even learned to speak 
+(although, he still has a little trouble with his s's). He and Shaggy are all 
+but inseperable, especially at mealtime. His family is large, and he often 
+encounters relatives (Scooby-Dum, Scrappy-Doo) while on adventures with the 
+gang. Scooby demands only one thing from his friends: Scooby Snacks. 
+
+ROLE-PLAYING NOTES
+
+You are loyal to three things: to Shaggy, to his friends, and to your stomach, 
+not necessarily in that order. Your unusual abilities (for a Great Dane) are 
+put in the service of solving mysteries, even though you must often be bribed 
+with your special Scooby-Snacks. Anything spooky scares the wits out of you. 
+Oh, Shaggy¹s got a pizza! You had better go eat it before he finishes tying 
+his bib on...
+
+Adapted in part from information found at 
+http://www.mindspring.com/~ernestm/cthulhu/
+=======================================
+Hero System write-up by John Desmarais - no one knows exactly why.  Do with it
+as you will, but please leave this note attached. 8-Nov-2000
+

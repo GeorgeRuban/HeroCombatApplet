@@ -1,0 +1,149 @@
+Name: Vision II
+
+Val	Char	Cost
+17/67	STR	7
+18	DEX	24
+20	CON	20
+15	BODY	10
+20	INT	10
+14	EGO	8
+18	PRE	8
+16	COM	3
+8/18	PD	5
+7/17	ED	3
+4	SPD	18.
+7	REC	0
+40	END	0
+34	STUN	0
+
+Characteristic Rolls: STR: 12/22-, DEX: 13-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6/10", Swim: 2", Jump: 13", Lift: 264kg/264 ton
+
+Cost	Powers	END/Roll
+13	Elemental Control: Density control powers. (13-pt reserve)
+a-16	Armor (10 PD/10 ED); Linked (to Density Increase.): -½; Hardened: ×1, ¼
+b-31	20" Flight (NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	64; Linked (to Desol.): -½; Reduced END: Zero, +½	0
+c-147	4d6 RKA; Range: 0; Versus: PD; No Range: -½; Only in Hero ID: -¼; 
+	Reduced END: Zero, +½; No Normal Defense (Having some sort of density 
+	manipulation.): +1; Useable while desolid.: +2	0
+
+60	6d6 Energy Blast: Solar beam.; Range: 450; Versus: ED; Beam Attack: -¼; 
+	Special Effect: Fire; No Knockback: -¼; Useable while desolid.: +2	9
+10	Instant Change: Holograms.; Clothes: Any Set, 10
+30	Life Support
+10	Mental Defense (13 pts); Add to Total
+
+75	Multipower: Density manipulation (75-pt reserve)
+u-7	Density Increase-10 (×1000 mass); Mass: 0 kg/0.00 lbs; Extra PD: +10; 
+	Extra ED: +10; Extra STR: +50; Knockback: -10"; Add to Characteristics: 
+	Yes; Multipower: Fixed Slot; Reduced END: Zero, +½	0
+u-4	Desolidification; Vulnerability: Sonics; Multipower: Fixed Slot; 
+	Limited Power: Cannot desol anything except himself and costume.: -½; 
+	Reduced END: Zero, +½	0
+
+5	Radio Listen and Transmit
+6	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 13; Limited Power: Looses 2 inches for every level of Density 
+	Increase.: -¼	2
+
+Cost	Skills, Talents, Perks	Roll
+3	Absolute Time Sense
+10	Eidetic Memory
+3	Lightning Calculator
+3	Simulate Death
+3	Speed Reading
+3	Criminology	13-
+3	Cryptography	13-
+3	Deduction	13-
+3	Electronics	11-
+3	Federal/National Police Powers
+3	Inventor	13-
+4	Martial Escape (OCV +0, DCV +0, STR 82)
+3	Mechanics	11-
+3	Science: Robotics	13-
+3	Tactics	13-
+2	Air Vehicles
+
+100+	Disadvantages
+10	Distinctive Features: Normal form is red skinned and hairless.; 
+	Concealability: Easily, 5; Reaction: Always noticed & major 
+	reaction, +5
+20	Hunted: Various enemies. (11-); Capabilities: As Powerful, 10; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+5	Psych. Lim.: Cold and emotionless. (Uncommon, Moderate)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+15	Psych. Lim.: In love with the Scarlet Witch or Warbird. (Common, 
+	Strong)
+10	Public Identity: Vision II
+15	Reputation: Android Avenger. (14-)
+10	Rivalry: With Wonder Man.; Situation: Romantic, 5; Position: Superior, 
+	+5; Rival: NPC, +0
+10	2d6 Unluck
+5	Watched: U.S. government. (8-); Capabilities: As Powerful, 10; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 13; Phases: 3, 6, 9, 12
+PD/rPD: 28/10; ED/rED: 27/10
+
+Costs:	Char.:	116	Disad.:	135
+	Powers:	+ 469	Base:	+ 100
+			Exp.:	+ 350
+	Total:	= 585	Total:	= 585
+
+Real name: Vision II
+Other known aliases: Victor Shade, Stone Ghost
+Occupation: Hero and adventurer, former villain.
+Current group affiliation: Avengers
+Past group affiliations: Queen's Vengeance, Defenders, worked for Ultron.
+Major enemies: Ultron, Count Nefaria.
+First appearance: Avengers #57
+Origin:
+Description: Vision II is 6'3'' tall and weighs 300 lbs. in normal form. He
+had red skin, gold eyes and no hair. He can project a hologram to change
+the appearance of his clothing and make his features appear more normal.
+
+
+History: The Vision II was an artificial man created by
+Ultron, the mad robot servant of Dr. Henry Pym. Because the Vision II was
+made of synthetic muscles and bones, rather than gears and levers, he was
+not an android but a synthezoid, a word of Pym's own coining.
+
+The Vision II originally battled the Avengers with his power to control his
+density, being as dense as diamond or as insubstantial as a vision. But he
+turned against Ultron and joined the Avengers. With no life outside the
+group, he was one of their most loyal and devoted members.
+
+The Vision II eventually married the Scarlet Witch and moved into
+semi-retirement, especially after their twin sons were born. For a time,
+it was believed that the Vision II's android body was actually that of the
+first Human Torch, but this was later disproved when the original Human
+Torch was recovered and revived (Avengers West Coast II #53).
+
+He was a member of the Avengers when their
+west coast brance was attacked by the U-Foes as part of a plot by Loki
+(Avengers West Coast II #53).
+
+Vision II was among the members of the Avengers who were
+captured by Morgan Le Fay and mind controlled into becoming her personal
+guard, the Queen's Vengeance. While briefly under her control he went by
+the name the Stone Ghost (Avengers III #2-3).
+
+His marriage with the Scarlet Witch disolved, she started dating Wonder Man
+and Vision II started seeing Warbird.
+
+Powers: The Vision II is a robot who has the ability alter his physical
+density so that he can become immaterial or super-dense. When immaterial
+he can fly, and when super-dense he is very strong and resistant to harm,
+but can barely move in this form. He has a jewel in his forehead which
+allows him to fire a powerful energy beam. He can use his density as an
+attack, but becoming immaterial and going inside an opponent and slightly
+increasing his density, causing great pain. He has on occasion taken over
+a human being by moving inside them and taking over motor functions.
+
+                    Character created by Marvel Comics.
+         Page setup by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - October, 2001

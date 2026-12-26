@@ -1,0 +1,115 @@
+Name: Sentinel - Mark IV
+
+Val	Char	Cost
+20/50	STR	10
+20	DEX	30
+39	CON	58
+12/17	BODY	4
+10	INT	0
+28	PRE	18
+6	COM	-2
+15/16	PD	11
+22/23	ED	14
+4	SPD	10
+12	REC	0
+78	END	0
+42/47	STUN	0
+
+Characteristic Rolls: STR: 13/19-, DEX: 13-, CON: 17-, INT: 11-, EGO: 9-, PER: 11-
+Run: 6", Swim: 2", Jump: 10", Lift: 400kg/25 ton
+
+Cost	Powers	END/Roll
+18	Armor (6 PD/6 ED)
+!7	Change Environment (1" rad.); Effect: Fixed, +0; Description: 
+	Searchlights; Reduced END: Zero, +½	0
+!7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; 
+	Extra ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: 
+	Yes; Always On: -½; Reduced END: Zero & Persistent, +1	0
+9	Detect: Mutant (+2 to PER); Time Required: Instant, +2; Range: 
+	Touch, +0
+33	Growth-5 (×32 mass, ×3.1 height); Mass: 0 kg/0.00 lbs; Height: 
+	0 cm/0"; Extra STR: 25; Knockback Reduction: -5; Extra BODY: 5; Extra 
+	STUN: 5; DCV Penalty: -3; PER Penalty: +3; Add to Characteristics: 
+	Yes; Always On: -½; Reduced END: Zero & Persistent, +1	0
+30	Life Support
+
+90	Multipower: Onboard weapons systems. (90-pt reserve)
+u-7	9d6 Energy Blast; Range: 335; Versus: ED; Multipower: Fixed Slot; 
+	Reduced END: Zero, +½	0
+u-7	6d6 Energy Blast: Gas Jets; Range: 375; Versus: ED; Multipower: Fixed 
+	Slot; Area Effect (One-hex): 1 hex(es), +½; Charges: 16, +0; No Normal
+	Defense (LS - Breathing.): +1	0
+u-9	6d6 Entangle: Catch webs. (DEF 6); Range: 450; Entangle Damage: 
+	Entangle Takes Damage, +0; Multipower: Fixed Slot; Reduced END: 
+	Zero, +½	0
+
+7	Regeneration (1 BODY/Turn); Regenerate: Standard, +0; Limited Power: 
+	Does not work if under 4 BOD is left.: -½
+78	21" Flight (NC: 168"); Non-Combat Multiplier: ×8, +10; Non-Combat 
+	(MPH): 250; Reduced END: Zero, +½	0
+10	Tracking Scent: For detect mutant.
+
+Cost	Skills, Talents, Perks	Roll
+4	Crush (OCV +0, DCV +0, 14d6)
+5	Deduction	12-
+5	+1 level w/All Combat; Limited Power: Only after analyzing target for 
+	3 phases.: -½
+3	Navigation	11-
+5	Offensive Strike (OCV -2, DCV +1, 14d6)
+3	Oratory	15-
+4	Shove (OCV +0, DCV +0, STR 65)
+3	Tactics	11-
+3	Tracking	11-
+
+100+	Disadvantages
+15	Berserk: If taken to one quarter BOD. (14-, 14-, Berserk); 
+	Circumstances: Uncommon, +5
+25	Distinctive Features: Giant purple robot.; Concealability: Not 
+	Concealable, 15; Reaction: Extreme, +10
+15	Hunted: By mutants. (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Phys. Lim.: Giant robot. (Frequently, Greatly)
+5	Phys. Lim.: No sense of taste, smell or touch. (Infrequently, Slightly)
+10	Psych. Lim.: Announces his actions. (Common, Moderate)
+20	Psych. Lim.: Obeys orders. (Common, Total)
+20	Psych. Lim.: Should not endanger normal humans. (Very Common, Strong)
+25	Psych. Lim.: Must hunt mutants. (Very Common, Total)
+10	Public Identity: Mark VI Sentinel!
+20	Reputation: Evil giant robot who hunts mutants. (14-, Extreme)
+13	Watched: By creators. (14-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7 / 4; ECV: 0; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 22/6; ED/rED: 29/6
+
+Costs:	Char.:	153	Disad.:	193
+	Powers:	+ 347	Base:	+ 100
+			Exp.:	+ 207
+	Total:	= 500	Total:	= 500
+
+
+Real name: Mark IV Sentinel
+Other known aliases: None
+Occupation: Professional mutant hunter.
+Current group affiliation: Project Wideawake.
+Past group affiliations: None
+Major enemies: Mutants, X-Men, Avengers, super-powered humans in general.
+First appearance:
+Origin:
+Description: Mark IV Sentinels are 20 foot tall purple robots with cold
+expressionless faces and in built weapons systems.
+
+Powers: Mark IV Sentinels are the least advanced of the models currently in
+use and represent the bulk of the Sentinel forces. They are 20 foot tall
+metal monsters with a number of in built weapon systems, including eye
+beams, catch-webs and gas-jets. They can emit search lights from their
+eyes, have built in radio transmitters and can track mutant energy
+signatures. They have a combat computer that allows them to analyze an
+opponent's fighting style and adapt to it after a short time in conflict
+with them.
+
+                    Character created by Marvel Comics.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                      Last Updated - September, 2001

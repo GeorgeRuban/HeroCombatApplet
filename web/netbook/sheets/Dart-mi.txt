@@ -1,0 +1,170 @@
+Name: Dart
+
+Val	Char	Cost
+15	STR	5
+20	DEX	30
+20	CON	20
+15	BODY	10
+18	INT	8
+18	EGO	16
+18	PRE	8
+20	COM	5
+8	PD	5
+8	ED	4
+4	SPD	10
+8	REC	2
+40	END	0
+33	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6/10", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+8	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 12	2
+5	Armor: Protective costume. (4 PD/4 ED); OIF: -½; Activation: 12-, -¾
+
+15	Multipower: Darts (30-pt reserve); OAF: -1
+ u-1	2d6 Drain: Sleep gas - drains Stun. (Return/5 min.); Range: 0; Affects: 
+	Single Power, +0; Multipower: Fixed Slot; Charges: 16, +0; OAF: -1     0
+ u-1	6d6 Energy Blast: Exploding darts.; Range: 150; Versus: ED; Multipower:
+	Fixed Slot; Charges: 16, +0; OAF: -1	0
+ u-1	1d6 RKA; Range: 150; Versus: PD; Multipower: Fixed Slot; Penetrating: 
+	+½; Autofire: 5 shots, ½; Charges: 16, +0; OAF: -1	0
+
+Cost	Skills, Talents, Perks	Roll
+5	Acrobatics	14-
+3	Breakfall	13-
+3	Climbing	13-
+3	Conversation	13-
+30	Find Weakness (with her darts.); Attack Type: Group, +10	13-
+3	Legsweep (OCV +2, DCV -1, 4d6)
+16	+2 level w/All Combat
+5	Luck (1d6)
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Disarm (OCV -1, DCV +1)
+5	Offensive Strike (OCV -2, DCV +1, 7d6)
+3	Oratory	13-
+3	Persuasion	13-
+2	Professional Skill: Policeman	11-
+3	Streetwise	13-
+3	Tactics	13-
+1	Pistols
+
+100+	Disadvantages
+10	Distinctive Features: Totally hot blonde babe.; Concealability: 
+	Concealable, 10; Reaction: Noticed and Recognizable, +0
+5	Hunted: by Killcat. (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting, 
+	×1; Punishment: Mild, -5
+20	Hunted: Various villains. (11-); Capabilities: As Powerful, 10; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+5	Psych. Lim.: Insecure about her lack of real powers. (Uncommon, 
+	Moderate)
+10	Psych. Lim.: Vengeful (Common, Moderate)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+15	Psych. Lim.: In love with the Justice/Mako. (Common, Strong)
+10	Public Identity: Jill August
+10	Reputation: Acrobatic super babe. (11-)
+5	Watched: U.S. government and press. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/4; ED/rED: 12/4
+
+Costs:	Char.:	123	Disad.:	125
+	Powers:	+ 127	Base:	+ 100
+			Exp.:	+ 25
+	Total:	= 250	Total:	= 250
+
+''Every so often I start to think we may be starting to get it together.
+I'm pretty far removed from reality at those times.'' - Dart comments on
+her team in Freak Force #11
+
+Real name: Jill August
+Other known aliases: Mighty Man IV
+Occupation: Adventurer, former government operative, bounty hunter and
+police officer.
+Current group affiliation: Partner to Mako.
+Past group affiliations: Special Operations Strikeforce, Freak Force.
+Major enemies: Covenant of the Sword.
+First appearance: Savage Dragon II #3
+Origin:
+Description: Jill is a striking woman standing 5'10'' tall and weighing 145
+lbs. She has blue eyes and blonde hair.
+
+History: Jill August witnessed bullying from a very early age. Her mother
+was constantly being beaten by her father, friends at school were often
+assaulted by the coach. When she and a friend, Terri Holmes, were
+assaulted in a Detroit bar, the rage building up in her as she was pushed
+backward into a dart board. As their assailants pressed their advantage,
+Jill instinctively hurled darts and impaled the attackers with pin-point
+accuracy, blinding one man and castrating another. Feeling good with
+herself, Jill decided to continue with her new found ability to channel
+her anger.
+
+She took up the costumed guise of Dart upon discovering her deadly ability
+and quickly trained in a number of martial arts upon discovering her
+existing skills made her a natural for them. Dart began a respected career
+defending the city of Detroit, occasionally teaming with the self-obsessed
+Kill-Cat, who was convinced his female ally had a crush on him. After
+about three years of service as a vigilante, Dart was hired away by the
+Chicago Police Department to join what was unofficially called their
+"Freak Force" program. It was there where she met Dragon, Rapture,
+Horridus and Ricochet who was, at the time, too young to join the
+department. Due to restrictions imposed by the local government and their
+police superiors, the freak officers quit the police force and struck out
+on their own as bounty hunters, joining up with the veteran hero
+SuperPatriot and Mighty Man II.
+
+Freak Force went on to battle a number of menaces, ranging
+from the super villains like the Fantastical Force, the Covenant of the
+Sword, the Throwaways, Master Atom, Bludgeon, their own evil clones and
+the Frightening Force, to the extraterrestrial Martians, Matrix Swarm and
+Cosmic Cops. They even faced off against other heroes like Badrock, the
+WildCATS and Cyberforce.
+
+Eventually, Dart accompanied most of her teammates in joining the United
+States government's new super team to replace Youngblood (presumed dead
+from the Martian attack), the Special Operations Strikeforce. Dart was
+considered too much of a liability by the team's directors, Stephenson and
+Hawkins, and was refused active status for a number of months. Upon
+proving her ability, Dart joined a death squadron heading for Lieberheim
+to eliminate the insane dictator, Dread Knight. The armored villain became
+locked in combat with the Kid Avenger and a stray energy blast ricocheted
+off the pair and burned Dart's legs off above the knees.
+
+Dart was relegated to team trainer for a few years until she attended the
+funeral of her former teammate Ann Stevens, the second Mighty Man. It was
+there that the former members of Freak Force were attacked by the evil
+Mighty Man III, Chelsea Nirvana. Due to chronic starvation, the villain
+died in battle with Dragon and the powers were passed onto Dart, finally
+giving her power and mobility to prove herself to all those that doubted
+her.
+
+Mighty Man IV's first mission was to locate his long missing former
+teammate SuperPatriot. After an information exchange with the Vicious
+Circle's leader, Powerhouse, the hero joined the Dragon in raiding a prime
+Covenant of the Sword facility. Both heroes faced down one another for a
+conflict that could have claimed both their lives, but both were taken
+prisoner by DarkLord II. Dragon later rescued them both and Mighty Man IV
+managed to kill his former captor with a pinpoint accurate throw of a
+large spire through DarkLord II's chest.
+
+When the Dragon killed the half-Martian child who would become the time
+traveling villain Darklord, it reset history. In this new world Jill never
+lost her legs or became Mighty Man IV. She was last seen partnered with
+the former super-villain Mako.
+
+Powers: Dart has the powers and abilities of an adult female in top
+physical shape. She's trained in a number of forms of martial arts and
+possesses an uncanny aiming ability that she utilizes with deadly
+accuracy.
+
+                     Character created by Eric Larsen.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - December, 2001
+

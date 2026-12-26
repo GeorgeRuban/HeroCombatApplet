@@ -1,0 +1,75 @@
+Name: White Feather
+
+Val	Char	Cost
+15	STR	5
+15	DEX	15
+10	CON	0
+13	BODY	6
+8	INT	-2
+8	EGO	-4
+8	PRE	-2
+12	COM	1
+6	PD	3
+6	ED	4
+3	SPD	5
+5	REC	0
+20	END	0
+26	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 11-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+20	Multipower: Trick Arrows (45-pt reserve); OAF: -1; Gestures: Instant 
+	Power, -¼
+u-2	6d6 Energy Blast - TNT arrow; Range: 225; Versus: PD; Explosion 
+	(Extended Area +0"/DC): +½; OAF: -1; Gestures: Instant Power, -¼	4
+u-2	4d6 Entangle - Net arrow (DEF 4); Range: 200; OAF: -1; Gestures: 
+	Instant Power, -¼	4
+u-2	3d6 Killing Attack (RKA) - Sharp pointy arrow; Range: 225; OAF: -1; 
+	Gestures: Instant Power, -¼	4
+u-2	9d6 Energy Blast - Shock arrow; Range: 225; Versus: ED; OAF: -1; 
+	Gestures: Instant Power, -¼	4
+u-2	Swinging - Line & Grapple arrow (+45", NC: 90"); Non-Combat 
+	Multiplier: ×2, +0; Non-Combat (MPH): 100; OAF: -1; Gestures: Instant 
+	Power, -¼	9
+u-2	3d6 Entangle - Goop arrow (DEF 3); Range: 225; Sticky: +½; OAF: -1; 
+	Gestures: Instant Power, -¼	4
+u-2	Darkness - Smoke screen arrow (Normal Sight, 4" radius); Range: 200; 
+	OAF: -1; Gestures: Instant Power, -¼	4
+
+Cost	Skills, Talents, Perks	Roll
+12	+4 level w/Bow & Arrows
+15	Luck (3d6)
+
+100+	Disadvantages
+15	Secret Identity: William King 
+20	Psych: Code Against Killing (Common, Total)
+20	Coward (Common, Total)
+10	Tendancy to faint under stress (Infrequently, Greatly)
+
+OCV: 5; DCV: 5; ECV: 3; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 6/0; ED/rED: 6/0
+
+Costs:	Char.:	31	Disad.:	65
+	Powers:	+ 61	Base:	+ 100
+	Total:	= 92	Total:	= 165
+
+Height: 175cm (5'9"), Weight: 80kg (176 lbs), Sex: Male, Age: 22
+Appearance: He wears an orange skintight outfit which does not cover his head 
+at all. He also wears an archer's hat with a white feather (a symbol of 
+cowardice) in it. His chest symbol consists of a white feather as well. He 
+has the letters WF on his belt buckle. 
+
+Background: The son of the Bowman (who looks like Golden Age Green Arrow... 
+but with a red cape. A cape ?! For an archer ?!), William King is an 
+excellent archer, but a terrible coward. He only joined the I5 because he was 
+more afraid of his father. 
+
+Modified 6-Sep-2001 to incorporate suggestions from Bob Greenwade
+
+=======================================
+Champions adaptation by John Desmarais <john.desmarais@attglobal.net>
+for no good reason.
+
+

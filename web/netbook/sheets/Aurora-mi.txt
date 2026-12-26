@@ -1,0 +1,139 @@
+Name: Aurora
+  
+Val	Char	Cost
+13	STR	 3
+20	DEX	30
+23	CON	26
+10	BODY	 0
+10	INT	 0
+10	EGO	 0
+13	PRE	 3
+18	COM	 4
+ 8	PD	 5
+ 8	ED	 3
+ 6	SPD	30
+12	REC	 8
+46	END	 0
+29	STUN	 0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 14-, INT: 11-, EGO: 11-, PER: 11-
+Run: 27", Swim: 2", Jump: 3", Lift: 152
+
+Cost	Powers	END/Roll
+ 2	2/2 Damage Resistance	
+22	2D6 Flash,Sight Group,No Range(-1/2),Only when touching	Northstar.
+	(-1),Concentrate(-1/4),Area Effect(+1),cone   6
+ 5	5 Flash Defense,Sight Group	
+10	5D6 HA,"Hyper fast punches.",x2 Increased End Cost(-1/2) 2
+
+69	MP (69)	
+ 7-u    27" Flight,x16 Non-Combat    5
+ 5-u    27" Running,x8 Non-Combat    5
+
+Cost	Skills, Talents, Perks	Roll
+ 2	AK: Geography 11-	
+ 2	KS: Christian religion. 11-	
+ 3	Lang: English,fluent w/accent	
+ 0	Lang: French,native	
+ 3	Seduction 12-	
+ 8	4/4 Armor,"Protective costume.",OIF(-1/2)	
+
+100+	Disadvantages
+ 5	Distinctive,"Elfin features.",easily concealable,minor
+10	Distinctive,"Mutant",easily concealable,major
+20	Hunted,"by various mutant haters and enemies.",as powerful,non-combat 
+	influence,harsh,appear 11-
+15	Psych Lim,"Flirt",very common,moderate
+20	Psych Lim,"Code vs. killing.",common,total
+15	Psych Lim,"Loves Box, Sasquatch, or whoever.",common,strong
+10	Rep,"Sluty French-Canadian mutant hero.",occur 11-
+ 5	Rivalry,"with other good looking women.",romantic
+15	Secret ID,"Jeanne-Marie Beaubier"
+10	Unluck,2D6
+ 5	Watched,"by the Canadian government.",as powerful,non-combat influence,
+	mild,appear 8-
+20	Vuln,"to Dispel, Drain and Suppress attacks.",common,x2 effect
+
+OCV: 7; DCV: 7; ECV: 3; Mental Def.: 6; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 8/2; ED/rED: 8/2  
+
+Costs:	Char.:	112   	Disad.:	150
+	Powers:	+ 138  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 250  	Total:	= 250
+
+
+Real name: Jeanne-Marie Beaubier.
+Other known aliases: None
+Occupation: Hero, former nun and teacher of geography and history.
+Current group affiliation: Alpha Flight.
+Past group affiliations: Beta Flight, Gamma Flight, Army of the Goddess.
+Major enemies: Master of the World, Pink Pearl.
+First appearance: Uncanny X-Men #120
+Origin: Alpha Flight #9
+Description: Aurora is an attractive woman who is 5'11'' tall and weighs
+125 lbs. She has black hair and blue eyes. She has pointed ears.
+
+History: Born in Canada, Jeanne-Marie Beaubeir and her twin brother,
+Jean-Paul, were serparated in infancy after their parents died in a car
+accident, and they both grew up without knowledge of the other. She was
+raised in a hyper-religious school in Quebec. Extremely nervous and
+introverted to the point of suicide, she then discovered her mutant powers
+of flight, believing them to be a miracle. Telling her story, Beaubeir was
+severly and inhumanly disciplined by her teachers. This incident began the
+schizophrenia she would suffer for the rest of her life, her primary
+personality of a prim and proper, repressed woman, and a second
+personality of an uninhibited extrovert. Both personalities strongly
+disliked the other, and would switch in fear, despair, or severe stress
+(recounted in Alpha Flight #9).
+
+Leaving school and learning of her acceptance as a schoolteacher,
+Beaubeir's uninhibited personality exerted herself to revel in joy. She
+was attacked by muggers, however, and used her powers to defend herself.
+The mutant Wolverine witnessed this, and brought her join the Canadian
+hero, Guardian's, Department H. Here, she was reunited her with her
+brother, and the two served on the superhero team Alpha Flight as Aurora
+and Northstar.
+
+The extroverted Beaubeir personality reveled in the superhero aspect of her
+life, adventuring with Alpha Flight and having many affairs, including a
+long romantic relationship with fellow teammate Walter Langkowski, the
+hero called Sasquatch. Langkowski, at Beaubeir's request, performed an
+experiment that would negate the twin's need for contact with each other
+to release their light powers (Alpha Flight #17).
+
+Later, an adventure brought Alpha Flight to contact the norse god of
+mischeif, Loki, who, for reasons of his own, led the Beaubeir twins to
+believe they were not mutants, but half-elves. Loki claimed that
+Beaubeir's mental disfunction (and her brother's current physical disease)
+was due to the broken gestalt that seperated their powers. Beaubeir used
+her power on Northstar, which seemed to cure his illness and leave herself
+powerless. Loki transported Beaubeir to a convent which helped her regain
+a healed psyche and which led to a re-emerging of her powers, merging the
+extroverted and introverted types into a superpowered religious devoutee.
+Beaubeir was asked to return to Alpha Flight to help rescue her brother,
+who was trapped in Asgard by Loki. The two remained with the team.
+
+Later, Beaubier was captured by the supervillain Headlok, whose
+psychological torture brought back the split personalities she had before
+(Alpha Flight #102-104).
+
+Later still, she was abducted, presumably by the Canadian government, and
+freed by Havok during the point he was leading the Brotherhood of Evil
+Mutants. Havok brought Aurora to the extradimensional Dark Beast, who
+believed he may be able to cure Aurora once and for all.
+
+Her original powers were restored in time. Thanks to exposure to a sentient
+bacteria her multiple personalities were removed and she rejoined Alpha
+Flight (Alpha Flight II #20).
+
+Powers: Jeanne-Marie Beaubier has the mutant ability move at increased
+speeds and fly, even able to attain Mach speeds flying. As a side effect,
+her body possesses a degree of invulnerability to enable him to withstand
+the friction of the air at such speeds. He can also hover in mid-air. When
+in physical contact with her brother, Northstar, they jointly can produce
+phenomenally bright light.
+
+			    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+				    Last Updated - April, 2001

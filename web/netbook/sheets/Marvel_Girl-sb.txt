@@ -1,0 +1,67 @@
+Name: Marvel Girl (Jean Grey/Summers)
+
+Val	Char	Cost
+13 	STR	 3 
+18 	DEX 	24 
+13 	CON	 6 
+11 	BOYD 	 2 
+18 	INT	 8 
+26 	EGO 	32 
+18 	PRE	 8 
+24 	COM	 7 
+ 8 	PD	 5 
+ 8	ED	 5 
+ 5 	SPD 	22 
+ 6 	REC 	 - 
+26 	END	 - 
+25 	STUN	 - 
+ 
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 13-, EGO: 14-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 151.5 kg
+
+Cost	Powers	END/Roll
+145 	Multipower: Telekinesis 
+m-18 	60 Str Telekinesis 0 End 
+m-18 	30 Str Telekinesis 0 End AOE hexes, x4 area (12 hexes) 
+m-18 	12d6 Energy Blast vs Pd 0 End 
+m-18 	12d6 Telepathy 0 End 
+m-18 	12d6 Mind Scan 0 End 
+m-18 	6d6 Ego Blast 0 End 
+m-18 	30/30 Forcefield 0 End 
+m-9 	12/12 Forcewall 0 End Feedback (-1) 
+m-9	15" Flight, 0 End 
+m-9 	Missile Deflection, @ Range, +1 to roll 
+  
+  5 	Mind Link to Scott Summers 
+ 20 	+4 w/Multipower 
+ 32 	Life Support: Self Contained, Temperature, Pressure, Radiation, 
+        Usable by Others (+1/2) AOE Radius (+1) Based on Forcewall (-1/2)
+        (Must be at least 10/10)   
+ 10 	15pt Mental Defense 
+
+Cost	Skills, Talents, Perks	Roll  
+  3 	Paramedics 13- 
+
+100+	Disadvantages
+ 15 	Hunted: Mr. Sinister (MP, 8-) 
+ 20 	Hunted: misc mutant haters (AP, NCI, 11-) 
+ 20 	Psych: CVK (com, tot) 
+  5 	Psych: Attracted to Wolverine (unc, mod) 
+  5 	Love: Scott 
+  5 	Ongoing Identity Crisis 
+320 	Experience 
+
+OCV: 6; DCV: 6; ECV: 9; Mental Def.: 15; Phases: 3, 5, 8, 10, 12
+PD/rPD: 38/30; ED/rED: 38/30
+
+Costs:	Char.:	122   	Disad.:	390
+	Powers:	+ 368	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 490	Total:	= 490
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

@@ -1,0 +1,160 @@
+Name: Phoebe Halliwell
+
+Val	Char	Cost
+8	STR	-2
+14	DEX	12
+13	CON	6
+10	BODY	0
+13	INT	3
+14	EGO	8
+20	PRE	10
+20	COM	5
+6	PD	4
+6	ED	3
+4	SPD	16
+5	REC	0
+26	END	0
+22	STUN	1
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+34	Clairsentience (Normal Sight); See: Future and Past, +40; Dimensions: 
+	Current, +0; Range: 300"; Limited Power: Only to provide pictures for 
+	her danger sense.: -¾	6
+!7	4" Flight: Levitation (NC: 8"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 12; Limited Power: Only to lift her 10 feet straight 
+	into the air.: -¾; Reduced END: Zero, +½	0
+3	Mental Awareness; Special Effect: Magic
+5	Mental Defense (8 pts); Add to Total
+5	Power Defense (5 pts)
+53	Variable Power Pool (40-pt Pool); Control Cost: 20; Incantation: 
+	Instant Power, -¼; Concentrate: ½ DCV, -¼
+
+Cost	Skills, Talents, Perks	Roll
+3	Acting	13-
+3	Acrobatics	12-
+3	Contortionist	12-
+32	Danger Sense (Against All Attacks, General Area); Works: Against All 
+	Attacks, +10; Range: General Area, +10	12-
+3	Deduction	12-
+4	Fast Strike (OCV +2, DCV +0, 3½d6)
+3	Knowledge Skill: Demons & Warlocks.	12-
+4	Knowledge Skill: Magic	13-
+8	+1 level w/All Combat
+3	Lockpicking	12-
+4	Martial Dodge (OCV --, DCV +5)
+3	Seduction	13-
+3	Tactics	12-
+1	Swords
+
+100+	Disadvantages
+15	DNPC: Innocents in danger. (Normal, 11-); Skills: Normal, +0
+5	Distinctive Features: Adept; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+10	Distinctive Features: Hot babe!; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+20	Hunted: by demons and warlocks. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Phys. Lim.: Can't use powers for selfish personal gain. (Infrequently, 
+	Greatly)
+5	Psych. Lim.: Can't settle on a career. (Uncommon, Moderate)
+5	Psych. Lim.: Tempted by the dark side. (Uncommon, Moderate)
+15	Psych. Lim.: In love with Cole Turner. (Common, Strong)
+15	Psych. Lim.: Loves her sisters. (Common, Strong)
+5	Reputation: Charmed one. (8-)
+15	Secret Identity: Witch
+5	1d6 Unluck
+5	Watched: by Leo and the elders. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 6/0; ED/rED: 6/0
+
+Costs:	Char.:	66	Disad.:	150
+	Powers:	+ 184	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+Prue: ''I don't like earthquakes. I just don't go running through the house
+naked screaming "Run for your life!'''
+Phoebe: ''That is such an exaggeration... I was wearing slippers.''
+
+Real name: Phoebe Halliwell
+Other known aliases:
+Occupation: Student and protector of the innocent, former professional
+psychic and secretary.
+Current group affiliation: Charmed Ones.
+Past group affiliations: None
+Major enemies: The Source, various warlocks and demons.
+First appearance: Something Wicca This Way Comes 1.01
+Origin: Something Wicca This Way Comes 1.01
+Description: Phoebe is an attractive woman standing 5'3'' tall with dark
+hair and brown eyes. Recently she started dying her hair lighter.
+
+History: Phoebe Halliwell was born on November 2, 1975
+to Patty Halliwell and Victor Jones, their third child. Phoebe was named
+after Patty's favorite aunt. Phoebe was born in the Halliwell family manor
+at 7571 Prescott street, in San Francisco. After her father left them and
+her mother died, the three sisters lived with their grandmother Penny.
+Phoebe developed an intense rivalry with her sister Prue and as soon as
+she could Phoebe left home for New York. After Penny died, and having
+fallen on hard times, Phoebe returned to her home and moved back in. It
+was then that Phoebe discovered the Book of Shadows and learned that she
+and her sisters were members of a long line of good witches (Something
+Wicca This Way Comes 1.01).
+
+She is one of three sisters called the Charmed Ones, powerful good witches
+who protect the innocent.
+
+Phoebe was once turned evil by the Woogie Man, being granted the power to
+make objects out of shadow, but her sisters saved her.
+
+When the sisters were attacked by the warlock Nicholas,
+who had a ring that made him immune to their powers, they cast a spell to
+travel back in time, where they were able to warn Patty and got her to
+unbless the ring. When they returned they able to vanquish Nicholas (That
+70's Episode 1.17).
+
+Phoebe was initially unhappy with her inactive power, but she has since
+learned to levitate herself, which she uses in combat, and has taken
+classes in self defense.
+
+Phoebe once was granted the power of flight by a Genie, who stole the power
+from a Dragon warlock, but that power was returned (Be Careful What You
+Witch For 2.22).
+
+She recently started a romance with the half demon Cole Turner.
+
+Phoebe was exposed to the scream of a Banshee, being turned into a Banshee
+herself, but she overcame the transformation.
+
+When the sisters learned that a demon called Shax was
+trying to kill a doctor, the sisters defended him, but in a fight Shax
+killed Prue (All Hell Breaks Loose 3.22).
+
+After the death of her sister Prue, Phoebe met a girl at the
+funeral who ended up being her long lost half-sister Paige Matthews. With
+Paige and Piper they became the new Charmed Ones and vanquished Shax
+(Charmed Again Part 1 4.01 & Charmed Again Part 2 4.02).
+
+Trivia: On the Charmed television show, the part of Phoebe Halliwell is
+played by actress Alyssa Milano.
+
+Powers: Phoebe is a powerful witch with the gift of visions. She gets
+warnings of danger to herself and others. She has been able to tap into
+visions of past events. She also has started to learn how to levitate
+herself and can cast a variety of spells. She can see ghosts and spirits.
+
+Phoebe was granted the power to make objects from shadow
+by the Woogie Man when it turned her evil once, but she lost that power.
+Phoebe briefly swapped powers with her sister Prue, and gained the ability
+to move objects. She once was granted the power of flight by a Genie, who
+stole the power from a Dragon warlock, but that power was returned (Be
+Careful What You Witch For 2.22).
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

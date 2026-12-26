@@ -1,0 +1,64 @@
+Name: Whirlwind (David Cannon)
+
+Val	Char	Cost
+25 	STR 	15 
+26 	DEX 	48 
+23 	CON 	26 
+13 	BODY	 6 
+10 	INT	 - 
+11 	EGO	 2 
+20 	PRE	10 
+12 	COM	 1 
+10 	PD	 5 
+10 	ED	 5 
+ 6 	SPD 	24 
+10 	REC	 - 
+46 	END	 - 
+38 	STUN	 - 
+
+Characteristic Rolls: STR: 14-, DEX: 14-, CON: 14-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 5", Lift: 800kg
+
+Cost	Powers	END/Roll
+20 	10/10 Armor OIF 
+67 	27" Flight, 1/2 End [2] 
+60 	20/20 Forcefield, 0 End 
+10 	360 degree vision 
+51 	4d6 HKA, 0 End, OIF No KB 5 1/2d5 w/Str "Wrist Saws" 
+34 	2d6 AP RKA Autofire No KB 16ch OIF "Shuriken" 
+
+75 	Multipower 
+  7-u 	15d6 Energy Blast vs Phys [7] 
+  4-u 	+10d6 Hand Attack 0 End 
+ 22-u 	Change Environ: 150mph wind, 16" Radius, No Rng 1/2 End [7] 
+
+Cost	Skills, Talents, Perks	Roll
+24 	3 Combat levels 
+
+100+	Disadvantages
+ 10 	Public ID 
+  5 	Psych: Hates Hank Pym (unc, mod) 
+  5 	Reputation: Screw Up (8-) 
+ 15 	Psych: Wants to Prove Himself (com, str) 
+ 15 	Psych: Impulsive (com, str) 
+376 	Rotary Bonus 
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 30/20; ED/rED: 30/20  
+
+Costs:	Char.:	142   	Disad.:	426
+	Powers:	+ 374  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 516  	Total:	= 
+
+Background: 
+
+He only got the wrist saws and shuriken during the 4th version of the Masters 
+of Evil.
+
+He used to be overcautious, but has become impulsive lately.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

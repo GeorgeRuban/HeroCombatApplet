@@ -1,0 +1,115 @@
+Name: Ironclad
+
+Val	Char	Cost
+39/59	STR	29
+14	DEX	12
+24	CON	28
+16/17	BODY	12
+13	INT	3
+13	EGO	6
+13/23	PRE	3
+6	COM	-2
+12/15	PD	4
+10/13	ED	5
+4	SPD	16
+13	REC	0
+48	END	0
+48/49	STUN	0
+
+Characteristic Rolls: STR: 17/21-, DEX: 12-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/8", Swim: 2", Jump: 12/17", Lift: 5571½kg/87 ton
+
+Cost	Powers	END/Roll
+10	Elemental Control: Metal man. (10-pt reserve)
+a-11	Armor (7 PD/7 ED)
+b-12	Density Increase-3 (×8 mass); Mass: 0 kg/0.00 lbs; Extra PD: +3; Extra 
+	ED: +3; Extra STR: +15; Knockback: -3"; Add to Characteristics: Yes; 
+	Reduced END: Zero, +½	0
+
+7	Growth-1 (×2 mass, ×1.2 height); Mass: 0 kg/0.00 lbs; Height: 0 cm/0"; 
+	Extra STR: 5; Knockback Reduction: -1; Extra BODY: 1; Extra STUN: 1; DCV Penalty: -1; PER Penalty: +1; Add to Characteristics: Yes; Always On: -½; Reduced END: Zero & Persistent, +1	0
+27	Life Support
+(10)	Need Not Breathe
+(5)	Doesn't Eat, Excrete or Sleep
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: High Radiation
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+10	Mental Defense (13 pts); Add to Total
+7	+10 PRE; Limited Power: Negative uses only.: -½
+4	Running (+2", 8", NC: 16"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 6	2
+5	Superleap (+5", 17", NC: 34"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 15	1
+
+Cost	Skills, Talents, Perks	Roll
+3	Combat Piloting	12-
+3	Flying Tackle (OCV +0, DCV -1, 11½+v/5)
+24	+3 level w/All Combat
+4	Martial Strike (OCV +0, DCV +2, 13½d6)
+3	Martial Throw (OCV +0, DCV +1, 11½d6+v/5)
+4	Transport Familiarities
+(2)	Air Vehicles
+(2)	Space Vehicles
+
+100+	Disadvantages
+10	Accidental Change: Exposure to radiation causes DI to come on. (11-)
+25	Distinctive Features: Steel man; Concealability: Not Concealable, 15; 
+	Reaction: Extreme, +10
+10	Berserk: In combat. (8-, 11-, Enraged Only); Circumstances: Very 
+	Common, +15
+15	Hunted: by Heroes and police. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Phys. Lim.: Big! (Frequently, Greatly)
+15	Psych. Lim.: Casual killer. (Common, Strong)
+15	Psych. Lim.: Overconfident (Common, Strong)
+15	Psych. Lim.: Power hungry. (Common, Strong)
+10	Public Identity: Michael Steel
+10	Reputation: Super metal brick. (8-, Extreme)
+5	Rivalry: with other "bricks".; Situation: Professional, 5; Position: 
+	Equal, +0; Rival: NPC, +0
+5	1d6 Unluck
+
+OCV: 5; DCV: 5 / 4; ECV: 4; Mental Def.: 13; Phases: 3, 6, 9, 12
+PD/rPD: 22/7; ED/rED: 20/7
+
+Costs:	Char.:	116	Disad.:	150
+	Powers:	+ 134	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+
+Real name: Michael Steel
+Other known aliases: Mike
+Occupation: Professional criminal, former pilot.
+Current group affiliation: U-Foes
+Past group affiliations: None
+Major enemies: Hulk, Avengers, Heroes For Hire.
+First appearance: Incredible Hulk II #254
+Origin: Incredible Hulk II #254
+Description: Michael is a monster who has continued to grow and mutate over
+the years. As a human he stood 6'2'' tall, then after gaining super powers
+he stood 6'7'' tall. More recently he has grown to about 8'9'' tall.
+Initally he had brown eyes, but they became solid red after gaining his
+powers, then later became solid silver. Initally he had all his fingers
+and toes, but soon he mutated to only have two toes, then later to only
+have four digits on his hands. He appears to be made of a metal and has no
+hair or visible ears. He currently has a large brow ridge and an
+abnormally flat head.
+       
+
+Explanation of the conversion: According to Omnibus the cosmic radiaton the
+U-Foes were exposed to had made them difficult to control mentally, so I
+gave them Mental Defense. The different Characteristics represent Michael
+at normal weight, and with full Density Increase activated.
+
+Powers: Ironclad's metalic body is dense and super strong, giving him
+superhuman strength. He is able to increase and decrease him mass by an
+act of will. In recent times Ironclad has increased in both size and
+power. He has learned to decrease his mass so that he can leap great
+heights.
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                       Last Updated - October, 2001

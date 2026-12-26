@@ -1,0 +1,60 @@
+Nae: Saturn Queen (unrevealed)
+
+Val	Char	Cost
+13 	STR	 3 
+14 	DEX 	12 
+13 	CON	 6 
+10 	BODY	 - 
+28 	INT 	18 
+23 	EGO 	26 
+18 	PRE	 8 
+20 	COM	 5 
+10 	PD	 7 
+10 	ED	 7 
+ 5 	SPD 	26 
+ 6 	REC	 - 
+26 	END	 - 
+24 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 12-, INT: 15-, EGO: 14-, PER: 15-
+Run: 6", Swim: 2", Jump: 3", Lift: 151.5 kg
+
+Cost	Powers	END/Roll
+125 	Multipower 
+ 11-u 	17d6 Telepathy 1/2 End [5] 
+  7-u 	12d6 Mind Control 1/2 End [3] 
+ 12-u 	10d6 Ego Blast, 1/2 End [5] 
+  
+19 	25pts Mental Defense 
+  
+Cost	Skills, Talents, Perks	Roll
+20 	Danger Sense All Attacks in Vicinity, In or Out of Combat, (Only vs 
+	Hostile Intent -1/4)   
+ 8 	1 Combat level 
+10 	+2 w/Multipower 
+
+100+	Disadvantages
+
+
+OCV: 5; DCV: 5; ECV: 8; Mental Def.: 25; Phases: 3, 5, 8, 10, 12
+PD/rPD: 10/  ; ED/rED: 10/  
+
+Costs:	Char.:	118   	Disad.:	0
+	Powers:	+ 212  	Base:	+ 100
+			Exp.:	+ 230
+	Total:	= 330  	Total:	= 330
+
+Background: 
+
+Saturn Queen was only seen in the 'Adult Legion' stories, never in the main 
+timeline. 
+
+Her Danger sense works by telepathically sensing hostile intent, so she would 
+not be able to detect a time bomb (unless the guy who planted it was standing 
+nearby for her to sense. 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+

@@ -1,0 +1,51 @@
+Name: Cottonmouth (Quincy McIver)
+
+Val	Char	Cost
+20 	STR 	10 
+17 	DEX 	21 
+15 	CON 	10 
+13 	BODY	 6 
+10 	INT	 - 
+10 	EGO	 - 
+18 	PRE	 8 
+ 8 	COM 	-1 
+ 8 	PD	 4 
+ 8 	ED	 5 
+ 4 	SPD	13 
+ 7 	REC	 - 
+30 	END	 - 
+31 	STUN	 - 
+  = 76 
+
+Characteristic Rolls: STR: 13-, DEX: 12-, CON: 12-, INT: 11-, EGO: 11-, PER: 13-
+Run: 7", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+48 	2 1/2d6 HKA, 0 End, No KB 4d6 w/Str "Bite" 
+ 2 	+1" running 
+ 6 	3/3 Armor OIF 
+
+Cost	Skills, Talents, Perks	Roll
+ 6 	+3 OCV w/Bite 
+
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 11/3  ; ED/rED: 11/3  
+
+Costs:	Char.:	76   	Disad.:	0
+	Powers:	+ 62   	Base:	+ 100
+			Exp.:	+ 38
+	Total:	= 138  	Total:	= 138
+
+Background: 
+
+
+This guy is silly and feeble. The only thing remarkable about him is that he 
+didn't get killed by Scourge. 
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to 
+duplicate and transmit, as long as this note is not removed.

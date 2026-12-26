@@ -1,0 +1,129 @@
+Name: Moondragon
+
+Val	Char	Cost
+15	STR	5
+20	DEX	30
+19	CON	18
+10	BODY	0
+18	INT	8
+23	EGO	26
+20	PRE	10
+18	COM	4
+7	PD	4
+7	ED	3
+4	SPD	10
+8	REC	2
+38	END	0
+28	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 13-, EGO: 14-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+15	Mental Defense (20 pts); Add to Total
+6	Mind Link: With Patsy Walker.; Minds: One Specific Mind, +5; Number of 
+	Minds: 1, +0; Distance: Any, +5; Dimension: Current, +0; Link with: 
+	Anyone, +0; Limited Power: Only to sense strong emotions.: -¾
+
+120	Multipower (150-pt reserve); Concentrate: ½ DCV, -¼
+u-5	6d6 Ego Attack; Multipower: Fixed Slot; Concentrate: ½ DCV, -¼	6
+u-2	6" Flight: Levitation (NC: 12"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 18; Multipower: Fixed Slot; Reduced END: Zero, +½; 
+	Concentrate: ½ DCV, -¼	0
+u-6	12d6 Mind Control; Communication: Telepathic, +¼; Multipower: Fixed 
+	Slot; Concentrate: ½ DCV, -¼	7
+u-6	12d6 Mind Scan; Attack Roll Bonus: 7, 14; Number of Minds: 
+	99,999,997,952; Multipower: Fixed Slot; Concentrate: ½ DCV, -¼	7
+m-14	Telekinesis (STR 55); Range: 460; Manipulation: Fine, +10; 
+	Multipower: Variable Slot; Concentrate: ½ DCV, -¼	9
+u-5	12d6 Telepathy; Multipower: Fixed Slot; Concentrate: ½ DCV, -¼	6
+
+8	Armor (4 PD/4 ED); OIF: -½
+2	Radio Listen and Transmit: Avengers ID card.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Contortionist	13-
+3	Deduction	13-
+3	Inventor	13-
+4	Fast Strike (OCV +2, DCV +0, 5d6)
+3	Lightsleep
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+3	Science: Biochemistry	13-
+3	Science: Genetics	13-
+3	Simulate Death
+2	Space Vehicles
+
+100+	Disadvantages
+10	Distinctive Features: Beautiful bald amazon.; Concealability: 
+	Concealable, 10; Reaction: Noticed and Recognizable, +0
+15	Hunted: Various cosmic threats. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Prude (Common, Moderate)
+15	Psych. Lim.: Overconfidence (Common, Strong)
+20	Psych. Lim.: Haughty attitude. (Very Common, Strong)
+10	Reputation: Bitch (11-)
+5	Rivalry: with Tigra; Situation: Professional, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+10	2d6 Unluck
+
+OCV: 7; DCV: 7; ECV: 8; Mental Def.: 20; Phases: 3, 6, 9, 12
+PD/rPD: 11/4; ED/rED: 11/4
+
+Costs:	Char.:	120	Disad.:	95
+	Powers:	+ 230	Base:	+ 100
+			Exp.:	+ 155
+	Total:	= 350	Total:	= 350
+
+Real name: Heather Douglas
+Other known aliases: Madame MacEvil, H.D. Steckley
+Occupation: Hero and adventurer.
+Current group affiliation: Reserve member of the Avengers.
+Past group affiliations: Infinity Watch, Defenders, Avengers, Queen's
+Vengeance, Army of the Goddess.
+Major enemies:
+First appearance: Iron Man #54
+Origin:
+Description: Heather is a well endowed and athletic woman standing 6' tall
+and weighing 150 lbs. She has blue eyes and shaves her head.
+
+History: Heather was orphaned when her parents were killed by Thanos. She
+was rescued by the Eternal Mentor and raised to adulthood on Titan. She
+was trained in total control of her body and mind and developed amazing
+psionic powers. She joined the Avengers for a while, where she trained
+Hellcat, but she had difficulties with the Avengers and left them.
+
+Heather took on the identity of H.D. Steckley for some time and joined the
+security agency owned by Wendell Vaughn, who she knew was actually Quasar
+III. Along side him she faced Maelstrom and his minions in their attempt
+to kill Quasar III's mentor Eon.
+
+For a time she was chosen by Adam Warlock to be guardian of the Mind Gem,
+and served in his Infinity Watch for some time. She left the Watch for
+some time when the rouge good half of Adam Warlock, calling herself the
+Goddess, attempted to take over the universe (Infinity Crusade #1).
+
+While with the Watch she suffered great injuries, but has since been
+healed. She and the rest of the Watch lost possession of their gems.
+
+Moondragon was among the members of the Avengers who were
+captured by Morgan Le Fay and mind controlled into becoming her personal
+guard, the Queen's Vengeance (Avengers III #2-3).
+
+Moondragon was among the reserve Avengers who responded to Quasar III's
+call for assistance in investigating the destruction of a Rigelian outpost
+world. She traveled to Earth to pick up Thor and Photon, then met Quasar
+III, Tigra and Starfox on outpost world, where they found the only
+survivor to be the wounded Jack of Hearts. Together they fought a Servator
+of the Infinities (Avengers Infinity #1).
+
+Powers: Heather has vast psionic powers that she learned to release under
+the training of Titanian monks. She can read minds, control other's minds,
+levitate herself and telekinetically move objects.
+
+                    Character created by Marvel Comics.
+         Page setup by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - December, 2001

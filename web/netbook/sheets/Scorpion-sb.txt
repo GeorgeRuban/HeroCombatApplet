@@ -1,0 +1,62 @@
+Name: Scorpion (Mac Gargan)
+
+Val	Char	Cost
+48 	STR 	38 
+26 	DEX 	48 
+33 	CON 	46 
+15 	BODY 	10 
+13 	INT	 3 
+11 	EGO	 2 
+20 	PRE 	10 
+ 8 	COM 	-1 
+10 	PD	 - 
+10 	ED	 3 
+ 6 	SPD 	24 
+17 	REC	 - 
+66 	END	 - 
+56 	STUN	 - 
+
+Characteristic Rolls: STR: 19-, DEX: 14-, CON: 16-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 10", Lift: 19 ton
+
+Cost	Powers	END/Roll
+30 	15/15 Armor, OIF 
+12 	4d6 Hand Attack 0 End OIF "Tail Strike" 
+ 4 	1" Stretching, 0 End, OIF, Only with Tail Strike (-1/4) 
+73 	17d6 Energy Blast, OIF 40ch beam 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Criminology 12- 
+ 3 	Streetwise 13- 
+ 6 	+3 OCV w/Tail Strike 
+ 3 	Climbing 14- 
+16 	2 Combat levels 
+
+100+	Disadvantages
+
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 25/10; ED/rED: 25/10  
+
+Costs:	Char.:	183   	Disad.:	
+	Powers:	+ 150  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 333  	Total:	= 
+
+Background: 
+
+
+Private investigator Mac Gargan hired by J. Jonah Jameson to undergo an 
+experimental treatment to give him super powers so he could take on Spiderman.
+Later, under the mistaken impression that he could not remove his focii, he 
+developed a hatred for Jameson and started hunting him.
+
+After years of getting slapped around by Spiderman, this guy decides to try
+being an Avengers villain. Not a very good idea, in retrospect.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+
+

@@ -1,0 +1,59 @@
+Name: Fury (Helena Kosmatos)
+
+Val	Char	Cost
+50 	STR 	40
+30 	DEX 	60
+23 	CON 	39
+13 	BOD 	 6
+18 	INT 	 8
+14 	EGO 	 8
+25 	PRE 	15
+26 	COM 	 8
+20 	PD  	10
+20 	ED  	15
+ 6 	SPD 	20
+15 	REC  	 -
+46 	END  	 -
+50 	STN  	 -
+
+Characteristic Rolls: STR: 19-, DEX: 15-, CON: 14-, INT: 13-, EGO: 12-, PER: 13-
+Run: 17", Swim: 2", Jump: 35", Lift:  25ton
+
+Cost	Powers	END/Roll
+10 	10/10 Resistant
+24 	12/12 Armor, OIF
+12 	1/2 End Str [2]
+
+34 	Multipower
+ u-3	+17" Running = 23" [5]
+ u-2 	+25" Superleap = 35" [7]
+
+Cost	Skills, Talents, Perks	Roll
+ 6 	Oratory, Persuation 14-
+ 2 	Area Know: Greece 11-
+ 3 	English (Greek native)
+15 	3 Hand to Hand levels
+
+100+	Disadvatanges
+ 18 	Enraged vs Foes she seeks vengeance against (Very Common, 14/8)
+	This was originally a berserk, but she mellowed out.
+ 20 	Psyche Lim: Must fight Nazis (Common, Strong)
+ 15 	Secret ID
+174 	Retcon Bonus
+
+OCV: 10; DCV: 10; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 30/22; ED/rED: 30/22
+
+Costs:	Char.:	  216 	Disad.:	  227
+	Powers:	+ 111 	Base:	+ 100
+	Total:	= 327  	Total:	= 327
+
+Background: A young member of the Greek resistance, Helena was possesed by the
+Greek Furies when her father was killed.  She uses her powers on a mission of
+vengeance against the Nazis.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit,
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
+

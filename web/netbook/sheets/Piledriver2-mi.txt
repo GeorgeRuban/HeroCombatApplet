@@ -1,0 +1,101 @@
+Name: Piledriver II
+
+Val	Char	Cost
+43/48	STR	33
+18	DEX	24
+23	CON	26
+20	BODY	20
+10	INT	0
+14	EGO	8
+10/18	PRE	0
+16	COM	3
+14/15	PD	5
+10/11	ED	5
+4	SPD	12
+14	REC	0
+46	END	0
+54	STUN	0
+
+Characteristic Rolls: STR: 18/19-, DEX: 13-, CON: 14-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6/11", Swim: 2", Jump: 10", Lift: 9½ ton/19 ton
+
+Cost	Powers	END/Roll
+15	Armor (5 PD/5 ED)
+7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Always On: -½; Reduced END: Zero & Persistent, +1	0
+5	+8 PRE; Limited Power: Negative uses only.: -½
+6	Regeneration (1 BODY/hour); Regenerate: Standard, +0
+10	Running (+5", 11", NC: 22"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 15	2
+
+9	Life Support
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+
+
+Cost	Skills, Talents, Perks	Roll
+20	Find Weakness (with Offensive Strike); Attack Type: One, +0	13-
+3	Flying Tackle (OCV +0, DCV -1, 9½+v/5)
+3	Grappling Throw (OCV +0, DCV +2, 11½d6)
+8	+1 level w/All Combat
+12	+4 level w/offensive strike, haymaker and grapling throw.
+5	Offensive Strike (OCV -2, DCV +1, 13½d6)
+1	Professional Skill: Farmer.	8-
+3	Streetwise	13-
+3	Survival	11-
+4	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Small Arms
+
+100+	Disadvantages
+15	Berserk: When attacked mentally. (14-, 14-, Berserk); Circumstances: 
+	Uncommon, +5
+5	Distinctive Features: Large muscular man.; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+30	Hunted: By heroes and authorities. (14-); Capabilities: More Powerful, 
+	15; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Big and heavy. (Infrequently, Slightly)
+10	Psych. Lim.: Hayseed. (Common, Moderate)
+15	Psych. Lim.: Overconfident (Common, Strong)
+15	Psych. Lim.: Disrespectful to everyone. (Very Common, Moderate)
+15	Psych. Lim.: Violent (Common, Strong)
+10	Public Identity: Brian Philip Calusky
+10	Reputation: Super villain stongman. (8-, Extreme)
+20	Vulnerability: to Drains, Transfers and Dispels. (2× Effect); Attack: 
+	Common, +10
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 20/5; ED/rED: 16/5
+
+Costs:	Char.:	136	Disad.:	150
+	Powers:	+ 114	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Brian Philip Calcusky
+Other known aliases: None
+Occupation: Professional criminal, former farm hand.
+Current group affiliation: Wrecking Crew
+Past group affiliations: Secret Wars Villains, Masters of Evil IV, worked
+for Arnim Zola and Doomsday Man.
+Major enemies: Thor, Hercules, Avengers.
+First appearance: Defenders #17
+Origin: Defenders #18
+Description: Brian is a powerful man standing 6'4'' tall and weighing 310
+lbs. He usually wears a a red and white costume in his role as Piledriver II.
+
+Note: Brian is in no way connected with the first Piledriver, who served
+the Mad Thinker (Avengers #39).
+
+Powers: Piledriver II possesses enhanced strength enabling him to lift 20
+tons. He has superhuman stamina and resistance to harm. He has well
+developed arms and is an acomplished bare handed fighter. For a time he
+was granted the ability to absorb energy into his body to increase his
+strength by Arnim Zola.
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - October, 2001
+

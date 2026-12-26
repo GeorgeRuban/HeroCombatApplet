@@ -1,0 +1,49 @@
+Name: Black Racer
+
+Val	Char	Cost
+20 	STR 	10 
+26 	DEX 	48 
+18 	CON 	16 
+10 	BODY	 - 
+13 	INT	 3 
+11 	EGO	 2 
+15 	PRE	 5 
+24 	COM	 7 
+ 8 	PD	 4 
+ 8 	ED	 4 
+ 8 	SPD 	44 
+ 8 	REC	 - 
+36 	END	 - 
+29 	STUN	 - 
+
+Characteristic Rolls: STR:   -, DEX:   -, CON:   -, INT:   -, EGO:   -, PER:   -
+Run:  ", Swim:  ", Jump:   ", Lift: 400kg
+
+Cost	Powers	END/Roll
+108 	45" Flight, 0 End, Only along surfaces (-1/4) 
+ 10 	5/5 Armor, OIF 
+  5 	1/2 End Str [1] 
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Acting 12- 
+  3 	Interrogation 12- 
+ 20 	4 Flight Levels 
+
+
+100+	Disadvantages
+
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 2, 3, 4, 6, 7, 8, 10, 11, 12
+PD/rPD: 13/5; ED/rED: 13/5  
+
+Costs:	Char.:	143   	Disad.:	0
+	Powers:	+ 149  	Base:	+ 100
+			Exp.:	+ 192
+	Total:	= 292  	Total:	= 292
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to 
+duplicate and transmit, as long as this note is not removed.

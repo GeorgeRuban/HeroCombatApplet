@@ -1,0 +1,84 @@
+Name: Sensor Girl (Projectra)
+
+Val	Char	Cost
+20 	STR 	10 
+20 	DEX 	30 
+15 	CON 	10 
+10 	BODY	 - 
+20 	INT	10 
+17 	EGO	14 
+23 	PRE	13 
+28 	COM	 9 
+10 	PD	 6 
+10 	ED	 7 
+ 6 	SPD 	30 
+ 7 	REC	 - 
+30 	END	 - 
+28 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 12-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll
+ 35 	360 Degree Spatial Awareness 
+ 10 	360 Degree Vision 
+ 12 	x10,000 Microscope Vision 
+  5 	IR Vision 
+ 20 	N-Ray Vision, cannot penetrate Mystic Barriers 
+ 36 	Telescopic Vision: +24 Vision range mods 
+ 20 	Targeting Sense: Hearing 
+ 36 	Telescopic Hearing: +24 Hearing range mods 
+  3 	Ultrasonic Hearing 
+ 30	+10 to Per rolls 
+ 15	30pts Mental Defense, only vs Mental Illusion 
+  
+190 	Illusions vs Visual, Hearing & Touch, -12 to Per rolls, 16" Radius, 
+	0 End 
+
+Cost	Skills, Talents, Perks	Roll
+	Martial Arts 
+  5 	Punch +1 / +3 Strike 5d6 
+  5 	Kick -2 / +1 Strike + 4d6 = 9d6 
+  4 	Block +2 / +2 Block, Abort 
+  4 	Dodge - / +5 Abort 
+  3 	Throw +0 / +1 Strike +v/5 
+  4 	Martial Damage Class 
+  
+  2 	Knowledge Skill: Occult 11-
+  5 	Knowledge Skill: Mystic Artifacts 14- 
+  3	Bureacratics 14- 
+  3	High Society 14- 
+  3	Interrogation 14- 
+  3	Oratory 14- 
+  3	Persuasion 14- 
+  2 	Knowledge Skill: Orlando politics 11- 
+ 10 	Perk: Head of State 
+ 30 	 Overall levels 
+  
+ 83 	Flight Ring 
+  4 	Telepathic Earplugs 
+ 11 	Transsuit 
+
+100+	Disadvantages
+
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: (36); Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 10/  ; ED/rED: 10/  
+
+Costs:	Char.:	139  	Disad.:	
+	Powers:	+ 599  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 739  	Total:	= 738
+
+Background: 
+
+-------------------------------------------------------------------------------
+
+See Rokk for notes on equipment.
+
+-------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

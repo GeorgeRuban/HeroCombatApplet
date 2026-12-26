@@ -1,0 +1,203 @@
+Name: Cyclops
+
+Val	Char	Cost
+13	STR	3
+14	DEX	12
+18	CON	16
+13	BODY	6
+13	INT	3
+20	EGO	20
+18	PRE	8
+14	COM	2
+8	PD	5
+8	ED	4
+4	SPD	16
+8	REC	2
+36	END	0
+29	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 13-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 151½kg
+
+Cost	Powers	END/Roll
+70	8d6 Energy Blast; Range: 350; Versus: ED; Reduced END: Zero, +½; 
+	Personal Immunity: +¼	0
+5	Mental Defense (9 pts); Add to Total
+8	Armor (4 PD/4 ED); OIF: -½
+22	5d6 Energy Blast; Range: 220; Versus: ED; OAF: -1; Personal 
+	Immunity: +¼; Reduced END: Zero, +½	0
+
+Cost	Skills, Talents, Perks	Roll
+3	Breakfall	12-
+3	Combat Piloting	12-
+4	Martial Strike (OCV +0, DCV +2, 4½d6)
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Disarm (OCV -1, DCV +1)
+3	Mechanics	11-
+3	Navigation	11-
+3	Survival	11-
+3	Systems Operation	12-
+3	Tactics	12-
+2	Air Vehicles
+7	Find Weakness (with Energy Blast.); Attack Type: One, +0; OAF: -1	12-
+6	+6 level w/Energy Blast.; OAF: -1
+
+100+	Disadvantages
+20	Accidental Change: EB fires if he has open eyes without visor. (14-)
+5	Distinctive Features: Wears red goggles or glasses all the time.; 
+	Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+20	Hunted: by various mutant hunters. (11-); Capabilities: As Powerful, 
+	10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+5	Phys. Lim.: Color blind (Infrequently, Slightly)
+10	Phys. Lim.: Looses powers if kept away from sunlight for days. 
+	(Infrequently, Greatly)
+15	Psych. Lim.: Feels responsable for the other X-Men. (Common, Strong)
+15	Psych. Lim.: In love with Phoenix IV. (Common, Strong)
+5	Reputation: Mutant hero. (8-)
+5	Rivalry: Wolverine; Situation: Professional, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+15	Secret Identity: Scott Summers
+5	Watched: by Professor X. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 7; Mental Def.: 9; Phases: 3, 6, 9, 12
+PD/rPD: 12/4; ED/rED: 12/4
+
+Costs:	Char.:	97	Disad.:	150
+	Powers:	+ 153	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Scott Summers
+Other known aliases: Slim
+Occupation: Hero and adventurer.
+Current group affiliation: X-Men (co-leader).
+Past group affiliations: X-Factor
+Major enemies: Magneto, Sentinels, Shadow King.
+First appearance: X-Men #1
+Origin:
+Description: Scott is a man in his early 30's with red eyes and brown hair.
+He stands 6'1'' tall and weighs 185 lbs.
+
+Explanation of the conversion: Scott's visor allows him to control his
+blasts, as well as focus (the additional damage) and aim them with amazing
+accuracy (the levels and find weakness).
+
+History: When Scott Summers' father, now known as Corsair, and his family
+were being abducted by aliens, he pushed his two sons out of their plane
+with only one parachute for both. They survived the fall, but Scott, the
+eldest, suffered a year-long coma and was diagnosed with irreparable brain
+damage, which ultimately has led to difficulty in controlling his mutant
+power to this day. Now effectively orphaned, the Summers brothers were
+separated, and Scott ended up in an orphanage that was ran by the
+enigmatic villain known as Mr. Sinister. Mr. Sinister noticed Summers'
+mutant potential immediately, and often subjected him to subversive
+experiments.
+
+As a teen, Summers began to develop severe headaches and eyestrain, and was
+taken to a specialist in Washington D.C., where Summers first exhibited
+his optic blast, destroying a construction crane. Summers fled into the
+city and was forced into an unwanted partnership with the mutant criminal
+Jack Winters, the Jack O'Diamonds (later, the Living Diamond.) Summers was
+also being saught by the mutant teacher, Professor Charles Xavier, and the
+Professor freed Summers from Winter's domination and offered him a
+position as the first student of his new School for Gifted Youngsters, and
+thus the first mutant hero team, the X-Men.
+
+Summers served as a member (and soon, field leader) of the X-Men
+for quite some time, and stayed on board when all the other original
+members left. There, he met the love of his life, Jean Grey (now, Phoenix
+IV), a fellow X-Men, and was reunited with his brother, who became a
+fellow X-man.
+
+At one point, when Jean Grey was impersonated by the Phoenix Force and
+destroyed, Summers believed her to be truly dead. He left the X-Men and
+became a fisherman. Soon afterward, abducted by the alien Brood, Summers
+fought alongside the X-Men once more, and learned the truth about his
+father. Returning to Alaska to visit his grandparents, Summers met
+Madeline Pryor (unknown to him to be a clone of Jean Grey), whom he
+quickly fell in love and married, due to her remarkable similarities to
+Jean Grey. The two soon had a son, Nathan Christopher (later, Cable.)
+
+When Jean Grey resurfaced, Scott abandoned Madelyne and the baby to join
+with the original X-Men in posing as the mutant hunting X-factor, really a
+front for the manipulating mutant hater, Cameron Hodge. Hodge pushed
+Summers to the point of mental breakdown because of his love triangles,
+before being discovered. During his time with X-factor, he saved his son,
+who had been kidnapped by Sinister. He also led X-factor in fighting
+Madelyne as the Goblin Queen, and later fought the super villain
+Apocalypse, who forced Summers to give up his son to a member of the
+future Askani clan, the only way to save him from the techno-organic virus
+Apocalypse infected him with. Soon after, Summers returned to the X-Men.
+(Months later, an adult Cable would return to this reality, and although
+he often teamed up with Summers and the X-Men, leading their associates
+the New Mutants and X-Force, it would be still many more months before
+Cable revealed the truth of his origins and reconcile with Cyclops and
+Grey.)
+
+Summers continued to serve the X-Men, briefly leading a contingent known as
+the Blue Team, and finally realized his love for Jean Grey in marriage.
+During their honeymoon away from the team, both Summers and Grey were
+transported to the future by a member of the Askani clan, where they met
+Rachel Summers, a child of Summers and Grey from another timeline and the
+leader of the Askani clan. The two posed as citizens of that world while
+raising Summers' son, the future Cable, in his childhood, and defeating
+Apocalypse in that timeline. Returning, the couple continued to adventure
+with the X-Men, and when Prof. X left the team, Summers assumed full-time
+leadership.
+
+Later, during the government sponsored mutant-hunting operation known as
+Operation: Zero Tolerance, Summers and several teammates were captured by
+the villain Bastion (formerly, the mutant hunting robot Master Mold.) In
+Bastion's attempt to destroy mutantkind, he placed a bomb inside Summers'
+body, although he and the X-Men escaped, and Summers was saved. He and his
+wife soon took a leave of absence from the X-Men for a period of
+recuperation.
+
+It wasn't long, however, when the couple led a group of X-Men associates in
+assisting the nanotech-cyborgs called the Mannites against agents of the
+villain Apocalypse. They then agreed to return to the X-Men, and soon
+found themselves embroiled in Apocalypse's bid for cosmic power by
+assembling what he called the twelve. Summers was kidnapped as one of the
+Twelve, but with the help of the X-Men, escaped. In order to foil
+Apocalypse's plan, Summers saved the life of Nate Grey (actually Cable
+from an alternate reality,) from being physically absorbed by Apocalypse.
+Instead, however, Summers himself was absorbed, and although his wife
+sensed his presence, Summers was presumed dead by most of his teammates.
+Cable joined the X-Men full time in his father's stead.
+
+Soon, Jean Grey and Cable left the X-Men in order to focus their attention
+to search for Summers. They tracked Apocalypse to his birth place in
+Egypt, where Summers, now an amalgamation of himself and Apocalypse,
+fought them. Ultimately, Jean was able to physically rip Apocalypse from
+Summers' body using her mental powers, and Cable destroyed Apocalypse's
+essence with his own telepathic powers. Summers left for a small period of
+recuperation, when he met and reconciled with his father, Corsair.
+Afterwards, Summers returned to the X-Men and continues to adventure
+alongside the team. However, Summers appeared to have changed from his
+association with Apocalypse, and many of his relationships had become
+strained, including his marriage
+
+Note: In the alternate time line depicted in New Warriors #11 to #13 Scott
+was a member of the mutant underground lead by Magneto.
+
+Powers: Scott Summers has the power to
+unleash powerful optic blasts of ruby colored kinetic energy from his
+eyes, presumably releasing stored cosmic energy like his brother, Havok.
+Like his brother he is immune to the effects of his own power. For this
+reason, both brothers seem to be immune to each others' powers. Although
+he should be able to control these blasts, the injury in received as a
+child caused these blasts to become constant.
+
+Summers is dependant on ruby-quartz glasses in order to contain his blasts
+when he opens his eyes, and at first had to release the blast via a button
+on his visor. Summers has also grown into competent fighter and
+strategist.
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - January, 2002

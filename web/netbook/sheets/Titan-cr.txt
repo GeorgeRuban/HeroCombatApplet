@@ -1,0 +1,114 @@
+Name: Titan
+
+Val	Char	Cost
+25/85	STR	15
+20	DEX	30
+30	CON	40
+15/27	BODY	10
+15	INT	5
+15	EGO	10
+20	PRE	10
+16	COM	3
+15	PD	10
+15	ED	9
+5	SPD	20
+11	REC	0
+60	END	0
+50/62	STUN	7
+
+Characteristic Rolls: STR: 14/26-, DEX: 13-, CON: 15-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/12", Swim: 2", Jump: 17", Lift: 800kg/3200 ton
+
+Cost	Powers	END/Roll
+55	Imperial Guard Flight Ring; IIF: -¼
+(3)	Radio Hearing
+(20)	Mind Link: Other Guardsmen/Tactical Command; Minds: Related Group, +10; 
+        Number of Minds: 32, +25; Distance: Any, +5; Dimension: Current, +0; 
+        Link with: Those with Mind Link, -1
+(20)	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0	2
+(3)	Absolute Time Sense
+(3)	Bump of Direction
+(20)	Universal Translator	12-
+90	Growth-12 (×4000 mass, ×16 height); Mass: 380,000 kg/836,000 lbs; 
+        Height: 3,168 cm/103'11"; Extra STR: 60; Knockback Reduction: -12; 
+        Extra BODY: 12; Extra STUN: 12; DCV Penalty: -8; PER Penalty: +8; 
+        Reduced END: Zero, +½	0
+37	Reinforced Battle Armor (15 PD/15 ED); OIF: -½; Hardened: ×1, ¼
+79	Super Size Powers; Powers only useable at 6 levels of Growth or 
+        more: -½
+(64)	Modified Characteristic: STR; Area Effect (One-hex): 1 hex(es), +½; 
+        Reduced END: Half, +¼
+(5)	Damage Resistance (5 PD/5 ED)
+(9)	Telescopic Sense (Sight, +6 to PER)
+(4)	Extra Limbs: Enormous Hands can do two tasks at once (2); Number: 2; 
+        Combat Only: -¼
+(3)	Immune to Disease
+(3)	Life Support: Intense Heat/Cold
+(3)	Life Support: High Pressure/Vacuum
+(10)	Need Not Breathe
+(17)	Running (+6", 12", NC: 48"); Non-Combat Multiplier: ×4, +5; Has Turn 
+        Mode: No, +0	2
+
+Cost	Skills, Talents, Perks	Roll
+20	Imperial Guardsman Training/Perks (18)
+!(1)	Paramedic	11-
+(5)	Imperial Guardsman
+(5)	Money (Well Off)
+(3)	Interrogation	13-
+(2)	Knowledge Skill: Imperial Guard 	11-
+(2)	Knowledge Skill: Shi'ar Law	11-
+3	Combat Piloting	13-
+20	+4 level w/HTH Combat
+2	Knowledge Skill: Lore (Xandar)	11-
+0	Xandarian (Native Accent); Literacy: Standard, 0
+4	Shi'ar (Native Accent); Literacy: Standard, 0
+17	Boxing
+(5)	Jab (OCV +1, DCV +3, 17d6)
+(5)	Hook (OCV -2, DCV +1, 21d6)
+(4)	Block (OCV +2, DCV +2)
+(3)	Clinch (OCV -1, DCV -1, STR 95)
+2	Air Vehicles
+0	Anti-Grav Vehicles
+2	Space Vehicles
+
+100+	Disadvantages
+10	Hunted: Enemies of Shi'ar (8-); Capabilities: As Powerful, 10; Non-
+        combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+10	Distinctive Features: Xandarian; Concealability: Easily, 5; Reaction: 
+        Always noticed & major reaction, +5
+10	Hunted: Enemies of Xandar (8-); Capabilities: As Powerful, 10; Non-
+        combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+20	Code Against Killing (Common, Total)
+20	Honorable (Common, Total)
+15	In Love with Manta (Common, Strong)
+10	Mourns his Homeland (later: Loyal to Homeland) (Uncommon, Strong)
+15	Reputation: Imperial Guardsman (11-, Extreme)
+15	Secret Identity: Katar Gand
+15	Watched: Imerial Command (14-); Capabilities: More Powerful, 15; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7 / 0; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 30/20; ED/rED: 30/20
+
+Costs:	Char.:	169	Disad.:	140
+	Powers:	+ 331	Base:	+ 100
+			Exp.:	+ 260
+	Total:	= 500	Total:	= 500
+
+Background: Titan is yet another human looking member of the Guard. He is a 
+Xandarian. He wais something of a liason officer to the Shi'ar until Xandar was 
+destroyed. Now without a home he felt alone in the Universe. Recently Xandar's 
+people have returned  I think...Maybe i'll find out more.
+
+Height: 198/3168cm (6'6"/103'11"), Weight: 95/380000kg (209 lbs/836,000 lbs), 
+Sex: Male, Race: Xandarian
+
+Appearance: Titan's costume is Blue and orange. He has brown hair and eyes and 
+a strong build
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

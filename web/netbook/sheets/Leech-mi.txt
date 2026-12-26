@@ -1,0 +1,129 @@
+Name: Leech
+
+Val	Char	Cost
+4	STR	-6
+16	DEX	18
+14	CON	8
+10	BODY	0
+8	INT	-2
+14	EGO	8
+13	PRE	3
+6	COM	-2
+8	PD	7
+8	ED	5
+4	SPD	14
+4	REC	0
+28	END	0
+19	STUN	0
+
+Characteristic Rolls: STR: 10-, DEX: 12-, CON: 12-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 1", Lift: 43½kg
+
+Cost	Powers	END/Roll
+!4	Damage Resistance (4 PD/4 ED)
+120	6d6 Drain (Return/turn); Range: 0; Affects: All Powers of Special 
+	Effect, +2; Always On: -½; Limited Power: Powers return immediately 
+	when out of field.: -¾; Reduced Penetration: -¼; No Range: -½; Area 
+	Effect (Line): 120" long, +1; Continuous: +1; Reduced END: Zero & 
+	Persistent, +1	0
+5	Mental Defense (8 pts); Add to Total
+15	Power Defense (15 pts)
+13	Shrinking-1 (DCV +2, Height 0 cm/0"); Mass: 0 kg/0.00 lbs; Knockback 
+	Increase: 3; PER Bonus: -2; Always On: -½; Reduced END: Zero & 
+	Persistent, +1	0
+23	Shape Shift: Image Inducer (Limited Group); IAF: -½; Fragile Focus: -¼;
+	Reduced END: Zero & Persistent, +1	0
+
+Cost	Skills, Talents, Perks	Roll
+3	Concealment	11-
+2	Knowledge Skill: Morlocks	11-
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Escape (OCV +0, DCV +0, STR 19)
+3	Stealth	12-
+1	Streetwise	8-
+
+100+	Disadvantages
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+10	Distinctive Features: Talks in pigeon english.; Concealability: 
+	Concealable, 10; Reaction: Noticed and Recognizable, +0
+15	Distinctive Features: Green skin, no hair, big yellow eyes.; 
+	Concealability: Concealable, 10; Reaction: Always noticed & major 
+	reaction, +5
+20	Hunted: Various mutant hating groups. (8-); Capabilities: More Powerful,
+	15; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Phys. Lim.: Minor (Frequently, Greatly)
+15	Phys. Lim.: Small (Frequently, Greatly)
+15	Psych. Lim.: Shy (Common, Strong)
+15	Psych. Lim.: Best of friends with Artie. (Common, Strong)
+10	Reputation: Powerful mutant negator. (8-, Extreme)
+10	2d6 Unluck
+15	Watched: by White Queen and Banshee. (14-); Capabilities: More Powerful,
+	15; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 5; DCV: 5 / 7; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 8/4; ED/rED: 8/4
+
+Costs:	Char.:	53	Disad.:	150
+	Powers:	+ 197	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Unknown
+Other known aliases: None
+Occupation: Student.
+Current group affiliation: Generation X.
+Past group affiliations: Morlocks, X-Terminators II.
+Major enemies: Marauders
+First appearance: Uncanny X-Men #179.
+Origin:
+Description: Leech is a young boy with green skin, no hair and solid yellow
+eyes. He is 4'2'' and weighs 67 lbs.
+
+Explanation of the conversion: Since Leech's power is cumlative, and few
+Marvel heroes have Power Defense, I reasoned he didn't need a lot of drain
+to negate most super powers. A few phases near Leech and most powers start
+to fail. I didn't include the telekinesis power he displayed in the X-Men
+television series, that made no sense at all.
+
+History: Little is known of the origin of the mutant known as Leech. He was
+presumably abandoned by human parents and discovered by the mutant known
+as Caliban. Caliban took the young Leech with him into the network of
+tunnels known as the "Alley" running beneath Manhattan which housed the
+mutant outcasts called Morlocks. There he lived a lonely unhappy existence
+until the empathetic Annalee adopted him after her own children were shot
+dead by the Marauder assassin called Scalphunter.
+
+Leech experienced a short-lived happiness as the foster son of Annalee
+until the enigmatic figure called Mister Sinister sent the Marauders to
+wipe out the Morlock community. Although the Marauders were opposed during
+the so-called "mutant massacre" by various super heroes, Annalee was slain
+in the melee. Leech, however, was saved by his friends in Power Pack and
+by the members of X-Factor. X-Factor was searching for their autistic
+trainee, Artie Maddicks, whose appearance was similar to Leech's own.
+
+Maddicks and Leech became fast friends and X-Factor adopted Leech and began
+to train him in the use of his power. During a day of play in the park
+with Power Pack, Artie and Franklin Richards the kids were attacked by
+Quicksilver and Lockjaw, who were trying to kidnap Franklin while under
+mind control from Maximus the Mad. Leech managed to help delay them by
+dampening their powers until X-Factor arrived (X-Factor Annual #2).
+
+For a while, Leech and Artie were enrolled at the St. Simon Boarding
+School, during which time they worked with six other mutants trained by
+X-Factor calling themselves the X-Terminators II, but were kidnapped by
+demons during the Inferno crisis. He eventually left them to go back to
+school, but was kidnapped by Gene Nation and rescued from them by
+Generation X. He has been with them ever since.
+
+Powers: Leech is a mutant with the ability to completely negate super
+abilities in the area around him. This includes mutant powers, as well as
+any other unusual abilities, for instance he once negated Lockjaw's
+ability to teleport. He cannot turn off his power, but can control the
+area he effects to some degree.
+
+                    Character created by Marvel Comics.
+            Page setup by Mathew R. Ignash - mignash@rust.net.
+                      Last Updated - September, 2000
+

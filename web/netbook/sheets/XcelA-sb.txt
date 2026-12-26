@@ -1,0 +1,59 @@
+Name: Xcel
+
+Val	Char	Cost
+15	STR	 5
+30	DEX	60
+20	CON	20
+13	BODY	 6
+18	INT	 8
+17	EGO	14
+18	PRE	 8
+14	COM	 2
+ 8	PD	 5
+ 8	ED	 4
+12	SPD	80
+ 7	REC	 0
+40	END	 0
+31	STUN	 0
+
+Characteristic Rolls: STR: 12-, DEX: 15-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200 kg
+
+Cost	Powers	END/Roll
+254	71" Flight, 0 End, x2^21 non-combat, Only Along Surfaces (-1/4)
+ 40	+20 Lightning Reflexes (acts at 50 Dex)
+
+ 60	Multipower: Superspeed tricks
+ u-51	4d6 Energy Blast vs PD, Autofire, 20 shots, 0 End, AOE hexes, 
+	Selective, x64 Area (128 hexes), Takes Damage Shields (-1/4), Must be 
+	able to run to Targets (-1/4) "Run around hitting people"
+ u-54	10d6 Energy Blast, AOE line, x2 Knock-Back, 0 End, KB Only (-1)
+ u-6	7 Combat levels
+ u-3	+6d6 Hand Attack, 0 End
+ u-6	4 Def Tunneling, 6"/phase, 0 End
+ u-4	Missile Deflection, All Physical, +12 to Roll, Affects Adjacent Attacks
+ u-5	+40" Superleap, 0 End, Only with running jumps (-1/4)
+
+ 83	Flight Ring
+  4	Telepathic Earplugs
+ 11	Transsuit
+
+Cost	Skills, Talents, Perks	Roll
+ 20	+10 levels w/Dive for Cover manuver
+ 30	+15 levels w/Autofire EB
+  3	Speed Reading
+
+OCV: 10; DCV: 10; ECV: 5; Mental Def.: 0; Phases: 1,2,3,4,5,6,7,8,9,10,11,12
+PD/rPD: 8/0; ED/rED: 8/0  
+
+Costs:	Char.:	212	Disad.:	
+	Powers:	+ 634	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 846	Total:	= 
+
+Background: An amalgamation of XS and ??? (Help me out here). 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

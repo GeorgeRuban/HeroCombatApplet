@@ -1,0 +1,42 @@
+Name: Mammoth (Baran, last name unknown)
+
+Val	Char	Cost
+65	STR	55
+18	DEX	24
+35	CON	50
+18	BODY	16
+8	INT	-2
+8	EGO	-4
+23	PRE	13
+8	COM	-1
+30	PD	17
+30	ED	23
+5	SPD	22
+20	REC	0
+70	END	0
+69	STUN	0
+
+Characteristic Rolls: STR: 22-, DEX: 13-, CON: 16-, INT: 11-, EGO: 11-, PER: 11-
+Run: 7", Swim: 2", Jump: 13", Lift: 200 ton
+
+Cost	Powers	END/Roll
+6	3" Knockback resistance
+16	1/2 End Cost Str [3]
+10	10/10 resistant pd/ed
+2	+1" Running
+
+Cost	Skills, Talents, Perks	Roll
+10	2 Hand to Hand levels
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 30/10; ED/rED: 30/10
+
+Costs:	Char.:	213	Disad.:	
+	Powers:	+  44	Base:	+ 100
+	Total:	= 257	Total:	= 
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

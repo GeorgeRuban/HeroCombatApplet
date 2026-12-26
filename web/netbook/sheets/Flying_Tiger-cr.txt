@@ -1,0 +1,92 @@
+Name: Flying Tiger
+
+Val	Char	Cost
+45	STR	35
+26	DEX	48
+25	CON	30
+10	BODY	0
+15	INT	5
+11	EGO	2
+15	PRE	5
+10	COM	0
+20	PD	11
+15	ED	10
+6	SPD	24
+14	REC	0
+50	END	0
+50	STUN	4
+
+Characteristic Rolls: STR: 18-, DEX: 14-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 9", Lift: 12½ ton
+
+Cost	Powers	END/Roll
+30	15" Flight (NC: 30"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 67	3
+49	Battlesuit: Flying Tiger v1; OIF: -½
+(17)	2d6+1 Claws (HKA) (Total 4½d6); Range: 0; OIF: Clawed Gloves: -½; 
+	OIF: -½	3
+(12)	Armor (6 PD/6 ED); OIF: -½
+20	Sensors/Communications; OIF: -½
+(12)	Active Sonar; IIF (Costume): -¼
+(5)	Infrared Vision
+(5)	Radio Listen and Transmit
+(3)	Telescopic Sense (Sight, +2 to PER)
+(5)	Flash Defense (Sight, 5 pts)
+4	Damage Resistance (5 PD/5 ED); IIF (Costume): -¼
+
+Cost	Skills, Talents, Perks	Roll
+12	+4 level w/Flight
+3	Acrobatics	14-
+3	Breakfall	14-
+3	Combat Piloting	14-
+3	Stealth	14-
+3	Mechanics	11-
+3	Navigation	11-
+3	Survival	11-
+3	Tracking	12-
+2	Knowledge Skill: Aerial Combat	11-
+2	Knowledge Skill: Aviation History	11-
+2	Knowledge Skill: Criminal Underworld	11-
+4	Knowledge Skill: Pro Football	13-
+20	Comic Book Martial Arts
+(4)	Punch (OCV +0, DCV +2, 11d6)
+(5)	Kick (OCV -2, DCV +1, 13d6)
+(4)	Block (OCV +2, DCV +2
+(3)	Throw (OCV +0, DCV +1, 9d6+v/5)
+(4)	Dodge (OCV --, DCV +5
+3	Streetwise	12-
+2	Air Vehicles
+
+100+	Disadvantages
+15	Distinctive Features: Tiger Humanoid with Wing membranes; 
+	Concealability: Concealable, 10; Reaction: Always noticed & major 
+	reaction, +5
+15	Secret Identity
+15	Arrogant (Common, Strong)
+15	Greedy (Common, Strong)
+10	Loves Flying (Common, Moderate)
+10	Reputation: Expert Flyer (11-)
+148	Airborn Kitty bonus
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 26/11; ED/rED: 21/11
+
+Costs:	Char.:	174	Disad.:	228
+	Powers:	+ 154	Base:	+ 100
+	Total:	= 328	Total:	= 328
+
+Background: A former pro football player turned mercenary. It is unknown at 
+this time which of his powers are natural and which come from his battlesuit. 
+He also has made claims to the effect that he may have been a member of the 
+"Flying Tigers" of W.W.II. This has yet to be determined.
+
+Height: 195cm (6'5"), Weight: 136½kg (300 lbs), Sex: Male
+Appearance: Eyes: Brown, Hair: Black
+Large, powerfully built black man with short hair and a broken nose. His 
+costume is dark blue with dark wing membrains under the arms. His boots, 
+gloves, and torso are covered in orange tiger skin material. He wears a tiger 
+like mask.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

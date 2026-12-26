@@ -1,0 +1,49 @@
+Name: Flat Lad (Ron Karr)
+
+Val	Char	Cost
+10 	STR	 - 
+13 	DEX	 9 
+13 	CON	 6 
+11 	BODY	 2 
+10 	INT	 - 
+10 	EGO	 - 
+13 	PRE	 3 
+10 	COM	 - 
+ 5 	PD	 3 
+ 5 	ED	 2 
+ 3 	SPD	 7 
+ 5 	REC	 - 
+26 	END	 - 
+23 	STUN	 - 
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+10 	Elemental Control: Flatness, 20 active points 
+a-10 	Shapechange: Flat Form, 0 End, Persistant 
+b-33 	5 Levels Shrinking, 0 End, Persistant, No DCV Bonus (-1), No Per Roll 
+	Penalty (-1/2), No Growth Momentum (-1/4) 
+
+Cost	Skills, Talents, Perks	Roll
+
+
+100+	Disadvantages
+
+
+OCV: 4; DCV: 4; ECV: 3; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD:   /  ; ED/rED:   /  
+
+Costs:	Char.:	32   	Disad.:	0
+	Powers:	+ 53   	Base:	+ 100
+			Exp.:	+ 0
+	Total:	= 85   	Total:	= 85
+
+Background: 
+
+I love this guy. 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

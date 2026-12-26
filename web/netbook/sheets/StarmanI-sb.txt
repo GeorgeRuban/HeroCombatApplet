@@ -1,0 +1,57 @@
+Name: Starman (Ted Knight)
+
+Val	Char	Cost
+18 	STR  	 8  
+23 	DEX 	39   
+18 	CON 	16   
+12 	BOD 	 4 
+20 	INT 	10   
+14 	EGO 	 8   
+20 	PRE 	10   
+12 	COM 	 1   
+ 8 	PD  	 4   
+ 8 	ED  	 4   
+ 5 	SPD 	17  
+ 8 	REC 	 -   
+36 	END 	 -
+30 	STN 	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 4", Lift:  303kg
+
+Cost	Powers	END/Roll                                                             
+   	Cosmic Control Rod:                                       
+15 	10/10 Forcefield, 0 End, OAF                              
+60 	30" Flight, 0 End,  x128 non-combat, OAF                  
+84 	Multipower: 168.75 active, OAF                            
+u-8 	75 Str Telekinesis, 0 End "Gravity Control"             
+u-4 	13d6 Energy Blast, 0 End, No KB "Flame Blast"           
+u-3 	Missile Deflection: All Physical (15pts), +10 to Roll, 
+        Usable at range                                       
+
+Cost	Skills, Talents, Perks	Roll
+ 7 	Scientist: Physics, Gravity, Astronomy, Stellar Evolution 
+ 3 	Inventor 13-                                              
+ 3 	Electroncis 11-                                           
+20 	2 Overall levels
+
+100+	Disadvatnages
+ 15 	Secret Identity
+ 15 	Psyche Lim: Code vs Killing (Common, Strong)
+ 20 	Psyche Lim: Superpatriot (Common, Total)
+178 	Star Bonus
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 18/10; ED/rED: 18/10  
+
+Costs:	Char.:	121   	Disad.:	228
+	Powers:	+  207 	Base:	+ 100
+	Total:	=  328	Total:	= 328
+
+Background: 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
+

@@ -1,0 +1,107 @@
+Name: Flash IV (Iris West)
+
+Val	Char	Cost
+10	STR	0
+21	DEX	33
+20	CON	20
+10	BODY	0
+15	INT	5
+20	EGO	20
+15	PRE	5
+16	COM	3
+5	PD	3
+7	ED	3
+9	SPD	59
+11	REC	10
+60	END	10
+25	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6/50", Swim: 2/10", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+150	Movement Multipower (150-pt reserve)
+u-15	Running (+44", 50", NC: 6,250"); Non-Combat Multiplier: ×125, +30; 
+	Non-Combat (MPH): 18,414; Reduced END: Half, +¼	5
+u-10	25" Flight (NC: 3125"); Non-Combat Multiplier: ×125, +30; Non-Combat 
+	(MPH): 10,463; Reduced END: Zero, +½; Only on a surface: -¼	0
+u-6	Swimming (+8", 10", NC: 1250"); Non-Combat Multiplier: ×125, +30; 
+	Non-Combat (MPH): 3,348; Reduced END: Zero, +½	0
+
+45	Air Control Multipower (45-pt reserve)
+m-7	Telekinesis (STR 30); Range: 225; Manipulation: Coarse, +0; Affects 
+	all of target: -¼	4
+m-9	9d6 Energy Blast; Range: 225; Versus: PD	4
+
+27	Desolidification; Only while moving: -¼; Not versus respitory 
+	attacks: -¼	4
+20	Missile Deflection (All Ranged Attacks, None, OCV 7); Deflect Attacks: 
+	Normal, +0; Deflection Bonus: 0; OCV: 7
+100	Force Field (50 PD/50 ED); Scaled to movement (+1 DEF per combat inch):
+	-½; Reduced END: Zero, +½	0
+
+Cost	Skills, Talents, Perks	Roll
+20	Comic Book Martial Arts
+(4)	Punch (OCV +0, DCV +2, 4d6)
+(5)	Kick (OCV -2, DCV +1, 6d6)
+(4)	Block (OCV +2, DCV +2)
+(3)	Throw (OCV +0, DCV +1, 2d6+v/5)
+(4)	Dodge (OCV --, DCV +5)
+9	Breakfall	16-
+11	Acrobatics	17-
+3	Combat Sense	12-
+3	Speed Reading
+3	Lightning Calculator
+
+100+	Disadvantages
+15	Want's father's approval (Common, Strong)
+10	Dislikes her brother (Common, Moderate)
+
+OCV: 7; DCV: 7; ECV: 7; Mental Def.: 0; Phases: 2, 3, 4, 6, 7, 8, 10, 11, 12
+PD/rPD: 55/50; ED/rED: 57/50
+
+Costs:	Char.:	171	Disad.:	25
+	Powers:	+ 438	Base:	+ 100
+			Exp.:	+ 484
+	Total:	= 609	Total:	= 609
+
+Background: Iris only ever wanted love and attention from her father. But Wally
+was too busy saving the world 24-7 and was never much of a father figure. Her 
+adoption of the Flash moniker was without his permission and apparently without
+his notice, as he never spoke with her about it. 
+
+In order to strike back at Wally emotionally Iris joined Batman's New Titans, 
+clearly drawing the battle lines between them. Iris participated inthe battle 
+at the Gulag, where she was killed by the nuclear blast. 
+
+In another corner of the Hypertime where the Gulag was never built and the 
+confrontation never occurred, Iris was recruited by Rip Hunter to travel back 
+to 1998 and confront Gog. She also made a wrong turn in the timestreamrecently 
+and scared the bejezus out of Wally in the middle of a crucial battle.
+
+Alter Ego: Iris Margolin West
+
+Powers: Flash IV inherited her connection with the Speed Force from her father.
+Like him, she is able to move and run at tremendous speeds. She is very skilled
+in using her speed but has never had any formal training so she is unable to 
+perform many of the power stunts her father is known for.
+
+Personality/Role Playing: Flash IV is spunky and determined. For most of the 
+time of Kingdom Come she is angry with her father, and does her absolute best 
+to prove to him (and to herself) that she is worthy to carry on the Flash name. 
+She even died carrying the wounded off the field of battle at the Gulag rather 
+than run to safety herself.
+
+Appearance: Flash IV is an attractive 16 year-old girl who wears a costume very
+similar to her father's Kid Flash outfit. Her sleeveless top is yellowwith a 
+red lightning bolt. Her pants are red with yellow bolts down the sides and she 
+wears red booties (both design elements reminiscent of Jay Garrick's early 
+costume). Iris wears a black leather jacket over her costume, and finishes the 
+ensemble with red sunglasses.
+
+======================================================
+Champions write-up by Eric Langendorff  
+
+
+
+

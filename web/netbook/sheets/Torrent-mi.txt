@@ -1,0 +1,114 @@
+Name: Torrent
+
+Val	Char	Cost
+10	STR	0
+18	DEX	24
+14	CON	8
+10	BODY	0
+10	INT	0
+14	EGO	8
+18	PRE	8
+18	COM	4
+6	PD	4
+6	ED	3
+4	SPD	12
+6	REC	2
+28	END	0
+22	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 12-, INT: 11-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+10	Armor (0 PD/12 ED); Limited Power: Only vs. electricty, heat and 
+	cold.: -¾
+6	Enhanced Perception (all) (+2 to PER)
+5	Mental Defense (8 pts); Add to Total; Special Effect: Mutant Powers
+10	Regeneration (1 BODY/Turn); Regenerate: Standard, +0
+10	Tracking Scent
+5	Armor (4 PD/4 ED); OIF: -½; Activation: 12-, -¾
+
+92	Multipower: Weather Attacks (115-pt reserve); Special Effect: Mutant 
+	Powers; Concentrate: ½ DCV, -¼
+u-8	Change Environment (250" rad.); Effect: Variable, +1; Description: 
+	Change weather.; Special Effect: Mutant Powers; Multipower: Fixed 
+	Slot; Reduced END: Half, +¼; Special Effect: Mutant Powers; 
+	Concentrate: ½ DCV, -¼	4
+u-6	4d6 Drain: Cold snap, drains DEX, STUN, END. (Return/turn); Range: 0; 
+	Affects: Single Power, +0; Special Effect: Mutant Powers; Multipower: 
+	Fixed Slot; Area Effect (Radius): 4" radius, +1; Special Effect: 
+	Mutant Powers; Concentrate: ½ DCV, -¼	8
+u-5	8d6 Energy Blast: Wind Blast; Range: 550; Versus: PD; Beam Attack: -¼; 
+	Special Effect: Mutant Powers; Multipower: Fixed Slot; Limited Power: 
+	Does no body.: -½; Double Knockback: +¾; Area Effect (Any Area): 7 
+	hexes, +1; Special Effect: Mutant Powers; Concentrate: ½ DCV, -¼	11
+u-8	11d6 Energy Blast: Lightning Bolt; Range: 480; Versus: ED; Special 
+	Effect: Electricity; Multipower: Fixed Slot; Indirect: Any Location 
+	& Any Direction, +¾; Special Effect: Mutant Powers; Concentrate: ½ 
+	DCV, -¼	10
+m-6	13" Flight (NC: 208"); Non-Combat Multiplier: ×16, +15; Non-Combat 
+	(MPH): 310; Special Effect: Air; Multipower: Variable Slot; Special 
+	Effect: Mutant Powers; Concentrate: ½ DCV, -¼	3
+
+Cost	Skills, Talents, Perks	Roll
+3	Oratory	13-
+3	Survival	11-
+
+100+	Disadvantages
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+5	Distinctive Features: Black woman with blue eyes and white hair.; 
+	Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+20	Hunted: Various enemies. (11-); Capabilities: As Powerful, 10; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Temper (Uncommon, Strong)
+10	Psych. Lim.: Curious (Common, Moderate)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Public Identity: Kendall Logan
+5	Reputation: Mutant weather controlling hero. (8-)
+10	2d6 Unluck
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 10/4; ED/rED: 22/16
+
+Costs:	Char.:	73	Disad.:	120
+	Powers:	+ 177	Base:	+ 100
+			Exp.:	+ 30
+	Total:	= 250	Total:	= 250
+
+''At one point in her life, my mother was thought to be some sort of Earth
+goddess. I envy that connection to a planet.'' - Torrent
+
+Real name: Kendall Logan
+Other known aliases: None
+Occupation: Hero and adventurer.
+Current group affiliation: Avengers.
+Past group affiliations: None.
+Major enemies: Malefactor, Chokehold, Sentinels.
+First appearance: What If II #114
+Origin: What If II #114.
+Description: Kendall greatly resembles her mother, with dark skin, blue
+eyes and white hair. She is very short and has pointed canine teeth like
+her father.
+
+History: After the Beyonder died the heroes and villains he had brought to
+Battleworld were stranded there. A few years later Wolverine and Storm had
+a daughter, and named her Kendall. When Kendall learned Malefactor was
+going to try to take over the world, Sarah joined up with her friends in
+leading a new Avengers group to defeat him. This group included Bravado,
+Firefly, Crusader III and Mustang.
+
+During the battle over control of the planet the old heroes were confronted
+with armies of Doombots at Malefactor's control, while the new heroes took
+on Malefactor and his minions. Doctor Doom then returned, having faked his
+death and took Malefactor for punishment. Fighting ceased when the Hulk
+returned and put an end to it.
+
+Powers: Torrent has her mother's ability to control the weather, as well as
+enhanced senses and a healing factor from her father.
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                      Last Updated - September, 2001

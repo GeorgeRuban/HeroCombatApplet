@@ -1,0 +1,61 @@
+Name: Cyclops (Scott Summers)
+
+Val	Char	Cost 
+10 	STR	 0 
+16 	DEX 	18 
+23 	CON 	26 
+18 	BODY 	16 
+20 	INT 	10 
+18 	EGO 	16 
+15 	PRE	 5 
+14 	COM	 2 
+ 2 	PD	 0 
+ 5 	ED	 0 
+ 3 	SPD	 4 
+ 7 	REC	 0 
+46 	END	 0 
+35 	STUN	 0 
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 14-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 2", Lift: 100 kg
+
+Cost	Powers	END/Roll
+18 	EC-optic blasts 
+76 	10d6 EB; 0 END, +1/2; persistent, +1/2; personal immunity, +1/4; can 
+        only be turned off with glasses of quartzo-ruby, -1/4 
+28 	16 STR TK; 0 END, +1/2; affects all parts of target, -1/4; only to 
+        push away, -1/4 + 2d6 EB; 0 END, +1/2; personal immunity, +1/4 
+18 	6"x2 NC tunneling thru 8 DEF 
+
+Cost	Skills, Talents, Perks	Roll
+7 	Combat piloting, 16- 
+2 	TF: airplanes, small spacecraft 8- 
+1 	FAM with X-MEN's equipment 
+3 	Tactics, 13- 
+2 	+1 ECV only vs Mind Control, -1 
+3 	+1 PER 
+2 	+2 w/ EB 
+6 	+6 w/ EB only to offset bounce penalty 
+1 	Flight license 
+10	Martial arts 
+
+100+	Disadvantages
+20 	Psych: code of honor of X-MEN 
+15 	Psych: in love with Jean Grey 
+
+OCV: 5; DCV: 5; ECV: 6; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 2/0; ED/rED: 5/0 
+
+Costs:	Char.:	 97   	Disad.:	35
+	Powers:	+ 177	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 274	Total:	= 
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1996 by Flavio Genelhu Oliveira (GENELHU@BRLNCC.BITNET). 
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.
+------------------------------------------------------------------------------
+

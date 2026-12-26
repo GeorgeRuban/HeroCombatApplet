@@ -1,0 +1,75 @@
+'Lectro (Max Ranzz)
+
+Val	Char	Cost	
+20	STR	10
+20	DEX	30
+20	CON	20
+12	BODY	 4
+15	INT	 5
+13	EGO	 6
+18	PRE	 8
+14	COM	 2
+20	PD	16
+20	ED	16
+ 5	SPD	20
+15	REC	14
+40	END	 0
+50	STUN	18
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll
+50	Elemental Control: Electricity, 100 active points
+33-a	16d6 Energy Blast, 1/2 End [4b] 1/2 Effect vs non-grounded 
+	targets (-1/2)
+34-b	11 1/2d6 Damage Shield, 1/2 End [3b] 1/2 Effect vs non-ground
+40-c	34" Flight, 0 End only along power lines/3rd Rail (-2)
+
+10	End Reserve: 50 End, 5 Rec
+15	6d6 Energy Absorb 1/2 into End reserve, 1/2 into Stun Only vs Electric 
+	attacks (-1)
+23	Detect Electricity, @ Range, 360 degree, Discriminary
+10	Change Environ, 1 hex, variable effect (small electric charges)
+20	+20pts ED Armor, Only vs electricity
+
+75	20" Flight, x16 Non-combat, Fully Invisible, 0 End IIF Concentrate (0 
+	DCV) Max Speed=100"/seg (-1/4)
+ 8	Hyper Radio listen&tranmit, Distress Signal Only (-1) IIF Telepathic 
+	Earplugs
+ 4	Mind Link, Set Group (Legion), IIF, Max Range=8" (-1) Transsuit
+11	Lifesupport (Self Contained Breathing, Vacuum, Radiation Pressure, 
+	IIF, Not if character takes body (-1/4), 1 Day Max (1-/4)
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Electronics 11-
+ 3	Security Systems 11-
+16	2 Combat levels
+ 6	+3 OCV w/Energy Blast
+ 3	Bump of Direction (senses magnetic field)
+
+100+ 	Disadvantages	
+20	CVK
+15	3d6 Unluck
+ 5	Love (Bhetsi Ardeen)
+
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/0; ED/rED: 20/0  
+
+Costs:	Char.:	169	Disad.:	40
+	Powers:	+ 365	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 534	Total:	= 
+
+Background: An amalgam of Lightning Lad and Electro. 
+Hyper Radio is a new power I just made up. It is just like radio, but it is 
+twice as expensive and travels instantaneously over interstellar distances. 
+
+The flight ring's Max Speed is to keep Legionaire's with high Spd's from 
+outpacing their slower comrades. 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

@@ -1,0 +1,146 @@
+Name: Masaki Murakami
+
+Val	Char	Cost
+25/30	STR	15
+20	DEX	30
+19	CON	18
+12	BODY	4
+18	INT	8
+14	EGO	8
+18/23	PRE	8
+14	COM	2
+6/7	PD	1
+5/6	ED	1
+4/6	SPD	10
+9	REC	0
+38	END	0
+35	STUN	0
+
+Characteristic Rolls: STR: 14/15-, DEX: 13-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 6", Lift: 800kg/1600kg
+
+Cost	Powers	END/Roll
+!2	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Charges: 1, -¾; Continuing Charges: 5 Minutes, -4 lev; Linked (to Force 
+	Field.): -½	0
+11	Force Field (10 PD/10 ED); Charges: 1, -¾; Continuing Charges: 5 
+	Minutes, -4 lev	0
+6	Mental Defense (9 pts); Add to Total
+
+60	Multipower: Bioenergy. (90-pt reserve); Activation: 14-, -½
+ u-4	Force Wall: Energy field. (14 PD/14 ED); Range: 0; Width: 18", +3; 
+	Multipower: Fixed Slot; No Range: -½; Only in Hero ID: -¼; Gestures: 
+	Instant Power, -¼; Reduced END: Half, +¼; Activation: 14-, -½	3
+ u-3	14d6 Mind Control; Communication: Telepathic, +¼; Multipower: Fixed 
+	Slot; Concentrate: Throughout & ½ DCV, -½; Limited Power: Only vs. 
+	Zoanoids.: -1; Activation: 14-, -½	9
+ u-4	4d6 RKA; Range: 450; Multipower: Fixed Slot; Only in Hero ID: -¼; 
+	Gestures: Instant Power, -¼; Armor Piercing: 1, +½; Activation: 14-, 
+	-½	9
+ u-4	4d6 RKA: Barrier cutter.; Range: 450; Multipower: Fixed Slot; Only in 
+	Hero ID: -¼; Gestures: Instant Power, -¼; Damage Shield: +½; Activation: 
+	14-, -½	9
+
+5	Power Defense (5 pts)
+2	+5 PRE; Charges: 1, -¾; Continuing Charges: 5 Minutes, -4 lev; Linked 
+	(to Force Field.): -½
+6	Regeneration (1 BODY/hour); Regenerate: Standard, +0
+4	Shape Shift (Single Form); Charges: 1, -¾; Continuing Charges: 5 
+	Minutes, -4 lev; Linked (to Force Field.): -½	0
+9	+2 SPD; Charges: 1, -¾; Continuing Charges: 5 Minutes, -4 lev; Linked 
+	(to Force Field.): -½
+5	+15 STR; Charges: 1, -¾; Continuing Charges: 5 Minutes, -4 lev; Linked 
+	(to Force Field.): -½; Costs END: -½	1
+
+Cost	Skills, Talents, Perks	Roll
+1	Acting	8-
+1	Criminology	8-
+3	Deduction	13-
+3	Knowledge Skill: Chronos	13-
+3	Professional Skill: Reporter	13-
+1	Security Systems	8-
+3	Stealth	13-
+3	Streetwise	14-
+1	Tactics	8-
+1	Pistols
+
+100+	Disadvantages
+10	Distinctive Features: Zoalord form.; Concealability: Easily, 5; 
+	Reaction: Always noticed & major reaction, +5
+20	Hunted: by the Chronos Corp. (11-); Capabilities: As Powerful, 10; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Phys. Lim.: Use of combat form exhausts him. (Frequently, Greatly)
+15	Psych. Lim.: Cold and emotionless. (Very Common, Moderate)
+20	Psych. Lim.: Obsessed with destroying Chronos. (Common, Total)
+15	Psych. Lim.: Reluctant to use combat form. (Very Common, Moderate)
+5	Reputation: Ace reporter. (8-)
+5	Rivalry: with Guyver III; Situation: Professional, 5; Position: Equal, 
+	+0; Rival: NPC, +0
+15	Secret Identity: Proto-Zoalord Murakami.
+10	2d6 Unluck
+20	Vulnerability: to drains, surpresses and transfers. (2× Effect); Attack: 
+	Common, +10
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 9; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 17/10; ED/rED: 16/10
+
+Costs:	Char.:	105	Disad.:	150
+	Powers:	+ 145	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+
+Real name: Masaki Murakami
+Other known aliases: Transforming Beastmaster
+Occupation: Reporter.
+Current group affiliation: Ally to Guyver I and Guyver III.
+Past group affiliations: None
+Major enemies: Chronos Corporation
+First appearance:
+Origin:
+Description: Masaki is a lean Japanese man who wears his hair long. In
+combat form he is a two tone blue humanoid with antenna.
+
+Explanation of the conversion: I wrote Masaki as an exceptional human with
+the ability to transform into his combat form for five minutes once a day.
+The combat form is activated when he turns on his Force Field, which has a
+five minute Charge. This sets off all his other Linked 5 minute Charge
+powers. He can only access his Ranged Killing Attack when in combat form.
+If used in a general superheroic setting his Mind Control powers will not
+come up often because only genetic experiments of Chronos are vulnerable
+to them. The Physical Limitation "Use of combat form exhausts him" means
+when the Charge is up it leaves him with no Stun or Endurance, no matter
+whether he had any left when the Charge finished.
+
+History: Masaki Murakami was a reporter who got too close
+to the truth when investigating some monster sightings. The monsters were
+genetic experiments of the Chronos Corporation. He was captured by them
+and set to be killed.
+
+Not being the type to waste, Chronos decided to use Masaki as an
+experimental body in perfecting process of creating Zoalords. Although
+Zoalords are the most powerful creation of Chronos, Masaki was merely
+granted a pale reflection of their powers, and was designed to die within
+a week of the experiment. What Chronos didn't know is that one of their
+scientists would try to rebel against them and use a number of
+experimentals as his troops. Masaki was one of those experimentals. The
+scientist did his best to alter the experimental bodies to enhance their
+shortened lives. Sadly the rebellion was crushed and all the experimentals
+were killed, except for Masaki, who escaped.
+
+Masaki then returned to his life as a reporter, but this time with a
+purpose, to expose and destroy Chronos. He traveled to Japan and joined up
+with Guyver I and Guyver III in trying to take out Chronos.
+
+Powers: Masaki is a human with exceptional physical stats, some skills and
+one secret up his sleeve. He can transform into a more powerful combat
+form once a day for 5 minutes. In this form he has great energy projection
+powers. In either form he can exert mental control over Zoanoids in his
+line of sight. Because he was only a prototype for a Zoalord, and not a
+full one, the use of his combat form leaves him completely exhausted.
+
+                   Character created by Yoshiki Takaya.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - November, 2001

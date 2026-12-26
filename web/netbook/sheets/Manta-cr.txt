@@ -1,0 +1,143 @@
+Name: Manta
+
+Val	Char	Cost
+15	STR	5
+20	DEX	30
+15	CON	10
+14	BODY	8
+13	INT	3
+12	EGO	4
+15	PRE	5
+10	COM	0
+6	PD	3
+6	ED	3
+5	SPD	30
+6	REC	0
+30	END	0
+30	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2/5", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+81	Battlesuit: Manta Battlesuit; OIF: -½
+(40)	3d6 Flash (Normal Sight, Sight); Range: 0; Area Effect (Radius): 4" 
+        radius, +1; Nonselective Target: -¼; Personal Immunity: +¼; No Range: 
+        -½; OIF: -½	8
+(20)	Armor (10 PD/10 ED); OIF: -½
+(7)	Need Not Breathe; OIF: -½
+(3)	Lack of Weakness (-5 to Roll); OIF: -½
+(3)	Doesn't Eat, Excrete or Sleep; OIF: -½
+(2)	Swimming (+3", 5", NC: 10"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 11; OIF: -½	1
+(2)	Life Support: Intense Heat/Cold; OIF: -½
+(2)	Life Support: High Radiation; OIF: -½
+(2)	Life Support: High Pressure/Vacuum; OIF: -½
+58	Imperial Guard Flight Ring; IIF: -¼
+(3)	Radio Hearing
+(20)	Mind Link: Other Guardsmen/Tactical Command; Minds: Related Group, +10; 
+        Number of Minds: 32, +25; Distance: Any, +5; Dimension: Current, +0; 
+        Link with: Those with Mind Link, -1
+(20)	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 37	2
+(3)	Absolute Time Sense
+(3)	Bump of Direction
+(24)	Universal Translator	14-
+12	6" Flight (NC: 12"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 22	1
+10	Telescopic Sense (Sight, +7 to PER)
+5	Infrared Vision
+5	Flash Defense (Sight, 5 pts)
+
+Cost	Skills, Talents, Perks	Roll
+20	Imperial Guardsman Training/Perks (20)
+!(1)	Paramedic	11-
+(5)	Imperial Guardsman
+(5)	Money (Well Off)
+(5)	Interrogation	13-
+(2)	Knowledge Skill: Imperial Guard 	11-
+(2)	Knowledge Skill: Shi'ar Law	11-
+3	Breakfall	13-
+3	Combat Piloting	13-
+3	Computer Programming	12-
+3	Inventor	12-
+29	Commando Training
+(5)	Tai Kwon Do Kick (OCV -2, DCV +1, 7d6)
+(4)	Boxing Cross (OCV +0, DCV +2, 5d6)
+(3)	Aikido Throw (OCV +0, DCV +1, 3d6+v/5)
+(4)	Karate Chop (OCV -2, DCV +0, 1d6+1 HKA)
+(5)	Choke (OCV -2, DCV +0, Grab, 2d6 NND)
+(4)	Judo Disarm (OCV -1, DCV +1
+(4)	Kung Fu Block (OCV +2, DCV +2
+3	Navigation	11-
+2	Aeronautics	12-
+3	Security Systems	12-
+3	Scientist
+3	Stealth	13-
+3	Tactics	12-
+3	Systems Operation	12-
+1	Pistols
+0	English (Native Accent); Literacy: Standard, 0
+4	Shi'ar (Native Accent); Literacy: Standard, 0
+2	Biophysics	12-
+2	Computer Science	12-
+2	Engineer	12-
+2	Mathematics	12-
+2	Research	12-
+2	Vehicle Engineer	12-
+10	+2 level w/HTH Combat
+10	+2 level w/Ranged Combat
+
+100+	Disadvantages
+5	Distinctive Features: Human; Concealability: Easily, 5; Reaction: 
+        Noticed and Recognizable, +0
+20	Normal Characteristic Maxima
+20	Code Against Killing (Common, Total)
+10	Guilt over 'Abandoning Earth' (Uncommon, Strong)
+15	In Love with Titan (Common, Strong)
+10	Homesick (Uncommon, Strong)
+5	Reputation: Guardsman (8-)
+15	Secret Identity: Captain Melissa McNeese
+15	Watched: Imperial High Command (14-); Capabilities: More Powerful, 15; 
+        Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+        Only Watching: ×½; Punishment: Harsh, 0
+10	Hunted: Enemies of Empire (8-); Capabilities: As Powerful, 10; Non-
+        combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: Anti Earth Forces (8-); Capabilities: Less Powerful, 5; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+        Actions: Hunting, ×1; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 16/10; ED/rED: 16/10
+
+Costs:	Char.:	101	Disad.:	135
+	Powers:	+ 289	Base:	+ 100
+			Exp.:	+ 155
+	Total:	= 390	Total:	= 390
+
+Background: Melissa McNeese is actually from Ohio, not the Shi'ar Empire. She 
+was on a secret airforce experimental spacestation, The Olympus. The Olympus 
+was to be a weapons platform incase another Skrull attack occured. However the 
+xenophobic commanding officer fired on the first starship they ever saw. This 
+happened to be the Shi'ar ship that abducted Christopher and Katherine Summers. 
+Melissa froze. Her desire to see alien culture and technology caused her to 
+warn the ship of her CO's intentions. The Shi'ar captain used a teleport beam 
+to transport her to his ship then destroyed the satellite. Feeling she had let 
+her entire planet down Melissa (who had mutant powers she'd never told anyone 
+about) fell into a fit of depression. It was during her debriefing from a 
+member of the Imperial Guard, a pink skinned Kree named Titan, that she fell in 
+love with the noble warrior. After some clever arguments by Titan, Melissa was 
+allowed to be a member of the Imperial Guard under his custody. She has served 
+with distinction ever since. 
+
+Height: 177cm (5'10"), Weight: 60kg (132 lbs), Sex: Female, Age: 28, 
+Race: Homo Superior (Earth Mutant)
+
+Appearance: Manta is tall and lithe with a yellow and black costume highlighteb 
+by an enormous black cloak with yellow lining. Melissa has auburn hair and 
+green eyes.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

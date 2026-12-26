@@ -1,0 +1,82 @@
+Name: Beast (Hank McCoy)
+
+Val	Char	Cost
+43 	STR 	33 
+38 	DEX 	84 
+43 	CON	66 
+20 	BODY 	20 
+23 	INT 	13 
+14 	EGO	 8 
+23 	PRE 	13 
+18 	COM	 4 
+20 	PD 	11 
+20 	ED 	11 
+ 8 	SPD 	32 
+18 	REC	 - 
+86 	END	 - 
+64 	STUN 	 - 
+
+Characteristic Rolls: STR: 18-, DEX: 17-, CON: 18-, INT: 14-, EGO: 12-, PER: 14-
+Run: 9", Swim: 2", Jump: 8", Lift: 9.5 ton
+
+Cost	Powers	END/Roll
+ 2 	3/3 Resistant 
+ 2 	LS: Temperature (Only vs Cold -1/2) 
+11 	1/2 End Str [2] 
+ 5 	Extra Limbs (Can use feet as hands) 
+ 5 	8pt Mental Defense 
+ 6 	+3" Running 
+
+Cost	Skills, Talents, Perks	Roll
+
+ 3 	Ambidexterous 
+ 3 	Acrobatics 17- 
+ 3	Breakfall 17- 
+ 3	Climbing 17- 
+ 3	Stealth 17- 
+ 3 	Deduction 14-
+ 3	Inventer 14-
+ 3	Forensic Medicine 14-
+ 3	Paramedic 14- 
+ 3 	Scientist 
+ 1 	Science: Mutation 11-
+ 1 	Science: Genetics 11-
+ 1 	Science: Biology 11-
+ 1 	Science: Biochem 11-
+ 1 	Science: Chemistry 11- 
+ 2 	Knowledge Skill: Literature 11-
+ 2 	Knowledge Skill: TV/Movie trivia 11- 
+ 3 	Seduction 14- 
+ 5 	Jab +1 +3 Strike 10 1/2d6 
+ 5 	Kick -2 +1 Strike 14 1/2d6 
+ 4 	Block +2 +2 Block, Abort 
+ 4 	Dodge - +5 Abort 
+ 3 	Throw +0 +1 Strike +v/5 
+ 8 	2 Damage Classes 
+  
+10 	Languages: 4pt Latin, 3pt German, 3pt Russian   
+30 	3 Overall levels 
+10 	2 levels w/Sciences 
+
+100+	Disadvantages
+ 20 	Hunted: misc mutant haters (AP, NCI, 11-) 
+ 20 	Distinctive Features: Blue & Furry (Can't Conceal, Major Reaction) 
+ 15 	Psych: Code vs Killing (com, str) 
+ 15 	Psych: Scientific Curiosity (com, str) 
+ 15 	Psych: Seeks non-violent solutions (com, str) 
+262 	Furry Blue Bonus 
+
+OCV: 13; DCV: 13; ECV: 5; Mental Def.: 8; Phases: 2, 3, 5, 6, 8, 9, 11, 12
+PD/rPD: 20/3; ED/rED: 20/3
+
+Costs:	Char.:	295   	Disad.:	347
+	Powers:	+ 152	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 447	Total:	= 447
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

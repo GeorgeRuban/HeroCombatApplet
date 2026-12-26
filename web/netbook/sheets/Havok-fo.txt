@@ -1,0 +1,57 @@
+Name: Havok
+
+Val	Char	Cost
+20 	STR 	10 
+13 	DEX	 9 
+23 	CON 	26 
+11 	BODY	 2 
+15 	INT	 5 
+11 	EGO	 2 
+13 	PRE	 3 
+13 	COM	 1 
+ 8 	PD	 4 
+10 	ED	 5 
+ 4 	SPD 	17 
+11 	REC	 4 
+46 	END	 0 
+35 	STUN	 2 
+
+Characteristic Rolls: STR: 13-, DEX: 12-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll
+75 	4d6 RKA; personal immunity, +1/4 
+90 	3d6 RKA; personal immunity, +1/4; AE radius x 8, +1 3/4; no range, -1/2 
+13 	130 END Reserve (both RKAs) 
+ 1 	END Recovery 1/Turn 
+  
+30 	12d6 Absorption to END Reserve; side effect: all plasma energy absorbed will be released on the next phases-Havok can shoot it in a specific dir. or then he will "explode" himself until the END absorbed finish, -1 
+  
+Cost	Skills, Talents, Perks	Roll
+ 1 	X-Men equipment 8- 
+ 2 	SC: Geology 11- 
+ 2 	SC: Geophysics 11- 
+ 1 	TF: small ground vehicles 
+ 9 	+3 with RKAs 
+
+100+	Disadvantages
+20 	Psych: CVK 
+15 	Psych: X-Men code of honor 
+30 	Hunted: X-Men enemies 
+
+OCV: 4; DCV: 4; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 8/0; ED/rED: 10/0
+
+Costs:	Char.:	 90  	Disad.:	65
+	Powers:	+ 224  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 314	Total:	= 
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1996 by Flavio Genelhu Oliveira (GENELHU@BRLNCC.BITNET). 
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.
+------------------------------------------------------------------------------
+

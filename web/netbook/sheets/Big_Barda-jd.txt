@@ -1,0 +1,99 @@
+Name: Big Barda
+
+Val	Char	Cost
+55	STR	45
+38	DEX	84
+35	CON	50
+20	BODY	20
+18	INT	8
+20	EGO	20
+25	PRE	15
+16	COM	3
+21	PD	10
+17	ED	10
+5	SPD	2
+23	REC	10
+90	END	10
+66	STUN	0
+
+Characteristic Rolls: STR: 20-, DEX: 17-, CON: 16-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 11", Lift: 50 ton
+
+Cost	Powers	END/Roll
+10	Instant Change; Clothes: Any Set, 10
+ 	EQUIPMENT
+46	Armor (23 PD/23 ED); OIF: -½
+10	Elemental Control: MEGA-ROD (20-pt reserve); OAF: -1
+a-8	Extra-Dimensional Movement; Dimensions: Group, +10; Time Travel: None, 
+        +0; Mass Multiplier: ×8, +15; Carrying Mass: 400; Dimension: Boom-tube 
+        between Earth, New Genesis, and/or Apokolips; OAF: -1; OAF: -1	4
+b-20	16d6 Energy Blast: draws energy from her will and is extension of her 
+        spirit; Range: 400; Versus: ED; OAF: -1; OAF: -1	8
+c-10	20" Flight: same effect as energy blast (NC: 40"); Non-Combat 
+        Multiplier: ×2, +0; Non-Combat (MPH): 74; OAF: -1	4
+d-14	Telekinesis (STR 43); Range: 320; Manipulation: Coarse, +0; Affects 
+        All Parts: -¼; Special Effect: Gravity; OAF: -1; OAF: -1	6
+
+Cost	Skills, Talents, Perks	Roll
+3	Persuasion	14-
+3	Seduction	14-
+3	Electronics	11-
+3	Mechanics	11-
+3	Tactics	13-
+3	Science: Military Engineering	13-
+6	Transport Familiarities
+(2)	Ground Vehicles
+(2)	Air Vehicles
+(2)	Space Vehicles
+4	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Small Arms
+3	Area Knowledge: Apokolips	13-
+30	+6 level w/Hand-to-Hand combat
+32	+4 level w/All Combat
+2	Contact: Apokolips Underground; Usefulness: Normal, +0	11-
+2	Contact: Justice League (past member); Usefulness: Normal, +0	11-
+3	Fast Draw	17-
+10	Resistance (+10 to EGO Rolls)
+
+100+	Disadvantages
+15	Hunted: Female Furies (11-); Capabilities: As Powerful, 10; Non-combat
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting,
+        ×1; Punishment: Harsh, 0
+10	Hunted: Granny Goodness (8-); Capabilities: As Powerful, 10; Non-combat
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting,
+        ×1; Punishment: Harsh, 0
+15	Distinctive Features: 6'2", 200lbs, built like a body-builder's 
+        wetdream; Concealability: Not Concealable, 15; Reaction: Noticed and 
+        Recognizable, +0
+15	Psych. Lim.: Hit first, ask questions later (Common, Strong)
+10	Psych. Lim.: Very protective of husband (Scott Free) (Uncommon, Strong)
+10	Reputation: Big Arm Bitch (8-, Extreme)
+10	Reputation: Worst cook in the known universe (8-, Extreme)
+328	Other: Kirby Bonus
+
+OCV: 13; DCV: 13; ECV: 7; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 44/23; ED/rED: 40/23
+
+Costs:	Char.:	287	Disad.:	413
+	Powers:	+ 228	Base:	+ 100
+	Total:	= 515	Total:	= 513
+
+Background: Big Barda, the wife of Scott (Mr. Miracle) Free, is a product of 
+   Granny Goodness's Home for Orphaned Youths on Apokolips, where the motto is
+   "Die For Darkseid" - Darkseid being the planet's ruler. Barda is a quick-
+   tempered, passionate, stubborn, emotion-driven, and out-spoken woman with a 
+   tendancy to strike first and ask questions later. 
+
+Height: 188cm (6'2"), Weight: 91kg (200 lbs), Sex: Female, Race: New God
+
+Appearance: Tall, muscular, and attractive; Barda just barely skirts the edge 
+of not being "feminine" (but I wouldn't tell her that).
+
+============================================================================
+My basis for the powers and characteristics is a combination of Mayfair's DC
+Heroes RPG, DC Comic's Who's Who in the DC Universe, and my own twisted mind.
+
+Character write-up by John Desmarais. Copy and use as you will. Comments to 
+John.Desmarais@attglobal.net.net  
+

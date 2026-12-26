@@ -1,0 +1,52 @@
+Name: Titania (Real Name Unrevealed)
+
+Val	Char	Cost
+ 85 	STR 	65 
+ 18 	DEX 	24 
+ 53 	CON 	86 
+ 15 	BODY	 8 
+ 10 	INT	 - 
+ 11 	EGO	 2 
+ 23 	PRE 	13 
+ 20 	COM	 5 
+ 40 	PD 	24 
+ 30 	ED 	18 
+  5 	SPD 	22 
+ 26 	REC	 - 
+106 	END	 - 
+ 80 	STUN	 - 
+
+Characteristic Rolls: STR: 26-, DEX: 13-, CON: 20-, INT: 11-, EGO: 11-, PER: 11-
+Run: 9", Swim: 2", Jump: 15", Lift: 3200 ton
+
+Cost	Powers	END/Roll
+ 7 	1 Level Density Increase Always On 
+ 7 	1 level Growth Always On 
+20 	20/20 resistant pd/ed 
+ 6 	Life Support: Pressure, Temperature 
+21 	1/2 End Str [4] 
+ 6 	+3" Running 
+
+Cost	Skills, Talents, Perks	Roll
+15 	3 Hand to Hand levels 
+
+100+	Disadvantages
+20 	Psych: Overconfident (com, str) 
+20 	Psych: Likes to Fight (com, str) 
+20 	Psych: Hates/Fears Spiderman (unc, tot) 
+ 5 	Love: Crusher 
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 40/20; ED/rED: 30/20  
+
+Costs:	Char.:	267   	Disad.:	65
+	Powers:	+  82  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 349  	Total:	= 
+
+Background: 
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

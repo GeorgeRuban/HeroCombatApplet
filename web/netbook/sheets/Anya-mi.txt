@@ -1,0 +1,213 @@
+Name: Anya Jenkins
+
+Val	Char	Cost
+8	STR	-2
+13	DEX	9
+13	CON	6
+12	BODY	4
+13	INT	3
+20	EGO	20
+18	PRE	8
+18	COM	4
+6	PD	4
+6	ED	3
+4	SPD	17
+5	REC	0
+28	END	1
+23	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+5	Mental Defense (9 pts); Add to Total
+11	2d6 RKA: Gun; Range: 150; Versus: PD; Charges: 6, -¾; OAF: -1	0
+
+Cost	Skills, Talents, Perks	Roll
+5	Luck (1d6)
+4	Area Knowledge: Demon dimensions.	13-
+3	Bribery	13-
+3	Bureaucratics	13-
+3	Contact: Magic suppliers.; Usefulness: Normal, +0	12-
+3	Contortionist	12-
+1	Conversation	8-
+3	Deduction	12-
+6	Knowledge Skill: Demons & Vampires	15-
+4	Knowledge Skill: Magic lore.	13-
+3	Knowledge Skill: Sexual positions and practices.	12-
+4	French (Native Accent); Literacy: Standard, 0
+4	Latin (Native Accent); Literacy: Standard, 0
+1	Persuasion	8-
+3	Professional Skill: Saleswoman	12-
+3	Professional Skill: Stock Investor	12-
+3	Seduction	13-
+1	Pistols
+
+75+	Disadvantages
+20	Normal Characteristic Maxima
+15	Psych. Lim.: In love with Alexander Harris. (Common, Strong)
+10	Psych. Lim.: Insecurity. (Common, Moderate)
+1	Other: Quirk - Fears bunnies.
+1	Other: Quirk - Bad driver.
+1	Other: Quirk - Excited by money.
+1	Other: Quirk - Likes to talk about her demon days.
+1	Other: Quirk - Literal.
+5	Rivalry: Willow Rosenberg; Situation: Romantic, 5; Position: Equal, +0;
+	Rival: NPC, +0
+10	Reputation: Former powerful demon. (8-, Extreme)
+10	Watched: by Rupert Giles. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 4; DCV: 4; ECV: 7; Mental Def.: 9; Phases: 3, 6, 9, 12
+PD/rPD: 6/0; ED/rED: 6/0
+
+Costs:	Char.:	77	Disad.:	75
+	Powers:	+ 73	Base:	+ 75
+	Total:	= 150	Total:	= 150
+
+The Prom 3.20 - Anya: ''Look, I know you find me attractive. I've seen you
+looking at my breasts.''
+Xander: ''Nothing personal, but when a guy does that, it just means his
+eyes are open.''
+
+Real name: Anya Christina Emmanuella Jenkins/Anyanka
+Other known aliases: See the list.
+Occupation: Saleswoman, former student and vengeance demon.
+Current group affiliation: Ally of the Scooby Gang.
+Past group affiliations: Minion of D'Hoffryn, partner to the vampire Willow
+Rosenberg.
+Major enemies: Olaf the troll, formerly the Scooby Gang.
+First appearance: The Wish 3.09
+Origin: The Wish 3.09
+Description: Anya is a pretty 20 year old woman with brown hair and eyes.
+
+Explanation of the conversion: Anya was written as a Follower of Alexander
+Harris.
+
+History: Little was knows about Anya's early history. Around the year 879
+AD she suffered a bad breakup with a man named Olaf, who had become drunk
+and slept with someone else. Anya learned magic to curse Olaf with boils
+on his penis and then turned him into a troll. This attracted the
+attention of a powerful demon named D'Hoffryn who offered to elevate her
+to the status of vengeance demon. She was transformed into a demon and
+given a necklace with the power to grant wishes with the understanding
+that she would provide entertainment for the pestilent gods. She served as
+a demon of vengeance for scorned women for over a thousand years, bringing
+pain and suffering to the men of the world. In 1199 Anya came to a small
+town in order curse a man who had been disloyal, and was caught in the
+middle of a sorcerer's attempt to ascend into true demonhood. The death
+and carnage was enough to shock even her.
+
+Around the year 1579, Anya was cursing a man when she met up with the
+famous vampire Dracula. The vampire left an impression on her (Buffy Vs.
+Dracula 4.01).
+
+Anya first came to Sunnydale shortly after Xander Harris and
+Cordelia Chase broke up after Cordelia caught Xander kissing another girl,
+Willow Rosenberg. Anya set up a false identity as a high school girl to
+become friends with Cordelia, and tricked her into making a wish that
+changed history. Unluckily for Anya, Rupert Giles, school librarian and
+Watcher, discovered what was going on and was able to smash her necklace.
+The world returned to normal and Anya was trapped in the body of a high
+school girl (The Wish 3.09).
+
+After D'Hoffryn refused to help Anya get her powers back by
+folding time and letting her correct her mistake Anya become aware of
+Willow's reputation as a powerful witch and tried to fool her into helping
+her regain her powers. She approached Willow and they successfully created
+a temporal fold to pull an object from the past to them, but instead of
+pulling the necklace Anya wanted, they pulled the Willow of the alternate
+reality Anya once created. The Willow of that world was a powerful
+vampire, who proceeded to cause mayhem in Sunnydale. Anya discovered her
+mistake and allied herself with the vampire Willow. Eventually the vampire
+Willow and Anya were captured by Buffy Summers and her friends and they
+forced Anya to help send the vampire Willow back to her own reality
+(Doppelgangland 3.16).
+
+Anya continued to live her life out as a student at Sunnydale
+high without major incident until her senior prom dance. Even though she
+despised all men she yearned to have a date to the dance. Ironically her
+only hope for a date was Xander Harris, the man she was sent to Sunnydale
+to punish. She asked him to the dance because she knew he had no date,
+like her, and he reluctantly accepted for the same reason. Although the
+prom dance was almost interrupted by a pack of rampaging hell hounds,
+Xander and Anya enjoyed themselves (The Prom 3.20).
+
+Anya found herself fascinated with Xander and just before
+graduation got up the courage to ask him out again, but those plans were
+put on hold when she discovered that the Mayor of Sunnydale was planning
+to ascend into true demonhood during the graduation ceremony and eat all
+the students. Although Xander and his friends were planning to fight the
+mayor, Anya had seen this type of ceremony before and became frightened.
+After giving them some information on the ascension, she left town to be
+as far away as possible from the Mayor and invited Xander to go with her.
+He refused, saying he had to help his friends despite the likelihood that
+he would die. Anya was hurt and left without him (Graduation Day Part 1
+3.21).
+
+Eventually she returned to Sunnydale, and approached Xander
+Harris with the fact that she constantly thought of him. She didn't want
+to and asked if they could have sex so she could get him out of her
+system. They did, but she became even more attached to him. The fact that
+Xander was busy trying save his friends from the vampire Spike instead of
+paying attention to her broke her heart. (Harsh Light of Day 4.03).
+
+Anya returned a week later for another try at Xander. Xander was
+happy to see her and invited her to a Halloween party given at a college
+he was invited too. Anya rented a bunny costume, which she found scary,
+and tried to meet him at the party, only to discover the party was the
+site of a botched accidental attempt to raise the demon Gachnar. She went
+to Rupert Giles for help saving Xander from the demon, and with him was
+able to get into the house it inhabited and helped Xander and his friends
+defeat the demon (Fear, Itself 4.04).
+
+Anya was then invited with Xander to have Thanksgiving dinner at
+Rupert's home. Xander became strangely ill and she had to care for him.
+They learned Xander had been cursed by a vengeance spirit named Hus who
+Xander had accidentally released while working at a construction site, and
+was now suffering from a whole host of magically induced diseases. Anya
+aided Xander and his friends in defeating Hus and Xander returned to
+health (Pangs 4.08).
+
+When Rupert Giles became owner of a magic shop, Xander and
+Anya showed up for his first day of business. He ended up so swamped with
+customers, and Anya was so helpful in getting work done, that he offered
+her a job, which she accepted (No Place Like Home 5.05)
+
+When Rupert Giles left the U.S. briefly to consult with the Council
+of Watchers, he left Anya in change of his magic shop. Willow decided to
+use the shop to experiment on a spell to create sunlight, which would be
+useful against vampires. What she did do was accidentally released Olaf,
+who had unknowingly been trapped in a crystal by witches long ago. Olaf
+set off on a rampage in the city and although he fought Buffy and Spike in
+the Bronze, they were unable to contain him. Eventually Olaf returned to
+the magic shop to kill Anya and Willow. Xander showed up and tried to save
+them, but Olaf was much too strong for him. Olaf was impressed with
+Xander's determination and told him he would only kill one of the girls,
+Xander's choice. Xander refused to choose one life over another, even
+after Olaf broke his hand. Anya pleaded with Olaf to take her if he left
+Xander alone, but then Buffy showed up and was able to defeat Olaf
+(Triangle 5.11).
+
+While planning to confront the banished hell god Glorificus, Anya
+suggested they use the Dagon Sphere and the troll-hammer of Olaf in the
+fight, which ended up being very useful suggestions. Before the battle
+Xander asked Anya to marry him, and they became engaged. During the battle
+with Glorificus, Buffy was killed saving the world from a dimensional rift
+(The Gift 5.22).
+
+Several months later Anya aided Willow in casting a spell
+to bring back Buffy from the dead. This spell was interrupted by a band of
+demon bikers looking to set up shop in Sunnydale. Although they didn't
+think the spell worked, Buffy did return from the dead (Bargaining Part 1
+6.01 & Bargaining Part 2 6.02).
+
+Xander fineally announced their engagment to their friends on Halloween of
+2001 (All The Way).
+
+Powers: Anya has no particular powers to speak of, but is highly
+knowledgable about demons and the supernatural. She has over a thousand
+years of experience to draw from.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

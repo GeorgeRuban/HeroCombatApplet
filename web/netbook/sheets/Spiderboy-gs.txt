@@ -1,0 +1,100 @@
+Name: Spiderboy
+
+Val	Char	Cost
+35	STR	25
+24	DEX	42
+25	CON	30
+20	BODY	20
+15	INT	5
+15	EGO	10
+20	PRE	10
+14	COM	2
+20	PD	13
+20	ED	15
+6	SPD	26
+12	REC	0
+50	END	0
+55	STUN	4
+
+Characteristic Rolls: STR: 16-, DEX: 14-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/8", Swim: 2", Jump: 7/12", Lift: 3200kg
+
+Cost	Powers	END/Roll
+13	Clinging (Clinging STR +10)
+20	Regeneration (2 BODY/Turn); Regenerate: Standard, +0
+4	Running (+2", 8", NC: 16"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 9	2
+5	Superleap (+5", 12", NC: 24"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 22	1
+50	Multipower (75-pt reserve); OIF - Web-shooter Gun: -½
+u-5	4d6 Entangle (DEF 4); Range: 375; Stops Sense Group: Sight, 10; 
+	Reduced END: Zero, +½; OIF - Web-shooter Gun: -½	0
+u-5	4d6 Flash (Normal Sight, Sight); Range: 375; Reduced END: Zero, +½; 
+	OIF - Web-shooter Gun: -½	0
+u-3	Swinging (+20", NC: 160"); Non-Combat Multiplier: ×8, +10; Non-Combat 
+	(MPH): 357; Reduced END: Zero, +½; OIF - Web-shooter Gun: -½	0
+8	Instant Change; Clothes: Any Set, 10; IIF: -¼
+
+Cost	Skills, Talents, Perks	Roll
+15	Acrobatics	20-
+15	Breakfall	20-
+3	Climbing	14-
+3	Combat Driving	14-
+3	Deduction	12-
+3	Sleight of Hand	14-
+3	Stealth	14-
+2	Area Knowledge: Skartaris	11-
+2	Area Knowledge: Tamjor	11-
+3	Knowledge Skill: Project Cadmus	12-
+3	Contact: Sue Storm; Usefulness: Normal, +0	12-
+3	Contact: Insect Queen (Mary Jane Watson); Usefulness: Normal, +0	12-
+8	Contact: Project Cadmus; Usefulness: Incredibly, +3	14-
+4	+2 level w/Web-shooter
+25	+5 level w/HTH Combat
+1	Press Pass
+3	Bump of Direction
+5	Defense Maneuver
+35	Martial Arts
+(5)	Defensive Strike (OCV +1, DCV +3, 7d6)
+(3)	Flying Tackle (OCV +0, DCV -1, 7+v/5)
+(3)	Grappling Throw (OCV +0, DCV +2, 9d6)
+(3)	Legsweep (OCV +2, DCV -1, 8d6)
+(4)	Martial Block (OCV +2, DCV +2)
+(4)	Martial Dodge (OCV --, DCV +5)
+(3)	Martial Grab (OCV -1, DCV -1, STR 45)
+(3)	Martial Throw (OCV +0, DCV +1, 7d6+v/5)
+(4)	Reversal (OCV -1, DCV -2, STR 50)
+(3)	Sacrifice Throw (OCV +2, DCV +1, 7d6)
+
+100+	Disadvantages
+15	Secret Identity - Pete Ross
+10	Hunted by King Lizard (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Hunted by Bizzarnage (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Thrillseeker (Common, Strong)
+20	Devoted to justice (Very Common, Strong)
+20	Reputation: Superheroic idol of millions (14-, Extreme)
+8	Watched by Daily Bugle (8-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Only Watching: ×½; Punishment: Mild, -5
+10	Watched by Project Cadmus (8-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Only Watching: ×½; Punishment: Harsh, 0
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 20/0; ED/rED: 20/0
+
+Costs:	Char.:	202	Disad.:	113
+	Powers:	+ 252	Base:	+ 100
+			Exp.:	+ 241
+	Total:	= 454	Total:	= 454
+
+Background: 
+
+===========================================================
+Hero System writeup by Gerry Saracco (GSaracco@aol.com)
+
+

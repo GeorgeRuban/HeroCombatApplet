@@ -1,0 +1,86 @@
+Name: Metron
+
+Val	Char	Cost
+30	STR	20
+28	DEX	54
+38	CON	56
+14	BODY	8
+53	INT	43
+45	EGO	70
+18	PRE	8
+10	COM	0
+13	PD	7
+15	ED	7
+5	SPD	12
+14	REC	0
+76	END	0
+48	STUN	0
+
+Characteristic Rolls: STR: 15-, DEX: 15-, CON: 17-, INT: 20-, EGO: 18-, PER: 22-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+8	Enhanced Perception (Normal Sight, +4 to PER)
+6	Enhanced Perception (all) (+2 to PER)
+3	Immune to Aging
+ 	EQUIPMENT
+120	VariablePower Pool Misc gadgets as appropriate - Use Inventor as skil 
+        roll (60-pt Pool); 
+        Control Cost: 30; Change Powers as 0 Phase Action: +1
+281	Vehicle: Mobius Chair
+
+Cost	Skills, Talents, Perks	Roll
+3	Scientist
+2	Science: Astronomy	20-
+2	Science: Biochemistry	20-
+2	Science: Biology	20-
+2	Science: Botany	20-
+2	Science: Chemistry	20-
+2	Science: Exobiology	20-
+2	Science: Genetics	20-
+2	Science: Inorganic Chemistry	20-
+2	Science: Mathematics	20-
+2	Science: Medicine	20-
+2	Science: Metallurgy	20-
+2	Science: Molecular Biology	20-
+2	Science: Nuclear Physics	20-
+2	Science: Physics	20-
+2	Science: Robotics	20-
+2	Science: Subatomic Physics	20-
+2	Science: Sociology	20-
+2	Science: Virology	20-
+2	Science: Zoology	20-
+18	+6 level w/All science skills
+15	Inventor	26-
+2	Area Knowledge: New Genesis	11-
+2	Area Knowledge: Apokolips	11-
+3	Area Knowledge: Promethean Galaxy	20-
+5	Contact: Darkseid; Usefulness: Normal, +0	14-
+5	Contact: Highfather; Usefulness: Normal, +0	14-
+3	Absolute Time Sense
+5	Cramming
+10	Eidetic Memory
+3	Lightning Calculator
+3	Speed Reading
+3	Knowledge Skill: The Source	20-
+0	Vehicle: Mobius CHair: 0; File Name: mobius_c.cha
+
+100+	Disadvantages
+25	Psych. Lim.: Irrational Attraction to Knowledge (Very Common, Total)
+5	Reputation: Not entirely trusted by anyone (8-)
+691	Other: Really cool chair bonus
+
+OCV: 9; DCV: 9; ECV: 15; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 13/0; ED/rED: 15/0
+
+Costs:	Char.:	285	Disad.:	721
+	Powers:	+ 536	Base:	+ 100
+	Total:	= 821	Total:	= 821
+
+Background: Metron is the New Gods' supreme explorer, scientist, and inventor. His self-proclaimed mission is the relentless unraveling of the mysteries of the universe.
+
+
+
+============================================================================
+My basis for the powers and characteristics is a combination of Mayfair's DC Heroes RPG, DC Comic's Who's Who in the DC Universe, ad my own twisted mind.
+Character write-up by John Desmarais. Copy and use as you will. Comments to John.Desmarais@attglobal.net

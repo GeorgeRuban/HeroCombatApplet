@@ -1,0 +1,67 @@
+Name: Gray Gargoyle
+
+Val	Char	Cost
+15/45	STR	5
+12	DEX	6
+15/30	CON	10
+10	BODY	0
+18	INT	8
+12	EGO	4
+15	PRE	5
+10	COM	0
+6	PD	-3
+6	ED	0
+4	SPD	18
+15	REC	0
+60	END	0
+50	STUN	2
+
+Characteristic Rolls: STR: 12/18-, DEX: 11-, CON: 12/15-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 9", Lift: 200kg/12½ ton
+
+Cost	Powers	END/Roll
+111	Body Transformation: Stone; Only in Hero ID: -¼
+(5)	Knockback Resistance (-3"); Only in Hero ID: -¼
+(24)	Life Support (total); Only in Hero ID: -¼
+(34)	Armor (14 PD/14 ED); Only in Hero ID: -¼
+(24)	+30 STR; Only in Hero ID: -¼	3
+(24)	+15 CON; Only in Hero ID: -¼
+70	7d6 Transform: Petrification (Major, Single Object); Range: 0; No 
+	Range: -½	10
+5	Instant Change; Clothes: One Set, 5
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	11-
+3	Breakfall	11-
+3	Climbing	11-
+22	Wrestling
+(3)	Slam (OCV +0, DCV +1, 9d6+v/5)
+(3)	Take Down (OCV +2, DCV +1, 9d6)
+(4)	Escape (OCV +0, DCV +0, STR 60)
+(3)	Hold (OCV -1, DCV -1, STR 55)
+(5)	Choke (OCV -2, DCV +0, Grab, 2d6 NND)
+(4)	Reversal (OCV +2, DCV +2)
+3	Chemistry	13-
+10	+2 level w/HTH Combat
+
+100+	Disadvantages
+15	Distinctive Features: Animate Statue; Concealability: Easily, 5; 
+	Reaction: Extreme, +10
+15	Greedy (Common, Strong)
+15	Overconfidence (Very Common, Moderate)
+15	Thrill Seeker (Common, Strong)
+15	Secret Identity: Paul Pierre Duval
+
+OCV: 4; DCV: 4; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 20/14; ED/rED: 20/14
+
+Costs:	Char.:	55	Disad.:	75
+	Powers:	+ 230	Base:	+ 100
+			Exp.:	+ 110
+	Total:	= 285	Total:	= 285
+
+Background: 
+============================
+Hero System writeup by Chad Riley
+
+

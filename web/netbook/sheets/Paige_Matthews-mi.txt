@@ -1,0 +1,229 @@
+Name: Paige Matthews
+
+Val	Char	Cost
+8	STR	-2
+14	DEX	12
+13	CON	6
+10	BODY	0
+13	INT	3
+14	EGO	8
+20	PRE	10
+20	COM	5
+6	PD	4
+6	ED	3
+4	SPD	16
+5	REC	0
+26	END	0
+21	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+5	Detect: Supernatural evil. (+0 to PER); Time Required: Instant, +2; 
+	Range: Touch, +0; Substance
+3	Mental Awareness; Special Effect: Magic
+5	Mental Defense (8 pts); Add to Total
+
+40	Multipower (40-pt reserve)
+u-1	2d6 Aid (Fade/turn, Max. 12); Range: 0; Affects: Single Power, +0; 
+	Multipower: Fixed Slot	1
+u-3	Desolidification; Multipower: Fixed Slot; Limited Power: Can only use 
+	for one phase, then comes back.: -½	4
+u-2	1d6 RKA; Range: 150; Versus: PD; Multipower: Fixed Slot; Incantation: 
+	Instant Power, -¼; Continuous: +1	3
+!u-1	Telekinesis (STR 8); Range: 60; Manipulation: Coarse, +0; Affects All 
+	Parts: -¼; Multipower: Fixed Slot; Gestures: Instant Power, -¼; 
+	Incantation: Instant Power, -¼	1
+u-3	10" Teleportation (Long Range 10"); Increased Range: ×1, +0; Long 
+	Range: 10"; Long Range (miles): 0.012; Mass Multiplier: ×1, +0; Fixed 
+	Locations: 0; Floating Locations: 0; Multipower: Fixed Slot; 
+	Incantation: Instant Power, -¼; Usable Against Others: ×1 mass, 1      2
+
+5	Power Defense (5 pts)
+53	Variable Power Pool (40-pt Pool); Control Cost: 20; Incantation: 
+	Instant Power, -¼; Concentrate: ½ DCV, -¼
+
+Cost	Skills, Talents, Perks	Roll
+25	Luck (5d6)
+3	Bureaucratics	13-
+3	Deduction	12-
+2	Knowledge Skill: Demons & Warlocks.	11-
+2	Knowledge Skill: Magic	11-
+8	+1 level w/All Combat
+3	Persuasion	13-
+3	Seduction	13-
+
+100+	Disadvantages
+15	Accidental Change: Goes Desolid when she is frightened. (14-)
+15	DNPC: Innocents in danger. (Normal, 11-); Skills: Normal, +0
+10	Distinctive Features: Hot babe!; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+20	Hunted: by demons and warlocks. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Phys. Lim.: Can't use a powers for selfish personal gain. (Infrequently,
+	 Greatly)
+5	Psych. Lim.: Never serious. (Uncommon, Moderate)
+10	Psych. Lim.: Looks for the easy way out. (Uncommon, Strong)
+15	Psych. Lim.: Loves her sisters. (Common, Strong)
+1	Other: Quirk - Addicted to lolipops.
+1	Other: Quirk - Constant flirt.
+1	Other: Quirk - Wears silly trendy clothes.
+5	Reputation: Charmed one. (8-)
+15	Secret Identity: Witch
+5	Watched: by Leo and the elders. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 6/0; ED/rED: 6/0
+
+Costs:	Char.:	65	Disad.:	148
+	Powers:	+ 170	Base:	+ 100
+	Total:	= 235	Total:	= 248
+
+
+Real name: Paige Matthews
+Other known aliases: None
+Occupation: Assistant Social Worker
+Current group affiliation: Charmed Ones.
+Past group affiliations: None
+Major enemies: The Source, various warlocks and demons.
+First appearance: Charmed Again Part 1 4.01
+Origin: Charmed Again Part 1 4.01 and Charmed Again Part 2 4.02
+Description: Paige is an attractive woman standing 5'3'' tall with dark
+hair and brown eyes.
+
+Explanation of the conversion: I placed all the active powers Paige has
+displayed so far in slots of a Multipower framework. The first slot is her
+healing power, done as a healing Aid. The second slot is for when she orbs
+herself in place, effectively becoming Desolid for a short time. The third
+slot is when she called the heart of a man, nearly killing him, which I
+wrote as a Killing Attack. The forth slot is when she calls an object
+setting it in motion, which is a form of Telekinesis. She only seemed to
+be able to throw an object by calling it and throwing her arms. The fifth
+slot is for orbing objects without setting them in motion, a form of
+Teleportation. Paige has only started to learn her powers, so as she
+appears in each new episode I'll try to update her character sheet. The
+Incantation on her Telekinesis, Teleportation and Ranged Killing Attack is
+her soying out loud the name of the object she wishes to effect.
+
+History: Paige Matthews was the 4th child of Patty Halliwell, a good witch
+who lived in San Francisco. Unlike the first three daughters Patty had
+with her husband Victor Smith, Paige was fathered by Patty's guardian
+angel, a Whitelighter named Sam. Victor had left Patty and their children
+and never knew of the 4th child. On August 2nd, 1977 Patty and Sam left
+the newborn baby to a nun named sister Agnes at a local church, fearing
+repercussions if the forbidden affair between a witch and a Whitelighter
+was ever discovered. She left the baby with a blanket and asked that her
+name start with a P, like all women of her family were.
+
+The baby was named Paige, and adopted by the Matthews. Eventually her
+adopted parents died. Paige took it hard and developed a drinking problem.
+After getting over that Paige attempted to track down her real family. She
+went to the police and learned of the church she was left at. She checked
+around and once suspected she was related to the Halliwell sisters, but
+she somehow never approached them about it, since their mother was dead.
+
+In 2000 Paige started to go to the club called P3 because it was owned by
+Piper Halliwell.
+
+Paige started dating a man named Shane. When Paige learned
+Prue Halliwell had died, she attended the funeral. At the funeral Paige
+shook hands with Phoebe Halliwell and Phoebe received a vision of Paige
+being attacked by the demon Shax, the demon that killed Prue. After the
+funeral Paige and Shane went to a rooftop to make out and they were
+attacked by Shax. Phoebe and her boyfriend Cole Turner observed the fight
+and that Paige "orbed" out of existence to avoid an attack by Shax. Sadly
+Shane was not as lucky and was injured. Phoebe and Cole attacked Shax, but
+he and Paige both escaped. After checking on her boyfriend at the hospital
+and speaking to police, Paige went to the Halliwell manor. She was
+together with the Book of Shadows and her two sisters for the first time
+and they became the Charmed Ones. This reunion was interrupted by Shax,
+but Piper and Phoebe were able to get Paige to assist them in saying the
+spell which would vanquish him. Freaked out by what she saw, Paige ran off
+(Charmed Again Part 1 4.01).
+
+Hoping he could turn Paige evil before she cemented any
+bonds with her sisters, the Source of All Evil possessed Shane in hopes of
+getting her to use her powers to hurt a man accused of abusing his child.
+Paige then went to meet the nun who she was given to as a baby, who told
+her angels left her at the church. Paige was approached by Piper and
+Phoebe, who told her of her powers to move things. Paige soon learned she
+could only move objects by calling for them verbally. Paige was then
+approached by a Source possessed Shane, claiming someone was hunting him,
+she left with him, fleeing the sisters. The Source then took Paige back to
+Shane's place where he tempted her to use her powers to kill the man who
+she thought was abusing his child. Later at work Paige was killing him by
+calling out his heart, but Phoebe and Piper were able to stop her and Leo
+orbed her to the Halliwell home. It was discovered that the man was
+innocent and it was his wife who was abusing the child. The Source then
+dealt a mortal blow to Cole, leaving him to die slowly. Back at the manor
+Paige threw a fit, and the Source attacked them. The Source tried to tempt
+her into evil, but she chose to be with her sisters when the Source
+attacked Phoebe. The Source then boasted of killing Cole and tried to kill
+a police inspector who was spying on the sisters, but the inspector was
+saved by Leo's healing powers. The sisters and Leo then found Cole and
+were able to use the combined powers of Leo and Paige to heal him. Paige
+then reconciled with her sisters, but Shane, having jumbled memories of
+his possession, left Paige. Phoebe and Piper then took her back to their
+home and used a spell to summon the spirit of Penny Halliwell so reunite
+the long seperated mother and daughter (Charmed Again Part 2 4.02).
+
+Having to deal with harassing
+co-workers, Paige tried to turn to magic to make things better. She
+borrowed the Book of Shadows, but found it difficult to control. She cured
+a co-worker of his acne and did other minor spells, which worked okay.
+When she cursed a harassing co-worker with unwanted attention from women,
+the spell backfired and made her breasts grow to enormous size, giving her
+the same unwanted attention. Phoebe was able to reverse the effects in
+time for the two of them to confront Piper, who was being turned into a
+Fury (Hell Hath No Fury 4.03).
+
+Paige then started her witch training. She learned potion
+basics under Piper, but when practicing a potion she accidentally created
+a spell that swapped her soul with Phoebe's. Although they tried to keep
+it a secret while they swapped souls back again, they had to confront the
+evil zen student Yenlo trying to kill his former master. They traveled to
+limbo and defeated Yenlo after swapping souls back (Enter The Demon 4.04).
+
+Having learned that magic and supernatural evil was real,
+Paige decided to investigate an old house that had always creeped her out.
+In doing so she learned it was really the home of the demon Gammill and
+that her friend Finn was Gammill's golem creation. She tired to protect
+Finn, but Gammill killed his creation for helping Paige. The demon was a
+collector of ceramic figurines made of shrunken women. He shrunk Phoebe
+and later got Piper and Paige too, but the three sisters were able to
+defeat and vanquish him, which returned them to their original size (Size
+Matters 4.05).
+
+Paige then started dating a man named Glen, who she told a story
+she thought she remembered from her childhood about an Evil Enchantress
+who stole the love of a prince with magic. Meanwhile a Shocker demon
+started hunting the Charmed Ones. When Paige looked the Evil Enchantress
+up inthe Book of Shadows, she discovered an entry on her and the spell
+used to control the prince. Upon speaking the spell the prince was called
+forward in time to be with Paige, who he thought was the Enchantress, and
+he loved dearly because of the spell. Phoebe and Piper then reasoned that
+Paige was the Enchantress reincarnated. The Evil Enchantress then went
+forward in time, following her prince. She attacked the Charmed Ones and
+took the prince back to her time, but followed by Phoebe and Piper. Phoebe
+and Piper were captures because they lacked powers in the past, but Paige
+was able to craft a spell to bring herself and Leo back to their time. Leo
+freed Piper and Phoebe as Paige used the Enchantresses powers against her.
+The sisters then bound the Enchantresses powers and returned to their own
+time (A Knight To Remember 4.06).
+
+Trivia: On the Charmed television show, the part of Paige Matthews is
+played by actress Rose McGowan.
+
+Powers: Paige is a powerful witch/Whitelighter hybrid with
+the gift to move objects by calling to them. She can wink out of existence
+by orbing herself, but cannot move herself, yet. She can also heal with a
+touch and cause harm to others by calling on their internal organs. Paige
+can detect supernatural evil, which gives her a evil chill. She can cast a
+variety of spells. She can see ghosts and spirits.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

@@ -1,0 +1,77 @@
+Name: William Destine
+
+Val	Char	Cost
+35	STR	25
+23	DEX	39
+25	CON	30
+16	BODY	12
+10	INT	0
+13	EGO	6
+20	PRE	10
+18	COM	4
+13	PD	6
+11	ED	6
+4	SPD	7
+12	REC	0
+50	END	0
+47	STUN	0
+
+Characteristic Rolls: STR: 16-, DEX: 14-, CON: 14-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 7", Lift: 3200kg
+
+Cost	Powers	END/Roll
+3	Immune to Aging
+
+Cost	Skills, Talents, Perks	Roll
+21	Dirty Infighting
+(4)	Punch (OCV +0, DCV +2, 9d6)
+(5)	Roundhouse (OCV -2, DCV +1, 11d6)
+(4)	Low Blow (OCV -1, DCV +1, 2d6 NND)
+(4)	Disarm (OCV -1, DCV +1)
+(4)	Kidney Blow (OCV -2, DCV +0, 1d6+1 HKA)
+3	Acrobatics	14-
+3	Acting	13-
+3	Interrogation	13-
+3	Persuasion	13-
+3	Seduction	13-
+
+100+	Disadvantages
+15	Overconfidence (Very Common, Moderate)
+15	Private (Common, Strong)
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 13/0; ED/rED: 11/0
+
+Costs:	Char.:	145	Disad.:	30
+	Powers:	+ 39	Base:	+ 100
+			Exp.:	+ 54
+	Total:	= 184	Total:	= 184
+
+Background: aka William Chance aka Captain Oz
+
+William is part of the Destine family, all sons and daugthers to Adam, a 
+Middle Age Warrior blessed/doomed with eternal life, and a female djinn that 
+Adam rescued from a Sorcerer during the Crusades. Will is not really their 
+son, he was adopted when he was a child, but this is a secret that only Kay 
+(who likes to flirt with him) and Will himself now. Anyway, Will has also 
+superpowers, being them super force and an extreme agility. He is not very 
+responsible using them and tends to abuse in their use, although with no 
+malice. He has been living in Australia, as a film star, in the rol of Captain 
+Oz, but was attacked by strange creatures and rejoined the Clan - although the 
+crisis was over by the moment-, bringing her girlfriend Alice, also a film 
+star, with him, but since Kay is now fond of him, she didn't doubt about using 
+her powers on Alice to make her leave her foster brother. As Kay, Will doesn't 
+take the superhero stuff very seriously, playing with his powers like a kid 
+for the twins delight. Lately, all the stuff about Will's trip to England has 
+been proven part of one of Rory's nightmares, so he's supposed to be still in 
+Australia. 
+
+Appearance: Tall and strong, brown hair and blue eyes, handsome and heroic 
+looking. Seems to be around 25.
+
+===============================================================
+Hero System write-up by John Desmarais (john.desmarais@attglobal.net)
+Use as you please, but leave this note attached.
+
+
+

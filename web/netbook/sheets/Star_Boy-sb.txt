@@ -1,0 +1,73 @@
+Star Boy (Thom Kallor)
+
+Val	Char	Cost
+23 	STR 	13 
+23 	DEX 	39 
+18 	CON 	16 
+12 	BODY	 4 
+18 	INT	 8 
+11 	EGO	 2 
+18 	PRE	 8 
+16 	COM	 3 
+12 	PD	 7 
+12 	ED	 8 
+ 4 	SPD	 7 
+ 9 	REC	 - 
+36 	END	 - 
+33 	STUN	 - 
+
+Characteristic Rolls: STR: 14-, DEX: 14-, CON: 13-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 5", Lift: 606.5 kg
+
+Cost	Powers	END/Roll 
+157 	275pt Gravity Multipower, Down Only (-1/2) Max Str equals weight of 
+	target+50 Str (-1/4) 
+ 16-u 	110 Str Telekinesis, 0 End, Invisible to All 
+ 16-u 	78 Str Telekinesis, 0 End, Invisible to All, AOE hexes (8") 
+  
+Cost	Skills, Talents, Perks	Roll
+ 1 	Transport Famil: Small Spacecraft 
+ 2 	PS: Astronomer 
+  
+ 83 	Flight Ring 
+  4 	Telepathic Earplugs 
+ 11 	Transsuit 
+  
+100+	Disadvantages
+ 20 	CVK
+  5 	Love: Nura Nal 
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/  ; ED/rED: 12/  
+
+Costs:	Char.:	115   	Disad.:	25
+	Powers:	+ 290  	Base:	+ 100
+			Exp.:	+ 280
+	Total:	= 405  	Total:	= 405
+
+Background: 
+
+-------------------------------------------------------------------------------
+
+Example of Gravity Power: Thom uses his AOE Gravity power on some hexes 
+containing a Normal Human (10 Str to lift), a Pineapple (-20 to lift), a big 
+motorcycle (23 Str to lift) and a Truck (35 Str to lift). Everything becomes 
+1000 times heavier (+50 Str), so the man is held down with a 60 str TK, the 
+Pineapple with 30 str, and the motorcycle with 73. The truck is too big to get 
+the full effect, and is only held down with a 78 str TK. If he switched to the 
+other slot he could hold down the truck with 85 Str TK.
+
+This isn't a very good way to do most 'gravity field' powers, since by normal 
+champs rules new objects entering Thom's AOE aren't affected, but I think he 
+acts upon objects on an individual basis, and new objects entering the area 
+wouldn't be affected unless he took a phase to do so.
+
+See Rokk for notes on equipment.
+
+
+-------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

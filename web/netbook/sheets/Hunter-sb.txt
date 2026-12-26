@@ -1,0 +1,61 @@
+Name: Hunter (Adam Orion)
+
+Val	Char	Cost
+25 	STR 	15 
+29 	DEX 	57 
+20 	CON 	20 
+12 	BODY	 4 
+15 	INT	 5 
+13 	EGO	 6 
+23 	PRE 	13 
+14 	COM	 2 
+15 	PD 	10 
+15 	ED 	11 
+ 5 	SPD 	11 
+ 9 	REC	 - 
+40 	END	 - 
+35 	STUN	 - 
+
+Characteristic Rolls: STR: 14-, DEX: 15-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 9", Swim: 5", Jump: 5", Lift: 800kg
+
+Cost	Powers	END/Roll
+10 	Tracking Scent 
+ 6 	+3 Smell Perception 
+ 5 	Discriminatory Smell 
+ 5 	Discriminatory Touch 
+ 6 	+3" Running = 9" 
+ 3 	+3" Swimming = 5" 
+
+18 	3d6 RKA, OAF, No KB, Beam "Energy Pistol" 
+
+Cost	Skills, Talents, Perks	Roll
+21 	Danger Sense, In/Out of Combat 14-   
+ 6 	Breakfall, Stealth 14- 
+ 3 	Animal Handler 11- 
+ 3 	Tracking 12- 
+ 2 	Weapon Famil: Small Arms 
+ 9 	Shadowing 14- 
+20 	2 Overall levels 
+
+100+	Disadvantages
+
+
+OCV: 10; DCV: 10; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 01, 12
+PD/rPD: 15/  ; ED/rED: 15/  
+
+Costs:	Char.:	  154 	Disad.:	  0
+	Powers:	+ 117  	Base:	+ 100
+			Exp.:	+ 171
+	Total:	= 271  	Total:	= 271
+
+Background: 
+
+The son of Otto Orion, a big game hunter who was accidentally killed when he 
+tried to hunt the Legion. Adam followed in his father's footsteps but failed 
+to bag his first target: Bouncing Boy (how embarrassing). 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

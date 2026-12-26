@@ -1,0 +1,141 @@
+Name: Thor
+
+Val	Char	Cost
+85/95	STR	75
+21	DEX	33
+45	CON	70
+20	BODY	20
+13	INT	3
+18	EGO	16
+30	PRE	20
+14	COM	2
+33/35	PD	16
+28/30	ED	19
+5	SPD	19
+26	REC	0
+90	END	0
+95	STUN	9
+
+Characteristic Rolls: STR: 26/28-, DEX: 13-, CON: 18-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6/7", Swim: 2", Jump: 19", Lift: 3200 ton/12½ kton
+
+Cost	Powers	END/Roll
+75	Asgardian Body
+        (30)	Damage Resistance (33 PD/28 ED)
+        (13)	Density Increase-2 (×4 mass); Mass: 300 kg/660 lbs; Extra PD: +2; 
+                Extra ED: +2; Extra STR: +10; Knockback: -2"; Reduced END: Zero & 
+                Persistent, +1; Always On: -½	0
+        (5)	Lack of Weakness (-5 to Roll)
+22	Life Support
+        (7)	Need Not Breathe; Costs END: -½	1
+        (3)	Immune to Aging
+        (3)	Immune to Disease
+        (3)	High Pressure/Vacuum
+        (3)	High Radiation
+        (3)	Intense Heat/Cold
+        (5)	Power Defense (5 pts)
+2	Running (+1", 7", NC: 14"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 4	1
+ 	
+70	Multipower (140-pt reserve); OAF: Mjolnir: -1
+u-15	21d6 Energy Blast; Range: 785; Versus: ED; Variable Special Effects: 
+        Certain Group, +¼; Reduced END: Half, +¼; OAF: Mjolnir: -1	6
+u-7	7d6+1 RKA; Range: 685; Reduced END: Half, +¼; OAF: Mjolnir: -1	5
+u-7	8d6 Flash (Normal Sight); Range: 700; Explosion (Extended Area +0"/DC): 
+        +½; Reduced END: Half, +¼; OAF: Mjolnir: -1	6
+u-7	7d6 Entangle (DEF 7); Range: 700; Variable Special Effects: Certain 
+        Group, +¼; Reduced END: Half, +¼; Explosion (Extended Area +0"/DC): +½; 
+        OAF: Mjolnir: -1	6
+u-7	Extra-Dimensional Movement; Dimensions: Any, +20; Time Travel: None, +0; 
+        Mass Multiplier: ×1, +0; Carrying Mass: None; Usable Against Others: ×64 
+        mass, 2½; OAF: Mjolnir: -1	14
+u-5	33" Flight (NC: 528"); Non-Combat Multiplier: ×16, +15; Non-Combat (MPH): 
+        982; Reduced END: Half, +¼; OAF: Mjolnir: -1	3
+u-4	Telekinesis (STR 40); Range: 675; Manipulation: Coarse, +0; Area Effect 
+        (Cone): 15" long, +1; Reduced END: Half, +¼; Only to push away: -1; OAF: 
+        Mjolnir: -1	6
+13	Mjolnir HtH; OAF: Mjolnir: -1
+        (9)	Hand-to-Hand Attack (6d6, Total 25d6); Range: 0; OAF: 
+                Mjolnir: -1	2
+        (4)	0 End on HtH Attack; OAF: Mjolnir: -1
+75	CE: Weather (2000" rad.); Effect: Variable, +1; Reduced END: Zero, +½; 
+        OAF: Mjolnir: -1	0
+15	Missile Deflection (All Ranged Attacks, None, OCV 12); Deflect Attacks: 
+        Normal, +0; Deflection Bonus: 5, 10; OCV: 12; OAF: Mjolnir: -1
+10	Multiform; Form: Second, ×2; OAF: Cane/Hammer: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Animal Handler	11-
+5	AK: Asgard	14-
+2	AK: New York	11-
+3	Climbing	13-
+5	CON: Odin; Usefulness: Incredibly, +3	11-
+4	CON: Balder; Usefulness: Extremely, +2	11-
+5	Defense Maneuver
+1	Gambling	8-
+1	High Society	8-
+3	KS: Norse History	12-
+2	KS: Giants	11-
+1	KS: Ancient History	8-
+1	KS: Trolls	8-
+5	Luck (1d6)
+3	Oratory	15-
+10	PERK: Norse God
+3	Riding	13-
+5	Survival	12-
+1	Systems Operation	8-
+1	Tactics	8-
+3	Tracking	12-
+2	TF: Riding Animals
+2	TF: Water Vehicles
+1	TF: Chariots
+20	Universal Translator	12-
+2	WF: Common Melee
+2	WF: Common Missile
+2	WF: Mjolnir
+56	+7 level w/All Combat
+10	+1 level w/Overall Level
+
+100+	Disadvantages
+10	DF: God build & stature; Concealability: Easily, 5; Reaction: Always 
+        noticed & major reaction, +5
+15	DNPC: Jane Foster (Normal, 11-); Skills: Normal, +0
+25	HUN: Loki (14-); Capabilities: As Powerful, 10; Non-combat Influence: 
+        Extensive, +5; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; 
+        Punishment: Harsh, 0
+15	HUN: Wrecking Crew (11-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting, 
+        ×1; Punishment: Harsh, 0
+10	HUN: Enchantress (8-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting, 
+        ×1; Punishment: Harsh, 0
+15	PHY: Change if lose Mjolnir for 60 seconds (Infrequently, Fully)
+20	PSY: Godly Arrogant (Very Common, Strong)
+15	PSY: Love of Battle (Common, Strong)
+15	PSY: Overconfidence (Very Common, Moderate)
+15	REP: God of Thunder (11-, Extreme)
+15	S-ID: Dr. Donald Blake
+5	VUL: Mental Illusions (1½× Effect); Attack: Uncommon, +5
+10	WAT: Odin (8-); Capabilities: More Powerful, 15; Non-combat Influence: 
+        Extensive, +5; Geographical Area: Unlimited, -0; Only Watching: ×½; 
+        Punishment: Harsh, 0
+450	Hero Bonus
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 35/33; ED/rED: 30/28
+
+Costs:	Char.:	302	Disad.:	635
+	Powers:	+ 476	Base:	+ 100
+			Exp.:	+ 43
+	Total:	= 778	Total:	= 778
+
+Height: 198cm (6'6"), Weight: 75/300kg (165 lbs/660 lbs)
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

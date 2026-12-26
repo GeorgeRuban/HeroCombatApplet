@@ -1,0 +1,122 @@
+Name: Crystal
+
+Val	Char	Cost
+14	STR	 4
+20	DEX	30
+20	CON	20
+13	BODY	 6
+13	INT	 3
+10	EGO	 0
+13	PRE	 3
+18	COM	 4
+ 8	PD	 5
+ 8	ED	 4
+ 4	SPD	10
+ 7	REC	 0
+40	END	 0
+30	STUN	 0
+Characteristics Cost: 89
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+	Powers
+88	MP (110),Concentrate(-1/4)	
+ 2-u	32" Change Environment,Desc: Rain					  3
+ 7-u	12D6 Dispel (Fire),vs SFX (one power),Area Effect(+1),radius,1/2 
+	END(+1/4)	  4
+ 2-u	5D6 EB (Fire)									  2
+ 6-u	7D6 EB (Air),"Wind Blast",stun only,vs physical defense,No Range(-1/2),
+	1/2 END(+1/4),Area Effect(+1),cone,Double Knockback(+3/4)	5
+ 4-u    20" Flight (Air),1/2 END(+1/4)	2
+ 6-u    59 STR TK,Only works against water and earth.(-1/2),1/2 END  (+1/4) 
+
+ 8	4/4 Armor,OIF(-1/2)	
+ 2	Radio XMIT/REC,"Avengers ID card.",OAF(-1)  
+
+	Skills	
+ 1	Animal Handler 8-	
+ 1	Breakfall 8-	
+ 3	Bureaucratics 12-	
+ 4	Fast Strike	
+ 3	High Society 12-	
+ 3	Federal Police Powers	
+ 4	Lang: English,native accent	
+ 0	Lang: Tilan,native	
+ 2	Low Nobility	
+ 4	Martial Disarm	
+ 4	Martial Dodge	
+ 5	Money	
+ 1	Paramedic 8-	
+ 1	TF,Other Air Vehicles 	
+	
+	Disadvantages
+15	DNPC,"Luna, daughter",incompetent,appear 8-
+ 5	Distinctive,"Funky hair.",easily concealable,minor
+15	Hunted,"Enemies of the Avengers, FF and Inhumans.",as
+	   powerful,non-combat influence,harsh,appear 8-
+20	Normal Stats
+15	Psych Lim,"Protector of the innocent.",common,strong
+15	Psych Lim,"In love with Quicksilver.",common,strong
+20	Psych Lim,"Code vs. killing.",common,total
+10	Public ID,"Crystal Amaquelin Maximoff"
+ 5	Rep,"Hero and member of Avengers and FF.",occur 8-
+10	Unluck,2D6
+10	Vuln,"Chemical attacks.",uncommon,x2 effect
+10	Watched,"by the Inhumans.",as powerful,non-combat influence,
+	   harsh,appear 11-
+
+OCV: 7; DCV: 7; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/4; ED/rED: 12/4
+
+Costs:	Char.:	89	Disad.:	150
+	Powers:	+ 161	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 250	Total:	= 250
+
+Real name: Crystalia Amaquelin Maximoff
+Other known aliases: Ixchel, Elementelle.
+Occupation: Inhuman royalty, mother. Former adventurer.
+Current group affiliation: Inhumans Royal Family, Avengers reserve.
+Past group affiliations: Avengers, Fantastic Four, Queen's Vengeance.
+Major enemies: Maximus the Mad, Ghaur.
+First appearance: Fantastic Four #45
+Origin:
+Description: Crystal is an attractive woman standing 5'6' and weighing 110
+lbs. She has green eyes and reddish blonde hair.
+
+History: Crystal was the second daughter born to the
+Inhumans Quelin and Ambur. She was exposed to the Terrigen mist as an
+infant and developed powers over the four classical elements. Her father
+Quelin was the brother of Rynda, who married Agon the King of the
+Inhumans. This meant Crystal was a member of the royal family and cousin
+to the next king, Black Bolt. She is also cousin to the Inhumans Karnak
+and Gorgon. She encountered the second Human Torch in New York and
+introduced him to the secret Inhumans base where the Inhumans royal family
+was held up. They left the base to escape the Seeker and were trapped
+inside Maximus's negative zone barrier (Fantastic Four #45-48). She helped
+rescue Quicksilver and started dating him (Fantastic Four #131-132) and
+eventually married him (Fantastic Four #150) and had a daughter named Luna
+(Fantastic Four #240). Her older sister Medusalith eventually married
+their cousin Black Bolt, making Black Bolt both her cousin and
+brother-in-law! By her marriage with Quicksilver she is also related to
+the Scarlet Witch (sister-in-law), Magneto (father-in-law), the X-Men
+member Joseph (clone of her father-in-law) and the Vision II (former
+brother-in-law). Crystal has served with the Fantastic Four when Mister
+Fantastic and the Invisible Woman left to devote more time to raising
+their son (Fantastic Four #305). After leaving them she joined up with the
+Avengers (Avengers #336). Crystal was among the members of the Avengers
+who were captured by Morgan LeFay and mind controlled into becoming her
+personal guard, the Queen's Vengeance. While under her control she went by
+the name Elementelle. She was eventually freed and helped defeat her
+(Avengers III #2-3). She currently resides in the city of Attilan which
+now resides on the risen island of Atlantis.
+
+Powers: Crystal has the ability to control the four classical elements of
+nature with her mind. She has been able to shoot bolts of fire, make it
+rain, fly by riding the wind, summon gusts of wind, extinguish fire over a
+large area, and move large amounts of water and earth with her mind.
+
+			Character created by Marvel Comics.
+		  Page setup by Mathew R. Ignash - mignash@rust.net.
+			   Last Updated - February, 2001

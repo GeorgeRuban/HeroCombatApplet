@@ -1,0 +1,100 @@
+Name: Black Widow (Natalia Romanova)
+
+Val	Char	Cost
+18 	STR	 8 
+26 	DEX 	48 
+18 	CON 	16 
+15 	BODY 	10 
+23 	INT 	13 
+20 	EGO 	20 
+23 	PRE 	13 
+24 	COM	 7 
+ 8 	PD	 4 
+ 8 	ED	 4 
+ 6 	SPD 	24 
+ 8 	REC	 - 
+36 	END	 - 
+33 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 14-, EGO: 13-, PER: 14-
+Run: 7", Swim: 2", Jump: 4", Lift:  303kg
+
+Cost	Powers	END/Roll
+ 2 	+1" running = 7" 
+
+10 	15" Swinging, OIF (widow line) 
+33 	6d6 NND, 30 charges, No range, OIF (widow's bite) 
+	defense = electrically insulated or force field 
+ 5 	2" Streching, OIF, only usable w/widow's bite, 30ch 
+51 	12d6 explosive eb, 12 charges, OIF (belt) 
+ 8 	18 Str clinging (electrostatic surfaces on costume) IIF 
+ 4 	Radio Listen/Transmit, IIF (Avengers Commincation Card) 
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Acting, 14- 
+ 3	Bribery, 14- 
+ 3	Conversation, 14- 
+ 3	High Society, 14- 
+ 3	Interrogation, 14- 
+ 3 	Persuation, 14- 
+ 3	Seduction, 14- 
+ 3	Streetwise, 14- 
+ 3 	Bugging, 14- 
+ 3 	Concealment, 14- 
+ 3	Criminology, 14- 
+ 3	Cryptography, 14- 
+ 3	Paramedic, 14- 
+ 3	Security Systems, 14- 
+ 3	Tactics, 14- 
+ 3	Breakfall, 14- 
+ 3 	Climbing, 14- 
+ 3	Lockpicking, 14- 
+ 3	Stealth, 14- 
+ 7 	Shadowing, 13- 
+ 4 	Lang: English
+ 4	Lang: Chinese
+ 	Lang (native): Russian
+ 2 	KS: Intelligence Agencies 
+	Martial Arts: Karate, Judo, Akido, Savate, Boxing 
+ 4 	Block +2 / +2 block, abort 
+ 4 	Disarm -1 / +1 disarm, +10 Str 
+ 4 	Dodge - / +5 abort 
+ 4 	Punch +0 / +2 strike +2d6 = 7 1/2d6 
+ 5 	Spin Kick -2 / +1 strike +4d6 = 9 1/2d6 
+ 5 	Choke Hold -2 / +0 grab, 2d6 NND 
+ 4 	Escape +0 / +0 +15 Str vs grabs 
+ 3 	Legsweep +2 / -1 strike +1d6 = 6 1/2d6; target falls 
+ 3 	Hold -1 / -1 grab, +10 Str 
+ 3 	Throw +0 / +1 strike +v/5 
+ 5 	Jab +1 / +3 strike = 5 1/2d6 
+ 8 	2 Martial Damage Classes (already added in) 
+  
+ 2 	Prof Skill: Ballerina 
+  
+20 	2 Overall Skill levels 
+16 	2 Combat Skill levels 
+  
+ 5 	Avengers Clearance 
+
+100+	Disadvantages
+15 	Hunted: Intelligence Agencies (LP, NCI, 11-) 
+ 8 	Watched: Other Intelligence Agencies (LP, NCI, 11-) 
+
+OCV: 9; DCV: 9; ECV: 7; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	  167 	Disad.:	   23
+	Powers:	+ 282  	Base:	+ 100
+			Exp.:	+ 326
+	Total:	= 449	Total:	= 449
+
+Background: 
+
+OHOTMU claims the widow's bite has a range of 10', and I'm going with that, 
+although she has used it at longer range on a number of occasions. 
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.

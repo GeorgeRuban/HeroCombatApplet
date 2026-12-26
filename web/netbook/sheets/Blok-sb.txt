@@ -1,0 +1,68 @@
+Name: Blok
+
+Val	Char	Cost
+100 	STR 	75 
+  8 	DEX 	-6 
+ 58 	CON 	96 
+ 30 	BODY 	38 
+ 18 	INT	 8 
+ 17 	EGO 	14 
+ 25 	PRE 	15 
+  4 	COM	-3 
+ 80 	PD 	61 
+ 60 	ED 	46 
+  4 	SPD 	22 
+ 29 	REC	 - 
+116 	END	 - 
+102 	STUN	 - 
+
+Characteristic Rolls: STR: 29-, DEX: 11-, CON: 21-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 17", Lift: 25 kton
+
+Cost	Powers	END/Roll 
+ 7 	1 level growth Always On 
+13 	2 levels density increase Always On 
+16 	-8" Knockback resistance 
+25 	1/2 End Str 10 -> 5 
+70 	80/60 resistant 
+30 	hardened on 40/40 resistant 
+  
+10 	13pts Mental Defense 
+25 	10d6 Telepathy (Only with Silicon-based life -1) 
+17 	Life Support: Gas through skin, Pressure, Radiation, Temperature, 
+	Disease 
+  
+Cost	Skills, Talents, Perks	Roll
+30 	6 HTH levels 
+  
+83 	Flight Ring 
+ 4 	Telepathic Earplugs 
+11 	Transsuit 
+
+100+	Disadvantages
+15 	Unusual looks 
+15 	CVK 
+10 	Doesn't understand Humans 
+10 	No Fine Manipulation 
+
+
+OCV: 3; DCV: 3; ECV: 6; Mental Def.: 13; Phases: 3, 6, 9, 12
+PD/rPD: 80/80; ED/rED: 60/60
+
+Costs:	Char.:	366   	Disad.:	50
+	Powers:	+ 341  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 707  	Total:	= 707
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+See Rokk for notes on equipment.
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

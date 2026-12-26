@@ -1,0 +1,111 @@
+Name: Dagger
+
+Val	Char	Cost
+10	STR	 0
+20	DEX	30
+19	CON	18
+13	BODY	 6
+13	INT	 3
+14	EGO	 8
+20	PRE	10
+20	COM	 5
+ 8	PD	 6
+ 8	ED	 4
+ 4	SPD	10
+ 6	REC	 0
+38	END	 0
+28	STUN	 0
+Characteristics Cost: 100
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 11", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+15	4" Change Environment (Light), Desc: Make light, No Range (-1/2),
+	0 END(+1/2)								  0
+ 3	+1 Enhanced PER,with all senses	
+ 5	8 Mental Defense	
+
+55	MP (55)	
+ 5-u	4D6 EB (Light),1/2 END(+1/4),+1/2 Variable Advantage(+1 1/2)   2
+ 4-u	3D6 Transform (Light),"Remove addictions.",minor,cumulative    4
+
+ 5	5 Power Defense	
+ 8	10" Running	2
+ 5	Tracking Scent (Light),Only to track Cloak.(-1)	
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Acrobatics 13-	
+ 3	Breakfall 13-	
+ 3	Contortionist 13-	
+ 4	2 Levels: with EB	
+ 4	Martial Disarm	
+ 4	Martial Dodge	
+ 4	M Strike	
+ 3	Shadowing 11-	
+ 3	Stealth 13-	
+ 3	Streetwise 13-	
+ 3	Tracking 12-	
+ 8	4/4 Armor,OIF(-1/2)	
+
+100+	Disadvantages
+15	DNPC,"Various kids on the street.",incompetent,appear 8-
+10	Distinctive,"Mutant",easily concealable,major
+10	Distinctive,"Beautiful and scantially clad blonde.",easily concealable,
+	major
+15	Hunted,"By various enemies.",as powerful,non-combat influence,
+	harsh, appear 8-
+20	Normal Stats
+15	Psych Lim,"Code vs. killing.",common,strong
+15	Psych Lim,"Protects innocents.",common,strong
+15	Psych Lim,"Attached to Cloak.",common,strong
+10	Public ID,"Tandy Bowen"
+10	Rep,"Anti-drug super vigilante.",occur 11-
+ 5	Unluck,1D6
+10	Watched,"By Cloak.",as powerful,non-combat influence,mild, appear 14-
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	100	Disad.:	150
+	Powers:	+ 150	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 250	Total:	= 250
+
+Real name: Tandy Bowen
+Other known aliases: None
+Occupation: Vigilante
+Current group affiliation: Partner to Cloak.
+Past group affiliations: New Warriors, Brides of Set, ally to Power Pack.
+Major enemies: Mister Jip, Silvermane, Ghaur.
+First appearance: Spectacular Spider-Man #64
+Origin:
+Description: Tandy is an attractive woman standing 5'5'' tall and weighing
+115 lbs. She has blue eyes and blonde hair.
+
+History: Tandy Bowen was injected with an experimental drug which unleashed
+her latent mutant powers. She partnered with Tyrone Johnson, who became
+Cloak in hunting down the man who did this to her (Spectacular Spider-Man
+#64).
+
+Tandy was blinded for some time. She was chosen by Ghaur the Deviant priest
+to be a bride of the demon Set. Eventually she regained her sight.
+
+When the New Warriors team was abducted by the Sphinx and placed in various
+times in the past, Hindsight Lad organized a new line-up of New Warriors
+to rescue them. The new team consisted of Dagger, Darkhawk, Hindsight Lad,
+Powerpax and Turbo and was led by Night Thrasher's half-brother Bandit
+(New Warriors #48). The original team was successfully rescued. Tandy
+became a reserve member of the Warriors.
+
+When the Warriors was reorganized by Speedball, he approached Dagger about
+rejoining, but she refused, saying she had to spend time with Cloak (New
+Warriors II #1).
+
+Powers: Dagger can generate and control psionic daggers of pure light.
+These daggers can damage opponents, cure them of addiction, or can seek
+out her partner Cloak.
+
+		Character created by Marvel Comics. 
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+		   Last Updated - February, 2001

@@ -1,0 +1,118 @@
+Name: Medusa
+
+Val	Char	Cost
+15/43	STR	5
+24/28	DEX	42
+24	CON	28
+15	BODY	10
+13	INT	3
+10	EGO	0
+20	PRE	10
+20	COM	5
+9	PD	6
+11	ED	6
+4	SPD	6
+8	REC	0
+48	END	0
+35	STUN	0
+
+Characteristic Rolls: STR: 12/18-, DEX: 14/15-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6/20", Swim: 2", Jump: 9", Lift: 200kg/9½ ton
+
+Cost	Powers	END/Roll
+7	+4 DEX; Doesn't Affect Figured: -½; Limited Power: Only with hair.: -¼
+5	Extra Limbs: Hair tenticles. (6); Number: 6
+19	Running (+14", 20", NC: 40"); Non-Combat Multiplier: ×2, +0; Non-
+	Combat (MPH): 42; Gestures: Constant Power, -½	4
+16	+28 STR; Doesn't Affect Figured: -½; Limited Power: Only with 
+	hair.: -¼	3
+5	Armor: Protective costume. (4 PD/4 ED); Activation: 12-, -¾; OIF: -½
+
+9	Elemental Control: Hair Tenticles (9-pt reserve)
+a-9	Missile Deflection (Arrows, None, OCV 10); Deflect Attacks: Adjacent, 
+	+½; Deflection Bonus: 1, 2; OCV: 10
+b-17	Stretching (4", NC: 8); Non-Combat Multiplier: ×2, +0; Limited Power: 
+	Can only stretch her hair.: -¼; Reduced END: Zero, +½	0
+
+Cost	Skills, Talents, Perks	Roll
+3	Ambidexterity
+3	Breakfall	15-
+3	Climbing	15-
+4	Fast Strike (OCV +2, DCV +0, 10½d6)
+3	Grappling Throw (OCV +0, DCV +2, 10½d6)
+3	High Society	13-
+4	English (Native Accent); Literacy: Literate (if not standard), 1
+3	French (Native Accent); Literacy: Standard, 0
+3	Inhuman sign language. (Native Accent); Literacy: Standard, 0
+0	Tilan (Imitate Dialects); Literacy: Standard, 0
+3	Linguist
+2	Member of the Lower Nobility
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+
+100+	Disadvantages
+5	DNPC: Son (Slightly Less Powerful, 8-); Skills: Normal, +0
+15	Distinctive Features: Beautiful woman with long moving red hair.; 
+	Concealability: Concealable, 10; Reaction: Always noticed & major 
+	reaction, +5
+15	Hunted: By various enemies. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Psych. Lim.: In love with Blackbolt. (Uncommon, Moderate)
+15	Psych. Lim.: Duty to her people. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+5	Reputation: Fantastic Four substitute. (8-)
+10	2d6 Unluck
+10	Vulnerability: From polution and chemical attacks. (2× Effect); Attack: 
+	Uncommon, +5
+10	Watched: By fellow Inhumans. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 9; DCV: 9; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 13/4; ED/rED: 15/4
+
+Costs:	Char.:	121	Disad.:	110
+	Powers:	+ 129	Base:	+ 100
+			Exp.:	+ 40
+	Total:	= 250	Total:	= 250
+
+
+Real name: Medusalith Amaquelin Boltagon
+Other known aliases: Madame Medusa
+Occupation: Queen of the Inhumans, former hero and theif.
+Current group affiliation: Inhumans Royal Family.
+Past group affiliations: Fantastic Four, Frightful Four.
+Major enemies: Maximus the Mad, formerly Fantastic Four.
+First appearance: Fantastic Four #36
+Origin: Inhumans Special #1
+Description: Medusalith is an attractive woman with exceptionally long red
+hair, which usually is in motion as if it was alive. She stands 5'11''
+tall weighs 145 lbs. and has green eyes. She has a tendency to wear purple
+outfits and masks.
+
+Explanation of the conversion: The Gestures on her Running represent how
+she can cover ground quickly by running with her hair pulling her along
+instead of her feet.
+
+History: Medusalith is the first child of Quelin and Ambur and sister to
+Crystal. Medusa was once lost outside the Inhumans city and suffered from
+amnesia due to an attack by Maximus, during this time she was trained as a
+thief and eventually joined the Frightful Four. After regaining her memory
+she left the Frightful Four, and even became a substitute member for the
+Fantastic Four while the Invisible Woman was pregnant. She is married to
+her cousin king Blackbolt and is queen of the Inhumans. Blackbolt and
+Medusa had a son named Ahur. She currently resides in the city of Attilan
+which now rests on the risen island of Atlantis.
+
+Powers: Medusa has long hair that has the tensil strength of steel, with
+with a great amount of elasticity. She can telekinetically control her
+hair with exceptional fine control, using it like most people use their
+arms and hands. She can use it to ensnare fore, create a whirlwind by
+rotating it like a fan, or cracking it like a whip. As an inhuman, Medusa
+has generally higher physical abilities then the average human, but is
+more susceptable to toxins and polutants.
+
+                    Character created by Marvel Comics.
+         Page setup by Mathew R. Ignash - mathewignash@yahoo.com.
+                         Last Updated - July, 2001

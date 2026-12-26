@@ -1,0 +1,94 @@
+Name: Shockwave
+
+Val	Char	Cost
+15/30	STR	5
+18/23	DEX	24
+15/23	CON	10
+10/17	BODY	0
+15	INT	5
+11	EGO	2
+15	PRE	5
+6	COM	-2
+8	PD	5
+7	ED	4
+4/6	SPD	12
+6	REC	0
+30	END	0
+26/41	STUN	0
+
+Characteristic Rolls: STR: 12/15-, DEX: 13/14-, CON: 12/14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 6", Lift: 200kg/1600kg
+
+Cost	Powers	END/Roll
+130	Battlesuit: Shockwave Battlesuit Mark 2; OIF: -½
+50	Characteristics; OIF: -½
+(10)	+15 STR; Doesn't Affect Figured: -½	1
+(10)	+5 DEX; Doesn't Affect Figured: -½
+(11)	+8 CON; Doesn't Affect Figured: -½
+(9)	+7 BODY; Doesn't Affect Figured: -½
+(20)	+2 SPD
+(15)	+15 STUN
+(12)	Damage Reduction (Energy, 50% Resistant); Electrical Attacks Only: 
+	Half, -1; OIF: -½
+(26)	Armor (13 PD/13 ED); OIF: -½
+(33)	Multipower (50-pt reserve); OIF: -½
+u-3	3d6+1 RKA: Lightning; Range: 250; OIF: -½	5
+u-3	10d6 Energy Blast: Shock Blast; Range: 250; Versus: ED; OIF: -½	5
+u-3	5d6 Energy Blast: Electrical Pulse; Range: 250; Versus: ED; Area 
+	Effect (Radius): 3" radius, +1; OIF: -½	5
+
+Cost	Skills, Talents, Perks	Roll
+15	+3 level w/Battle Suit
+12	+4 level w/Karate
+3	Lockpicking	14-
+3	Demolitions	11-
+3	Electronics	11-
+3	Mechanics	11-
+3	Shadowing	11-
+3	Computer Programming	12-
+3	Security Systems	12-
+3	Systems Operation	12-
+3	Tactics	12-
+2	Knowledge Skill: Criminal Underworld	11-
+2	Knowledge Skill: Powered Armor Types	11-
+2	Knowledge Skill: Epsionage	11-
+25	Karate
+(4)	Punch (OCV +0, DCV +2, 8d6)
+(5)	Kick (OCV -2, DCV +1, 10d6)
+(4)	Block (OCV +2, DCV +2)
+(4)	Chop (OCV -2, DCV +0, 1d6+1 HKA)
+(4)	Disarm (OCV -1, DCV +1)
+(4)	Escape (OCV --, DCV +5)
+
+100+	Disadvantages
+15	Distinctive Features: Scarred Fellow; Concealability: Concealable, 10; 
+	Reaction: Always noticed & major reaction, +5
+10	Hunted: Father (8-); Capabilities: Less Powerful, 5; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Hunted: SHIELD (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+15	"Professional" (Common, Strong)
+15	Overconfidence (Very Common, Moderate)
+10	Reputation: Skilled Enforcer (11-)
+15	Secret Identity
+65	Villain Bonus
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 21/13; ED/rED: 20/13
+
+Costs:	Char.:	70	Disad.:	185
+	Powers:	+ 215	Base:	+ 100
+	Total:	= 285	Total:	= 285
+
+Background: A son of a british agent. Shocker was hideously scarred in battle. 
+He is a superb martial artist and a decent espionage man. A true professional
+
+Height: 185cm (6'1"), Weight: 75kg (165 lbs), Sex: Male, Age: 31
+Appearance: Scarred Face. His current armor is metalic and gold.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

@@ -1,0 +1,110 @@
+                      Doctor Thunder II for Champions
+
+Real name: Dayle Ann Vulce
+Other known aliases: Dee
+Occupation: Government agent.
+Current group affiliation: Strikeforce America.
+Past group affiliations:
+Major enemies: The Shadowspear.
+First appearance: Strikeforce America #1
+Origin: Strikeforce America #1
+Description: Dalye is a beautiful black woman in her early 40s. She has
+brown hair and eyes.
+
+Characteristics
+
+ 5/65     STR     -5
+   14     DEX     12
+13/28     CON      6 
+ 9/14     BODY    -2
+   13     INT      3
+   14     EGO      8
+   18     PRE      8
+   18     COM      4
+ 6/18     PD       5
+ 7/10     ED       4
+    4     SPD     16
+ 4/19     REC      0
+26/56     END      0
+19/61     STUN     0
+Characteristics Cost: 59
+
+Powers and Skills
+
+24     10/10 Armor,Only In Hero ID(-1/4)     
+ 3     +5 BODY,Independent(-2),Only In Hero ID(-1/4)     
+24     +15 CON,Only In Hero ID(-1/4)     
+ 8     13 Mental Defense,Only In Hero ID(-1/4)     
+ 8     10 Power Defense,Only In Hero ID(-1/4)     
+ 5     1 BODY Regen,recovery rate: per hour,Only In Hero ID(-1/4)     
+48     +60 STR,Only In Hero ID(-1/4)                              6
+16     2 Levels,all combat     
+ 2     PS: Whatever she used to be before she was a hero. 11-     
+ 3     Federal Police Powers     
+Powers Cost: 141
+
+Disadvantages
+
+Base Points: 100
+ 5     Distinctive,"Beautiful black woman with a gold belt.",easily
+        concealable,minor
+10     Hunted,"by dark supernatural forces.",as powerful,harsh,
+        appear 8-
+15     Psych Lim,"Code vs. killing.",common,strong
+15     Psych Lim,"Duty to the memory of her brother.",common,strong
+10     Rep,"U.S. government super agent.",occur 11-
+10     Rivalry,"with Fathom",professional,in superior position
+15     Secret ID,"Dayle Ann Vulce"
+10     Unluck,2D6
+10     Watched,"by the U.S. government.",more powerful,non-combat
+        influence,mild,appear 11-
+Disadvantages Total: 100
+
+Experience Spent: 0
+Total Points: 200
+
+Explanation of the conversion: The two sets of characteristics are for
+Doctor Thunder II represent her normal form and that enhanced with her
+magic belt. I didn't give the belt she wears the Focus limitation because
+it can't be removed without the owner removing it, and Dayle has no
+intention of ever removing it. I wrote Doctor Thunder II differently from
+other members of the Supernature because unlike them she didn't die and
+come back. She is merely a normal human who wears a magical belt. So I
+didn't give her the same ability to summon an extoplasmic uniform or the
+death aura.
+
+History: Little is known about the history of Dayle Ann Vulce. It is known
+she was born on February 27th, 1960 in Atlanta and she is the sister to
+Doctor Robert Vulce, the original Doctor Thunder.
+
+Doctor Robert Vulce was part of the team sent to Nacht Island to uncover
+the secrets left by the sorcerer Saker after he was defeated by the
+Elementals. Robert discovered a belt which was an ancient artifact on the
+island, and with it gained superhuman strength and durability. He was
+recruited to become a member of Strikeforce America and given the name
+Doctor Thunder by Ratman (recounted in Elementals II #26).
+
+The original Doctor Thunder served in the Oblivion War with the Congress of
+the Supernature.
+
+After the Oblivion Was ended Strikeforce America was assigned by the U.S.
+government to take care of any supernatural threats created by the
+Shadowspear, a magical storm accidentally created when Saker was defeated.
+
+
+Robert was mortally wounded fighting a demonic dog with a poisonous bite
+created by the Shadowspear. His sister Dayle was with him at his deathbed.
+He made her promise never to give up the belt to anyone and passed it on
+to her just before he died. She took up the mantle of Doctor Thunder II
+(Strikeforce America #1).
+
+When her teammate The Haunting married the Elemental Vortex, Dayle was
+upset to learn that she wasn't asked to be the bridesmaid (Elementals:
+Ghost of a Chance).
+
+Powers: With the magical belt she wears Dayle is one of the strongest
+people on the planet. She is also extremely resistant to harm.
+
+                       Character created by Comico.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                        Last Updated - March, 2002

@@ -1,0 +1,122 @@
+Name: Malefactor
+
+Val	Char	Cost
+18	STR	8
+18	DEX	24
+18	CON	16
+12	BODY	4
+20	INT	10
+20	EGO	20
+18	PRE	8
+14	COM	2
+8	PD	4
+7	ED	3
+4	SPD	12
+8	REC	0
+36	END	0
+30	STUN	0
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 4", Lift: 303kg
+
+Cost	Powers	END/Roll
+10	Mental Defense (14 pts); Add to Total
+84	Variable Power Pool (60-pt Pool); Control Cost: 30; Concentrate: 
+	½ DCV, -¼
+0	Variable Power Pool Powers
+10	Armor (5 PD/5 ED); OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Computer Programming	13-
+3	Deduction	13-
+3	Electronics	11-
+3	High Society	13-
+3	Knowledge Skill: Earth history.	13-
+6	Knowledge Skill: Norse magic.	16-
+3	Knowledge Skill: Norse myths.	13-
+2	Old Norse (Fluent Conv.); Literacy: Standard, 0
+3	Persuasion	13-
+3	Science: Robotics	13-
+3	Tactics	13-
+
+100+	Disadvantages
+5	Distinctive Features: Adept; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+5	Distinctive Features: Wears green armor all the time.; 
+	Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+10	Hunted: By various enemies. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Greedy (Common, Moderate)
+15	Psych. Lim.: Wants to rule people. (Common, Strong)
+15	Psych. Lim.: Wants to prove himself better then his father. (Common, 
+	Strong)
+15	Psych. Lim.: Casual killer. (Common, Strong)
+10	Public Identity: Vincent Von Doom.
+5	Reputation: Son of the Doctor Doom. (8-)
+10	Rivalry: with other magic users.; Situation: Professional, 5; 
+	Position: Superior, +5; Rival: NPC, +0
+15	3d6 Unluck
+
+OCV: 6; DCV: 6; ECV: 7; Mental Def.: 14; Phases: 3, 6, 9, 12
+PD/rPD: 13/5; ED/rED: 12/5
+
+Costs:	Char.:	111	Disad.:	135
+	Powers:	+ 139	Base:	+ 100
+			Exp.:	+ 15
+	Total:	= 250	Total:	= 250
+
+''The king is dead. Long live the king'' - Malefactor after supposedly
+killing Doctor Doom.
+
+Real name: Vincent Von Doom
+Other known aliases: Vinnie
+Occupation: Would-be ruler of the world.
+Current group affiliation: Leader of an unnamed group of superhumans.
+Past group affiliations: None.
+Major enemies: Bravado, Crusader III.
+First appearance: What If II #114
+Origin: What If II #114.
+Description: Vincent is a man around 16 years old with dark hair. He
+constantly wears a green and metal armor and a metal mask over his mouth.
+
+Explanation of the conversion: I decided to have Malefactor's big energy
+blast be a magical spell, not part of his armor because it saved points.
+It wasn't too clear in the comic which is was anyway. The Distinctive
+Feature Adept is from the Mystic Masters book. It means he's a magic user
+who is instantly recognized by other magic users as such. His brother
+Bravado has it too, which is how Malefactor was able to so easily spot
+him.
+
+History: After the Beyonder died the heroes and villains he had brought to
+Battleworld were stranded there. A few years later Thor and the
+Enchantress had a son, and named him Balder Blake. The Enchantress
+eventually left Thor for Doctor Doom, fathering him a son named Vincent.
+Balder and Vincent grew up as rivals. Their mother taught them both
+Asgardian magic, but Balder wasn't as proficient in it as Vincent was.
+Since Balder was a full god and not half, he was physically more powerful,
+which Vincent resented.
+
+Vincent was trained by his father and came to admire the dictators of
+Earth's past. He killed his father in order to take him place. Taking the
+name Malefactor he decided to take over Battleworld, and sought minions to
+aid him in his quest. He gained the support Klaw, Gator, Raze, Chokehold
+and Moleculon. Although he invited his half brother to join him, Balder
+turned him down. Balder then vowed to oppose Malefactor and did so as
+Bravado, along side Crusader III, Firefly, Torrent and Mustang.
+
+During the battle over control of the planet the old heroes were confronted
+with armies of Doombots at Malefactor's control, while the new heroes took
+on Malefactor and his minions. Doctor Doom then returned, having faked his
+death and took Malefactor for punishment. Fighting ceased when the Hulk
+returned and put an end to it.
+
+Powers: Malefactor is half human and half Asgardian god, and as such is
+very physically fit for a boy his age, but not superhumanly so. He knows a
+great deal of Asgardian magic from his mother.
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                        Last Updated - April, 2001
+

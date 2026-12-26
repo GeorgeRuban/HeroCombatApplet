@@ -1,0 +1,81 @@
+Name: Superman (Clark Kent)
+
+Val	Char	Cost	
+150	STR	140
+48	DEX	114
+60	CON	100
+29	BODY	38
+33	INT	23
+27	EGO	34
+35	PRE	25
+20	COM	5
+100	PD	70
+100	ED	88
+10	SPD	42
+42	REC	-
+120	END	-
+134	STUN	-
+
+Characteristic Rolls: STR: 39-, DEX: 19-, CON: 21-, INT: 16-, EGO: 14-, PER: 16-
+Run: 6", Swim: 2", Jump: 30", Lift: 25000 Kton
+
+Cost	Powers	END/Roll
+156	Multipower
+ 12-m	8d6+1 RKA, 1/2 End [6] No KB (Heat Vision)
+  7-m	10d6 Energy Blast, AOE Line (10 Hex), x2 KB, 1/2 End, KB Only (-1)
+	
+187	75" Flight 1/2 End [7]
+ 40	x32,000c FTL
+	
+100	Full Resistant Pd & Ed
+ 75	Full Hardened Resistant Pd & Ed
+	
+ 20	Targeting Sense Hearing
+ 30	+10 to Perception Rolls
+  5	IR
+  5	UV
+ 15	x100,000 Microscope Vision
+  3	Ultrasonic Hearing
+ 45	x32,000 Telescope Vision
+ 10	High Range Radio Hearing
+ 20	N-Ray Vision (Blocked by Lead)
+ 10	Eidetic Memory
+ 30	Full Life Support
+ 75	0 End Str
+ 25	20pts Hardened Flash Def
+  5	Lack of Weakness
+ 12	10pts Hardened Flash Def (vs Hearing group)
+
+Cost	Skills, Talents, Perks	Roll
+ 50	5 Overall levels	
+  3	Criminology 16-
+  3	Inventor 16-
+  3	Deduction 16-
+  3	Paramedics 16-
+  5	PS: Journalism 14-
+  5	Area Knowledge: Metropolis 14-
+  3	Scholar
+  1	KS: Literature 11-
+  1	KS: Psychology 11-
+  1	KS: History 11-
+  1	KS: Sociology 11-
+ 16	Universal Translator 16- Only for previously studied languages (-1/4)
+
+100+	Disadvantages
+ 20	CVK
+ 20	Kryptonite
+ 20	Red Sun
+ 20	Gravity
+ 5	Love (Lois)
+
+OCV: 16; DCV: 16; ECV: 9; Mental Def.: 0; Phases: 2, 3, 4, 5, 7, 8, 9, 11, 12 
+PD/rPD: 100/100; ED/rED: 100/100
+
+Costs:	Char.:	679   	Disad.:	85
+	Powers:	+ 982  	Base:	+  100
+			Exp.:	+ 1476
+	Total:	= 1661 	Total:	= 1661
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

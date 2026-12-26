@@ -1,0 +1,107 @@
+Name: Black Panther (T'Challa)
+
+Val	Char	Cost
+25 	STR 	15 
+29 	DEX 	57 
+23 	CON 	26 
+15 	BODY 	10 
+23 	INT 	13 
+18 	EGO 	16
+28 	PRE 	18 
+18 	COM	 4 
+12 	PD	 7 
+12 	ED	 7 
+ 7 	SPD 	31 
+10 	REC	 - 
+46 	END	 - 
+40 	STUN	 - 
+
+Characteristic Rolls: STR: 14-, DEX: 15-, CON: 14-, INT: 14-, EGO: 13-, PER: 14-
+Run: 9", Swim: 2", Jump: 7", Lift: 800kg
+
+Cost	Powers	END/Roll
+ 9 	+3 to Perception rolls 
+ 6 	+3 to Visual Perception rolls 
+10 	Tracking Scent 
+ 6 	1/2 End Str 2 --> 1 
+ 6 	+3" running 
+ 2 	+2" leap 
+
+Cost	Skills, Talents, Perks	Roll 
+ 3 	Acrobatics
+ 3	Breakfall, 15- 
+ 3	Climbing, 15- 
+ 3	Riding, 15- 
+ 7 	Stealth 17- 
+ 3 	Bureaucratics, 15-
+ 3	High Society, 15-
+ 3	Oratory, 15- 
+ 3 	Concealment
+ 3	Inventor, 15-
+ 3	Paramedics, 15-
+ 3	Security Systems, 15-
+ 3	Tracking, 15- 
+ 9 	Animal Handling 14- 
+ 6 	Electronics, Mechanics 11- 
+ 3 	Scientist
+ 1	Physics 11- 
+ 1	Aeronautics 11- 
+ 1	Weapon Design, 11- 
+ 4 	Lang: English
+ 4	Lang: German
+ 4	Lang: French
+	Lang (native: Wakandan)
+	Martial Arts (generic) 
+ 5 	Defensive Strike +1 OCV +3 DCV Strike, 8d6 
+ 4 	Martial Strike +0 +2 Strike, 10d6 
+ 5 	Offensive Strike -2 +1 Strike, 12d6 
+ 4 	Block +2 +2 Block, Abort 
+ 4 	Dodge - +5 Abort 
+ 5 	Choke Hold -2 +0 Grab, 2d6 NND 
+ 4 	Martial Escape +0 +0 +15 Str vs Grab 
+ 3 	Martial Grab -1 -1 +10 Str to Hold 
+12 	3 Martial Damage Classes 
+  
+20 	2 Overall levels 
+16 	2 Combat levels 
+  
+ 2 	Transport Famil: Planes, Quinjet 
+10 	Head of State (Wakanda) 
+15 	Filthy Rich (he's got Vibranium to burn) 
+
+100+	Disadvantages
+10 	Hunted: People after Vibranium (less powerful, NCI, 8-) 
+ 5 	Phys: Needs Heart-Shaped herb to maintain Strength/Senses 
+15 	Psych: Protects country (com, str) 
+20 	Psych: Chivalry 
+10 	Public ID 
+
+OCV: 10; DCV: 10; ECV: 6; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 12/0; ED/rED: 12/0
+
+Costs:	Char.:	  204 	Disad.:	   60
+	Powers:	+ 224  	Base:	+ 100
+			Exp.:	+ 256
+	Total:	= 428  	Total:	= 416
+
+Background: 
+
+Notes:
+
+I'm assuming that the Head of State perk includes everything in the Avengers 
+Clearance perk, so I didn't buy it for him. I'm also assuming that his 
+Avengers signalling device has run down its batteries, since he hasn't been 
+called on for quite a few years. 
+
+At some times T'Challa has had love interests and rivals for the throne, but 
+not often enough to get a disad for, IMHO. 
+
+The languages are a conjecture, but he is supposed to have gone to "the best 
+schools of America and Europe" so I'm assuming he speaks more than just 
+English and Wakandan. 
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.

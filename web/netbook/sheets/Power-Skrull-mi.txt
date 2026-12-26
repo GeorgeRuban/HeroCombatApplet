@@ -1,0 +1,135 @@
+Name: Paibok the Power-Skrull
+
+Val	Char	Cost
+20/60	STR	10
+18	DEX	24
+20	CON	20
+15	BODY	10
+13	INT	3
+20	EGO	20
+20	PRE	10
+20	COM	5
+14/15	PD	3
+6/7	ED	2
+4	SPD	12
+15	REC	0
+40	END	0
+53	STUN	0
+
+Characteristic Rolls: STR: 13/21-, DEX: 13-, CON: 13-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 12", Lift: 400kg/100 ton
+
+Cost	Powers	END/Roll
+!4	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Limited Power: Looses powers if he doesn't get daily treatments.: -¼	1
+
+22	Elemental Control: X-Powers (27-pt reserve); Limited Power: Looses 
+	powers if he doesn't get daily treatments.: -¼
+a-42	9d6 Energy Blast; Range: 395; Versus: ED; Indirect: Any Location & 
+	Fires Away, +½; Variable Special f/x (Electricty, Ice or Plasma): +¼; 
+	Limited Power: Looses powers if he doesn't get daily treatments.: -¼	8
+b-50	9d6 Entangle (DEF 9); Range: 450; Entangle Damage: Entangle Takes 
+	Damage, +0; Special Effect: Cold; Limited Power: Looses powers if he 
+	doesn't get daily treatments.: -¼	9
+c-22	20" Flight (NC: 320"); Non-Combat Multiplier: ×16, +15; Non-Combat 
+	(MPH): 476; Limited Power: Looses powers if he doesn't get daily 
+	treatments.: -¼	4
+
+4	Regeneration (1 BODY/day); Regenerate: Standard, +0
+32	Shape Shift (Limited Group); Concentrate: ½ DCV, -¼; Reduced END: Zero 
+	& Persistent, +1	0
+23	+35 STR; Only in Hero ID: -¼; Limited Power: Looses powers if he 
+	doesn't get daily treatments.: -¼	3
+13	Life Support: Skrull military uniform; OIF: -½
+(7)	Need Not Breathe; OIF: -½
+(2)	Life Support: High Pressure/Vacuum; OIF: -½
+(2)	Life Support: High Radiation; OIF: -½
+(2)	Life Support: Intense Heat/Cold; OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Acting	13-
+3	Contortionist	13-
+3	Disguise	11-
+10	Eidetic Memory
+3	Interrogation	13-
+5	English (Native Accent); Literacy: Literate (if not standard), 1
+0	Skrullian (Native Accent); Literacy: Standard, 0
+4	+2 level w/powers
+3	Mimicry	11-
+3	Simulate Death
+2	Space Vehicles
+
+100+	Disadvantages
+15	Distinctive Features: Metal skin when using Colossus powers.; 
+	Concealability: Concealable, 10; Reaction: Always noticed & major 
+	reaction, +5
+15	Hunted: By various enemies of the Skrull Empire. (8-); Capabilities: As
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Hatred of enemies of the Skrull Empire. (Common, Strong)
+10	Reputation: Powerful alien menace. (8-, Extreme)
+5	Rivalry: with other Skrull military officers.; Situation: Professional,
+	5; Position: Equal, +0; Rival: NPC, +0
+10	2d6 Unluck
+15	Watched: Skrull high command. (14-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6; ECV: 7; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 15/0; ED/rED: 7/0
+
+Costs:	Char.:	119	Disad.:	85
+	Powers:	+ 251	Base:	+ 100
+			Exp.:	+ 185
+	Total:	= 370	Total:	= 370
+
+Real name: Commander Paibok
+Other known aliases: None
+Occupation: Warrior for the Skrull empire.
+Current group affiliation: Skrull military.
+Past group affiliations: Former ally of Lyja, Klaw, Huntara and Devos.
+Major enemies: Fantastic Four, Devos, Lyja.
+First appearance: Fantastic Four #358
+Origin:
+Description: Power-Skrull is an accomplished shapeshifter, like many
+Skrulls. His normal form is that of a large and muscular Skrull male
+standing 6'2'' tall and weighing 300 lbs. or 600 lbs. when in metal form.
+He normally has green eyes and skin, pointed ears and a furrowed chin. He
+usually wears only his blue and green Skrull military uniform which
+provides life support while he is in space and shapeshifts with him.
+
+History: Like his fellow officer in the Skrull military, the Super-Skrull,
+Paibok was bionically engineered to grant him a number of super powers.
+Although it was never mentioned who, if anyone, his powers are immitating,
+they seem close to certain members of the X-Men. Paibok was the Skrull
+that came up with the idea to kidnap Alicia Masters during the Secret Wars
+and replace her with a Skrull operative. This operative, Lyja, would be
+successful for several years.
+
+When fineally discovered, the Fantastic Four made their way to the asteroid
+where the real Alicia was being kept. Once there they faced Paibok
+(Fantastic Four #358).
+
+Paibok has confronted the Fantastic Four a number of times from then on. He
+has occasionally found allies like Devos, Huntara, Klaw, and Lyja, but
+these alliances never last, and he is ultimately loyal only to the Skrull
+empire.
+
+Powers: The Power-Skrull is a masterpiece of Skrull bionic engineering. He
+seems to have the ability to immitate the some of the powers of the X-Men
+Colossus, Havok, Iceman and Storm. He can turn into organic metal,
+increasing his armor and strength, fire plasma blasts from his hands, form
+ice bonds and shoot ice bolts, fly and shoot lightning. He only seems to
+be able to immitate two sets of power at any one time. Paibok's engineered
+powers require painful daily treatments to maintain or they fade away. He
+has the equipment on his ship to give himself these treatments.
+
+Like all Skrulls Paibok is a shapeshifter. He can change his appearance,
+but so far has limited himself to humanoids of about the same size. Like
+all Skrulls he has a photographic memory, can go into a death-like trance
+and heals quickly from damage and can slowly regrow limbs,
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - January, 2002

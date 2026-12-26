@@ -1,0 +1,141 @@
+Name: Evil Ernie
+
+Val	Char	Cost
+25	STR	15
+18	DEX	24
+30	CON	40
+25	BODY	30
+10	INT	0
+10	EGO	0
+25	PRE	15
+10	COM	0
+10	PD	5
+10	ED	4
+4	SPD	12
+11	REC	0
+60	END	0
+60	STUN	7
+
+Characteristic Rolls: STR: 14-, DEX: 13-, CON: 15-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 5", Lift: 800kg
+
+Cost	Powers	END/Roll
+30	Elemental Control (30-pt reserve); Special Effect: Death powers
+a-30	2d6 HKA (Total 3d6); Range: 0; Penetrating: +½; Reduced END: Zero, +½; 
+        Special Effect: Death powers	0
+b-30	1d6 Transform: Corpse into Zombie (Major, Single Object); Range: 0; 
+        Cumulative: +½; No Range: -½; Always On: -½; Reduced END: Zero & 
+        Persistent, +1; Area Effect (Radius): 1000" radius, +1; Increased Area: 
+        ×1000, +2½; Special Effect: Death powers	0
+c-69	8d6 Mind Control; Communication: Verbal, +0; No Range: -½; Always On: -
+        ½; Limited Power: Only vs dead: -½; Incantation: Instant Power, -¼; 
+        Reduced END: Zero & Persistent, +1; Area Effect (Radius): 8000" radius, 
+        +1; Increased Area: ×1000, +2½; Special Effect: Death powers	0
+60	Damage Reduction (Physical, 75% Resistant)
+30	Damage Reduction (Energy, 50% Resistant)
+11	Regeneration (2 BODY/hour); Regenerate: Standard, +0
+25	Power Defense (20 pts); Hardened: ×1, ¼
+10	Mental Defense (12 pts); Add to Total
+5	Damage Resistance (5 PD/5 ED)
+5	Lack of Weakness (-5 to Roll)
+22	Life Support
+(10)	Need Not Breathe
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: High Radiation
+(3)	Immune to Disease
+(3)	Immune to Aging
+
+Cost	Skills, Talents, Perks	Roll
+3	Combat Driving	13-
+10	+2 level w/Hand to Hand
+3	Simulate Death
+
+100+	Disadvantages
+10	Public Identity: Ernie Fairchild
+20	Reputation: Undead Psychopath (14-, Extreme)
+25	Psych. Lim.: Exists only to kill (Very Common, Total)
+15	Psych. Lim.: Devoted to Lady Death (Common, Strong)
+15	Psych. Lim.: Protective of "friends" (Common, Strong)
+15	Psych. Lim.: Vengeful (Common, Strong)
+25	Distinctive Features: Desiccated corpse with glowing eyes; 
+        Concealability: Not Concealable, 15; Reaction: Extreme, +10
+20	Susceptibility: Head shots (3d6 STUN/Instant); Condition: Common, +10
+20	Vulnerability: Fire (2× STUN); Attack: Common, +10
+20	Vulnerability: Fire (2× BODY); Attack: Common, +10
+25	Hunted: U. S. Army (11-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: Dr. Price (11-); Capabilities: Less Powerful, 5; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 12; Phases: 3, 6, 9, 12
+PD/rPD: 10/5; ED/rED: 10/5
+
+Costs:	Char.:	152	Disad.:	220
+	Powers:	+ 343	Base:	+ 100
+	Total:	= 495	Total:	= 320
+
+
+Background/Personality:  To all appearances, Ernie Fairchild was the only 
+child of a  pair of loving parents.  Appearances can be deceiving.  Ernie's 
+parents were harsh  and would strike him given the slightest provocation.  When 
+Ernie failed to respond  favorably to their "kindness", his parents took him 
+to a renown psychologist, Dr.  Leonard Price, for an experimental dream 
+therapy treatment.  Ernie was sedated and  his subconcious mind was allowed 
+to wander.  While under the probe, he met Lady  Death, a stunningly attractive 
+personification of a primal concept, who awakened t he murderous spirit inside 
+Ernie by declaring that she was the only one that truly  loved him, and she'd 
+love him for ever if he'd only kill people.  When Ernie awoke,  he appeared 
+to be cured, and he and his happy parents left for home.  Appearances  can be 
+deceiving.  Ernie's parents were dead by the next sunrise.  After killing 
+his parents, Ernie systematically went down the block and killed another 35 
+people.  Twelve more died while trying to apprehend him.  Ernie was declared to 
+be insane,  and was thrown into an asylum to rot.  Years later, Dr. Mary Young 
+developed a  new dream probe, which was intended to destroy the anti social 
+tendencies in its  patients.  Ernie Fairchild was deemed to be the perfect 
+test subject and, over the  objections of Dr. Price, he once again was in the 
+presence of Lady Death, who imbued him with some of her power.  To the outside 
+world, it appeared that the Neurotech dream probe exploded, killing Ernie.  
+Appearances can be deceiving.  Ernie soon rose from the dead, and began 
+slaughtering the Asylum's guards, who also soon rose from the dead.  In an 
+effort to win the love of Lady Death, Ernie began to slaughter the residents 
+of the town, expanding his undead army.  He was eventually slain by Dr. Price 
+and Dr. Young, who together stole an experimental Army cannon, which they 
+used to blow Ernie to bits.  But Ernie may rise again.
+
+Powers/Tactics:  Ernie had two powers granted to him by Lady Death.  He has 
+become a killing machine, capable of slaying humans with a single blow.  Once 
+slain, the victims come under the influence of his second power.  Anyone 
+slain near Ernie will become an undead zombie, under Ernie's control.  Ernie 
+does not need to slay the victim for them to be subject to this power.  As 
+a by-product of being dead, Ernie can also withstand massive amounts of 
+damage with little to no effect.  Ernie has no real tactics.  His usual 
+method of combat is to go hand to hand with his victims and use the slain 
+as warriors to increase the upcoming carnage.  He will use guns if 
+available.  As Ernie becomes more experienced, his tactics will also 
+improve.  He'll begin to conduct ambushes and use his ghouls in a more 
+militaristic fashion.
+
+Identifying Quote:  Dead onez, friendz.
+
+Appearance:  Ernie is a 6' tall male corpse.  In life, he had black hair 
+and pale white skin.  In undeath, most of his flesh has vanished, leaving 
+only a skeleton, although he still retains his hair.  Inside his ribcage 
+is a glowing green mass of necromantic energy.  His eyes have no pupils.  
+His costume consists of a black leather jacket, blue jeans, boots, and a 
+yellow smiley face button which offers Ernie advice when needed.
+
+Writer's Notes:  This write up represents Ernie during the "Youth Gone 
+Wild" mini series.  Since then, Ernie has suffered from 'power creep' as 
+he's conquered the eastern half of the US and has gained the ability to 
+actually speak in coherant sentences.  He has also been seen slaughtering 
+super heroes, movie monsters, and  every thing else thrown at him.  (This 
+is also known as the Fonzie phenomenon.)  Ernie has no real ranged powers, 
+so heroes with a ranged attack and a good sense of tactics should be able 
+to down him fairly easily.  The rest will have problems though.  I couldn't 
+identify the device which killed Ernie, so I declared it to be an incindeary 
+rocket for purposes of the write up.  Ernie's vulnerability to head wounds 
+is represented as a Suceptability rather than a vunerability due to his 
+defenses.  His ghoul slaves (stats not provided) also take this damage when 
+Ernie is struck in the head.  Enjoy.

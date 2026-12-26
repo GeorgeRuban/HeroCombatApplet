@@ -1,0 +1,98 @@
+Name: Supergirl (Kara Zor-El)
+
+Val	Char	Cost
+145 	STR 	135 
+ 47 	DEX 	121 
+ 56 	CON	 92 
+ 27 	BODY	 34 
+ 35 	INT	 25 
+ 25 	EGO	 30 
+ 33 	PRE	 23 
+ 30 	COM	 10 
+ 95 	PD	 66 
+ 95 	ED	 84 
+ 10 	SPD	 43 
+ 40 	REC	  - 
+112 	END	  - 
+128 	STUN	  - 
+
+Characteristic Rolls: STR: 38-, DEX: 18-, CON: 19-, INT: 16-, EGO: 14-, PER: 16-
+Run: 6", Swim: 2", Jump: 29", Lift: 12800 kton
+
+Cost	Powers	END/Roll
+150 	Multipower 
+ 12-m	8d6 RKA, 1/2 End [6] No KB (Heat Vision) 
+ 15-M	11d6 Energy Blast, AOE Line (10 Hex) x2 KB 1/2 End KB Only (-1) 
+  
+200 	80" Flight 1/2 End [7] 
+ 38 	x16,000c FTL 
+ 93 	Full Resistant Pd & Ed 
+ 70 	Full Hardened Resistant Pd & Ed 
+ 20 	Targeting Sense Hearing 
+ 30 	+10 to Perception Rolls 
+  5 	IR 
+  5 	UV 
+ 15 	x100,000 Microscope Vision 
+  3 	Ultrasonic Hearing 
+ 45 	x32,000 Telescope Vision 
+ 10 	High Range Radio Hearing 
+ 20 	N-Ray Vision   
+ 36 	1/2 End Str [7] 
+ 30 	Full Life Support 
+ 25 	20pts Hardened Flash Def 
+  5 	Lack of Weakness 
+ 12 	10pts Hardened Flash Def (vs Hearing group) 
+
+Cost	Skills, Talents, Perks	Roll
+ 10 	Eidetic Memory 
+  3 	Inventor 15-
+  3	Paramedic 15- 
+  3 	Scientist 
+  1 	Science: Biology 11- 
+  1 	Science: Genetics 11- 
+  1 	Science: Biochem 11- 
+  1 	Science: Biophysics 11- 
+  1 	Science: Mechanical Engineering 11- 
+  1 	Science: Electrical Engineering 11- 
+  3 	Mechanics 11-
+  3	Electronics 11-   
+ 30 	3 Overall levels 
+ 
+Flight Ring 
+ 75 	20" Flight, x16 Non-combat, Fully Invisible, 0 End, IIF Concentrate 
+	(0 DCV) Max Speed=100"/seg (-1/4) 
+  8 	Hyper Radio listen&tranmit, Distress Signal Only (-1) IIF 
+ 
+Telepathic Earplugs 
+ 4 	Mind Link, Set Group (Legion), IIF, Max Range=8" (-1) 
+
+100+	Disadvantages
+ 20 	CVK 
+ 20 	Red Sun 
+ 20 	Kryptonite 
+
+ 
+OCV: 16; DCV: 16; ECV: 8 Mental Def.: 0; Phases: 2, 3, 4, 5, 7, 8, 9, 10, 11, 12
+PD/rPD: 95/93; ED/rED: 95/93  
+
+Costs:	Char.:	663   	Disad.:	60
+	Powers:	+ 987  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 1650 	Total:	= 1650
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+See Rokk, Imra or Garth for notes on equipment. Kara keeps the equipment 
+around, even though half of it is useless to her because 1) she doesn't know 
+she is in a Champions game and 2) in case somebody does find a way to remove 
+some or all of her powers, its good to have a back-up and 3) she can always 
+loan them to someone else more needy than herself.
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

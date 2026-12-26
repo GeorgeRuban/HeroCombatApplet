@@ -1,0 +1,78 @@
+Name: Klaw
+
+Val	Char	Cost
+38 	STR 	28 
+23 	DEX 	39 
+38 	CON 	56 
+15 	BODY 	10 
+13 	INT	 3 
+14 	EGO	 8 
+20 	PRE 	10 
+ 6 	COM 	-2 
+30 	PD 	22 
+30 	ED 	22 
+ 5 	SPD 	17 
+16 	REC	 - 
+76 	END	 - 
+53 	STUN	 - 
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 15-, INT: 12-, EGO: 12-, PER: 12-
+Run: 7", Swim: 2", Jump: 8", Lift: 4850.5kg
+
+Cost	Powers	END/Roll
+ 15 	15pts Flash Def (visual) 
+ 15 	15pts Flash Def (hearing) 
+ 29 	Full Life Support: Pressure Life Support is not vs Low Pressure (-1/2) 
+ 12 	15pts Mental Def 
+120 	3/4 Physical & Energy Resistant Damage Reduction 
+ 15 	15/15 resistant pd/ed 
+  2 	+1" Running = 7" 
+
+175 	30/30 Forcewall, hardened, 0 End, Can be Passed Through (-1/2) 
+ 25 	8d8 energy absorption into any 1 sonic power, Only vs Sonic 
+	attacks (-1) 
+  7 	2d6 Physical absorption into stun, Only to Heal (-1/2) 
+  8 	Regen: 1 body/round, not in total silence (-1/4) 
+
+180 	Multipower: Sonic 
+ 18-u 	24d6 Energy Blast, 0 End 
+ 22-m 	5d6 Flash vs Hearing, AOE Radius, x2^6 radius, 0 End 
+ 18-u 	10d6 AVLD vs Hearing Flash Def, AOE hex, 0 End 
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Scientist
+  1	Physics 11- 
+  1	Metallurgy 11- 
+  1	Sonics 11- 
+  3 	Inventor 12- 
+
+100+	Disadvantages
+ 20 	Distinctive Features: Not concealable, Always noticed (No nose, red 
+	skin, Sonic Amplifier for hand) 
+ 15 	Phys Lim: Dormant when Body <= 5 (Infrequent, Fully) 
+  5 	Psych: Hates Black Panther (unc, mod) 
+ 25 	Psych: Addled (VC, tot) 
+ 30 	Susceptability to Vibranium (unc, 3d6/segment) 
+ 30 	Susceptability to Darkness vs Hearing Group (unc, 3d6/segment) 
+658 	Flat Bonus   
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 30/15; ED/rED: 30/15  
+
+Costs:	Char.:	213   	Disad.:	783
+	Powers:	+ 670  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 883  	Total:	= 883
+
+Background: 
+
+To pass through Klaw's forcewall takes gentle pressure. Characters must spend 
+1 round slowing pressing to get through. I decided to skip his ability to 
+create solid sound creatures, since he seems to have stopped using it about a 
+decade ago. When last seen he was suffering a lot of mental damage due to 
+Secret Wars (so am I!), he might get better.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

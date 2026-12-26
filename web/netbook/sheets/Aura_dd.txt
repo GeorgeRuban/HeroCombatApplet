@@ -1,0 +1,85 @@
+Name: Aura
+
+Val	Char	Cost
+10 	STR	 - 
+18 	DEX 	24 
+18 	CON 	16 
+13 	BODY	 6 
+13	INT	 3 
+11	EGO	 2 
+18	PRE	 8 
+24	COM	 9 
+ 4 	PD 	 2 
+ 8 	ED	 4 
+ 4 	SPD 	12 
+ 6 	REC	 - 
+50 	END	 7 
+35 	STUN	 8 
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100 kg
+
+Cost	Powers	END/Roll
+50 	Heat Energy MP 
+u-5 	10d6 Energy Blast: Heat 
+u-5 	10 PD/ED force wall 
+u-3 	3d6 NND heat (Heat LS) cone effect no range 
+  
+ 2 	LS: Need not excrete 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Immunity to Alcohol (metabolized too quickly to affect her) 
+ 5 	+1 DCV defensive training 
+ 9 	+3 with MP (often kept in DCV as well, since she can't wear a protective suit: her skin must be exposed to use her power) 
+ 6 	PS: Model 16- (PRE based) 
+ 5 	Well Off 
+24	Protectors Package
+	(8)  HRRH IIF collar (if playing early adventures, add a 15- Burnout)
+	     (High Range Radio Hearing? Presumably Radio Listen and Transmit?)
+	(3)  Federal Police Powers
+	(1)  Passport
+	(2)  Contact: Phillip Reinhardt, government liason/leader 11-
+	(2)  Contact: President Brian O'Brien 11-
+	(5)  Contribution to the USS Jefferson, the Protectors' base
+	(2)  AK: Washington DC 11-
+	(1)  Familiarity: Team tactics and maneuvers
+
+100+	Disadvantages
+15 	Secret ID: Morgan DuBay 
+20 	DNPC: Husband and daughter, Normal, 8- each (good for angst at home) 
+ -	Susceptibility: takes 1d6/hour that she doesn't eat a large meal 
+ 5 	Reputation: As DuBay, famous model 8- 
+ 5 	Reputation: As Aura, is teen idol 8- 
+10 	Protective of Arc 
+20 	(Normal Characteristic Maxima 
+55	Protectors Package
+        (25)  Hunted: Minions of the Great Question (11-); Capabilities: More
+              Powerful, 15; Non-combat Influence: Extensive, +5; Geographical
+              Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+        (15)  Watched: U. S. Government (14-); Capabilities: More Powerful, 
+              15; Non-combat Influence: Extensive, +5; Geographical Area: 
+              Unlimited, -0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+        (15)  Reputation: Public fully aware or no-kill clause (14-)
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 14/10; ED/rED: 18/10  
+
+Costs:	Char.:	101   	Disad.:	130
+	Powers:	+ 117	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 218	Total:	= 218
+
+Background: "In the early 1980's, one magazine described Morgan DuBay as "the 
+woman who has it all." Married to a rising young attorney and the mother of 
+an infant daughter, she was also one of the most successful models in America.
+Yet she quit her career at its height, for reasons never made public. One 
+reason was that she inexplicably found herself possessed with the supranormal 
+ability to generate colorful waves of force. Using this ability, she assumed 
+the role of the costumed vigilante, Aura." - Protectors Handbook
+
+
+Writer's Notes:  No package deal bonus was taken, since I feel those should 
+only be for Heroic level characters.
+
+===============================================================================
+Character write-up by by Dave Van Domelen (dvandom@magnus.acs.ohio-state.edu)

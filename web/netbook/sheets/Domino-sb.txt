@@ -1,0 +1,78 @@
+Name: Domino
+
+Val	Char	Cost
+18 	STR	 8 
+26 	DEX	48 
+18 	CON 	16 
+15 	BODY 	10 
+23 	INT 	13 
+20 	EGO 	20 
+20 	PRE 	10 
+20 	COM	 5 
+ 8 	PD	 4 
+ 8 	ED	 4 
+ 6 	SPD 	24 
+ 8 	REC	 - 
+36 	END	 - 
+33 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 14-, EGO: 13-, PER: 14-
+Run: 7", Swim: 2", Jump: 4", Lift: 303 kg
+
+Cost	Powers	END/Roll
+  2 	+1" running = 7" 
+
+ 6 	3/3 Armor, OIF 
+30 	2d6 Armor Piercing RKA, Autofire (5 shots), !4 clips/30ch each, OAF 
+        No KB Beam "Big Gun" 
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Acting 14-
+ 3	Bribery 14-
+ 3	Conversation 14-
+ 3 	High Society 14-
+ 3	Interrogation 14-
+ 3	Persuation 14-
+ 3	Seduction 14-
+ 3	Streetwise 14- 
+ 3	Bugging 14- 
+ 3	Concealment 14- 
+ 3	Criminology 14- 
+ 3	Cryptography 14- 
+ 3	Paramedic 14- 
+ 3	Security Systems 14- 
+ 3	Tactics 14- 
+ 3	Breakfall 14- 
+ 3	Climbing 14- 
+ 3	Lockpicking 14- 
+ 3	Stealth 14- 
+ 7	Shadowing, 13-     
+ 4 	Block +2 / +2 block, abort 
+ 4 	Disarm -1 / +1 disarm, +10 Str 
+ 4 	Dodge - / +5 abort 
+ 4 	Punch +0 / +2 strike +2d6 = 7 1/2d6 
+ 5 	Spin Kick -2 / +1 strike +4d6 = 9 1/2d6 
+ 5 	Choke Hold -2 / +0 grab, 2d6 NND 
+ 8 	2 Martial Damage Classes (already added in)   
+20 	2 Overall Skill levels 
+16 	2 Combat Skill levels   
+15 	3d6 Luck 
+
+OCV: 9; DCV: 9; ECV: 7; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 11/3; ED/rED: 11/3
+
+Costs:	Char.:	162   	Disad.:	
+	Powers:	+ 187	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 349	Total:	= 
+
+Background: Sorry, no disads for this one. She started life as yet another 
+Liefield (sp?) character with a gun and an attitude but no origin, no 
+motivation, no obvious character traits. Under the care of more competent 
+writers she may recover from this, but presently we just don't know enough 
+about her to try to pin down her disads. 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

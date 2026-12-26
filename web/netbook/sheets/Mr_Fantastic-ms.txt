@@ -1,0 +1,162 @@
+Name: Mr. Fantastic
+
+Val	Char	Cost
+15	STR	5
+21	DEX	33
+23	CON	26
+15	BODY	10
+40	INT	30
+18	EGO	16
+23	PRE	13
+12	COM	1
+25	PD	22
+20	ED	15
+5	SPD	19
+8	REC	0
+46	END	0
+35	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 14-, INT: 17-, EGO: 13-, PER: 17-
+Run: 6/12", Swim: 2", Jump: 3/12", Lift: 200kg
+
+Cost	Powers	END/Roll
+30	EC: Elastic Body (30-pt reserve)
+a-12	+40 STR; Doesn't Affect Figured: -½; Reduced END: Zero, +½; Only to Grab 
+        & Hold: -1	0
+b-30	Damage Reduction (Physical, 75% Resistant)
+c-20	Desolidification; Reduced END: Zero, +½; Cannot Move through Solid 
+        Objects: -½	0
+d-67	Stretching (8", NC: 512"); Non-Combat Multiplier: ×64, +25; Reduced END: 
+        Zero, +½	0
+37	Shape Shift (Any); Reduced END: Half, +¼	1
+9	Superleap (+9", 12", NC: 24"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 33	2
+17	Damage Resistance (25 PD/10 ED)
+20	Knockback Resistance (-10")
+7	Instant Change; Clothes: Any Set, 10; OIF: Costume: -½
+8	Running (+6", 12", NC: 24"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 22; Linked: -½	2
+93	Variable Power Pool (75-pt Pool); Control Cost: 37; OAF: Gadgets: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Absolute Time Sense
+3	AK: New York	17-
+3	Bureaucratics	14-
+3	Combat Piloting	13-
+11	Computer Programming	21-
+6	CON: Dept of Defense; Usefulness: Incredibly, +3	12-
+6	CON: STAR Labs; Usefulness: Incredibly, +3	12-
+4	CON: Lexcorp; Usefulness: Extremely, +2	11-
+5	Cramming
+3	Criminology	17-
+3	Cryptography	17-
+3	Deduction	17-
+11	Demolitions	15-
+5	Disguise	12-
+10	Eidetic Memory
+32	Elastic-body Fighting Style
+        (20)	+5 DC for Martial Attacks
+        (4)	Martial Dodge (OCV --, DCV +5
+        (5)	Defensive Strike (OCV +1, DCV +3, 8d6)
+        (3)	Martial Grab (OCV -1, DCV -1, STR 50)
+15	Electronics	17-
+3	Forensic Medicine	17-
+4	German (Native Accent); Literacy: Standard, 0
+3	High Society	14-
+15	Inventor	23-
+3	KS: Geography	17-
+3	KS: World Politics	17-
+6	KS: Scientific Community	15-
+4	KS: Supervillains	13-
+4	KS: Space Exploration	13-
+3	Lightning Calculator
+5	Luck (1d6)
+15	Mechanics	17-
+10	Money (Wealthy)
+15	Navigation	17-
+3	Oratory	14-
+2	PERK: Local Police Powers
+1	PERK: Int. Driver's License
+1	PERK: Passport
+1	PERK: Weapon Permit
+11	Security Systems	21-
+68	Scientist
+        (3)	Scientist
+        (3)	Aeronautics	18-
+        (4)	Archaeology	14-
+        (3)	Architecture	13-
+        (2)	Astrophysics	17-
+        (2)	Astronomy	17-
+        (3)	Biology	13-
+        (2)	Chemistry	17-
+        (5)	Computer Science	20-
+        (2)	Cybernetics	17-
+        (2)	Dimensional Physics	17-
+        (6)	Electronics Engineering	21-
+        (2)	Exobiology	17-
+        (1)	Genetics	11-
+        (2)	Mathematics	17-
+        (5)	Mechanical Engineering	20-
+        (3)	Metallurgy	13-
+        (4)	Physics	19-
+        (2)	Psychology	12-
+        (2)	Robotics	17-
+        (5)	Subatomic Physics	15-
+        (5)	Vehicle Engineer	20-
+3	Systems Operation	17-
+3	Survival	11-
+3	Speed Reading
+2	TF: Air Vehicles
+2	TF: Ground Vehicles
+2	TF: Space Vehicles
+2	TF: Water Vehicles
+20	Weaponsmith; Weapon Category: Slugthrowers; Additional Weapon Category: 
+        Energy Weapons, +1	19-
+2	WF: Small Arms
+1	WF: Rocket Launchers
+60	Base: 300
+30	+3 level w/Overall Level
+6	+3 level w/Stretching
+
+100+	Disadvantages
+30	HUN: Dr. Doom (14-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+5	HUN:  (8-); Capabilities: Less Powerful, 5; Non-combat Influence: None, 
+        +0; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: 
+        Harsh, 0
+5	PHY: Elastic Body (Infrequently, Slightly)
+20	PSY: Code Against Killing (Common, Total)
+15	In Love with Susan (Common, Strong)
+15	PSY: Love of Science (Common, Strong)
+10	P-ID: Reed Richards
+15	REP: World's smartest Man (14-)
+10	RIV: Dr. Doom; Situation: Professional, 5; Position: Superior, +5; 
+        Rival: NPC, +0
+5	1d6 Unluck
+40	VUL: Sonics (2× STUN and BODY); Attack: Common, +10
+10	WAT: Dept. of Defense (11-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+5	WAT: Scientific Community (8-); Capabilities: Less Powerful, 5; Non-        
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+600	Hero Bonus
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 25/25; ED/rED: 20/10
+
+Costs:	Char.:	190	Disad.:	785
+	Powers:	+ 792	Base:	+ 100
+			Exp.:	+ 97
+	Total:	= 982	Total:	= 982
+
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

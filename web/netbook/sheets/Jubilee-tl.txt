@@ -1,0 +1,101 @@
+Name: Jubilee
+
+Val	Char	Cost
+10	STR	0
+22	DEX	36
+19	CON	18
+12	BODY	4
+13	INT	3
+11	EGO	2
+15	PRE	5
+14	COM	2
+14	PD	12
+16	ED	12
+5	SPD	18
+9	REC	6
+48	END	5
+33	STUN	6
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6/7", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+2	Running (+1", 7", NC: 14"); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): 4	1
+60	Multipower (60-pt reserve)
+u-6	12d6 Energy Blast; Range: 300; Versus: ED	6
+u-6	9d6 Energy Blast; Range: 280; Versus: ED; Reduced END: Half, +¼	2
+u-6	6d6 Flash (Normal Sight); Range: 300	6
+u-6	6d6 Energy Blast; Range: 300; Versus: ED; No Normal Defense (Mental 
+	Def): +1	6
+u-4	Change Environment (Light) (16" rad.); Effect: Fixed, +0; Reduced END: 
+	Zero, +½	0
+u-4	3d6 Transform - fry electronics (Major, Single Object); Range: 0; 
+	Reduced END: Half, +¼; No Range: -½	2
+u-5	7d6 Energy Blast; Range: 0; Versus: ED; Explosion (Extended Area 
+	+0"/DC): +½; Personal Immunity: +¼; No Range: -½	6
+3	Flash Defense (Sight, 5 pts); OIF: Sunglasses: -½
+
+Cost	Skills, Talents, Perks	Roll
+5	Luck (1d6)
+10	+2 level w/DCV
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Strike (OCV +0, DCV +2, 4d6)
+2	Knowledge Skill: Rollerskating	11-
+2	Knowledge Skill: Video games	11-
+3	Area Knowledge: Southern California Malls	12-
+1	Knowledge Skill: X-Men tactics	8-
+1	Professional Skill: Doodling	8-
+2	Undetermined Skill	11-
+2	Undetermined Skill	11-
+2	Undetermined Skill	11-
+2	Undetermined Skill	11-
+2	Undetermined Skill	11-
+
+100+	Disadvantages
+20	Devoted to Wolverine (Very Common, Strong)
+10	Attitude (Common, Moderate)
+20	Code Against Killing (Common, Total)
+5	Afraid of reaching her full potential, does't wat responsibility 
+	(Uncommon, Moderate)
+10	Minor (Frequently, Slightly)
+5	Powers flare uncontrollably when extremely angered (Infrequently, 
+	Slightly)
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 14/0; ED/rED: 16/0
+
+Costs:	Char.:	129	Disad.:	70
+	Powers:	+ 148	Base:	+ 100
+			Exp.:	+ 107
+	Total:	= 277	Total:	= 277
+
+Background: Jubilation Lee first manifested her powers when being chased by 
+police after shoplifting at a local mall with a friend.  She was rescued from 
+Sentinels by the X-Men and has been with them ever since.  She's spunky and 
+sassy, but she also hides a scared teenager exposed to a world much tougher 
+than others see.  Alot of her strength comes from having strong role-models, 
+like Wolverine, close at hand.  One time she blew up an entire building 
+(probably unconsciously pushed the explosive EB due to her phys lim) when she 
+thought he'd been killed.  Recently she has left the X-Men to join Banshee and 
+Generation X in hopes of bringing her powers under better control.  She's 
+recently come to realize the responsibility she has now that she is no longer 
+a junior member of the X-Men, but a full member of Generation X.
+
+This write-up reflects Jubilee at the time of Generation X #24.
+
+Identifying Quote:  I gotcher 'splendid' right here!
+
+Powers/Tactics:  Jubilee's powers are pyrokinetic in origin.  Note that while 
+she has the capability of throwing up to 60 Active Points of power around,
+she will generally not use more than 40 or so then it might in any way harm 
+someone seriously (that's what her psych lim means).
+
+Writer's Notes:  Jubilee has a few more points than the other Generation X 
+members due to her time with the X-Men.
+
+===========================================================
+Hero System writeup by Tim Larson (spock@courtave.net)
+
+

@@ -1,0 +1,154 @@
+Name: Fixer II
+
+Val	Char	Cost
+10	STR	0
+14	DEX	12
+12	CON	4
+10	BODY	0
+23	INT	13
+14	EGO	8
+13	PRE	3
+10	COM	0
+5	PD	3
+5	ED	3
+4	SPD	16
+4	REC	0
+24	END	0
+21	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 11-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+5	Elemental Control: Human Rocket (7-pt reserve); OIF: -½
+a-5	Armor (5 PD/5 ED); OIF: -½
+b-35	20" Flight (NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	60; Reduced END: Zero, +½; OIF: -½	0
+
+100	Tech pack. (75-pt Pool); Control Cost: 37; OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Bugging	14-
+3	Computer Programming	14-
+3	Cryptography	14-
+7	Electronics	13-
+3	Inventor	14-
+3	Lockpicking	12-
+3	Science: Metallurgy	14-
+3	Science: Physics	14-
+3	Science: Robotics	14-
+3	Science: Subatomic Physics	14-
+3	Streetwise	12-
+3	Tactics	14-
+1	Other Air Vehicles
+2	Small Arms
+
+100+	Disadvantages
+10	Distinctive Features: Bald guy in tech suit.; Concealability: Easily, 
+	5; Reaction: Always noticed & major reaction, +5
+15	Hunted: by various enemies. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Psych. Lim.: Pretty much amoral. (Uncommon, Moderate)
+15	Psych. Lim.: Scientific curiosity. (Common, Strong)
+15	Psych. Lim.: Has to be tinkering with something at all times. (Very 
+	Common, Moderate)
+15	Psych. Lim.: Arrogant (Common, Strong)
+15	Psych. Lim.: Thrill seeker. (Common, Strong)
+10	Public Identity: Paul Norbert Ebersol.
+10	Reputation: Criminal inventor. (11-)
+5	Rivalry: with other super smart people.; Situation: Professional, 5; 
+	Position: Equal, +0; Rival: NPC, +0
+10	2d6 Unluck
+15	Watched: by the C.S.A. (14-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 10/5; ED/rED: 10/5
+
+Costs:	Char.:	62	Disad.:	140
+	Powers:	+ 188	Base:	+ 100
+			Exp.:	+ 10
+	Total:	= 250	Total:	= 250
+
+Real name: Paul Norbert Ebersol
+Other known aliases: Techno, Mister Fix. He has impersonated Ogre.
+Occupation: Government agent. Former hero and criminal inventor.
+Current group affiliation: Redeemers
+Past group affiliations: Thunderbolts, Hydra, Masters of Evil IV, partner
+to Mentallo.
+Major enemies: Hydra, Masters of Evil VI, Thunderbolts, S.H.I.E.L.D.,
+Avengers.
+First appearance: Strange Tales #141
+Origin: Thunderbolts Flashback #1
+Description: Paul is an average looking man standing 5'8'' tall and
+weighing 160 lbs. He has brown eyes and no hair except a small beard.
+
+Explanation of the conversion: Fixer II is probably best played by someone
+who is very familiar with Champions rules so they can use the VPP to full
+effect. To reconfigure his VPP he should use his Inventor skill.
+
+History: Paul Norbert Ebersol was a child prodigy with such great
+mechanical aptitude that he took apart and repaired an alarm clock at age
+3. By 10, he had built a small electric automobile; by 13, a relatively
+complex robotic arm, both from readily available spare parts. Dropping out
+of high school due to lack of interest, Ebersol was fired from a number of
+jobs because of his air of superiority and unorthodox approach to simple
+tasks. Seeking a challenge, he turned to the planning and execution of
+technologically assisted crimes. He found that such activities not only
+stimulated his intellect, but provided him with new raw materials to
+create even more advanced technological devices (mentioned in Thunderbolts
+Flashback #1).
+
+As the Fixer II he joined forces with the mutant mentalist Mentallo in
+attempting to take over a S.H.I.E.L.D. base in New York, but was defeated
+by Nick Fury (Strange Tales #142). He became chief of Hydra Science
+Division (Daredevil #121).
+
+The Fixer II attempted to steal Iron Man's Silver Centurion armor for it's
+technology on the west coast Avengers compound, but was defeated by Iron
+Man and Ka-zar (Iron Man #202).
+
+The Fixer II joined the Masters of Evil IV under Baron Zemo II in taking
+over the Avengers mansion (Avengers #273-274). He was captured and sent to
+prison, but escaped with Yellowjacket II. Although he made romantic
+advances twards her, she rejected him. He battled her and the Black Knight
+V (Solo Avengers #12).
+
+When most of Earth's heroes, including the Avengers and Fantastic Four,
+seemingly died battling Onslaught, Ebersol joined forces with Baron Zemo.
+To gain the trust of the populace, the villains led the world to believe
+they were new heroes known as the Thunderbolts. During a battle with the
+Elements of Doom, Techno was cut down. However, his consciousness
+downloaded into his tech pack and survived, and he re-emerged in a robotic
+body of his own design.
+
+Zemo's deception ultimately failed. But while his teammates chose to become
+legitimate heroes, Techno remained a villain. When the Thunderbolts
+created a base at Mt. Charteris, he stole in and subdued its caretaker,
+Ogre. He then assumed Ogre's identity and presented himself as such to the
+Thunderbolts.
+
+Techno was eventually killed by the assassin Scourge IX, but before he died
+Techno was able to revive the dead form of Thunderbolts team member Jolt
+II. He then reappeared in human form and going by the named the Fixer II
+again as a member of the Redeemers (Thunderbolts #49). When confronting
+the Thunderbolts they learned that the Fixer II had no memories of his
+time as a robotic lifeform (Thunderbolts #50).
+
+Note: Ebersol is in no way connected to the first Fixer, who was Rosco
+Sweeney, a crooked fight promoter who was responsible for the death of
+Daredevil's father.
+
+Powers: Ebersol is a normal human being with an almost superhuman
+intellect, with talents in electronics and a number of sciences. He wears
+a tech pack and costume which protects him from harm and allows him to
+fly. This pack can be reconfigured at his mental command to make almost
+any device he can imagine, and he can imagine quite a lot! For a while
+Fixer II existed in a robotic body of his own design which he could
+reconfigure at will.
+
+                    Character created by Marvel Comics.
+Conversion to Champions rules by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - November, 2001

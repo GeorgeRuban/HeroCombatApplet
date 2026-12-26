@@ -1,0 +1,123 @@
+                          Leonardo for Champions
+
+Real name: Leonardo
+Other known aliases: Leo
+Occupation: Hero and adventurer
+Current group affiliation: Teenage Mutant Ninja Turtles
+Past group affiliations:
+Major enemies: Shredder, the Foot.
+First appearance: Teenage Mutant Ninja Turtles #1
+Origin:
+Description: Leonardo is a short green reptilian humanoid with a striking
+turtle-like appearance. He is hairless, and only has 2 fingers and a thumb
+on each hand, and 2 toes on each foot.
+
+Characteristics
+
+15     STR      5
+18     DEX     24
+17     CON     14
+17     BODY    14
+13     INT      3
+14     EGO      8
+18     PRE      8
+ 8     COM     -1
+ 8     PD       5
+ 8     ED       5
+ 4     SPD     12
+ 8     REC      4
+34     END      0
+34     STUN     0
+Characteristics Cost: 101
+
+Powers, Skills and Equipment
+
+ 3     4/4 Damage Resistance,"Shell",14- Activation(-1/2)     
+20     4D6 Luck     
+ 5     Acrobatics 14-     
+ 4     AK: History of Japan 13-,(INT based)     
+ 3     AK: City Sewers 12-,(INT based)     
+ 3     Climbing 13-     
+ 3     12- Combat Sense     
+ 5     Defense Maneuver     
+ 5     Def Strike     
+ 3     Disguise 11-     
+ 3     13- Fast Draw     
+20     13- Find Weakness,Desc: with Daisho.     
+ 4     Killing Strike     
+ 4     KS: History of War 13-,(INT based)     
+ 3     KS: Ninjitsu 12-,(INT based)     
+24     3 Levels,all combat     
+ 3     Lockpicking 13-     
+ 4     Martial Escape     
+ 4     M Strike     
+ 4     Nerve Strike     
+ 3     Stealth 13-     
+ 3     Tactics 12-     
+ 3     Tracking 12-     
+ 2     WF,Common Melee     
+ 1     Weapon Groups,Swords/Blades     
+10     1D6+1 HKA,"Daisho",vs physical defense,OAF(-1)     2
+Powers Cost: 149
+
+Disadvantages
+
+Base Points: 100
+ 5     DNPC,"April and others.",normal,useful skills,appear 8-
+20     Distinctive,"Humanoid turtle.",not concealable,major
+15     Hunted,"by Shredder and the Foot.",as powerful,harsh,appear
+        11-
+20     Hunted,"Weirdness magnet.",as powerful,non-combat influence,
+        mild,appear 14-
+20     Normal Stats
+ 5     Psych Lim,"Serious about his leadership role.",uncommon,
+        moderate
+10     Psych Lim,"Must help innocents.",uncommon,strong
+15     Psych Lim,"Perfectionist",very common,moderate
+15     Psych Lim,"Honorable",common,strong
+ 5     Rep,"Crime fighter.",occur 8-
+10     Vuln,"To cold.",uncommon,x2 stun
+10     Watched,"Splinter",more powerful,non-combat influence,mild,
+        appear 11-
+Disadvantages Total: 150
+
+Experience Spent: 0
+Total Points: 250
+
+History: Leonardo was one of four baby turtles who were found by the rat
+known as Splinter. He discovered them in the sewers, crawling in a glowing
+ooze. This ooze was a mutagen which cause the turtles and rat's mutation
+into a semi-human form.
+
+Splinter was the former pet of one of the finest ninjas in the world, and
+remembering what he saw his master practicing, he taught the four turtles
+to become ninjas. Splinter named the four turtles after artists from an
+old book on renaissance art he had found. Leonardo was named after artist
+Leonardo daVinci.
+
+Leonardo is the unofficial leader of the turtles. He is the most mature and
+the most enlightened of the four. His studies include Zen and other forms
+of mind-resolving techniques. Leo has the closest relationship with
+Splinter. He is just like the sensei was at his age. He is true to his
+studies and stays focused on the task at hand. Although Leonardo is very
+level-headed, being a teenager, he will sometimes say what he doesn't
+mean. It may appear to some that he and Raphael do not get along. On the
+contrary, the two are very close. The two disagree a lot, but still love
+each other very much. Being the oldest, Leonardo feels he has to keep the
+team in order when Splinter is not around. This causes tension between him
+and free-spirited Raphael. All in all, the turtles could not manage very
+well without Leonardo. He is what keeps the family ties tightly knotted.
+
+Powers: Leonardo is a turtle mutated into a semi-human form by a mutagen,
+and essentially is human in most respects, except for his green color, odd
+body shape and the presence of his shell, which covers his front and back,
+leaving only his head, arms and legs exposed. He is a highly trained hand
+to hand combatant, has many skills in Ninjitsu and almost always carries
+his Daisho swords.
+
+                    Character created by Mirage Comics.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                      Last Updated - September, 2002
+
+
+

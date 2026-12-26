@@ -1,0 +1,53 @@
+Name: Tiger
+
+Val	Char	Cost
+20 	STR 	10
+23 	DEX 	39
+15 	CON 	10
+10 	BOD 	 -
+13 	INT 	 3
+11 	EGO 	 2
+18 	PRE 	 8
+10 	COM 	 -
+ 8 	PD  	 4
+ 8 	ED  	 4
+ 5 	SPD 	17
+ 7 	REC 	 -
+30 	END 	 -
+28 	STN 	 -
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 7", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+ 2 	+1" Running
+
+Cost	Skills, Talents, Perks	Roll
+ 5 	Jab     +1 / +3  Strike      =   6d6
+ 5 	Kick    -2 / +1  Strike +4d6 =  10d6
+ 4 	Dodge    - / +5  Abort
+ 4 	Escape  +0 / +0  +15 Str vs Grab = 45 Str
+ 3 	M Throw +0 / +1  Strike      =   6d6 + v/5
+ 8 	2 Damage Classes
+ 9 	Breakfall, Climbing, Stealth 14-
+
+16 	2 Combat levels
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	97   	Disad.: 
+	Powers:	+  56  	Base:	+ 153 (follower)
+	Total:	= 153  	Total:	= 153
+
+Background: Judomaster's sidekick
+
+Note:  I haven't seen enough of these guys (Judomaster and Tiger) to guess at
+their disads, but I thought they were interesting enough to be written up.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit,
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
+
+

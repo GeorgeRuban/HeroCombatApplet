@@ -1,0 +1,132 @@
+Name: Nefarius
+
+Val	Char	Cost
+60/65	STR	50
+25	DEX	45
+28	CON	36
+17	BODY	14
+10	INT	0
+20	EGO	20
+8/23	PRE	-2
+8	COM	-1
+19/20	PD	7
+19/20	ED	13
+6	SPD	25
+18	REC	0
+56	END	0
+61	STUN	0
+
+Characteristic Rolls: STR: 21/22-, DEX: 14-, CON: 15-, INT: 11-, EGO: 13-, PER: 11-
+Run: 6/30", Swim: 2", Jump: 13/29", Lift: 100 ton/200 ton
+
+Cost	Powers	END/Roll
+7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Always On: -½; Reduced END: Zero & Persistent, +1	0
+30	Life Support
+5	Mental Defense (9 pts); Add to Total
+10	+15 PRE; Limited Power: Negative uses only.: -½
+
+15	Elemental Control: Ionic energy body. (15-pt reserve)
+a-21	Armor (12 PD/12 ED)
+b-36	12d6 Energy Blast; Range: 300; Versus: ED; Beam Attack: -¼	6
+
+48	Multipower (48-pt reserve)
+u-5	Running (+24", 30", NC: 60"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 107; Multipower: Fixed Slot	6
+u-4	Superleap (+16", 29", NC: 1856"); Non-Combat Multiplier: ×64, +25; 
+	Non-Combat (MPH): 2,286; Multipower: Fixed Slot	3
+
+Cost	Skills, Talents, Perks	Roll
+3	Acting	14-
+3	Interrogation	14-
+3	Martial Throw (OCV +0, DCV +1, 13d6+v/5)
+5	Offensive Strike (OCV -2, DCV +1, 17d6)
+3	Streetwise	14-
+3	Takedown (OCV +1, DCV +1, 13d6)
+
+100+	Disadvantages
+10	Distinctive Features: Big, muscular and ugly.; Concealability: 
+	Concealable, 10; Reaction: Noticed and Recognizable, +0
+15	Hunted: By authorities. (11-); Capabilities: Less Powerful, 5; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Big and heavy. (Infrequently, Slightly)
+10	Psych. Lim.: Thinks of himself as invulnerable. (Uncommon, Strong)
+15	Psych. Lim.: Revenge driven (Common, Strong)
+20	Psych. Lim.: Easily duped (Very Common, Strong)
+10	Public Identity: Lloyd Bloch
+15	Reputation: Villainous powerhouse. (11-, Extreme)
+10	2d6 Unluck
+10	Vulnerability: Double effect from find weakness. (2× Effect); Attack: 
+	Uncommon, +5
+
+OCV: 8; DCV: 8; ECV: 7; Mental Def.: 9; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 32/12; ED/rED: 32/12
+
+Costs:	Char.:	207	Disad.:	120
+	Powers:	+ 201	Base:	+ 100
+			Exp.:	+ 188
+	Total:	= 408	Total:	= 408
+
+
+''What kind of moron do you take me for?! Now my dear, tell me which bone
+you'd like broken first - or I'll make sure it's your neck!'' - Nefarius
+in Avengers Unplugged #1 - October 1995
+
+Real name: Lloyd Bloch
+Other known aliases: Moonstone
+Occupation: Professional criminal, former subversive.
+Current group affiliation: None at time of death.
+Past group affiliations: Agent of The Secret Empire II.
+Major enemies: Moonstone II, Quasar III, Captain America, Count Nefaria.
+First appearance: Captain America and The Falcon #169
+Origin: Captain America #379 (as Nefarius)
+Description: Lloyd is an unattractive, musclebound powerhouse who is 6'5''
+tall and weighs 410 lbs. He has blonde hair and blue eyes.
+
+Explanation of the conversion: The Density Increase represends his
+extreemly heavy musclebound body, the Life Support is based on
+demonstrated ability to not need to breath when fighting Quasar III.
+
+History: Lloyd Bloch served as an agent of the
+Secret Empire II in an attempt to discredit Captain America. He was
+defeated by Captain America (Captain America and The Falcon #169-175).
+
+Later Dr. Karla Sofen was assigned to evaluate him, and she hyptnotized him
+into giving her the Moonstone power and she became Moonstone II
+(Incredible Hulk #229).
+
+Lloyd was institutionalized for years where he met a
+fellow patient who had worked for Count Nefaria, and claimed to have
+recovered the process used to give the Count his power. Lloyd volunteered
+to be his test subject and it was successful. Lloyd, now calling himself
+Nefarius, made his way to the courthouse where Moonstone II was on trial
+for her criminal acts. He kidnapped her and intended to kill her, but
+Moonstone II was able to distract him until Quasar III and Captain America
+were able to follow him. Nefarius was eventually laid low by a twin blast
+of Moonstone II's energy beams directly in both ears. Nefarius and
+Moonstone II were taken to the Vault, a prison for super criminals
+(Captain America #379).
+
+Once Nefarius was there he broke free and attacked Moonstone II. Hercules,
+Giant-Man and Vision II managed to defeat Nefarius after a fierce battle,
+and Black Widow convinced Moonstone II to surrender and return to custody
+peacefully lest she face further charges (Avengers Unplugged #1).
+
+Nefarius was killed by Count Nefaria when Nefaria returned from the dead as
+an ionic vampire, however since ionic beings have a habit of returning
+from the dead it isn't believed that the last has been seen of Nefarius
+(Iron Man Annual '99).
+
+Powers: Lloyd was granted powers similar to Count Nefaria, whose powers
+were augmeted versions of Power Man's, the Living Laser's and the
+Whirlwind's powers. He is superhumanly strong and resistant to damage, can
+shoot lasers out of his eyes, and run as speeds over 100 miles per hour.
+He usually travels by leaping similar to the way the Hulk does. Unlike
+many ionic powered beings Nefarius hasn't displayed the ability to fly,
+probably because he is rather new to his abilities.
+
+                    Character created by Marvel Comics.
+   Conversion to Champions rules by Mathew R. Ignash - mignash@rust.net.
+                       Last Updated - October, 2001

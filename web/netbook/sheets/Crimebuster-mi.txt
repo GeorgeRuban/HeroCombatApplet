@@ -1,0 +1,132 @@
+Name: Crimebuster
+
+Val	Char	Cost
+10/40	STR	0
+10	DEX	0
+20	CON	20
+10/13	BODY	0
+10	INT	0
+5	EGO	-10
+10/23	PRE	0
+10	COM	0
+3/6	PD	1
+4/7	ED	0
+4	SPD	20
+8	REC	4
+40	END	0
+25/28	STUN	0
+
+Characteristic Rolls: STR: 11/17-, DEX: 11-, CON: 13-, INT: 11-, EGO: 10-, PER: 11-
+Run: 6/15", Swim: 2", Jump: 8", Lift: 100kg/6400kg
+
+Cost	Powers	END/Roll
+15	Elemental Control: Tank powers. (15-pt reserve)
+ a-15	Armor (10 PD/10 ED)
+ b-10	Density Increase-3 (×8 mass); Mass: 0 kg/0.00 lbs; Extra PD: +3; Extra 
+	ED: +3; Extra STR: +15; Knockback: -3"; Add to Characteristics: Yes; 
+	Always On: -½; Reduced END: Zero & Persistent, +1	0
+ c-10	Growth-3 (×8 mass, ×2 height); Mass: 0 kg/0.00 lbs; Height: 0 cm/0"; 
+	Extra STR: 15; Knockback Reduction: -3; Extra BODY: 3; Extra STUN: 3; 
+	DCV Penalty: -2; PER Penalty: +2; Add to Characteristics: Yes; Always 
+	On: -½; Reduced END: Zero & Persistent, +1	0
+ d-34	Running (+9", 15", NC: 240"); Non-Combat Multiplier: ×16, +15; Non-
+	Combat (MPH): 214; Limited Power: Has turn mode.: -¼; Reduced END: 
+	Half, +¼	1
+
+21	Life Support
+ (10)	Need Not Breathe
+ (5)	Doesn't Eat, Excrete or Sleep
+ (3)	Life Support: Intense Heat/Cold
+ (3)	Immune to Disease
+
+50	Multipower: Weapons systems. (50-pt reserve)
+ u-3	Change Environment: Light flares. (250" rad.); Effect: Fixed, +0; 
+	Multipower: Fixed Slot; Charges: 3, -½; Continuing Charges: 1 Minute, 
+	-3 lev	0
+ u-5	5d6 Energy Blast: Flame Thrower; Range: 250; Versus: ED; Multipower: 
+	Fixed Slot; Area Effect (Any Area): 3 hexes, +1; Charges: 16, +0     0
+ u-3	6d6 Energy Blast: Grenade launcher.; Range: 225; Versus: ED; Multipower: 
+	Fixed Slot; Charges: 8, -½; Explosion (Extended Area +0"/DC): +½     0
+ u-4	3d6 RKA: Machine gun.; Range: 225; Versus: PD; Multipower: Fixed Slot; 
+	Charges: 16, +0	0
+
+9	+13 PRE; Affects Figured: No; Limited Power: Negative uses only.: -½
+5	Radio Listen and Transmit
+10	Tracking Scent
+
+Cost	Skills, Talents, Perks	Roll
+3	Criminology	11-
+3	Deduction	11-
+3	Forensic Medicine	11-
+3	Interrogation	14-
+2	Knowledge Skill: Law enforcement	11-
+2	Local Police Powers
+3	Navigation	11-
+2	Professional Skill: Policeman	11-
+
+100+	Disadvantages
+15	Berserk: When confused. (11-, 14-, Berserk); Circumstances: Common, +10
+25	Distinctive Features: Big black robot vehicle.; Concealability: Not 
+	Concealable, 15; Reaction: Extreme, +10
+20	Normal Characteristic Maxima
+5	Phys. Lim.: No fine manipulation. (Infrequently, Slightly)
+15	Phys. Lim.: Vulnerable to being turned off. (Infrequently, Fully)
+15	Phys. Lim.: Big and heavy. (Frequently, Greatly)
+15	Psych. Lim.: Clueless crimefighter. (Common, Strong)
+20	Psych. Lim.: Hunts criminals relentlessly. (Common, Total)
+10	Public Identity: Crimebuster Deluxe
+10	Reputation: Crime fighter. (11-)
+
+OCV: 3; DCV: 3 / 1; ECV: 2; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 16/10; ED/rED: 17/10
+
+Costs:	Char.:	35	Disad.:	150
+	Powers:	+ 215	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+''This is Crimebuster 00719. My assignment, apprehend three missing robots,
+plus any criminal element involved. Warning! My standard armorment
+includes 17 conventional offensive weapons. Your shapes and mobility have
+triggered my suspecious persons program. Please identify yourselves.
+Movement during interrogation is not advisable... Headquarters fails to
+confirm check. Highest probability is that you are criminals. I have
+signaled police. They will retrieve you on their 4am shift. Do not move
+until then. While waiting you may enjoy a brief musical interlude.'' -
+You'd better do what Crimebuster says!
+
+Real name: Crimebuster 00719
+Other known aliases: Overgrown garbage disposal, No-bot.
+Occupation: Rogue law enforcement officer.
+Current group affiliation: None
+Past group affiliations: Member of unnamed law enforcement organization.
+Major enemies: Criminals of the world, small furry animals, suspecious
+looking inanimate objects, etc.
+First appearance: Heartbeeps
+Origin: Heartbeeps
+Description: Crimebuster is a large tank-like robot vehicle with dark black
+paint and law enforcement insignia on the sides. He has a searchlight and
+spinning red police light on his turret.
+
+Explanation of the conversion: The stats for Crimebuster 00719 can be used
+as the basis for all Crimebuster Deluxe models. It makes an excellent
+comic relief villain if played in character in most superheroic campaigns,
+and well as a possible ally.
+
+History: Crimebuster 00719 was receiving service for an irrational love of
+violently enforcing the law at a high priced robotics repair facility. He
+overheard some servicemen being ordered to retrieve three robots and
+Crimebuster 00719 took those orders to heart. He started a reign of terror
+in law enforcement across the countryside searching for those robots.
+Although he was captured and his circuits washed, Crimebuster 00719 seems
+to relapse into his madness with frightening ease. He enjoys singing
+America the Beautiful as he travels and blowing up small furry animals.
+
+Powers: Crimebuster 00719 is a deluxe model Crimebuster unit. He has a
+number of offensive capabilities. This includes machine guns, a grenade
+launcher, and a flame thrower. He can travel on the land and over water
+and is heavily armored. He can launch flares and is equiped with a
+searchlight.
+
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - November, 2001

@@ -1,0 +1,118 @@
+Name: Quicksand
+
+Val	Char	Cost
+54/59	STR	44
+28	DEX	54
+39	CON	58
+17	BODY	14
+15	INT	5
+10	EGO	0
+23	PRE	13
+12	COM	1
+28/29	PD	17
+22/23	ED	14
+4	SPD	2
+19	REC	0
+78	END	0
+64	STUN	0
+
+Characteristic Rolls: STR: 20/21-, DEX: 15-, CON: 17-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6/20", Swim: 2", Jump: 12", Lift: 43½ ton/87 ton
+
+Cost	Powers	END/Roll
+!7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+        ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+        Always On: -½; Reduced END: Zero & Persistent, +1	0
+12	Elemental Control: Sandshifting (12-pt reserve)
+a-18	Armor (11 PD/9 ED)
+b-14	Desolidification; Cannot Move through Solid Objects: -½; Limited Power: 
+        Only to pass through openings.: -½	4
+c-18	Shape Shift (Limited Group); Reduced END: Zero, +½	0
+d-13	Stretching (4", NC: 8); Non-Combat Multiplier: ×2, +0; Reduced END: 
+        Half, +¼	1
+16	Life Support
+(10)	Need Not Breathe
+(3)	Life Support: High Radiation
+(3)	Immune to Disease
+124	Multipower: Sand attacks. (124-pt reserve)
+u-8	11d6 Energy Blast; Range: 0; Versus: PD; Multipower: Fixed Slot; No 
+        Range: -½; Reduced END: Half, +¼; Area Effect (Cone): 14" long, +1	5
+u-1	Hand-To-Hand Attack: Hammer fists. (2d6, Total 13½d6); Range: 0; 
+        Multipower: Fixed Slot	1
+u-4	Hand-To-Hand Attack (6d6, Total 9½d6); Range: 0; Multipower: Fixed 
+        Slot; No Range: -½; Area Effect (Radius): 5" radius, +1; Personal 
+        Immunity: +¼; Reduced END: Half, +¼; Continuous: +1	3
+35	Running (+14", 20", NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 42; Reduced END: Half, +¼	2
+
+Cost	Skills, Talents, Perks	Roll
+3	Martial Grab (OCV -1, DCV -1, STR 69)
+4	Crush (OCV +0, DCV +0, 15½d6)
+3	Science: Nuclear Physics	12-
+4	Shove (OCV +0, DCV +0, STR 74)
+
+100+	Disadvantages
+25	Distinctive Features: Large woman made of sand.; Concealability: Not 
+        Concealable, 15; Reaction: Extreme, +10
+20	Hunted: By authorities. (11-); Capabilities: As Powerful, 10; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+        Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Casual killer. (Common, Strong)
+15	Psych. Lim.: Greedy (Common, Strong)
+5	Reputation: Powerful villain. (8-)
+20	Susceptibility: Heat attacks transform her into glass. (3d6 
+        STUN/Instant); Condition: Common, +10
+
+OCV: 9; DCV: 9; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 40/11; ED/rED: 32/9
+
+Costs:	Char.:	222	Disad.:	100
+	Powers:	+ 284	Base:	+ 100
+			Exp.:	+ 306
+	Total:	= 506	Total:	= 506
+
+
+Real name:  Unrevealed
+Other known aliases:  None
+Occupation:  Professional criminal.
+Current group affiliation:  None  
+Past group affiliations:  Former partner of Mongoose
+ and Sandstorm.  Former member of Masters Of Evil VI.
+Major enemies: Thor, Thunderbolts, Nova 
+First appearance:  Mighty Thor #392
+Origin:  Unrevealed
+Description:  Quicksand is a humanoid female composed 
+ of living sand. She is 6'8'' tall and weighs 500 
+ lbs.
+    
+Explanation of the conversion: The characteristics for Quicksand were
+arrived at by creating stats for her in the MSH RPG and and using the
+Champions Plus rules from Adventurers Club magazine to convert them.
+
+History: As a former scientist, the woman known as Quicksand obtained her
+powers as a result of a nuclear accident and altered her atomic structure.
+Quicksand attempted to destroy a nuclear power plant as revenge for
+accident which caused her to mutate into Quicksand and first battled Thor
+(Mighty Thor 392-393). She allied with Mongoose after he demonstrated
+device which could temporarily transform her back into human form (Mighty
+Thor #402). She was aboard cruise ship to Femzonia and battled Anaconda
+(Captain America #388-389) and was among superhuman women who fought
+Captain America and Paladin (Captain America #390). She fought along side
+the villain Sandstorm against Spider-Man and the Sandman (Web Of
+Spider-Man #107-108). She was approached by Crimson Cowl III and recruited
+into the Masters Of Evil VI, but was defeated by the Thunderbolts. After
+that she attempted a robbery in New York, but was defeated by Nova, when
+his powers flaired up and one blast from Nova turned Quicksand into solid
+glass (Nova III #4).
+
+Powers: Quicksand is composed of a malleable sand-like substance which can
+be hardened, dispersed, or shaped according to her will. She is
+superhumanly powerful. She can bend and extend her body or portions of it
+and can also create a sandstorm against her enemies.
+
+
+---------------------------------------------------------------------------
+
+                    Character created by Marvel Comics.
+            Page setup by Mathew R. Ignash - mignash@rust.net.
+                         Last Updated - July, 2000

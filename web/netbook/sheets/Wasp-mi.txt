@@ -1,0 +1,149 @@
+Name: Wasp
+
+Val	Char	Cost
+8	STR	-2
+18	DEX	24
+13	CON	6
+10	BODY	0
+13	INT	3
+13	EGO	6
+18	PRE	8
+18	COM	4
+8	PD	6
+8	ED	5
+4	SPD	12
+6	REC	2
+26	END	0
+21	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+22	Elemental Control: Wasp powers. (22-pt reserve)
+a-18	7d6 Energy Blast: Wasp sting.; Range: 220; Versus: ED; Beam Attack: -¼; 
+	Reduced END: Half, +¼	1
+b-78	Shrinking-5 (DCV +10, Height 0 cm/0"); Mass: 0 kg/0.00 lbs; 
+	Knockback Increase: 15; PER Bonus: -10; Reduced END: Zero & 
+	Persistent, +1	0
+c-11	18" Flight (NC: 36"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	54; Linked (to Shrinking): -½; Limited Power: Restrainable: -½; Reduced 
+	END: Half, +¼	2
+8	Armor: Protective costume. (4 PD/4 ED); OIF: -½
+2	Radio Listen and Transmit: Avengers ID card.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Bureaucratics	13-
+3	Federal/National Police Powers
+1	Spanish (Basic Conv.); Literacy: Standard, 0
+4	+2 level w/Wasp stings.
+15	Money (Filthy Rich)
+3	Persuasion	13-
+3	Professional Skill: Fashion designer.	13-
+1	Seduction	8-
+3	Tactics	12-
+1	Other Air Vehicles
+
+100+	Disadvantages
+15	DNPC: Various charities and social causes. (Incompetent, 8-); Skills: 
+	Normal, +0
+10	Distinctive Features: Pixie-like hero ID.; Concealability: Easily, 5; 
+	Reaction: Always noticed & major reaction, +5
+20	Hunted: by various enemies. (11-); Capabilities: As Powerful, 10; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Must wear a new outfit every day! (Common, Moderate)
+15	Psych. Lim.: Plays at being an airhead rich girl. (Very Common, 
+	Moderate)
+15	Psych. Lim.: In love with Hank Pym. (Common, Strong)
+10	Public Identity: Janet Van Dyne
+15	Reputation: Superhero rich girl. (11-, Extreme)
+10	2d6 Unluck
+10	Watched: by the press and social piers. (14-); Capabilities: Less 
+	Powerful, 5; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6 / 16; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/4; ED/rED: 12/4
+
+Costs:	Char.:	74	Disad.:	150
+	Powers:	+ 176	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+"I like to feel I'm dangerous in my own winsome way." - Wasp in Spectacular
+Spiderman #106
+
+Real name: Janet Van Dyne
+Other known aliases: Janet Pym
+Occupation: Hero, socialite and fashion designer.
+Current group affiliation: Avengers (founder and co-leader).
+Past group affiliations: Secret Wars Heroes, Queen's Vengeance.
+Major enemies: Ultron, formerly the Whirlwind and Yellowjacket II.
+First appearance: Tales To Astonish #44
+Origin:
+Description: Janet is a petite 5'4'' woman weighing 110 lbs. She has auburn
+hair and blue eyes.
+
+
+Explanation of the conversion: For this 250 point version of the Wasp I
+scaled back her shrinking for point purposes. She rarely goes down any
+smaller in the comic books. I also ignored her little used ability to
+communicate with insects, since it hasn't been used in decades.
+
+History: Janet Van Dyne is the daughter of world-renowned scientist Vernon
+Van Dyne. When an alien brought to Earth during one of her father's
+experiments murdered the elder Van Dyne, Janet contacted his colleague,
+Henry Pym. She told Pym of her resolve to bring her father's killer to
+justice, and said she wanted to devote her life to combating criminals.
+Pym revealed his secret identity as Ant-Man, and Janet became his
+crime-fighting partner after undergoing conversion into a superhumanly
+powerful being. Pym implanted insect cells at her shoulder blades,
+enabling her to grow wings, and taught her how to use the Pym particles to
+shrink to insect size.
+
+When she, Hank, Thor, Iron Man and the Hulk shared an adventure, Hank
+suggested that they remain together as a team, which Jan dubbed the
+Avengers (Avengers #1).
+
+In her persona as the Wasp, Jan has been a member of the Avengers for long
+stretches at a time. The Wasp served a lengthy term as Avengers leader
+through a long and difficult time, an experience that confirmed Jan's
+well-deserved place among the world's mightiest heroes.
+
+Wasp was among the number of heroes who were transported to the Battleworld
+of the Beyonder.
+
+Wasp was present when Rita DeMara used her talent of
+engineering to steal a copy of the Yellowjacket suit from the Avengers
+Mansion via remote control. She clashed with Rita as Yellowjacket II when
+she caught Rita modifying the Yellowjacket costume for herself. The Wasp
+defeated her easily when Rita collapsed in hysteria the first time she
+tried shrinking (Avengers #264).
+
+Wasp was among the members of the Avengers who were
+captured by Morgan Le Fay and mind controlled into becoming her personal
+guard, the Queen's Vengeance (Avengers III #2-3).
+
+Jan has ridden an emotional roller-coaster with Hank over the years. She
+loved Hank and finally married him, but his instability eventually caused
+their marriage to dissolve. After much time, they have since remarried.
+
+Trivia: In the alternate future depicted in What If II #114 Jan married and
+had a son with Fantastic Four member the Human Torch II and named him
+Matthew Storm. This son became the hero known as Firefly, having the
+shrinking power of his mother and the flame powers of his father.
+
+Trivia: In the alternate future depicted in the M2 comic line Jan and Hank
+are depicted as the parents of a set of twins, who became the villains Red
+Queen and Big Man.
+
+Powers: As the Wasp, Janet can shrink down in size. She can fly when in
+shrunken form. In either full sized or shrunken form she can fire an
+energy blast from her hands. Originally she needed used external devices
+to shrink or fire her stings, but they are now innate powers.
+
+                    Character created by Marvel Comics.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                       Last Updated - January, 2002

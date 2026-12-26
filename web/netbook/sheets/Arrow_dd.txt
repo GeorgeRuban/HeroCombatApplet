@@ -1,0 +1,97 @@
+Name: Arrow
+
+Val	Char	Cost
+20 	STR 	10 
+20 	DEX 	30 
+18 	CON 	16 
+15 	BOD 	10 
+13 	INT	 3 
+14 	EGO	 8 
+18 	PRE	 8 
+10 	COM	 - 
+ 6 	PD	 2 
+ 5 	ED	 1 
+ 4 	SPD 	10 
+ 8 	REC	 8 
+36 	END	 - 
+40 	STN	 6 
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll
+
+12 	Bow MP: OAF longbow or crossbow, must choose slot before mission (-1/2) 
+u-1 	1d6 HKA usable at range, invisible to hearing, 16 ch "Longbow" 
+u-1 	1d6 RKA AP, invisible to hearing, 16 ch "Crossbow pistol" 
+  
+10 	+5 PD/ED armor, leather costume OIF 
+
+Cost	Skills, Talents, Perks	Roll
+12 	+4 with any bow or crossbow 
+10 	+2 with all ranged combat 
+16 	+8 OCV for countering placed-shot penalties with bows 
+ 4 	+2 range levels with bows 
+23 	Commando Training Martial Arts, usable with knives/fists
+	Martial Strike 6d6
+	Offensive Strike 8d6
+	Dodge +5 DCV
+	Martial Block
+	Choke Hold 2d6 NND 
+  
+ 3 	PS: Military 12-
+ 3	Tactics 12- 
+ 3 	Acrobatics 13-
+ 3	Breakfall 13- 
+ 3 	Combat Driving 13-
+ 3	Concealment 12- 
+ 3 	Shadowing 11-
+ 3	Stealth 13- 
+ 3 	Streetwise 13-
+ 3	Survival 11- 
+ 3 	Climbing 13-
+ 3	Tracking 12- 
+ 7 	Weaponsmith projectile weapons 13- (specialty in Bows and Crossbows) 
+
+100+	Disadvantages
+15	Secret ID: Rick Parker 
+20 	Hunted: Minions of Great Question 8- 
+13 	Watched: US Government (evaluation on if he should be allowed in the 
+	Protectors) 11- 
+15 	Psych: No Reluctance to Kill (although he's trying to cut down, as he 
+	wants to join the Protectors) 
+10 	Psych: Idealist, yet cynical as well (see below) 
+10 	Psych: Distrust of the government 
+10 	Psych: Love of the Hunt 
+10 	Reputation: Hero Who Kills, 8- extreme 
+20 	Normal CHA Maxima 
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 11/5; ED/rED: 10/5
+
+Costs:	Char.:	112  	Disad.:	113
+	Powers:	+ 132	Base:	+ 100
+			Exp.:	+ 19
+	Total:	= 244	Total:	= 244
+
+Background: "As a young man growing up in Texas, Rick Parker was an avid 
+hunter. His weapon of choice was the bow and arrow -- feeling that this 
+represented the greatest challenge and gave the prey the fairest chance. 
+Following a stint with the military, Rick was recruited into one of the 
+intelligence branches of the US Government [perhaps the Kill Corps - Dave] 
+and assigned to duty in a small, struggling Latin American country caught in 
+the throes of civil war. While there, he bore helpless witness to the 
+massacre of an entire village by the modernized forces loyal to that 
+country's government. He also learned the country was being funded by US 
+government dollars. Sickened by what he learned Rick resigned and was 
+inspired to use his own skills to fight for justice. Again turning to the 
+bow, he adapted [sic] the identity of The Arrow -- and this time became a 
+hunter of men." - Protectors Handbook.
+
+Because of licensing of toys for the Protectors, Arrow's longbow was replaced 
+by an easier-to-market crossbow pistol in later issues. Assume he keeps both 
+handy and uses whichever he feels suits the mission better.
+
+
+===============================================================================
+Character write-up by by Dave Van Domelen (dvandom@magnus.acs.ohio-state.edu)

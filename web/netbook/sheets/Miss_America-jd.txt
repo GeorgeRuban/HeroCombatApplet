@@ -1,0 +1,93 @@
+Name: Miss America
+
+Val	Char	Cost
+45	STR	35
+13	DEX	9
+25	CON	30
+14	BODY	8
+23	INT	13
+18	EGO	16
+18	PRE	8
+18	COM	4
+15	PD	6
+15	ED	10
+5	SPD	27
+14	REC	0
+50	END	0
+50	STUN	0
+
+Characteristic Rolls: STR: 18-, DEX: 12-, CON: 14-, INT: 14-, EGO: 13-, PER: 14-
+Run: 6", Swim: 2", Jump: 9/39", Lift: 12½ ton
+
+Cost	Powers	END/Roll
+30	Superleap (+30", 39", NC: 78"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 112	6
+20	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 37	2
+20	N-Ray Vision (as X-Ray vision)
+3	Life Support: High Radiation
+5	Damage Resistance (5 PD/5 ED)
+
+Cost	Skills, Talents, Perks	Roll
+2	Nuclear Physics	11-
+3	Systems Operation	14-
+2	Professional Skill: Nuclear Lab Technician	11-
+
+100+	Disadvantages
+20	Superpatriot (Common, Total)
+15	Secret Identity - Madeline Joyce (Madeline Joyce Frank)
+10	Hunted by Isbisa (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Enjoys fighting (Common, Moderate)
+10	Reputation (in the Marvel world, she was the "Big" World War II era 
+	super heroine) (11-)
+
+OCV: 4; DCV: 4; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 15/5; ED/rED: 15/5
+
+Costs:	Char.:	166	Disad.:	65
+	Powers:	+ 85	Base:	+ 100
+			Exp.:	+ 86
+	Total:	= 251	Total:	= 251
+
+Height: 172cm (5'8"), Weight: 59kg (130 lbs), Sex: Female
+
+Appearance: Red stretch fabric, with a red blouse and skirt on top, and red 
+boots. She had a blue cape, blue belt, and a red, white, and blue shield 
+symbol on her chest (similar to Captain America's steel shield). She also 
+wore a sort of partial red cap on her head. 
+
+Background: One night during the early 1940's, Madeline Joyce, niece of a 
+millionaire who was financing unknown electrical experiments in a converted 
+lighthouse on the Eastern coast, visited that lighthouse in the middle of a 
+large, violent thunderstorm. While inside, she was caught in an electrical 
+discharge form the equipment that was caused by the outside storm. Instead of 
+being instantly killed, Joyce miraculously survived the charge, but lay in a 
+coma for a week afterwards. She recovered and found out that the jolt of 
+electricity had somehow released her latent mutant ability to negate gravity 
+and thereby fly as well as somehow increasing her physical vitality.
+
+She decided to join the homefront effort of WWII and fight for liberty and 
+justice. She put together a costume and dubbed herself Miss America. Miss 
+America had gained limited fame in the United States as a spy-smasher when 
+she met fellow hero Robert Frank, the Whizzer, while battling a Nazi spy ring 
+that had hijacked a railroad in New York. They were working together on that 
+case when Captain America's sidekick Bucky Barnes called on them to join the 
+Liberty Legion and help the Invaders out of a tough situation. They became 
+members of the Liberty Legion and the Invaders and, after the war, joined the 
+All-Winners Squad.
+
+Powers: Flight (see note), x-ray vision, the "strength of a thousand men," 
+and the "wisdom of the ages." 
+
+Flight note: Madeline Joyce has the ability to psionically negate the effect 
+of gravity around her persons allowing herself to float into the air. In 
+coordination with planned jumps, she could simulate the power of flight. 
+
+First Appearance: Marvel Mystery Comics #49 (Timely) 
+
+=======================================================
+Hero System writeup by John Desmarais (john.desmarais@attglobal.net)
+
+

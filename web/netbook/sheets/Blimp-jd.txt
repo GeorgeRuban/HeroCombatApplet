@@ -1,0 +1,62 @@
+Name: Blimp
+
+Val	Char	Cost
+8	STR	-2
+8	DEX	-6
+15	CON	10
+15	BODY	10
+8	INT	-2
+8	EGO	-4
+8	PRE	-2
+8	COM	-1
+10	PD	8
+10	ED	7
+3	SPD	12
+5	REC	0
+30	END	0
+27	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 11-, CON: 12-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+!2	1" Flight (NC: 2"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 2	1
+ 	Note: A strong tailwind can help push him forward while a headwind 
+        might reduce his speed greatly (or even push him backwards). Also, he 
+        is effectively weightless while flying, much as any other flying hero 
+        would be.
+
+Cost	Skills, Talents, Perks	Roll
+2	Professional Skill: Resteraunter	11-
+1	Bureaucratics	8-
+5	Base - "Herman's Diner": 25
+2	Professional Skill: Short Order Cook	11-
+
+100+	Disadvantages
+5	Phys: Fat (Infrequently, Slightly)
+15	Secret Identity
+20	Psych: Code Against Killing (Common, Total)
+
+OCV: 3; DCV: 3; ECV: 3; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 10/0; ED/rED: 10/0
+
+Costs:	Char.:	30	Disad.:	40
+	Powers:	+ 12	Base:	+ 100
+	Total:	= 42	Total:	= 140
+
+Background: The son of Freedom Brigade member Captain Swift, the Blimp 
+inherited the captain's ability to fly, but not his speed (Captain Swift 
+looks like the Flash without a chest symbol or any of the lightning bolt 
+bands for a belt or around the arms). "With a strong headwind, about all I 
+can manage to do is hover !" He owns Herman's Diner. 
+
+Height: 160cm (5'3"), Weight: 150kg (330 lbs), Sex: Male, Age: 22
+Appearance: He wears a green skintight outfit. The costume covers his head 
+but not his face. He also has things sticking out of the head-covering to 
+make his head look more like a blimp. His chest symbol is a picture of a 
+blimp. He's quite fat. 
+
+=======================================
+Champions adaptation by John Desmarais <john.desmarais@attglobal.net>
+for no good reason.

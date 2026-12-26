@@ -1,0 +1,65 @@
+Name: Mr. Hyde (Calvin Zabo)
+
+Val	Char	Cost
+ 55 	STR 	40 
+ 23 	DEX 	39 
+ 53 	CON 	86 
+ 20 	BODY 	20 
+ 13 	INT 	 3 
+ 20 	EGO 	20 
+ 25 	PRE 	15 
+  8 	COM 	-1 
+ 20 	PD	 9 
+ 20 	ED	 9 
+  5 	SPD 	17 
+ 30 	REC 	18 
+106 	END	 - 
+ 72 	STUN	 - 
+
+Characteristic Rolls: STR: 20-, DEX: 14-, CON: 20-, INT: 12-, EGO: 13-, PER: 12-
+Run: 9", Swim: 2", Jump: 10", Lift: 50 ton
+
+Cost	Powers	END/Roll
+ 7 	1 level Density Increase, Always On 
+10 	10/10 resistant pd/ed 
+60 	1/2 Physical & Energy Damage Reduction 
+14 	1/2 End Cost Str [3] 
+ 8 	Regeneration: 1 Body/minute 
+30 	+8d6 Hand Attack, 1/2 End [1] 
+ 6 	+3" Running 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Paramedic 12- 
+ 3 	Scientist 
+ 4 	Sciences: Chemistry, Hormones, Biochemistry, Neurology 11- 
+25 	5 Hand to Hand levels 
+
+100+	Disadvantages
+
+
+OCV: 8; DCV: 8; ECV: 7; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/10; ED/rED: 20/10  
+
+Costs:	Char.:	275   	Disad.:	
+	Powers:	+ 170  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 445  	Total:	= 
+
+Background: 
+
+Calvin Zabo was obsessed with recreating the Dr Jeckyl/Mr Hyde transformation 
+and found a way to do it through better chemistry. He was originally a Thor 
+villain, but eventually was retired from the major leagues and fought 
+Daredevil. He used to be good friends with Cobra (from Serpent Society) but 
+they had a falling out, which has recently been patched over somewhat in the 
+pages of Captain America.
+
+He is not all that powerful, but his incredible savagery (represented by lots 
+of hand attack in this write-up) makes him a threat, even to people in the 
+Thor/Hulk class.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+

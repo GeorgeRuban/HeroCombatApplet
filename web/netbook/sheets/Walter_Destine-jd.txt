@@ -1,0 +1,95 @@
+Name: Walter Destine
+
+Val	Char	Cost
+15/90	STR	5
+11	DEX	3
+13	CON	6
+12/17	BODY	4
+13	INT	3
+20	EGO	20
+13	PRE	3
+14	COM	2
+6/11	PD	-2
+6/11	ED	3
+3	SPD	9
+11	REC	0
+26	END	0
+39/44	STUN	0
+
+Characteristic Rolls: STR: 12/27-, DEX: 11-, CON: 12-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 18", Lift: 200kg/6400 ton
+
+Cost	Powers	END/Roll
+3	Immune to Aging
+25	Elemental Control (25-pt reserve)
+	Special Effect of powers: As he gets bigger and stronger he gets less 
+	human looking.  His skin turns blue, his ears become pointy, and his 
+	hair begins to resemble flames.
+a-25	Growth-5 (×32 mass, ×3.1 height); Mass: 0 kg/0.00 lbs; Height: 0 cm/0"; Extra STR: 25; Knockback Reduction: -5; Extra BODY: 5; Extra STUN: 5; DCV Penalty: -3; PER Penalty: +3; Reduced END: Zero & Persistent, +1; Linked to Density Increase: +0	0
+b-25	Density Increase-5 (×32 mass); Mass: 0 kg/0.00 lbs; Extra PD: +5; Extra
+	ED: +5; Extra STR: +25; Knockback: -5"; Reduced END: Zero & Persistent, +1; Linked to Growth: +0	0
+c-20	+25 STR; Reduced END: Zero & Persistent, +1; Scaled to Growth & Density 
+	Increase (+5 STR per level): -¼	0
+d-28	Armor (20 PD/20 ED); Scaled to Growth & Densty Increase (+4 DEF per 
+	level): -¼
+
+Cost	Skills, Talents, Perks	Roll
+17	Boxing
+(5)	Jab (OCV +1, DCV +3, 18d6)
+(5)	Hook (OCV -2, DCV +1, 22d6)
+(4)	Block (OCV +2, DCV +2)
+(3)	Clinch (OCV -1, DCV -1, STR 100)
+2	History	11-
+2	Linguistics	11-
+2	Professional Skill: Writer	11-
+
+100+	Disadvantages
+20	Protective of the twin (Rory & Pandora) (Very Common, Strong)
+15	Dispises the idea of being a "superhero" (Very Common, Moderate)
+15	Mad at his father (Adam) (Common, Strong)
+15	Distinctive Features: Powers don't "turn off" automatically.  Effect 
+	fades gradually over time.; Concealability: Concealable, 10; Reaction: 
+	Always noticed & major reaction, +5
+
+OCV: 4; DCV: 4 / 1; ECV: 7; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 31/20; ED/rED: 31/20
+
+Costs:	Char.:	56	Disad.:	65
+	Powers:	+ 149	Base:	+ 100
+			Exp.:	+ 40
+	Total:	= 205	Total:	= 205
+
+Background: aka Wallop (but not to his face)
+
+Walter is part of the Destine family, all sons and daugthers to Adam, a Middle 
+Age Warrior blessed/doomed with eternal life, and a female djinn that Adam 
+rescued from a Sorcerer during the Crusades. The result of this marriage was 
+that all the brothers and sisters got superpowers when growing to adolescence. 
+They also got an incredibly long life as well, and since they weren't willing 
+to be discovered, Newton, one of the members, developed a protocol to give 
+them all secret identities and allow them to live like normal human beings. In 
+the case of Walter, his power is increasing his muscle mass and adquiring 
+super-force, turning into a blue gigant monster. It is known that he didn't 
+suffer the transformation before the II World War, but becouse of unknown 
+factors, there he turn blue the first time, earning also a worrying lust for 
+destruction during his beast period -he always has to stay in this form for a 
+while before returning to his human appearance- A short after their youngest 
+brother and sister were born, Vincent, one of his brothers, turned evil and 
+had to be killed by Adam. His mother then abandoned her family and his father 
+dispaired, dissapearing into space. Wally became the responsible of the twins, 
+and he raised them pretending to be their uncle, with the help of Flo, his 
+elder sister, that pretended to be their grandma. Walter works as a writer for 
+Lady Press under the name of Sabrina Bentley, and is the creator of the best 
+sellers Vanessa, being quite fed up with this work. Although he's sweet and 
+calm in his human state, when turned to Wallop his fury domains the rest of 
+his being, becoming angry and distant. He also feels very responsible about 
+the twins and tends to overprotect them.  
+===============================================================
+Hero System write-up by John Desmarais (john.desmarais@attglobal.net)
+Use as you please, but leave this note attached.
+
+
+Appearance: 
+
+
+

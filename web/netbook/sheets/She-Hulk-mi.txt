@@ -1,0 +1,169 @@
+Name: She-Hulk
+
+Val	Char	Cost
+54/59	STR	44
+18	DEX	24
+21	CON	22
+14	BODY	8
+13	INT	3
+11	EGO	2
+18	PRE	8
+20	COM	5
+15/16	PD	4
+8/9	ED	4
+4	SPD	12
+15	REC	0
+42	END	0
+52	STUN	0
+
+Characteristic Rolls: STR: 20/21-, DEX: 13-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6/15", Swim: 2", Jump: 12/31", Lift: 43½ ton/87 ton
+
+Cost	Powers	END/Roll
+7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; Always On: -½; Reduced END: Zero & Persistent, +1	0
+
+13	Elemental Control: Grasshopper powers. (13-pt reserve)
+a-14	Armor (10 PD/8 ED)
+b-14	Superleap (+19", 31", NC: 62"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 57; Reduced END: Half, +¼	2
+
+9	Life Support
+(3)	Life Support: High Radiation
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+7	Regeneration (1 BODY/5 min.); Regenerate: Standard, +0
+23	Running (+9", 15", NC: 60"); Non-Combat Multiplier: ×4, +5; Non-Combat (MPH): 54	3
+2	Radio Listen and Transmit: Avengers ID card.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Bureaucratics	13-
+3	Criminology	12-
+1	Deduction	8-
+3	Federal/National Police Powers
+1	Interrogation	8-
+2	Knowledge Skill: Criminal Law	11-
+8	+1 level w/All Combat
+1	Professional License
+2	Professional Skill: Attorney	11-
+1	Other Air Vehicles
+
+100+	Disadvantages
+20	Distinctive Features: Tall muscular woman with green skin and hair.; Concealability: Concealable, 10; Reaction: Extreme, +10
+20	Hunted: By various enemies. (14-); Capabilities: As Powerful, 10; Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Heavy (Infrequently, Slightly)
+10	Psych. Lim.: Wild and uninhibited. (Common, Moderate)
+10	Psych. Lim.: Flirt (Common, Moderate)
+15	Psych. Lim.: Protector of the innocent. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Public Identity: Jennifer Walters
+15	Reputation: Famous Avenger strong woman. (14-)
+10	2d6 Unluck
+5	Watched: by the press and fans. (11-); Capabilities: Less Powerful, 5; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: Only Watching, ×½; Punishment: Mild, -5
+10	Watched: by the U.S. government. (11-); Capabilities: More Powerful, 15; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 26/10; ED/rED: 17/8
+
+Costs:	Char.:	136	Disad.:	150
+	Powers:	+ 114	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+''Now let's see how tough you are - against me! You called me a She-Hulk!
+And A She-Hulk I'll Be!'' - The She-Hulk's first words in Savage She-Hulk
+#1, February 1980
+
+Real name: Jennifer Walters
+Other known aliases: Jade Giantess
+Occupation: Hero and lawyer.
+Current group affiliation: Fantastic Four
+Past group affiliations: Avengers, Heroes For Hire, Fantastic Force, Brides
+of Set, Queen's Vengeance, Secret Wars Heroes.
+Major enemies: Titania II, Headmen, Xemnu the Titan, Doctor Bong, Spragg,
+Ringmaster, Mahkizmo, Ghaur.
+First appearance: Savage She-Hulk #1
+Origin: Savage She-Hulk #1
+Description: Jennifer is an attractive and muscular woman of 6'7'' tall who
+weighs 650 lbs. She has light green skin and dark green eyes and hair.
+
+
+History: Jennifer Walters grew up in a happy home in Los Angeles, although
+her mother died when Jennifer was at an early age. Jennifer was good
+friends with her cousin Robert Bruce Banner, who she nicknamed Doc when he
+briefly attended medical school before changing his major to physics.
+Growing up to be a successful prosecuting attorney, she was run off the
+road by the criminals she was investing. Banner, also known as the Hulk,
+saved her life by performing an emergency roadside blood transfusion.
+Jennifer found herself able to transform into the giant She-Hulk, but
+never restricted by the split-personalities of her cousin, Jennifer was
+able to transform at will and retain her full intelligence and memories
+(Savage She-Hulk #1).
+
+She had a successful run of adventures as She-Hulk, even though her sheriff
+father distrusted and was constantly hunting the She-Hulk.
+
+Eventually moving to New York, She-Hulk was contacted by the Wasp in a
+membership drive for the Avengers. She served for a brief stint before
+being among the Avengers captured by the Beyonder to his Battleworld and
+pitted against similar abducted villains. When returning to Earth,
+She-Hulk was invited to take the place of the Thing in the Fantastic Four,
+and she joined them (Marvel Super Heroes Secret Wars #1-12).
+
+While serving with the Fantastic Four, Jennifer met and became involved
+with Wyatt Wingfoot. While she was with them she was exposed to an
+accidential radiation leek that rendered her unable to change back to her
+human form.
+
+Eventually, the Thing returned, and She-Hulk left the Fantastic Four,
+serving off and on again as an Avenger. She responded to a breakout
+attempt at the Vault, a maximum security prison for super-humans along
+with Freedom Force and the Avengers (The Vault Graphic Novel).
+
+She returned to her lawyer occupation as a member of the district
+attorney's office, where she met and developed a friendship with Louise
+Mason.
+
+She-Hulk was among the people invited to the wedding of Rick Jones and
+Marlo Chandler (Incredible Hulk #418).
+
+She-Hulk was on hand to fight alongside the Fantastic Four and the Inhumans
+against the Sentinels activated by the menance of Onslaught. Apparently,
+she was among those who seemingly sacrificed their lives to absorb its
+energies and was actually displaced in another universe, only to soon
+return to our reality with the rest of the heroes.
+
+She-Hulk was among the members of the Avengers who were
+captured by Morgan Le Fay and mind controlled into becoming her personal
+guard, the Queen's Vengeance. While under her control she went by the name
+the Jade Giantess. She was eventually freed and helped defeat her
+(Avengers III #2-3).
+
+Jennifer went out on a date with Luke Cage to Heaven's Grill, where the
+Absorbing Man and Titania II attempted to rob the patrons. Together they
+defeated the criminals (Heroes for Hire #17).
+
+She then confronted the Rhino and defeated him (Nova II #1). She recently
+rejoined the Fantastic Four.
+
+Trivia: Jennifer used to sun bathe topless on the top of the Fantastic Four
+hearquarters when she was a member. She hasn't done it since a helicopter
+buzzed her, took pictures and sold them to an adult magazine!
+
+Trivia: In the alternate future depicted in What If II #114 Jennifer
+married and had a son with follow Avenger Hawkeye and named him Clinton
+Francis Batron Junior. This son became the hero known as Mustang, having
+some of his mother's strength as well as his father's skills with arrows.
+
+Powers: She-Hulk possesses superhuman strength and can press at least 90
+tons. By and large, She-Hulk is impervious to injury, pain and disease:
+Her skin is capable of withstanding extremes of temperature, as well as
+tremendous stresses and impacts without puncture wounds or lacerations.
+And She-Hulk's highly efficient physiology renders her immune to all
+terrestrial diseases. Her enhanced leg muscles allow her to make enormous
+leaps and run at top speeds of over 60 mph. Formerly she had the ability
+to change between human and She-Hulk form, but she lost that ability. She
+has not displayed her cousin's ability to see astral forms.
+
+                    Character created by Marvel Comics.
+         Page setup by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - November, 2001
+

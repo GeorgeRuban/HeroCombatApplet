@@ -1,0 +1,173 @@
+Name: Leo Wyatt
+
+Val	Char	Cost
+13	STR	3
+14	DEX	12
+14	CON	8
+12	BODY	4
+18	INT	8
+20	EGO	20
+18	PRE	8
+16	COM	3
+8	PD	5
+8	ED	5
+4	SPD	16
+8	REC	4
+28	END	0
+26	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 12-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 151½kg
+
+Cost	Powers	END/Roll
+6	Life Support
+(3)	Immune to Disease
+(3)	Immune to Aging
+10	Mental Defense (14 pts); Add to Total
+17	Mind Link; Minds: Related Group, +10; Number of Minds: 4, +10; 
+	Distance: Any, +5; Dimension: Current, +0; Link with: Anyone, +0; 
+	Limited Power: Only to sense pain or calls.: -½
+16	5d6 Mind Scan; Attack Roll Bonus: 10, 20; Number of Minds: 10,000; 
+	Concentrate: Throughout & ½ DCV, -½; Extra Time: full phase, -½; 
+	Limited Power: Only to track his charges.: -¾	4
+
+35	Multipower (35-pt reserve)
+u-2	5d6 Aid (Fade/turn, Max. 30); Range: 0; Affects: Single Power, +0; 
+	Multipower: Fixed Slot	2
+u-1	Change Environment (2" rad.); Effect: Fixed, +0; Description: Make 
+	light.; Multipower: Fixed Slot	1
+u-1	2d6 Energy Blast: Harmless balls of light.; Range: 50; Versus: ED; 
+	Multipower: Fixed Slot	1
+u-8	Extra-Dimensional Movement: Orbing between Earth and his realm.; 
+	Dimensions: Group, +10; Time Travel: None, +0; Mass Multiplier: ×4, 
+	+10; Carrying Mass: 200; Multipower: Fixed Slot	4
+u-1	5" Flight: Levitation (NC: 10"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 15; Multipower: Fixed Slot; Limited Power: Only to 
+	lift him straight up to 10 feet.: -1; Reduced END: Zero, +½	0
+u-2	7d6 Mind Control; Communication: Verbal, +0; Multipower: Fixed Slot; 
+	Limited Power: Only to make people forget things.: -¼	3
+u-3	Shape Shift: Only humanoids he's met. (Limited Group); Multipower: 
+	Fixed Slot; Reduced END: Zero, +½	0
+u-2	1d6 Transform: Turns air into food and drink. (Major, Limited Class); 
+	Range: 95; Multipower: Fixed Slot	2
+u-1	2d6 Transform: Repair inanimate objects. (Cosmetic, Limited Class); 
+	Range: 60; Multipower: Fixed Slot	1
+
+Cost	Skills, Talents, Perks	Roll
+20	Luck (4d6)
+3	Acting	13-
+3	Forensic Medicine	13-
+3	Knowledge Skill: Demons	13-
+4	Knowledge Skill: Witches	14-
+3	Knowledge Skill: Magic and the supernatural.	13-
+4	Whitelighter. (Native Accent); Literacy: Standard, 0
+3	Navigation	11-
+3	Professional Skill: Physician	13-
+2	Small Arms
+1	Swords
+
+100+	Disadvantages
+20	DNPC: Duties as a Whitelighter. (Normal, 14-); Skills: Normal, +0
+5	Distinctive Features: Adept; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+10	Hunted: By Darklighters. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Follows rules, where possible. (Uncommon, Strong)
+15	Psych. Lim.: In love with Piper. (Common, Strong)
+15	Psych. Lim.: Protective of his witches. (Common, Strong)
+15	Psych. Lim.: None-combative nature. (Very Common, Moderate)
+5	Reputation: Nice guy. (8-)
+15	Secret Identity: Leo Wyatt the Whitelighter and dead guy.
+10	Vulnerability: to Darklighter weapons. (2× BODY); Attack: Uncommon, +5
+10	Watched: By the elders. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 7; Mental Def.: 14; Phases: 3, 6, 9, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	96	Disad.:	150
+	Powers:	+ 154	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+Piper: ''Leo, you're a nice guy, and I like you a lot, but let's face it,
+you're geographically undesirable.''
+
+Real name: Leo Wyatt
+Other known aliases: None
+Occupation: Handyman and guardian angel, former medical student.
+Current group affiliation: Whitelighters, ally to the Charmed Ones and
+several other witches.
+Past group affiliations: U.S. Army.
+Major enemies: The Source, various warlocks, demons and Darklighters.
+First appearance: Thank You For Not Morphing 1.03
+Origin:
+Description: Leo is an attractive man who appears around 30 years old.
+
+Explanation of the conversion: I made a limited form of Mind Scan and Mind
+Link for Leo's ability to sense the location and well being of his
+charges. All his other powers I placed in a Multipower. I tried to
+represent all the tricks he's pulled over the years, even if many of them
+were only used once then forgotten by the writers later.
+
+History: Leo Wyatt was born in 1924. He became a medical student who cared
+greatly for people. He was married, and volunteered to serve in World War
+Two as a medic in the U.S. Army. He was killed in action in 1942 and
+recruited to be a Whitelighter because of his bravery and caring for
+others. He visited his former wife in a dream telling her to move on in
+her life then went to work as a guardian angel for good witches. He
+eventually was assigned to watch over Phoebe, Piper and Prudence
+Halliwell, the Charmed Ones. Because he wasn't supposed to reveal himself
+as a Whitelighter he got a job from them as a handy man fixing up their
+old house. Phoebe and Piper immediately became attracted to him (Thank You
+For Not Morphing 1.03).
+
+As Leo worked on their house, Piper and Phoebe competed for his
+attention. Piper invited him for dinner at Quake to look over stain
+samples to refinish the wood in the house (The Forth Sister 1.07).
+
+Phoebe then discovered him using his levitation to change a light bulb and
+he confessed to being their guardian angel and that he loved Piper.
+Because romantic involvement between witches and Whitelighters is
+forbidden he had to leave them.
+
+Piper started a romance with her new neighbor Dan Gordon.
+
+Piper was infected with a rare fatal blood disease and Leo was forbidden
+from helping her. When she died in the hospital, Leo met her as her spirit
+left her body and healed her. As punishment the elder Whitelighters
+clipped his wings and made him human. Being mortal, Leo decided to focus
+on winning Piper's heart (Awakened 2.12).
+
+Leo eventually won her heart, but when a Darklighter targeted Piper's
+sister Prue, Leo begged to have his powers returned so he could save her.
+He got them back, but didn't break off his relationship with Piper
+(Murphey's Luck 2.16).
+
+Despite Piper's attraction to her one time neighbor, Dan, Leo fineally won
+her heart and they became engaged to marry.
+
+Leo and Piper did marry, in a ceremony conducted by the spirit of her
+deceased grandmother Penny Halliwell.
+
+Prue was killed by the demon Shax, an assassin of The Source (All
+Hell Breaks Loose 3.22).
+
+Trivia: On the Charmed television show, the part of Leo Wyatt is played by
+actor Brian Krause.
+
+Powers: Leo has displayed a number of powers. He can "orb" between Earth
+and the realm he comes from, and is able to take others with him. He can
+feel when one of his witches is hurt or needs him. He can levitate into
+the air. He can heal wounds, but not raise the dead or effect animals or
+demons. This healing has limited success against human-demon halfbreeds.
+Leo can repair inanimate objects as well. He can throw balls of harmless
+light and create light to see by, temporarely make himself appear to be
+anyone else he's met. He can influence minds to make people forget things.
+He speaks a special Whitelighter language that is known only by
+Whitelighters.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

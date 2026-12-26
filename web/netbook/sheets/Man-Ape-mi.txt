@@ -1,0 +1,93 @@
+Name: Man-Ape
+
+Val	Char	Cost
+30/35	STR	20
+26	DEX	48
+24	CON	28
+20	BODY	20
+13	INT	3
+14	EGO	8
+13/18	PRE	3
+10	COM	0
+11/12	PD	5
+11/12	ED	6
+4	SPD	4
+11	REC	0
+48	END	0
+47	STUN	0
+
+Characteristic Rolls: STR: 15/16-, DEX: 14-, CON: 14-, INT: 12-, EGO: 12-, PER: 14-
+Run: 6/11", Swim: 2", Jump: 7/12", Lift: 1600kg/3200kg
+
+Cost	Powers	END/Roll
+12	Armor (4 PD/4 ED)
+!7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; 
+	Extra ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: 
+	Yes; Always On: -½; Reduced END: Zero & Persistent, +1	0
+6	Enhanced Perception (all) (+2 to PER)
+10	Running (+5", 11", NC: 22"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 15	2
+5	Superleap (+5", 12", NC: 24"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 15	1
+2	+5 PRE; OIF: -½; Limited Power: Only to scare opponents.: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	14-
+3	Breakfall	14-
+5	Choke Hold (OCV -2, DCV +0, Grab, 2d6 NND)
+3	Climbing	14-
+0	Afrikaans (Native Accent); Literacy: Standard, 0
+3	English (Completely Fluent w/accent); Literacy: Standard, 0
+3	Martial Grab (OCV -1, DCV -1, STR 45)
+3	Martial Throw (OCV +0, DCV +1, 7d6+v/5)
+3	Oratory	13-
+3	Survival	11-
+
+100+	Disadvantages
+15	Distinctive Features: Big man in Gorilla suit.; Concealability: 
+	Concealable, 10; Reaction: Always noticed & major reaction, +5
+15	Hunted: by Authorities (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Big (Infrequently, Slightly)
+10	Psych. Lim.: Talks to himself. (Common, Moderate)
+10	Psych. Lim.: Greedy (Common, Moderate)
+15	Psych. Lim.: Violent (Common, Strong)
+10	Public Identity: M'Baka the Man-Ape
+5	Reputation: Silly but violent villain. (8-)
+15	Rivalry: with Black Panther.; Situation: Professional, 5; Position: 
+	Superior, +5; Rival: PC, +5
+10	2d6 Unluck
+
+OCV: 9; DCV: 9; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 16/4; ED/rED: 16/4
+
+Costs:	Char.:	145	Disad.:	110
+	Powers:	+ 71	Base:	+ 100
+			Exp.:	+ 6
+	Total:	= 216	Total:	= 216
+
+
+Real name: M'Baka
+Other known aliases: None
+Occupation: Mercenary
+Current group affiliation: None
+Past group affiliations: Masters of Evil VI, Lethal Legion, Lethal Legion
+II.
+Major enemies: Thunderbolts, Black Panther, Avengers.
+First appearance: Avengers #52
+Origin: Avengers #52
+Description: M'Baka is a monster of a man standing 7' tall and weighing 335
+lbs. He has brown eyes and hair. He usually wears his white gorilla pelt.
+
+History: M'Baka was rival of the Black Panther who has battled the Avengers
+under the Grim Reaper as a member of the Lethal Legion and Lethal Legion
+II. Most recently he joined the Master of Evil VI under the Crimson Cowl
+III. He was defeated by the Thunderbolts and sent to jail.
+
+Powers: Man-Ape has the strength, speed and durability of a 7' tall bull
+gorilla.
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                         Last Updated - July, 2001

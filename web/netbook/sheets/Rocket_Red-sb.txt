@@ -1,0 +1,55 @@
+Name: Rocket Red (Dmitri Pushkin Gorki)
+
+Val	Char	Cost
+23	DEX	13
+20	DEX	30
+20	CON	20
+12	BODY	4
+15	INT	5
+14	EGO	8
+20	PRE	10
+12	COM	1
+8	PD	3
+8	ED	4
+4	SPD	10
+9	REC	-
+40	END	-
+34	STUN	-
+
+Characteristic Rolls: STR: 14-, DEX: 11-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 5/9", Lift: 606kg / 9.5 ton
+
+Cost	Powers	END/Roll
+15	+20 Str, 0 End, OIF, Doesn't Add to Figured
+60	30/30 Armor, OIF
+20	10/10 Force Field, 0 End, OIF
+15	Life Support: Self Contained, Pressure, Temp, Rad, Disease OIF
+	
+80	16d6 Energy Blast, OIF
+103	38" Flight, 0 End, x512 non-combat OIF
+
+Cost	Skills, Talents, Perks	Roll	
+3	English
+2	French	
+16	2 combat levels
+
+
+100+	Disadvantages
+
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 48/40; ED/rED: 48/40
+
+Costs:	Char.:	108  	Disad.:	
+	Powers:	+ 314  	Base:	+ 100
+			Exp.:	+ 322
+	Total:	= 422  	Total:	= 422
+
+According to DC Heroes, he can really fly that fast. Zoom. 
+
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

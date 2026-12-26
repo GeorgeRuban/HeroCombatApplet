@@ -1,0 +1,63 @@
+Name: Terra
+
+Val	Char	Cost
+10	STR	0
+18	DEX	24
+20	CON	20
+8	BODY	-4
+10	INT	0
+10	EGO	0
+10	PRE	0
+16	COM	3
+6	PD	4
+8	ED	4
+5	SPD	22
+8	REC	4
+60	END	10
+30	STUN	7
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+25	Elemental Control - Earth Powers (25-pt reserve)
+a-25	10d6 Energy Blast; Range: 250; Versus: PD	5
+b-25	5d6 Entangle (DEF 5); Range: 250	5
+c-25	Force Field (25 PD/25 ED)	5
+d-25	20" Flight (NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 74; Reduced END: Half, +¼	2
+e-25	Tunneling (10" through DEF 10); Tunnels: Left Behind, +0	2
+f-25	5d6 Energy Blast; Range: 250; Versus: ED; Area Effect (Radius): 
+	3" radius, +1	5
+
+Cost	Skills, Talents, Perks	Roll
+6	+2 level w/EC Powers
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 31/25; ED/rED: 33/25
+
+Costs:	Char.:	94	Disad.:	0
+	Powers:	+ 181	Base:	+ 100
+			Exp:	+ 175
+	Total:	= 275	Total:	= 275
+
+Background: 
+
+Editor's Notes:  The character as I originally received it from Mike Orsoe 
+(94fa095@viking.dvc.edu) was from a 1983 issue of Chaosium's _Different 
+Worlds_ magazine.  I assume the characters in the article were written to be
+current for that time.  Unfortunately, they were also written for an older 
+edition of the Champions game, and none of the powers had points listed, 
+only a point total for the character.  So what I've done is take the 
+character and buy everything as closely as was possible to the original. 
+This was complicated somewhat by the fact that I've never played Champions 
+prior to 4th edition.
+
+"Terra's disadvantages have not yet been made clear, so we can only 
+speculate.  She might have some of the same problems as the other team 
+members." That's what the magazine said. -- Mike
+
+===========================================================
+Hero System writeup by Mike Orsoe (94fa095@viking.dvc.edu)
+
+

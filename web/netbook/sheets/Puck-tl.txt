@@ -1,0 +1,174 @@
+Name: Puck (Eugene Judd)
+
+Val	Char	Cost
+19/25	STR	9
+28	DEX	54
+21/26	CON	22
+14	BODY	8
+16	INT	6
+15	EGO	10
+15	PRE	5
+10	COM	0
+5	PD	0
+5	ED	0
+5/6	SPD	12
+10	REC	0
+52	END	0
+43	STUN	3
+
+Characteristic Rolls: STR: 13/14-, DEX: 15-, CON: 13/14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 5", Lift: 348kg/800kg
+
+Cost	Powers	END/Roll
+3	Elemental Control (3-pt reserve)
+a-3	+6 STR	1
+b-7	+5 CON
+c-7	+1 SPD
+d-17	Damage Reduction (Physical, 25%); Type: Energy: +10
+e-11	Shrinking-1 (DCV +2, Height 91½ cm/3'0"); Mass: 12½ kg/28 lbs; 
+        Knockback Increase: 3; PER Bonus: -2; Reduced END: Zero & Persistent, 
+        +1; Always On: -½	0
+!2	Damage Resistance (4 PD/0 ED)
+
+Cost	Skills, Talents, Perks	Roll
+3	Linguist
+42	Languages
+(2)	Vietnamese (Completely Fluent w/accent); Literacy: Standard, 0
+(3)	Turkish (Native Accent); Literacy: Standard, 0
+(2)	Arabic (Completely Fluent w/accent); Literacy: Standard, 0
+(2)	Cambodian (Completely Fluent w/accent); Literacy: Standard, 0
+(3)	German (Native Accent); Literacy: Standard, 0
+(2)	Cantonese (Completely Fluent w/accent); Literacy: Standard, 0
+(3)	Czechoslovakian (Native Accent); Literacy: Standard, 0
+(3)	Dutch (Native Accent); Literacy: Standard, 0
+(3)	Italian (Native Accent); Literacy: Standard, 0
+(3)	Portuguese (Native Accent); Literacy: Standard, 0
+(3)	Latin (Native Accent); Literacy: Standard, 0
+(2)	Greek (Completely Fluent w/accent); Literacy: Standard, 0
+(3)	Swedish (Native Accent); Literacy: Standard, 0
+(3)	French (Native Accent); Literacy: Standard, 0
+(3)	Russian (Native Accent); Literacy: Standard, 0
+(2)	Japanese (Completely Fluent w/accent); Literacy: Standard, 0
+(0)	English (Imitate Dialects); Literacy: Standard, 0
+3	Traveler
+42	City & Area Knowledges
+(2)	City Knowledge	12-
+(2)	City Knowledge	12-
+(2)	City Knowledge	12-
+(2)	City Knowledge	12-
+(2)	City Knowledge	12-
+(2)	City Knowledge	12-
+(2)	City Knowledge	12-
+(2)	City Knowledge	12-
+(2)	City Knowledge	12-
+(2)	Area Knowledge	12-
+(2)	Area Knowledge	12-
+(2)	Area Knowledge	12-
+(2)	Area Knowledge	12-
+(2)	Area Knowledge	12-
+(2)	Area Knowledge	12-
+(2)	Area Knowledge	12-
+(2)	Area Knowledge	12-
+(2)	Area Knowledge	12-
+(2)	Area Knowledge	12-
+(2)	Area Knowledge	12-
+(2)	Area Knowledge	12-
+56	Martial Arts
+(5)	Defensive Strike (OCV +1, DCV +3, 6d6)
+(4)	Martial Strike (OCV +0, DCV +2, 8d6)
+(5)	Offensive Strike (OCV -2, DCV +1, 10d6)
+(4)	Martial Block (OCV +2, DCV +2
+(4)	Martial Dodge (OCV --, DCV +5
+(3)	Martial Throw (OCV +0, DCV +1, 6d6+v/5)
+(4)	Nerve Strike (OCV -1, DCV +1, 2½d6 NND)
+(5)	Choke Hold (OCV -2, DCV +0, Grab, 2½d6 NND)
+(4)	Killing Strike (OCV -2, DCV +0, 1d6+1 HKA)
+(3)	Sacrifice Throw (OCV +2, DCV +1, 6d6)
+(4)	Martial Disarm (OCV -1, DCV +1
+(4)	Martial Escape (OCV +0, DCV +0, STR 45)
+(3)	Martial Grab (OCV -1, DCV -1, STR 40)
+(4)	+1 DC for Martial Attacks
+5	+1 level w/HTH Combat
+3	Acrobatics	15-
+3	Breakfall	15-
+3	Concealment	12-
+3	Disguise	11-
+3	Lockpicking	15-
+3	Paramedic	12-
+3	Security Systems	12-
+3	Shadowing	11-
+3	Sleight of Hand	15-
+3	Stealth	15-
+3	Streetwise	12-
+3	Tracking	12-
+3	Professional Skill: Intelligence Agent	12-
+5	Knowledge Skill: Mystic Rituals	14-
+6	Knowledge Skill: Literature	15-
+
+100+	Disadvantages
+15	Secret Identity
+
+OCV: 9; DCV: 9 / 11; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 5/0; ED/rED: 5/0
+
+Costs:	Char.:	129	Disad.:	15
+	Powers:	+ 251	Base:	+ 100
+	Total:	= 380	Total:	= 115
+
+Height: 183cm (6'0"), Weight: 100kg (220 lbs), Sex: Male, Age: 100
+
+Background: Eugene Milton Judd was born about the turn of the century (i.e., 
+early twentieth century).  As a soldier of fortune, he did many things...until
+the day he was commissioned to steal the Black Blade of Baghdad.  The Blade 
+was a prison for an ancient sorcerer called Raazer, and Judd accidentally 
+freed him.  Judd managed to trap the sorcerer once again, using the light 
+from his life force and a few tricks learned from eastern mystics.  However, 
+by the time he was done the Black Blade had shrunk him down to about 3' in 
+height.  However, Raazer's presence in his body rendered Puck immortal, 
+although in near-constant pain.  Through the years he eventually free-lanced 
+for a number of intelligence agencies, encountering the likes of Wolverine 
+and Natasha Romanova, the Black Widow.  However, at one point he slipped up, 
+and was convicted of murder.  That's when James MacDonald Hudson found him.  
+Hudson arranged for Judd's release, on the condition that he never kill again.
+Hudson apparently believed that Judd's experience would be valuable in 
+Department H, although Judd had no superhuman abilities.  [Note: Judd broke 
+his vow once, to kill Deadly Ernest. -  DMK]  Eventually Raazer was released 
+from Puck's body permanently when Judd came in contact with the Firefountain 
+of Svartalfheim.  Reverting to old age, Judd was transported to Tibet by Loki,
+who was trying to win the favour of They Who Sit Above in Shadow.  Once there,
+Judd decided to try to find adventure on other plains of existence.  To do so 
+he sought out the High Llama of a Buddhist temple, a renowned mystic.  
+However, he did so as the Chinese military was attacking the temple. In the 
+confusion the Llama offered Judd a choice:  go to other dimensions, or save 
+his friends, who were trapped in the dimension of the Dreamqueen.  Judd chose 
+his friends, and was instrumental in the Dreamqueen's defeat.  However, Judd 
+was captured by the 'Queen.  She used her abilities to make him young once 
+again and tortured him extensively.  Then she abandoned him and attacked the 
+Earth once more. She did not return. Judd remained stranded until Alpha passed
+through on their way home; the being known as Llan the Sorcerer had trapped 
+them in another dimension.  Puck accompanied his friends back.  Once there, 
+however, Puck began experiencing the effects of the Dreamqueen's torture.  
+(Puck had made himself well by mentally influencing the other dimension.  
+That cure wore off on Earth.)  While in the hospital, he was kidnapped by 
+agents of the Master and used as a guinea pig for the Master's genetic 
+experiments.  Using the Master's equipment, Walter Langkowski was able to 
+reverse most of the damage but the result was that Puck was once again 3' 
+tall.  However he was young, and super-humanly strong and tough.  (The 
+experiment made him short again, but with extremely dense flesh.)  Since that 
+time Judd has served Alpha Flight very capably.  Puck first appeared in Alpha 
+Flight #1.  The character was created by John Byrne.
+
+Powers/Tactics:  Puck's flesh has the density of rubber, rendering him super-
+humanly strong and tough. On top of that, he is an expert in espionage and 
+language and has experience with some minor mystic rituals. He is also one of 
+the best hand-to-hand combatants in Alpha Flight.
+
+Writer's Notes:  The preceding information is courtesy of Dwayne "Keeper of 
+the Alpha Flight flame" MacKinnon, 910252m@dragon.acadiau.ca.  He maintains a 
+compilation of Alpha Flight history, and graciously consented to allow me the 
+use of it for this purpose.
+
+Character write-up by Tim "Spock" Larson
+
+
+

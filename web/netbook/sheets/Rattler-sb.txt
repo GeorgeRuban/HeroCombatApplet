@@ -1,0 +1,54 @@
+Name: Rattler (Gustard Krueger)
+
+Val	Char	Cost
+23 	STR 	13 
+14 	DEX 	12 
+23 	CON 	26 
+15 	BODY 	10 
+13 	INT	 3 
+11 	EGO	 2 
+18 	PRE	 8 
+ 8 	COM 	-1 
+20 	PD 	15 
+20 	ED 	15 
+ 4 	SPD 	16 
+10 	REC	 - 
+46 	END	 - 
+39 	STUN	 - 
+
+Characteristic Rolls: STR: 14-, DEX: 12-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 7", Swim: 2", Jump: 5", Lift: 606.5kg
+
+Cost	Powers	END/Roll
+  5 	1" Stretching 
+ 22 	+6d6 Hand Attack 1/2 End "Bionic Tail" 
+100 	150 active point Multipower OIF 
+ 10 	12d6 Energy Blast, AOE Cone 0 End No Rng "Sonic Rattle" 
+ 10 	6d6 NND Does Body AOE Cone 0 End x4 Area (24") No Rng 
+ 10 	3 1/2d6 Dex Drain, NND, AOE Cone, 0 End x4 Area (28") No Rng 
+	(defense= Hard Ear Cover/Sonic Flash Def/No Inner Ears) 
+  
+  5 	5pt Sonic Flash Def 
+ 10 	10/10 resistant pd/ed 
+  2 	+1" Running 
+
+Cost	Skills, Talents, Perks	Roll
+
+
+100+	Disadvantages
+
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 20/10; ED/rED: 20/10  
+
+Costs:	Char.:	119   	Disad.:	0
+	Powers:	+ 174  	Base:	+ 100
+			Exp.:	+ 193
+	Total:	= 293  	Total:	= 293
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to 
+duplicate and transmit, as long as this note is not removed.

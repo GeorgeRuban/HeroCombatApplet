@@ -1,0 +1,58 @@
+Name: Sun Emperor (Nigal Douglas)
+
+Val	Char	Cost
+20 	STR 	10 
+23	DEX 	39 
+23 	CON 	26 
+12 	BODY	 4 
+15 	INT 	 5 
+14 	EGO	 8 
+20 	PRE 	10 
+10 	COM	 - 
+20 	PD 	16 
+20 	ED 	15 
+ 5 	SPD 	17 
+ 9 	REC	 - 
+46 	END	 - 
+34 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+160 	Multipower: Flames 200 Active, No KB 
+ 11-u 	16d6 EB, AOE Cone, 0 End, No Rng 
+ 12-u 	20d6 EB, 0 End 
+  
+ 45 	+60 Resistant Ed, Only vs Heat/Flame (-1) 
+ 22 	+30 Resistant Pd, Only vs Meltable attacks (-1) 
+  6 	Life Support: Temperature, Radiation 
+ 15 	15pts Flash Def 
+  5 	5/5 Resistant Pd/Ed 
+
+Cost	Skills, Talents, Perks	Roll  
+ 16 	2 Combat levels 
+  6 	+3 OCV w/Energy Blast 
+
+100+	Disadvantages
+
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/5; ED/rED: 20/5
+
+Costs:	Char.:	150   	Disad.:	0
+	Powers:	+ 298  	Base:	+ 100
+			Exp.:	+ 348
+	Total:	= 448  	Total:	= 448
+
+Background: 
+
+Nigal was a murderous psychopath before he got his powers. After he got them 
+he became even more vicious. He took control of the team after Tarik the Mute 
+died and is always in a leadership role. 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+

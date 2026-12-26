@@ -1,0 +1,155 @@
+Name: Ares
+
+Val	Char	Cost
+75	STR	65
+23	DEX	39
+60	CON	100
+30	BODY	40
+13	INT	3
+20	EGO	20
+25	PRE	15
+10	COM	0
+30	PD	15
+30	ED	18
+5	SPD	17
+30	REC	6
+100	END	-10
+100	STUN	2
+
+Characteristic Rolls: STR: 24-, DEX: 14-, CON: 21-, INT: 12-, EGO: 13-, PER: 15-
+Run: 6/9", Swim: 2/5", Jump: 15/35", Lift: 800 ton
+
+Cost	Powers	END/Roll
+56	Weapons
+(20)	2d6 Battle Axe (HTH) (Total 4d6); Range: 0; Armor Piercing: 1, +½; 
+	OAF: -1; Focus Breakability: Unbreakable; No Knockback: -¼	4
+(23)	2d6+1 Spear (HTH) (Total 4½d6); Range: 260; Ranged: +½; No 
+	Knockback: -¼; Focus Breakability: Unbreakable; OAF: -1	5
+(13)	2d6 Sword (HTH) (Total 4d6); Range: 0; OAF: -1; No Knockback: -¼; 
+	Focus Breakability: Unbreakable	3
+30	Damage Reduction: Toughness (Energy, 50% Resistant)
+30	Damage Reduction: Toughness (Physical, 50% Resistant)
+12	Hoplite Armor (6 PD/6 ED); OIF: -½
+9	Enhanced Perception (all) (+3 to PER)
+5	Infrared Vision
+3	Mental Awareness
+3	Telescopic Sense (Sight, +2 to PER)
+12	Life Support
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+(3)	Immune to Aging
+16	Mental Defense (20 pts); Add to Total
+6	Running (+3", 9", NC: 18"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 11	2
+20	Superleap (+20", 35", NC: 70"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 74	4
+3	Swimming (+3", 5", NC: 10"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 11	1
+20	Knockback Resistance (-10")
+10	Lack of Weakness (-10 to Roll)
+15	Power Defense (15 pts)
+17	Regeneration (1 BODY/hour); Regenerate: From Death, +20
+10	Damage Resistance (10 PD/10 ED)
+19	Modified Characteristic: STR; END: 3; Reduced END: Half, +¼	3
+
+Cost	Skills, Talents, Perks	Roll
+3	Riding	14-
+2	Area Knowledge: Greece	11-
+4	Area Knowledge: Olympus	13-
+40	+5 level w/All Combat
+15	+3 level w/Hand To Hand
+3	Breakfall	14-
+3	Climbing	14-
+7	Gambling	13-
+3	Survival	11-
+3	Tactics	12-
+3	Tracking	12-
+2	Knowledge Skill: Equestrian	11-
+2	Knowledge Skill: Greek History	11-
+3	Knowledge Skill: Greek Mythology	12-
+3	Knowledge Skill: Lore (Heroes; Classical)	12-
+2	Knowledge Skill: Military History	11-
+2	Knowledge Skill: Recognize Weapon Quality	11-
+0	Ancient Greek (Native Accent); Literacy: Standard, 0
+3	English (Completely Fluent w/accent); Literacy: Standard, 0
+3	Gaelic (Completely Fluent w/accent); Literacy: Standard, 0
+4	Greek (Native Accent); Literacy: Standard, 0
+3	Welsh (Completely Fluent w/accent); Literacy: Standard, 0
+2	Transport Familiarities
+(2)	Avengers Vehicles
+2	Weapon Familiarities
+(2)	Ancient Greek Weapons
+14	Boxing
+(5)	Jab (OCV +1, DCV +3, 15d6)
+(5)	Hook (OCV -2, DCV +1, 19d6)
+(4)	Block (OCV +2, DCV +2)
+22	Wrestling
+(3)	Slam (OCV +0, DCV +1, 15d6+v/5)
+(3)	Take Down (OCV +2, DCV +1, 15d6)
+(4)	Escape (OCV +0, DCV +0, STR 90)
+(3)	Hold (OCV -1, DCV -1, STR 85)
+(5)	Choke (OCV -2, DCV +0, Grab, 2d6 NND)
+(4)	Reversal (OCV +2, DCV +2)
+5	Interrogation	15-
+5	Streetwise	15-
+5	Trading	15-
+2	Architecture	11-
+2	Linguistics	11-
+2	Literature	11-
+2	Mathematics	11-
+2	Medicine	11-
+2	Occultism	11-
+2	Theology	11-
+3	Absolute Time Sense
+3	Bump of Direction
+13	Combat Sense	17-
+5	Defense Maneuver
+10	Eidetic Memory
+3	Lightsleep
+10	Luck (2d6)
+9	Resistance (+9 to EGO Rolls)
+21	Universal Translator; Limited Power: Human Languages Only: -½	18-
+
+100+	Disadvantages
+10	Distinctive Features: God of War, bad fashionsense; Concealability: 
+	Easily, 5; Reaction: Always noticed & major reaction, +5
+10	Hunted: Hercules (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: Thor (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Watched: Zeus (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+	Watching: ×½; Punishment: Harsh, 0
+15	Secret Identity: Generally believed to be a myth
+15	Desrire to rule (Common, Strong)
+15	Overconfidence (Very Common, Moderate)
+20	Violent, Warlike (Very Common, Strong)
+15	Reputation: Mythical Diety (11-, Extreme)
+665	Villain Bonus
+
+OCV: 8; DCV: 8; ECV: 7; Mental Def.: 20; Phases: 3, 5, 8, 10, 12
+PD/rPD: 36/16; ED/rED: 36/16
+
+Costs:	Char.:	330	Disad.:	785
+	Powers:	+ 555	Base:	+ 100
+	Total:	= 885	Total:	= 885
+
+Height: 186cm (6'1"), Weight: 227¼kg (500 lbs), Sex: Male, Age: 1311, 
+Race: Olympian God
+
+Appearance: Eyes: Brown, Hair: Reddish-brown, Ares wears a beard and mohawk. 
+His armor is red with brown trim and gold acessories. His helm is gold. He 
+wears chain mail pants that are a purpleish-gray. He usually fights with his 
+spear, sword, and battle axe.
+
+Background: Ares is the son of Zeus. He is an ally of Loki, the Enchantress, 
+and Pluto. He is an enemy to his half brothers Hercules and Apollo, and his 
+half sister Aphrodite.
+
+============================
+Hero System writeup by Chad Riley
+
+

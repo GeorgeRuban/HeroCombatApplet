@@ -1,0 +1,160 @@
+Name: Eradicator
+
+Val	Char	Cost
+30	STR	20
+18	DEX	24
+23	CON	26
+12	BODY	4
+18	INT	8
+10	EGO	0
+20	PRE	10
+4	COM	-3
+16	PD	10
+15	ED	10
+4	SPD	12
+12	REC	2
+46	END	0
+39	STUN	0
+
+Characteristic Rolls: STR: 15-, DEX: 13-, CON: 14-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+12	Damage Resistance (12 PD/12 ED)
+
+14	Elemental Control: Energy being. (17-pt reserve); Concentrate: 
+	½ DCV, -¼
+a-25	12d6 Energy Blast; Range: 300; Versus: ED; Increased END: ×2, -½; 
+	Concentrate: ½ DCV, -¼	12
+b-14	10" Flight (NC: 160"); Non-Combat Multiplier: ×16, +15; Non-Combat 
+	(MPH): 238; Concentrate: ½ DCV, -¼	2
+
+27	Life Support
+(10)	Need Not Breathe
+(5)	Doesn't Eat, Excrete or Sleep
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: High Radiation
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+5	Mental Defense (7 pts); Add to Total
+5	Power Defense (5 pts)
+15	+30 STR; Doesn't Affect Figured: -½; Increased END: ×2, -½	6
+
+Cost	Skills, Talents, Perks	Roll
+3	Deduction	13-
+1	Knowledge Skill: Kryptonian Culture	8-
+3	Navigation	11-
+3	Science: Biology	13-
+
+100+	Disadvantages
+10	Distinctive Features: Scars on face.; Concealability: Concealable, 10; 
+	Reaction: Noticed and Recognizable, +0
+15	Hunted: by various super criminals. (8-); Capabilities: As Powerful, 
+	10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Phys. Lim.: Is nearly blinded without his sunglasses. (Infrequently, 
+	Greatly)
+15	Psych. Lim.: Hunts the guilty. (Common, Strong)
+20	Psych. Lim.: Totally insecure about his identity. (Very Common, Strong)
+20	Reputation: Overly violent Superman wanna-be. (14-, Extreme)
+10	Rivalry: with Superman.; Situation: Professional, 5; Position: 
+	Superior, +5; Rival: NPC, +0
+10	Susceptibility: Takes Stun from visual flashes. (2d6 STUN/Instant); 
+	Condition: Uncommon, +5
+25	Susceptibility: Kryptonite (3d6 STUN/Phase); Condition: Uncommon, +5
+10	Vulnerability: to visual Flashes. (2× Effect); Attack: Uncommon, +5
+5	Watched: by various heroes. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 7; Phases: 3, 6, 9, 12
+PD/rPD: 16/12; ED/rED: 15/12
+
+Costs:	Char.:	123	Disad.:	150
+	Powers:	+ 127	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+''...if I wanted to mess with your brain, I'd merely reach through your eye
+sockets and squash it! Subtlety is not my way!'' - Eradicator in Outsiders
+#13.
+
+Real name: David Conner/Eradicator
+Other known aliases: Superman, Last Son of Krypton, the Kryptonian.
+Occupation: Hero, former protector of Krypton's culture and Xenobiologist.
+Current group affiliation: Ally to Superman, Superboy, Steel and Supergirl.
+Past group affiliations: Outsiders
+Major enemies: Cyborg II
+First appearance: Action Comics Annual #2
+Origin: Action Comics #690
+Description: The Eradicator is a muscular 6'3'' tall man weighing 220 lbs.
+with graying dark hair and scars on his face. He wears a blue and black
+suit with a red cape.
+
+Explanation of the conversion: Even though Eradicator's body is based on
+that of Superman, it is no where as powerful as the real one. I kept
+Eradicator to the minimum abilities he has actually displayed in the
+comics over the years. Since his mind is mostly based on that of Doctor
+David Connor, I only gave him a familiarity with Kryptonian culture.
+
+History: The Eradicator started as artificial intelligence programmed to
+preserve Krypton's culture.
+
+After Superman was killed by Doomsday the Eradicator
+had the body brought back to his fortress of solitude where it could be
+healed. The Eradicator created a body for itself based on Supermans, but
+the process was imperfect, leaving the Eradicator thinking he was Superman
+come back from the dead.
+
+The Eradicator then flew to Metropolis, where he took
+Superman's place, and was one of four different heroes who tried to do the
+same. These included a supposed teenage clone of Superman (later known as
+Superboy), a cyborg claiming to be Superman (later known as Cyborg II) and
+a man in steel armor which resembled Superman (later known as Steel).
+
+When the Eradicator was fighting armored villains in Metropolis he saved a
+woman who ended up being an alien parasite who fed on human spinal fluid.
+After she attacked the Eradicator he knocked her out, but the new
+metahuman Loose Cannon came upon them and thought the Eradicator was
+attacking the woman. They fought until the woman and her alien allies
+attacked the pair of them. While fighting the aliens Loose Cannon and the
+Eradicator teamed up and settled their differences (Action Comics Annual
+#5).
+
+As Superman the Eradicator fought a cyborg Superman
+doppleganger along side Superboy, Supergirl, Steel, and the real Superman,
+who had come back to life but lost his powers. When the cyborg attempted
+to kill Superman with an energy blast the Eradicator was able to channel
+that energy into Superman's body, restoring his powers, but it nearly
+killed the Eradicator.
+
+Though seemingly destroyed during the Reign of the
+Supermen, a lab accident merged the Eradicator's body with the mind of
+David Connor, a cancer-stricken xenobiologist examining the life form.
+This new Eradicator's only goal: to dispense swift, deadly justice!
+
+The Eradicator joined up with the
+Outsiders for some time. Superman attacked the Eradicator while being
+tricked by Brainiac into thinking he might not be the real Superman.
+Eradicator convinced Superman that he wasn't responsable for the trickery
+(Action Comics #704 & Outsiders #13).
+
+The Eradicator joined up with Alpha Centurion, Superboy,
+Supergirl and Steel to free Superman when he was captured by the Tribunal.
+It was about that time he started to get flashes of his Kryptonian
+memories (Steel #22).
+
+After becoming confused over his identity, he left Earth alone (Eradicator
+#1-3).
+
+Powers: The Eradicator has several powers similar to Superman because his
+body a failed attempt to duplicate Supermans. He is highly resistant to
+damage and can fly. He lacks Superman's vision powers and super hearing,
+but can generate tremendous energy blasts from his hands. Eradicator is
+vulnerable to the strange space substance called Kryptonite. Due to a flaw
+in his creation, the Eradicator is vulnerable to bright lights. They cause
+him great pain and he has to wear sun glasses to operate normally.
+
+                      Character created by DC Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - December, 2001
+

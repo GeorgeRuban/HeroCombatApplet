@@ -1,0 +1,51 @@
+Name: Titania
+
+Val	Char	Cost
+ 60 	STR 	50 
+ 14 	DEX 	12 
+ 50 	CON 	80 
+ 24 	BODY 	28 
+ 10 	INT	 - 
+ 11 	EGO	 2 
+ 23 	PRE 	13 
+ 22 	COM	 6 
+ 60 	PD 	48 
+ 60 	ED 	50 
+  5 	SPD 	26 
+ 22 	REC	 - 
+100 	END	 - 
+ 79 	STUN	 - 
+
+Characteristic Rolls: STR: 21-, DEX: 12-, CON: 19-, INT: 11-, EGO: 11-, PER: 11-
+Run: 9", Swim: 2", Jump: 12", Lift: 100ton
+
+Cost	Powers	END/Roll
+30 	30/30 Resistant 
+ 3 	Life Support: Pressure 
+ 6 	+3" Running 
+
+Cost	Skills, Talents, Perks	Roll
+20 	4 levels w/HTH Combat 
+
+100+	Disadvantages
+
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 30/30; ED/rED: 30/30  
+
+Costs:	Char.:	315   	Disad.:	0
+	Powers:	+ 59  	Base:	+ 100
+			Exp.:	+ 274
+	Total:	= 374  	Total:	= 374
+
+Background: 
+
+A member of the League of Super-Assassains, Titania seems to have lost most of
+her fire in recent years. She fights pretty half-heartedly unless some of the 
+more powerful personalities of the LoSV is there to keep up her morale. 
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+

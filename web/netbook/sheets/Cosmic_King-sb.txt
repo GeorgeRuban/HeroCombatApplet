@@ -1,0 +1,66 @@
+Name: Cosmic King (Bolto)
+
+Val	Char	Cost
+15 	STR	 5 
+20 	DEX 	30 
+15 	CON 	10 
+12 	BODY	 4 
+18 	INT	 8 
+14 	EGO	 8 
+20 	PRE 	10 
+10 	COM	 - 
+ 8 	PD	 5 
+ 8 	ED	 5 
+ 5 	SPD 	20 
+ 6 	REC	 - 
+30 	END	 - 
+28 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+360 	Multipower, 360 active points 0end, Indirect 
+ 29-u 	18d6 Entangle, not in vacuum -1/4 
+ 29-u 	Darkness, 16" Radius vs All Sight, Not in Vac -1/4 
+ 36-u 	18d6 NND Does Body defense=Not ordinary matter 
+ 14-u 	5d6NND Does Body def=Not ordinary matter AOE hexes, x4 Area = 20 hexes
+	No Range Mod 
+ 29-u 	7d6 Major Transform to any element, cumulative 
+ 21-u 	10" Tunneling, 30def 
+  
+ 12 	Life Support vs gasses, Usable on Others AOE Radius, x32=16", Only 
+	Usable inside enclosed area (+1/2)   
+  2 	+1" Running = 7" 
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Inventor 13- 
+  2 	Science Skill: Chemistry 11- 
+  2 	Science Skill: Transmutation 11- 
+
+100+	Disadvantages
+
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	105   	Disad.:	0
+	Powers:	+ 539  	Base:	+ 100
+			Exp.:	+ 544
+	Total:	= 644  	Total:	= 644
+
+Background: 
+
+Bolto got hit by his own experimental transmutation ray. Unfortunately for 
+him, transmutation is against the law on Venus (his homeworld) and he became
+a criminal. So did he just start turning lead into gold and livig like a king?
+No! He decided to pick fights with the Legion of Superheros and spend most of 
+his life of Tarkon-Galtos. Oh well, it takes all kinds, I guess. Power-wise 
+he is pretty much like Element Lad, but with less power and versatility. 
+Still, he is incredibly dangerous since he can just kill people by turning
+their bodies into gas or something with his NND. 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

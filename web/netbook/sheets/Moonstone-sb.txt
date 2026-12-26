@@ -1,0 +1,63 @@
+Name: Moonstone (Dr. Karla Sofen)
+
+Val	Char	Cost
+43 	STR 	33 
+23 	DEX 	39 
+43 	CON 	66 
+11 	BODY	 2 
+18 	INT	 8 
+18 	EGO 	16 
+20 	PRE 	10 
+26 	COM 	 8 
+30 	PD 	21 
+30 	ED 	21 
+ 5 	SPD 	17 
+18 	REC	 -
+86 	END	 -
+55	STUN	 - 
+
+Characteristic Rolls: STR: 18-, DEX: 14-, CON: 18-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 9", Lift: 9.5 ton
+
+Cost	Powers	END/Roll
+160 	Multipower 
+ 16-u 	16d6 Explosive Energy Blast, 0 End 
+ 13-u 	7d6 RKA, 0 End, No KB 
+ 15-u 	10d6 Flash, 0 End 
+  2-u 	+4d6 Hand Attack, 0 End 
+  1-u 	Instant Change: Any clothes, 0 End 
+
+ 60 	Desolid: 0 End 
+ 75 	25" Flight, 0 End 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Paramedics 13- 
+ 5 	Prof Skill: Psychiatry 14- 
+ 6 	Sciences: Hallucinogens, Hypnotism, Psychology 11- 
+10 	Overall level 
+10 	2 levels w/Multipower 
+
+100+	Disadvantages
+  
+
+OCV: 8; DCV: 8; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10,12
+PD/rPD: 30/  ; ED/rED: 30/  
+
+Costs:	Char.:	241  	Disad.:	
+	Powers:	+ 376  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 617  	Total:	= 
+
+Background: 
+
+
+Karla Sofen used her skill as a psychologist to get the Moonstone (a 
+mysterious artifact found near the Blue Area on the Moon) away from its 
+former owner. Besides formidable powers, she is an expert at manipulating 
+other people's emotions and taking advantage of their psychological 
+limitations.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

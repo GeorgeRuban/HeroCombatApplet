@@ -1,0 +1,66 @@
+Name: Siryn (Theresa Rourke)
+
+Val	Char	Cost
+10 	STR	 - 
+20 	DEX 	30 
+15 	CON 	10 
+10 	BODY	 - 
+15 	INT	 5 
+13 	EGO	 6 
+20 	PRE 	10 
+26 	COM	 8 
+ 5 	PD	 3
+ 5 	ED	 2 
+ 5 	SPD 	20 
+ 5 	REC	 - 
+30 	END	 - 
+23 	STUN	 - 
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100 kg
+
+Cost	Powers	END/Roll
+150 	Multipower: Sonic Scream 
+u-10 	12d6 Energy Blast, Area of Effect Cone, 0 End, No Rng 
+u-13 	18d6 Energy Blast, 0 End 
+u-9 	8d6 RKA, 1/2 End [6], No Rng, No KB 
+u-7 	6d6 NND, 0 End, Area of Effect Radius, No Rng, Personal Immunity 
+u-10 	5d6 Flash vs Hearing, 0 End, Area of Effect Cone, x4 area (44" triangle) 
+  
+ 75 	30" Flight, 1/2 End   
+ 35 	Spatial Awareness, 360 degrees (active sonar) 
+  5 	8pt Mental Defense 
+
+  6 	3/3 Armor, OIF 
+
+Cost	Skills, Talents, Perks	Roll  
+  5 	Jab +1 / +3 Strike 
+  4 	Punch +0 / +2 Strike +2d6 = 
+  4 	Dodge - / +5 Abort 
+  3 	Throw +0 / +1 Strike +v/5 
+  4 	Escape +0 / +0 +15 Str vs Grab 
+  
+  8 	1 Combat level 
+ 10 	2 levels w/Multipower 
+
+100+	Disadvantages
+ 15 	Psych: Code vs Killing (com, str) 
+ 20 	Hunted: Misc Mutant Haters (AP, NCI, 11-) 
+ 15 	Psych: Alcoholic (unc, tot) 
+  5 	Love: Warpath (??? not lately, it seems) 
+297 	2nd Generation Bonus 
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 8; Phases: 3, 5, 8, 10, 12
+PD/rPD:   /  ; ED/rED:   /  
+
+Costs:	Char.:	 94   	Disad.:	351
+	Powers:	+ 358	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 452	Total:	= 452
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

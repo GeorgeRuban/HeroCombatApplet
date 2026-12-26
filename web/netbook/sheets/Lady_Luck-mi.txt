@@ -1,0 +1,125 @@
+Name: Lady Luck
+
+Val	Char	Cost
+8	STR	-2
+14	DEX	12
+20	CON	20
+11	BODY	2
+13	INT	3
+20	EGO	20
+18	PRE	8
+20	COM	5
+8	PD	6
+8	ED	4
+4	SPD	16
+6	REC	0
+40	END	0
+25	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 13-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+10	Armor: Ectoplasm costume. (4 PD/4 ED); Only in Hero ID: -¼
+5	Instant Change; Clothes: One Set, 5
+6	Life Support
+ (3)	Immune to Disease
+ (3)	Immune to Aging
+33	3d6 RKA; Range: 335; Concentrate: 0 DCV, -½; Limited Power: Only affects 
+	targets which could explode somehow.: -½; Indirect: Any Location & Fires 
+	Away, +½	7
+10	Regeneration (1 BODY/Turn); Regenerate: Standard, +0
+
+Cost	Skills, Talents, Perks	Roll
+3	Bump Of Direction
+25	Luck (5d6)
+3	Acrobatics	12-
+3	Bureaucratics	13-
+3	Combat Sense	12-
+3	Contortionist	12-
+33	Danger Sense (Against All Attacks, Immediate Vicinity); Works: Against 
+	All Attacks, +10; Range: Immediate Vicinity, +5	15-
+5	Defense Maneuver
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Escape (OCV +0, DCV +0, STR 23)
+3	Paramedic	12-
+3	Professional Skill: Teacher	12-
+
+100+	Disadvantages
+10	Accidental Change: Power goes off when in danger. (11-)
+15	Distinctive Features: Aura of death.; Concealability: Not Concealable, 
+	15; Reaction: Noticed and Recognizable, +0
+5	Distinctive Features: Hot woman with green hair.; Concealability: 
+	Easily, 5; Reaction: Noticed and Recognizable, +0
+10	Hunted: by dark supernatural forces. (8-); Capabilities: As Powerful, 
+	10; Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+5	Phys. Lim.: Has horrible luck in relationships. (Infrequently, Slightly)
+10	Psych. Lim.: Distrusts her power. (Common, Moderate)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+15	Psych. Lim.: Wishes she was normal. (Very Common, Moderate)
+10	Public Identity: Wendy Heisenberg
+10	Reputation: Super lucky supernatural. (8-, Extreme)
+10	2d6 Unluck
+15	Watched: by the U.S. government. (14-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 5; DCV: 5; ECV: 7; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/4; ED/rED: 12/4
+
+Costs:	Char.:	94	Disad.:	150
+	Powers:	+ 156	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+Real name: Wendy Heisenberg
+Other known aliases: None
+Occupation: Former teacher.
+Current group affiliation: Citizen of Naucht Island.
+Past group affiliations: Congress of the Supernature.
+Major enemies: Oblivion, the Shadowspear.
+First appearance:
+Origin: Elementals Sex Special #3
+Description: Wendy is a beautiful woman who appears to be in her late 20's.
+She has green hair and eyes. She wears a green and yellow body suit.
+
+Explanation of the conversion: Most of Ludy Luck's powers and skills are
+based on her incredible luck. For instance she will happen to move out of
+the way at the last moment, simulating a Martial Dodge.
+
+History: Wendy was a normal school teacher who was unlucky enough to be
+talking on the phone while the Shadoespear storm was passing over her
+home. As she was talking on the phone she suddenly realized she had won
+the lottery. Wendy never was able to collect the money as the phone line
+was struck by a lightning bolt, killing her. She awoke from death several
+days later inside a casket about to be cremated. At this point her
+incredible luck kicked in and caused the crematory to explode, killing all
+those in the building except her.
+
+She was among the superhumans who were gathered by Monolith on Asgard to
+discuss the attack on Earth by the Oblivion planet. During the Oblivion
+war she operated behind the lines, staying in Avalon with Ambose and
+helping take care of the wounded. When Ratman appeared for emergency
+medival treatment she cared for him. This lead to a brief romantic
+encounter with the wererat which she later regreted (Elementals Sex
+Special #3).
+
+After the war with Oblivion Wendy accepted the offer to stay on Naucht
+Island and become a citizen.
+
+Powers: Lady Luck has the usual abilities of a member of the supernature,
+she doesn't age and has amazing healing powers. She is also one of the
+luckiest people on the planet, is generally physically fit but has no
+combat skills and relies on her luck. One particularly spectacular
+manifestation of her luck is the ability she has to make things explode,
+but only if there is some way they could explode anyway. For instance she
+could make a gun explode by backfiring, but not a sword. She prefers not
+to fight in groups or when people are nearby because her luck power often
+works to the detrement of others. Lady Luck has a costume made of
+ectoplasm which protects her and can be called to her at will.
+
+                       Character created by Comico.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                        Last Updated - August, 2001

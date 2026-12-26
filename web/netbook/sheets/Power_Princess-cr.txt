@@ -1,0 +1,137 @@
+Name: Power Princess
+
+Val	Char	Cost
+70	STR	60
+30	DEX	60
+50	CON	80
+25	BODY	30
+23	INT	13
+20	EGO	20
+25	PRE	15
+20	COM	5
+30	PD	16
+30	ED	20
+8	SPD	40
+24	REC	0
+100	END	0
+100	STUN	15
+
+Characteristic Rolls: STR: 23-, DEX: 15-, CON: 19-, INT: 14-, EGO: 13-, PER: 14-
+Run: 6", Swim: 2", Jump: 14", Lift: 400 ton
+
+Cost	Powers	END/Roll
+15	Damage Resistance (15 PD/15 ED); Special Effect: Sonics
+30	Damage Reduction: Toughness (Physical, 50% Resistant); Special 
+	Effect: Sonics
+30	Damage Reduction: Toughness (Energy, 50% Resistant); Special Effect: 
+	Sonics
+38	Shield; OAF: -1; Focus Breakability: Unbreakable
+(25)	10d6 Energy Blast: Shield Throw; Range: 250; Versus: PD; OAF: -1; 
+	Focus Breakability: Unbreakable	5
+(10)	Missile Deflection: Shield (All Ranged Attacks, None, OCV 10); 
+	Deflect Attacks: Normal, +0; Deflection Bonus: 0; OCV: 10; OAF: -1; 
+	Focus Breakability: Unbreakable
+(3)	Hand-To-Hand Attack: Shield Bash (2d6, Total 16d6); Range: 0; 
+	OAF: -1; Focus Breakability: Unbreakable	1
+50	20" Flight (NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 119; Special Effect: Sonics; Reduced END: Half, +¼	2
+6	Life Support: Immortal
+(3)	Immune to Disease
+(3)	Immune to Aging
+
+Cost	Skills, Talents, Perks	Roll
+4	Crush (OCV +0, DCV +0, 18d6)
+3	Grappling Throw (OCV +0, DCV +2, 16d6)
+3	Legsweep (OCV +2, DCV -1, 15d6)
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Escape (OCV +0, DCV +0, STR 85)
+3	Martial Grab (OCV -1, DCV -1, STR 80)
+4	Martial Strike (OCV +0, DCV +2, 16d6)
+7	Acrobatics	17-
+7	Breakfall	17-
+3	Bureaucratics	14-
+3	Conversation	14-
+3	Deduction	14-
+3	High Society	14-
+3	Interrogation	14-
+3	Knowledge Skill: Politics	14-
+3	Knowledge Skill: Herbalism	14-
+3	Knowledge Skill: Philosophies	14-
+3	English (Completely Fluent w/accent); Literacy: Standard, 0
+0	Greek (Native Accent); Literacy: Standard, 0
+3	Lip Reading	11-
+7	Lockpicking	17-
+3	Oratory	14-
+3	Persuasion	14-
+2	Science: Biology	11-
+2	Science: Chemistry	11-
+2	Science: Zoology	11-
+7	Stealth	17-
+3	Survival	11-
+3	Tracking	14-
+3	Trading	14-
+4	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Common Missile Weapons
+40	+5 level w/All Combat
+10	+1 level w/Overall Level
+
+100+	Disadvantages
+10	Public Identity: Athena
+15	Distinctive Features: 6'7" Tall, Muscular, extrordinarily Beautuful; 
+	Concealability: Concealable, 10; Reaction: Always noticed & major 
+	reaction, +5
+20	Hunted: Demon (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Hunted: VIPER (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: Hadea (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Psych. Lim.: Code of Honor (Common, Total)
+15	Psych. Lim.: Must Set an Example for others to follow (Common, Strong)
+15	Psych. Lim.: Protective of Innocents (Common, Strong)
+15	Reputation: Demi-Goddess (11-, Extreme)
+5	Rivalry: Silver Avenger Madalyne Cassidy; Situation: Professional, 5; 
+	Position: Equal, +0; Rival: NPC, +0
+
+OCV: 10; DCV: 10; ECV: 7; Mental Def.: 0; Phases: 2, 3, 5, 6, 8, 9, 11, 12
+PD/rPD: 30/15; ED/rED: 30/15
+
+Costs:	Char.:	374	Disad.:	145
+	Powers:	+ 331	Base:	+ 100
+			Exp.:	+ 460
+	Total:	= 705	Total:	= 705
+
+Height: 203cm (6'8"), Weight: 109kg (240 lbs), Sex: Female, Age: 70, 
+Race: Utopian
+
+Appearance: Amazonian beauty with black hair and blue eyes. She currently 
+wears purple armor of Utopian origin.
+
+Background: Origin/History: During World War II, the Utopians (a race of 
+humans genetically altered by the Kree) sent Zarda to the United States as 
+their ambassador. There, as Power Princess, Zarda became a founding member of 
+The Golden Agency (American Eagle I, Professor Imam, The Apparition, and 
+others), a group of costumed adventurers that fought crime and the Axis 
+powers during WW II. She also fell in love with Howard Shelton, a sailor 
+whom she had rescued from death. After humanity's first use of atomic 
+weapons in warfare occurred with the bombing of the Japanese cities of 
+Hiroshima and Nagasaki at the close of World War II, the Utopians left Earth 
+to settle on another planet, fearing that if they remained on Earth they 
+would be destroyed in an eventual nuclear war. Power Princess was the only 
+Utopian to stay behind on Earth. Power Princess has been an active crime 
+fighter to this day. Since the passing of her husband, Power Princess has 
+been romantically involved with Hyperion. 
+
+Information adapted from S Michael Martin's Squadron Supreme Web page. Check 
+it out it is very very good.
+
+============================
+Hero System writeup by Chad Riley
+
+
+

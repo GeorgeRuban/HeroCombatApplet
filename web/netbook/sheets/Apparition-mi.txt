@@ -1,0 +1,141 @@
+Name: Apparition
+
+Val	Char	Cost
+10	STR	0
+18	DEX	24
+18	CON	16
+10	BODY	0
+13	INT	3
+14	EGO	8
+18	PRE	8
+18	COM	4
+6	PD	4
+6	ED	2
+4	SPD	12
+8	REC	4
+36	END	0
+24	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+60	Desolidification; Vulnerability: Magic; Reduced END: Zero, +½	0
+22	Modified Characteristic: STR; END: 1; Useable while desolid.: +2; 
+	Reduced END: Half, +¼	1
+12	Armor: Trans-suit (6 PD/6 ED); OIF: -½
+24	10" Flight: Flight ring (NC: 20"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 30; IIF: -¼; Reduced END: Zero, +½	0
+9	Life Support; OIF: -½
+(7)	Need Not Breathe; OIF: -½
+(2)	Life Support: High Pressure/Vacuum; OIF: -½
+4	Radio Listen and Transmit: Flight ring.; IIF: -¼
+
+Cost	Skills, Talents, Perks	Roll
+5	Luck (1d6)
+3	Concealment	12-
+5	International Police Powers
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Strike (OCV +0, DCV +2, 4d6)
+3	Martial Throw (OCV +0, DCV +1, 2d6+v/5)
+3	Paramedic	12-
+3	Shadowing	11-
+3	Stealth	13-
+1	Small Spaceships
+
+100+	Disadvantages
+15	Accidental Change: Becomes Desolid when frightened. (11-)
+15	Hunted: by enemies of the Legion. (11-); Capabilities: As Powerful, 
+	10; Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Underconfident (Common, Moderate)
+15	Psych. Lim.: In love with Ultra Boy. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+20	Psych. Lim.: Uses powers responsably. (Common, Total)
+10	Public Identity: Tinya Wazzo
+15	Reputation: Legionnaire (14-)
+10	Watched: by galatic press. (14-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/6; ED/rED: 12/6
+
+Costs:	Char.:	85	Disad.:	150
+	Powers:	+ 165	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Tinya Wazzo
+Other known aliases: Phase (was Phantom Girl in old Legion stories)
+Occupation: Hero and adventurer
+Current group affiliation: Legion of Super-Heroes
+Past group affiliations: L.E.G.I.O.N.
+Major enemies:
+First appearance: Legionairres #0
+Origin:
+Description: Tinya is a very attractive woman standing 5'6'' and weighing
+106 lbs. She has blue eyes and black hair.
+
+Explanation of the conversion: Apparition's power is pretty straight
+forward. She can go Desolid and become selectively solid to effect the
+world while Desolid. While she has little in the way of attacks, she has
+tried to make up with that with her Martial Arts skills.
+
+History: Tinya Wazzo has lead perhaps the most unusual life of all the
+Legionnaires. When Tinya's mother, current U.P. Ambassador Winema Wazzo
+met Tinya's father Murl Wazzo she did not know that Murl was a Carggite,
+able to split into three different bodies. Subsequently, when Tinya was
+born, her Carggite heritage enabled her to triplicate as well as her
+Bgztlian heritage enabling her to phase through solid objects. At the time
+of her birth, Murl owed an exorbitant amount to the Luck Lords,
+intergalactic casino owners feeding off of his addiction to gambling.
+Rather than expose his two devastating secrets to Winema, he took two of
+Tinya's bodies when she first triplicated and sold them into the bondage
+of the Luck Lords. Due to Tinya's mixed genetics the separation did not
+kill her.
+
+The part of Tinya that remained with her mother
+flourished under the care and guidance of a sheltered upbringing. While
+attending one of her mother's U.P. meetings, Tinya assisted the newly
+formed Legion of Super-Heroes in apprehending a group of terrorists. Later
+she accepted the Legion's offer of membership under the code name
+Apparition. She proved to be one of the Legion's strongest members as well
+as a valuable asset to the Legion Espionage Squad. Shortly after the
+Espionage Squad was created, Apparition's body was killed by a Daxamite
+White Triangle terrorist group. However, somehow her spirit had survived
+linked to her true love Ultra Boy. It is most probable that her spirit's
+survival is connected to her Carggite half, Ultra Boy's powers, or both.
+When Apparition's spirit followed Ultra Boy along with several other
+Legionnaires to the 20th century she was able to gain back her mortality
+with the help of Deadman, although not the ability to become tangible.
+Soon afterwards, Tinya married Jo Nah.
+
+Tinya's second body, who was sold into the servitude of the Luck Lords,
+lived most of her life working in the casinos. When Tinya's life was
+threatened, she was sent to the 20th century by one of the Luck Lords
+using a time displacer he won that afternoon. Not much is known of Tinya's
+life in the 20th century except that she suffered amnesia and joined the
+galactic police force of the time, L.E.G.I.O.N. under the code name Phase.
+
+While in the 20th century Apparition and Phase met and shortly thereafter
+merged into one person. Due to Apparition's death, the two are unable to
+separate. The whereabouts of Tinya's third body is currently unknown.
+
+Apparition currently serves as a full time Legionnaire and Legion Espionage
+Squad member.
+
+Powers: Apparition can become immaterial, an ability
+common to all natives of Bgtzl. However, because of the constant practice
+she undergoes as a Legionnaire, she has developed the skills and
+concentration necessary to materialize only specific parts of her body.
+She has completed the Legion's combat training with some personal training
+from Karate Kid designed to specifically implement her phantom abilities.
+
+Apparition wears a Legion flight ring which allows him to fly effortlessly
+and acts as a communicator. She wears a Legion trans suit which protects
+her from harm and in hostile environments such as outer space.
+
+                      Character created by DC Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - January, 2002

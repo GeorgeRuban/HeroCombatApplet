@@ -1,0 +1,59 @@
+Name: Tiger Shark (Todd Arliss)
+
+Val	Char	Cost
+53 	STR 	38 
+26 	DEX 	48 
+43 	CON 	66 
+20 	BODY 	20 
+ 8 	INT 	-2 
+11 	EGO	 2 
+23 	PRE 	13 
+ 6 	COM 	-2 
+30 	PD 	19 
+30 	ED 	21 
+ 6 	SPD 	24 
+19 	REC	 - 
+86 	END	 - 
+66 	STUN	 - 
+
+Characteristic Rolls: STR: 20-, DEX: 14-, CON: 18-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 27", Jump: 25", Lift: 38 ton
+
+Cost	Powers	END/Roll
+ 7 	1 level DI AO 
+32 	+25" Swimming, 1/2 end on 27" Swimming 
+15 	+15" Superleap 
+  
+10 	10/10 Resistant 
+11 	Life Support: Underwater Breathing, Pressure, Temp 
+10 	+20 Str, Only Underwater (-1) [2] 
+10 	+10 Rec, Only Underwater (-1) 
+ 5 	+5 Visual Perception, Only Underwater (-1) 
+22 	+5d6 Hand Attack, 0 End 
+13 	1/2 End Str 5 -> 2 
+
+Cost	Skills, Talents, Perks	Roll
+16 	2 Combat levels 
+25 	5 levels w/Underwater combat 
+
+100+	Disadvantages
+ 15 	Distinctive Features: Concealable, Major Reaction 
+ 15 	Phys Lim: Loses Str when dehydrated (Freq, Greatly) 
+ 20 	Psych: Overconfident (com, tot) 
+ 20 	Psych: Agressive (com, tot) 
+253 	Fin Bonus 
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 30/10; ED/rED: 30/10  
+
+Costs:	Char.:	247  	Disad.:	323
+	Powers:	+ 176  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 423  	Total:	= 423
+
+Background: 
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

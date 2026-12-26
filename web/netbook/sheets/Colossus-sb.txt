@@ -1,0 +1,63 @@
+Name: Colossus (Piotr Nikolaievitch Rasputin)
+
+Val	Char	Cost
+75 	STR 	60 
+20 	DEX 	30 
+38 	CON 	56 
+20 	BODY 	18 
+10 	INT	 - 
+14 	EGO	 8 
+20 	PRE 	10 
+12 	COM	 1 
+60 	PD 	46 
+75 	ED 	75 
+ 5 	SPD	20 
+22 	REC	 - 
+76 	END	 - 
+74 	STUN 	 - 
+
+Characteristic Rolls: STR: 24-, DEX: 13-, CON: 17-, INT: 11-, EGO: 12-, PER: 11-
+Run: 7", Swim: 2", Jump: 14", Lift: 800 ton
+
+Cost	Powers	END/Roll
+10 	1 level growth, +1 Bod, +1 Stn, +5 Str, 0 End Persistant 
+67 	60/75 resistant 
+50 	Hardened pd & ed (including resistant) 
+10 	Flash Def 
+ 5 	8pt Mental Def 
+10 	Lack of Weakness 
+12 	Life Support: Pressure, Radiation, Temperature, Disease 
+ 7 	Life Support: Self Contained Breathing 10 minute maximum (+1/2) 
+19 	1/2 End Cost str 7 -> 3 
+ 2 	+1" running 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Acrobatics 13-
+ 3	Breakfall 13- 
+ 2 	PS: Drawing 11- 
+ 3 	Language: English (Russian native) 
+16 	2 Combat levels 
+10 	2 HTH levels 
+ 4 	+2 OCV w/fastball special 
+
+100+	Disadvantages
+ 20 	Hunter: Misc mutant haters 
+ 10 	Psych: Even more of a whiner than most X-men 
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 8; Phases: 3, 5, 8, 10, 12
+PD/rPD: 60/60; ED/rED: 75/75
+
+Costs:	Char.:	324   	Disad.:	30
+	Powers:	+ 233	Base:	+ 100
+			Exp.:	+ 427
+	Total:	= 557	Total:	= 557
+
+Background: He really is big, not dense (he's 7'5" tall in armored form). I 
+didn't make all his powers Hero ID, since he hasn't been in human form for 
+years, and hasn't been screwed over for being in human form for almost a 
+decade as far as I can recall. 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

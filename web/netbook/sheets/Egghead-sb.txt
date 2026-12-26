@@ -1,0 +1,83 @@
+Name: Egghead
+
+Val	Char	Cost
+20 	STR 	10 
+11 	DEX	 3 
+13 	CON	 6 
+15 	BODY 	10 
+28 	INT 	26 
+20 	EGO 	20 
+15 	PRE	 5 
+ 8 	COM 	-1 
+ 8 	PD	 4 
+ 8 	ED	 5 
+ 4 	SPD 	19 
+ 7 	REC	 - 
+26 	END	 - 
+32 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 11-, CON: 12-, INT: 15-, EGO: 13-, PER: 15-
+Run: 6", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+37 	5d6 RKA, OAF 16ch "Energy Pistol" 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Scientist 
+ 1 	Science: Nuclear Physics 11-
+ 1 	Science: Cybernetics 11-
+ 1 	Science: Entymology 11-
+ 1 	Science: Lasers 11-
+ 1 	Science: Neurology 11-
+ 1 	Science: Teleportation 11-
+ 1 	Science: Bionics 11-
+ 3 	Electronics 11- 
+ 3 	Mechanics 11- 
+ 3 	Computer Programming 13- 
+ 3 	Inventor 13- 
+ 3 	Security Systems 13-   
+15 	+5 w/Sciences 
+20 	2 Overall levels 
+
+100+	Disadvantages
+20 	Normal Characteristic Bonus 
+15 	Distinctive Features: Funny Shaped Head (con, major) 
+15 	Psych: Hates Hank Pym (com, str) 
+15 	Psych: Intellectual Overconfidence (com, str) 
+39 	Grade "A" Bonus   
+
+OCV: 4; DCV: 4; ECV: 7; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	107   	Disad.:	 104
+	Powers:	+  97  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 204  	Total:	= 204
+
+Background: 
+
+A pretty straightforward evil-scientist mastermind. I didn't give him a gadget
+pool, since the what he can do seems to be pretty plot-driven, but here's his 
+best invention ever:
+
+Orbital Laser Satellite (Base):
+  60 Body  58     35 Location: Distant, In Space
+  15 Def   39     10 Life Support: Self Contained Breathing
+2000 hexes 24      5 High Range Radio, Equip (-1)
+	         185 8d6 RKA, AoE Rad, No Rng Mod, x5^7 Max Range (+1 3/4)
+	             No KB, OIF, Equip [12, from Reserve]
+		   6 End Reserve: 120 End, 1 Rec, Equip
+		  16 Telescopic Vision, +32 per vs Range Mods, OAF, Equip
+          ---    ---
+	  121  + 257 = 378  (Cost to Egghead: 378/5 = 76pts)
+
+This base is located in geosyn orbit with a good view of the United States. 
+The Laser Cannon has a range of 120 x 5 x 5^7 = 46,875,000"= 60,000 miles, 
+sufficient to hit anything in near earth orbit. The telescope makes 22,300 
+miles seem like 1800 feet, making it easy to target the laser. The laser 
+spreads enough to cover a 12" Radius when it hits the surface of the earth.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

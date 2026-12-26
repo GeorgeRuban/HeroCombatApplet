@@ -1,0 +1,122 @@
+Name: Highfather Izaya
+
+Val	Char	Cost
+35	STR	25
+53	DEX	129
+52	CON	84
+24	BODY	28
+48	INT	38
+33	EGO	46
+30	PRE	20
+14	COM	2
+43	PD	36
+46	ED	36
+8	SPD	17
+17	REC	0
+104	END	0
+68	STUN	0
+
+Characteristic Rolls: STR: 16-, DEX: 20-, CON: 19-, INT: 19-, EGO: 16-, PER: 19-
+Run: 6", Swim: 2", Jump: 7", Lift: 3200kg
+
+Cost	Powers	END/Roll
+6	Life Support; Special Effect: Light
+(3)	Immune to Disease; Special Effect: Light
+(3)	Immune to Aging; Special Effect: Light
+36	Damage Resistance (36 PD/36 ED)
+
+Cost	Skills, Talents, Perks	Roll
+15	Persuasion	21-
+19	Via his past life as a warrior, just assume that he knows.
+(2)	Common Melee Weapons
+(2)	Common Missile Weapons
+(2)	Small Arms
+(2)	Heavy Weapons
+(1)	Flails
+(1)	Lances
+(1)	Quarterstaff
+(1)	Whip
+(1)	Sling
+(1)	Staff Sling
+(1)	Flamethrowers
+(1)	Grenade Launchers
+(1)	Heavy Machine Guns
+(1)	Rocket Launchers
+(1)	Man-guided Missiles
+3	Area Knowledge: New Genesis	19-
+2	Area Knowledge: Apokolips	11-
+3	Tactics	19-
+3	Bureaucratics	15-
+24	+3 level w/All Combat
+ 	GADGETS
+
+ 	HIGHFATHER'S STAFF
+40	Clairsentience (Normal Sight); See: Future and Past, +40; Dimensions: 
+        Other, +20; Range: 400"; Special Effect: Direct link to "The Source"; 
+        OAF: -1	8
+120	Variable Power Pool (80-pt Pool); Control Cost: 40; No Skill Required for 
+        Change: +1; OAF: -1
+0	Variable Power Pool Powers
+15	END Reserve (100 END, 20 REC/turn); Recovery Rate: turn; OAF: -1
+
+	MOTHER BOX (see below) (1, 0 pts, 0 Disad.); Number: 1, +0; 
+ 	Get real.  This is a god box.  There's a sloppy, ill-conceived attempt 
+        at the bottom of this document. [No points have been spent by the 
+        character to have this - it just seemed wrong]
+
+100+	Disadvantages
+25	Psych. Lim.: Near irrattional compulsion towards peace (Very Common,
+        Total)
+15	Psych. Lim.: Mysterious (due to his link with "THe Source") (Very Common, 
+        Moderate)
+607	Other: Kirby Bonus
+
+OCV: 18; DCV: 18; ECV: 11; Mental Def.: 0; Phases: 2, 3, 5, 6, 8, 9, 11, 12
+PD/rPD: 43/36; ED/rED: 46/36
+
+Costs:	Char.:	461	Disad.:	647
+	Powers:	+ 286	Base:	+ 100
+	Total:	= 747	Total:	= 747
+
+
+Name: Mother Box -or a poor facsimile
+
+Val	Char	Cost
+20	INT	10
+10	DEX	0
+12	EGO	4
+2	SPD	0
+
+Characteristic Rolls: STR: 9-, DEX: 11-, CON: 9-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 0", Lift: 25kg
+
+Cost	Powers	END/Roll
+17	Detect (+6 to PER); Time Required: Instant, +2; Range: Touch, +0; 
+        Substance
+10	360-Degree Sensing (Unusual Senses)
+180	Variable Power Pool (90-pt Pool); Control Cost: 45; Change Powers as 0 
+        Phase Action: +1
+0	Variable Power Pool Powers
+11	END Reserve (100 END, 1 REC/turn); Recovery Rate: turn
+
+Cost	Skills, Talents, Perks	Roll
+35	Danger Sense (Against All Attacks, Immediate Vicinity); Works: Against 
+        All Attacks, +10; Range: Immediate Vicinity, +5	16-
+33	VPP Manipulation	28-
+
+100+	Disadvantages
+25	Psych. Lim.: Enigmatic Motivations (Very Common, Total)
+175	Other: Kirby Bonus
+
+OCV: 3; DCV: 3; ECV: 4; Mental Def.: 0; Phases: 6, 12
+PD/rPD: 0/0; ED/rED: 0/0
+
+Costs:	Char.:	14	Disad.:	200
+	Powers:	+ 286	Base:	+ 100
+	Total:	= 300	Total:	= 300
+
+Highfather is the leader of the New Gods. He is beloved by his people for is unerring wisdom, loving nature, and paternal spirit. As a pacifist who no longer engages directly in combat, Highfather is nevertheless prudent enough to realize that sometime force is the only effective weapon against Darkseid.
+
+============================================================================
+My basis for the powers and characteristics is a combination of Mayfair's DC Heroes RPG, DC Comic's Who's Who in the DC Universe, ad my own twisted mind.
+Character write-up by John Desmarais. Copy and use as you will. Comments to John.Desmarais@attglobal.net

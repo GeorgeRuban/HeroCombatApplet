@@ -1,0 +1,172 @@
+Name: Rage
+
+Val	Char	Cost
+50/55	STR	40
+18	DEX	24
+23	CON	26
+13	BODY	6
+13	INT	3
+18	EGO	16
+10/23	PRE	0
+8	COM	-1
+15/16	PD	5
+10/11	ED	5
+4	SPD	12
+16	REC	2
+46	END	0
+50	STUN	0
+
+Characteristic Rolls: STR: 19/20-, DEX: 13-, CON: 14-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6/19", Swim: 2", Jump: 11", Lift: 25 ton/50 ton
+
+Cost	Powers	END/Roll
+6	Clinging (Clinging STR +0); Gestures: Constant Power, -½; Limited 
+	Power: Must dig fingers and toes into surface.: -¼
+7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Always On: -½; Reduced END: Zero & Persistent, +1	0
+6	Hand-To-Hand Attack: Rage powered punch. (2d6, Total 13d6); Range: 0	1
+5	Mental Defense (9 pts); Add to Total
+5	+8 PRE; Limited Power: Negative uses only.: -½
+2	+5 PRE: Scarry costume and mask.; OIF: -½; Limited Power: Only to 
+	generate fear.: -½
+2	Radio Listen and Transmit: Warriors comm badge.; OAF: -1
+
+12	Elemental Control: Locomotive powers. (12-pt reserve)
+a-12	Armor (9 PD/7 ED)
+b-19	Running (+13", 19", NC: 76"); Non-Combat Multiplier: ×4, +5; 
+	Non-Combat (MPH): 77	4
+
+
+Cost	Skills, Talents, Perks	Roll
+3	Deduction	12-
+3	Flying Tackle (OCV +0, DCV -1, 11+v/5)
+16	+2 level w/All Combat
+2	Local Police Powers
+5	Offensive Strike (OCV -2, DCV +1, 15d6)
+3	Streetwise	14-
+3	Takedown (OCV +1, DCV +1, 11d6)
+1	Other Air Vehicles
+
+100+	Disadvantages
+15	Distinctive Features: Big, tough looking guy.; Concealability: 
+	Concealable, 10; Reaction: Always noticed & major reaction, +5
+10	Hunted: by various enemies. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Big man. (Infrequently, Slightly)
+10	Phys. Lim.: Minor (Infrequently, Greatly)
+10	Psych. Lim.: Protective of children. (Uncommon, Strong)
+10	Psych. Lim.: Plays tough guy roll. (Common, Moderate)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Public Identity: Elvin Daryl Haliday
+10	Reputation: Underage brick hero. (11-)
+10	2d6 Unluck
+10	Watched: by the authorities and Avengers. (8-); Capabilities: More 
+	Powerful, 15; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6; ECV: 6; Mental Def.: 9; Phases: 3, 6, 9, 12
+PD/rPD: 25/9; ED/rED: 18/7
+
+Costs:	Char.:	138	Disad.:	120
+	Powers:	+ 112	Base:	+ 100
+			Exp.:	+ 30
+	Total:	= 250	Total:	= 250
+
+''What can I do? I've got super-human strength - I'm virtually
+indestructable - and I believe in truth, justice and the dignity of man.''
+- Avengers #326, November 1990
+
+Real name: Elvin Daryl Haliday
+Other known aliases: Blacksmith, Eldon.
+Occupation: Student, former hero and adventurer.
+Current group affiliation: Reserve member of the Avengers and New Warriors.
+Past group affiliations: New Warriors, Avengers, Queen's Vengeance.
+Major enemies: Psionex, Force of Nature, Sphinx.
+First appearance: Avengers #326
+Origin: Avengers #328
+Description: Elvin is a powerful looking hairless black man who stands
+6'6'' tall and weighs 450 lbs.
+
+Explanation of the conversion: To the contrary to early character listings
+Rage does not have as Class 90 super human strength. It should probably
+only be considered Class 50, but he has the power to focus his anger into
+controlled bursts of energy when he punches. This allows him to do Class
+90 damage with a punch. The deduction skill is based on his ability to see
+through Doctor Doom's scheme when the other Avenger didn't. His high Ego
+and small amount of Mental Defence is based on his displayed ability to
+resist the control of the Hate Monger, his evil doppleganger and the
+Darkling.
+
+History: Elvin was a small 12 year old boy who lived in
+Brooklyn with his grandmother. One day he was on his way home from buying
+comic books when a group of bullies went after him. In order to hide he
+ducked into the Newtown Creek. While hiding there a couple of guys working
+for Fisk Biochem showed up and dumped a barrel of unknown waste into the
+river, covering poor Elvin. After staggering home Elvin spent days sick in
+bed, with his grandmother praying for him. When he came to days later he
+had grown a good amount of muscle. Over the next few days he kept getting
+taller, stronger and tougher. Although his first reaction was to go after
+the bullies, his grandmother convinced him that he was given special
+powers to do good (recounted in Avengers #328).
+
+Rage first hit the super hero scene by petitioning to become a member of
+the Avengers (Avengers #326). After some misunderstandings he was accepted
+as a reserve member. While with them he faced menaces including the
+Brethern, the Collector, Hate Monger, the Sons of the Serpent, and Doctor
+Doom. He was among the people considered but rejected by Kismet to be the
+father of her child. His career as an active Avenger was cut short when
+Captain America learned that he was only 12 years old, and was forced to
+become an Avengers trainee. The New Warriors approached him about getting
+access to an Avengers Quinjet, which they took without the Avengers
+permission. This resulted in his removal from the Avengers and a sock on
+the jaw from Hercules.
+
+He was invited to join the New Warriors and became
+particularly good friends with Night Thrasher and Speedball. He was given
+his second costume by Speedball. He was attacked by an evil doppleganger
+of himself during the Infinity War. Rage participated in the assault on
+the home of the Gamesmaster in the Alps where he was attacked by Sena
+Blaze. He was saved from her when Speedball II blocked her attack with his
+kinetic field (New Warriors #46).
+
+He aided Night Thrasher in rescuing Kymaera from the Undertow (New Warriors
+#74).
+
+Rage and the other New Warriors teamed up with the Thunderbolts, Heroes For
+Hire, Spider-Man, Darkhawk, the Swordsman and Magdalene in protecting the
+city from the Elements of Doom II (Thunderbolts #8).
+
+Rage was among the members of the Avengers who were
+captured by Morgan Le Fay and mind controlled into becomming her personal
+guard, the Queen's Vengeance. While under her control he went by the name
+Blacksmith. He was eventually freed and helped defeat her (Avengers III
+#2-3).
+
+He then aided the Avengers in a failed attempt to capture
+the Whirlwind (Avengers III #4). From there he returned to the New
+Warriors. Alongside Speedball, Darkhawk and the Black Cat he
+unsuccessfully attempted to subdue Wolverine who was possessed by an alien
+and went on a rampage (Wolverine #134).
+
+Elvin then decided to take some time off being a hero and went back to
+school full time, despite Speedball's attempts to get him to rejoin the
+New Warriors (New Warriors II #1).
+
+Trivia: The American Heritage Dictionary defines rage as ''Violent
+explosive anger.''
+
+Powers: Elvin has grown into a large and powerful man with superhuman
+strength enabling him to lift 50 tons. Even more impressive is that he is
+able to channel power into violent releases of his strength enabling his
+punch to do more damage then his strength would allow. Evlin is also
+exceptionally intelligent and strong willed for a young man, although he
+often plays the part of the dumb angry muscle man. He is able to run much
+faster than normal humans, outrunning subway trains on occasion. He has
+also demonstrated the ''brick trick'' of climbing walls by digging his
+fingers and feet into them.
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - October, 2001

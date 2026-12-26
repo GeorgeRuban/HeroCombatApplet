@@ -1,0 +1,74 @@
+Name: Mr Hyde
+
+Val	Char	Cost
+65	STR	55
+12	DEX	6
+35	CON	50
+29	BODY	38
+24	INT	14
+24	EGO	28
+25	PRE	15
+6	COM	-2
+35	PD	22
+35	ED	28
+4	SPD	18
+20	REC	0
+70	END	0
+80	STUN	0
+
+Characteristic Rolls: STR: 22-, DEX: 11-, CON: 16-, INT: 14-, EGO: 14-, PER: 14-
+Run: 6/7", Swim: 2", Jump: 13", Lift: 200 ton
+
+Cost	Powers	END/Roll
+10	Damage Resistance (10 PD/10 ED)
+30	Damage Reduction (Physical, 50% Resistant)
+10	Knockback Resistance (-5")
+5	Mental Defense (10 pts)
+2	Running (+1", 7", NC: 14"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 3	1
+10	Multiform; Form: Second, ×2
+
+Cost	Skills, Talents, Perks	Roll
+24	+3 level w/All Combat
+25	+5 level w/HTH Combat
+3	Streetwise	14-
+3	Biochemistry	14-
+3	Chemistry	14-
+
+100+	Disadvantages
+15	Berserk in combat (8-, 11-, Berserk); Circumstances: Common, +10
+15	Distinctive Features: Powerful, hideous man; Concealability: 
+	Concealable, 10; Reaction: Always noticed & major reaction, +5
+10	Enraged if confronting Cobra (11-, 8-); Circumstances: Uncommon, +5
+20	Hunted: SHIELD (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: Superhero (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Overconfidence (Very Common, Moderate)
+15	Vengeful (Common, Strong)
+15	Reputation: Psychopath (11-, Extreme)
+15	Secret Identity: Calvin Zabo
+147	Villain Bonus
+20	Rash, Impulsive, id driven (Very Common, Strong)
+
+OCV: 4; DCV: 4; ECV: 8; Mental Def.: 10; Phases: 3, 6, 9, 12
+PD/rPD: 35/10; ED/rED: 35/10
+
+Costs:	Char.:	272	Disad.:	297
+	Powers:	+ 125	Base:	+ 100
+	Total:	= 397	Total:	= 397
+
+Background: A psychopath in both forms. He joins these groups to cause mayhem.
+Hulk Lite with a nastier personality.
+
+Height: 189cm (6'2"), Weight: 200kg (440 lbs), Sex: Male, Age: 33, 
+Race: altered human
+
+Appearance: Big, brutish, very ugly. He wears a green suit and cloak. His face 
+is fairly distorted with rage most of the time.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

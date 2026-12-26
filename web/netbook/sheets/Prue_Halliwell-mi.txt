@@ -1,0 +1,272 @@
+                     Prudence Halliwell for Champions
+
+Something Wicca This Way Comes 1.01 - Phoebe: ''I forgot your question.''
+Piper: ''I asked if Prue was going to have sex with someone other than
+herself this year.''
+Phoebe: ''That's disgusting! Please say yes!''
+
+Real name: Prudence Halliwell
+Other known aliases: Prue, Manny Hanks, Mrs. Hellfire.
+Occupation: Photographer and protector of the innocent at time of death,
+former auction appraiser.
+Current group affiliation: Charmed Ones at time of death.
+Past group affiliations: None
+Major enemies: The Source of All Evil, various warlocks and demons.
+First appearance: Something Wicca This Way Comes 1.01
+Origin: Something Wicca This Way Comes 1.01
+Description: Prue is an attractive woman standing 5'4'' tall and weighs 98
+lbs. with dark hair and blue eyes.
+
+Characteristics
+
+ 8     STR     -2
+14     DEX     12
+13     CON      6 
+ 9     BODY    -2
+13     INT      3
+14     EGO      8
+20     PRE     10
+20     COM      5
+ 6     PD       4
+ 6     ED       3
+ 4     SPD     16
+ 5     REC      0
+26     END      0
+20     STUN     0
+Characteristics Cost: 63
+
+Powers and Skills
+
+ 3     Mental Awareness (Magic)     
+ 5     8 Mental Defense     
+56     MP (Magic) (70),"Move",Concentrate(-1/4)     
+ 6u    15 OCV Missile Deflection (Magic),deflect all attacks,     
+        reflect at any target     
+ 3u    25 STR TK (Magic),affects all parts,0 END(+1/2)              0
+ 4u    19 STR TK (Magic),fine manipulation,affects all parts,0 END     
+        (+1/2)                                                      0
+ 3u    10" Teleport (Magic),x1K Increased Range,Leaves vulnerable     
+        body behind.(-1/2),Cannot use other powers until she     
+        returns.(-1/2),Every other teleport must return to previous     
+        location.(-1/2)                                             2
+ 5     5 Power Defense     
+53     VPP (40),Incantation(-1/4),Concentrate(-1/4)     
+ 3     Acting 13-     
+ 3     Acrobatics 12-     
+ 3     Breakfall 12-     
+ 3     Deduction 12-     
+ 1     KS: Akido 8-     
+ 3     KS: Demons & Warlocks. 12-,(INT based)     
+ 4     KS: Magic 13-,(INT based)     
+ 2     Lang: Latin,literacy     
+ 8     1 Levels,all combat     
+ 4     Martial Dodge     
+ 3     Martial Throw     
+ 3     PS: Auction Appraiser 12-,(INT based)     
+ 2     PS: Photographer 11-     
+ 3     Seduction 13-     
+ 3     Tactics 12-     
+ 1     WF,Pistols     
+Powers Cost: 187
+
+Disadvantages
+
+Base Points: 100
+15     DNPC,"Innocents in danger.",normal,appear 11-
+ 5     Distinctive,"Adept",easily concealable,minor
+10     Distinctive,"Hot babe!",easily concealable,major
+20     Hunted,"by demons and warlocks.",as powerful,non-combat
+        influence,harsh,appear 11-
+20     Normal Stats
+10     Physical Lim,"Can't use her powers for selfish personal
+        gain.",infrequently,greatly
+ 5     Psych Lim,"Devoted to her career.",uncommon,moderate
+10     Psych Lim,"Bitch",common,moderate
+15     Psych Lim,"Code vs. killing (humans).",common,strong
+15     Psych Lim,"Loves her sisters.",common,strong
+ 5     Rep,"Charmed one.",occur 8-
+15     Secret ID,"Witch"
+ 5     Watched,"by Leo and the elders.",as powerful,non-combat
+        influence,mild,appear 8-
+Disadvantages Total: 150
+
+Experience Spent: 0
+Total Points: 250
+
+Explanation of the conversion: The Multipower Prue has represent the
+various forms her power to move things can be manifested. The first slot
+is Missle Reflection, used to bat off attacks. The second slot is a
+powerful Telekinesis, used to move heavy objects. The third slot is a
+lower power, but fine control telekinesis, to manipulate small objects
+delicately. The fourth slot represents her astral projection. Prue's power
+of astral projection was bought as a very specialized Teleportation. She
+must shut down her main body, leaving it behind, then a new Prue appears
+elsewhere. This Prue has no powers except to disappear back into her
+original body. Any damage taken by the original body or the astral form
+effects her.
+
+History: Prudence Halliwell was born in 1970 to the good witch Patty
+Halliwell and human Victor Bennett, their first child. She soon gained a
+little sister named Piper. As a witch Prue developed the power to move
+things with her mind.
+
+March 24th, 1975 she was visited by a future version of herself. It was
+also on that day that Patty signed a pact with the warlock Nicholas to
+make him a ring that made him immune to her daughter's powers (That 70's
+Episode 1.17).
+
+After Prue's second little sister Phoebe was born in November 1975, Penny
+bound their powers to keep Nicholas from killing them and taking their
+powers. The memory of having had powers eventually faded from the girls'
+minds.
+
+At the age of 6 Prue was home with a cold as he father watched after her.
+Prue heard the sound of an ice cream truck and rushed out to see it. When
+she saw a boy get sucked inside she ran out to save him and was
+accidentally pulled into the truck. Victor rushed after her and followed
+her to a frozen playground inside the truck and brought her back home.
+After that Victor and Patty's mother argued that he couldn't protect his
+own children from the supernatural being merely human, and Victor left
+(recounted in We All Scream For Ice Cream 3.10).
+
+On February 28th, 1978, Patty was drowned fighting a demon, which Prue
+witnessed (recounted in P3H2O).
+
+Prue and her two sisters were then raised by their grandmother Penny
+Halliwell and she became good friends with a boy named Andy Trudau. In
+high school Prue dated Andy.
+
+After high school Piper and Prue then moved into an apartment together in
+Northbeach where they stayed until the Penny became ill and they moved
+back in with her. Prue became engaged to a man named Roger and she asked
+Piper to be her maid of honor. About the time Piper and Prue first ran
+into whitelighter Leo Wyatt, but didn't know who he was. Roger kept coming
+on to Phoebe secretly, then claiming Phoebe was after him. About this time
+Penny took a picture of the three of them together in front of the manor.
+Penny planned to use a potion to bind the girls powers forever, but she
+died before she could do it. Phoebe then left for New York to search for
+their father (PreWitched 3.17).
+
+Prue eventually called off the wedding with Roger.
+
+Phoebe returned from New York six months later penniless and moved in with
+Prue and Piper. In the attic of the manor Phoebe discovered the Book of
+Shadows and with it she learned the sisters were the Charmed Ones,
+powerful good witches who protect the innocent. Phoebe read a passage from
+the book and it released their powers again. This happened just in time to
+fend off a warlock named Jeremy Burns, who was dating Piper in hopes of
+stealing their powers (Something Wicca This Way Comes 1.01).
+
+Prue then received a message on the Halliwell's spirit board from Max, a
+young boy with witch powers who had been kidnapped and was being forced by
+bank robbers to help them break into places. About this time Leo Wyatt
+also returned to the Halliwell house and got together with Piper. While
+Leo was working on the house, Phoebe discovered him levitating to replace
+a light bulb and he had to admit to being their whitelighter, or guardian
+angel. Leo made Phoebe swear not to tell her sisters about him. Leo
+explained to Piper that his work would keep him away from her and she
+accepted that. Prue was able to rescue Max and reunite him with his
+father, who Leo had had secretly healed after the robbers shot him
+(Secrets and Guys 1.14).
+
+When the sisters were attacked by the warlock Nicholas, who had a ring that
+made him immune to their powers, they cast a spell to travel back in time
+and met their younger selves, and still living mother and grandmother.
+They were able to warn Patty and got her to unbless the ring. When they
+returned to the present they were able to vanquish Nicholas (That 70's
+Episode 1.17).
+
+She had a romance going with police investigator Andy Trudeau but he was
+killed by a demon (Deja Vu All Over Again 1.22).
+
+When Phoebe started to get hot flashes linked to visions of men being
+killed, the sisters learned that a Succubus was hunting in San Francisco.
+They cast a spell to attract the Succubus which turned Prue into a man.
+They were able to lure the the Succubus to her doom (She's a Man Baby, a
+Man 2.05).
+
+Prue gave up her career as an auction appraiser to pursue her dream of
+being a photographer.
+
+When the Council sent a Dragon Warlock and a Genie to kill the Charmed
+Ones, a wish that Prue could feel like the first time she was in love left
+her 17 years old again. Although she was killed by the Dragon Warlock, she
+was brought back to life by the Genie (Be Careful What You Witch For
+2.22).
+
+When the evil alchemist Kierkin and his life essence creation Terra
+squabbled about him controlling her, she escaped and found her way to the
+Charmed Ones, where she possessed Piper during her 10 year class reunion.
+Keirkin followed Terra, but was slain by the Charmed Ones. Although Terra
+was able to pretend she was Piper for a little while eventually her
+sisters caught on to her plan. In order to save Piper Prue killed her and
+had Terra possess Leo Wyatt, forced Terra use her alchemist powers to
+revive Piper, then with the Power of Three the sisters were able to
+vanquish the essence from Leo (Coyote Piper 3.09).
+
+After a friend of Piper's discovered that Victor was back in town Piper
+went to investigate. About this time Prue noticed a strange ice cream
+truck that seemed to be abducting little kids. When Prue and Phoebe
+followed the truck they were sucked into it, where they found a strange
+frozen park inside and many children trapped there, being sucked into the
+nothing one by one. Phoebe and Prue freed several of the kids and trapped
+the driver inside his own truck, only to learn the children were demons
+and the truck was good. They contacted Victor and discovered that he could
+open the door on the ice cream truck because only humans could and asked
+for his help in freeing the truck's driver and recapturing the demons.
+Although the driver was taken by the nothing, they captured the demons and
+helped the new driver get his truck. This also helped Prue reconcile her
+feelings for Victor, who decided to move back into town (We All Scream For
+Ice Cream 3.10).
+
+A warlock named Eames killed a witch with the power of deflection under the
+charge of a whitelighter named Natalie. Natalie went to Leo and the
+Charmed Ones for help. The Charmed Ones blew off Natalie's warnings and
+went after Eames together, only to fall for his trick in helped Eames kill
+a darklighter and take his crossbow. Eames then killed Natelie and took
+her power to orb to the realm of whitelighters planning on taking them all
+out with the crossbow, but where he was found the Charmed Ones waiting for
+him. They then vanquished him. Phoebe also confided in Leo that she didn't
+really vanquish Cole. The whitelighter elders were so happy with the
+Charmed Ones performance against Eames they lifted their probation on Leo
+and allowed him to be engaged to Piper (Blinded By The Whitelighter 3.11).
+
+While preparing for the wedding of Leo and Piper, Prue started having
+reoccurring dreams of a dangerous man in a bar named T.J. she was
+visiting. Without knowing it her astral form was being used by her
+repressed emotions to get away from her responsibilities. After a murder
+outside the bar was blamed on Prue the police started to look for her. The
+sisters father Victor, Phoebe's half-demon boyfriend Cole Turner and
+Detective Daryl Morris attended the wedding, and the whitelighter elders
+sent Patty back to Earth for the day to attend the wedding as a gift.
+Before the police came after Prue T.J. crashed the wedding on a
+motorcycle, Piper almost called it off. Phoebe talked Prue into getting
+herself together and Daryl, Leo and Cole found the real killer. Leo and
+Piper were married by the ghost of her grandmother Penny in a special
+ceremony (Just Harried 3.15).
+
+When the sisters discovered a Banshee demon was killing people who were
+grieving, they cast a spell to track the Banshee which turned Prue into a
+dog. Phoebe was infected by the call of the Banshee, being turned into one
+herself, but they saved her (Look Who's Barking 3.21).
+
+Prue was killed by the demon Shax, an assassin of the Source of All Evil
+(All Hell Breaks Loose 3.22).
+
+Trivia: On the Charmed television show, the part of Prue Halliwell is
+played by actress Shannen Doherty as an adult and Emmalee Thompson as a
+child.
+
+Powers: Prue is a powerful witch with the gift to move things. She can
+deflect attacks, movie large and small objects and project an astral
+projection. She can cast a variety of spells. She can see ghosts and
+spirits.
+
+For a short time Prue swapped powers with her sister Phoebe and had the
+power of visions. She then briefly swapped powers with a darklighter and
+gained the ability to kill with her touch, before swapping back to
+Phoebe's powers, and then restoring her own powers (Love Hurts 1.21). Prue
+was once turned into a dog, who could track down Banshees.
+
+Conversion by Mathew R. Ignash - September, 2002 (mathewignash@comcast.net)
+

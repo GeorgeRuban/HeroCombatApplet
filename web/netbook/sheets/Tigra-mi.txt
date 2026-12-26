@@ -1,0 +1,134 @@
+Name: Tigra
+
+Val	Char	Cost
+18/43	STR	8
+18/28	DEX	24
+19/21	CON	18
+11	BODY	2
+10	INT	0
+13	EGO	6
+13/18	PRE	3
+18	COM	4
+11	PD	2
+6	ED	2
+4/6	SPD	2
+13	REC	0
+42	END	0
+44	STUN	0
+
+Characteristic Rolls: STR: 13/18-, DEX: 13/15-, CON: 13/13-, INT: 11-, EGO: 12-, PER: 14-
+Run: 6/36", Swim: 2", Jump: 9", Lift: 303kg/9½ ton
+
+Cost	Powers	END/Roll
+3	+2 CON; Only in Hero ID: -¼
+
+5	Elemental Control: Cat powers. (6-pt reserve); Only in Hero ID: -¼
+a-5	Armor (4 PD/4 ED); Only in Hero ID: -¼
+b-18	Enhanced senses.; Only in Hero ID: -¼
+   	Enhanced Perception (all) (+3 to PER); Only in Hero ID: -¼
+   	Discriminatory Sense (Smell); Only in Hero ID: -¼
+   	Infrared Vision; Only in Hero ID: -¼
+   	Tracking Scent; Only in Hero ID: -¼
+c-6	1d6 HKA (Total 2d6); Range: 0; Versus: PD; No Knockback: -¼; Only in 
+	Hero ID: -¼	1
+
+24	+10 DEX; Only in Hero ID: -¼
+4	+5 PRE; Only in Hero ID: -¼
+4	Running (+2", 36", NC: 72"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 9	2
+45	Running (+28", 36", NC: 72"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 125; Only in Hero ID: -¼	7
+16	+2 SPD; Only in Hero ID: -¼
+20	+25 STR; Only in Hero ID: -¼	2
+2	Radio Listen and Transmit: Avengers ID card.; OAF: -1
+2	Instant Change: Cat amulet.; Clothes: One Set, 5; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+1	Animal Handler	8-
+3	Climbing	15-
+3	Contortionist	15-
+3	Federal/National Police Powers
+3	Science: Biology	11-
+3	Seduction	13-
+3	Stealth	15-
+3	Survival	11-
+3	Tracking	11-
+
+100+	Disadvantages
+10	Distinctive Features: Were-Woman hero ID.; Concealability: Easily, 5; 
+	Reaction: Always noticed & major reaction, +5
+20	Hunted: Various enemies of the Avengers. (11-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Cat-like personality. (Common, Moderate)
+15	Psych. Lim.: Wanderlust (Common, Strong)
+15	Psych. Lim.: Wild and uninhibited. (Very Common, Moderate)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Public Identity: Greer Grant Nelson
+10	Reputation: Wild woman. (11-)
+5	Rivalry: With prudish women like Moondragon.; Situation: Professional, 
+	5; Position: Equal, +0; Rival: NPC, +0
+10	2d6 Unluck
+10	Vulnerability: to Transformations. (2× Effect); Attack: Uncommon, +5
+10	Vulnerability: Sonics (2× STUN); Attack: Uncommon, +5
+5	Watched: by the U.S. government. (8-); Capabilities: Less Powerful, 5; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 15/4; ED/rED: 10/4
+
+Costs:	Char.:	71	Disad.:	150
+	Powers:	+ 179	ase:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Greer Grant Nelson
+Other known aliases: The Cat II, Werecat, Were-Woman
+Occupation: Hero and adventurer, former lab assistant.
+Current group affiliation: Reserve Avenger.
+Past group affiliations: Avengers, Queen's Vengeance.
+Major enemies:
+First appearance: The Cat #1
+Origin: Giant-Size Creatures #1
+Description: Greer is an athletic woman standing 5'10'' tall and weighing
+180 lbs. She has green eyes and black hair in human form. In cat form she
+has orange and black fur and a long tail.
+
+
+Explanation of the conversion: Having Enhanced Senses in a Power Framework
+requires special permission from the Game Master.
+
+History: Nelson Greer was a lab assistant to Doctor Tumuko who received
+treatments to increase her physical abilities. She took up the costumed
+identity of the Cat II. After nearly dying of radiation she was saved by
+being transformed into Tigra by the Cat People.
+
+She was a founding member of the West Coast branch of the Avengers.
+Although she had trouble with her cat side taking over, she was saved by
+Agatha Harkness.
+
+Tigra was among the members of the Avengers who were
+captured by Morgan LeFay and mind controlled into becoming her personal
+guard, the Queen's Vengeance (Avengers III #2-3).
+
+After being freed from LeFay she teamed up with Starfox and spent time on
+Deneb-7, a pleasure planet (Avengers III #4).
+
+After a while on Deneb-7 she became bored and the two left seeking
+adventure. Tigra and Starfox were among the reserve Avengers who responded
+to Quasar III's call for assistance in investigating the destruction of a
+Rigelian outpost world. She traveled with Starfox to the outpost world and
+met up with Thor, Photon and Moondragon, where they found the only
+survivor to be the wounded Jack of Hearts. Together they fought a Servator
+of the Infinities (Avengers Infinity #1).
+
+Powers: Thanks to treatments by Doctor Tumuko, Greer was granted superior
+physical abilities, with increased strength and agility. Thanks to the
+spells of the Cat People Greer can transform herself into Tigra, the
+Were-Woman. In this form she is able to lift 10 tons and has enhanced
+senses. She uses her cat amulet to change forms.
+
+                   Character created by Marvel Comics. 
+         Page setup by Mathew R. Ignash - mathewignash@yahoo.com.
+                      Last Updated - September, 2001
+

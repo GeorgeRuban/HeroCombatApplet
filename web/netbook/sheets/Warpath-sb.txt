@@ -1,0 +1,61 @@
+Name: Warpath (James Proudstar)
+
+Val	Char	Cost
+65 	STR 	55 
+26 	DEX 	48 
+43 	CON 	66 
+18 	BODY 	16 
+13 	INT	 3 
+13 	EGO	 6 
+20 	PRE 	10 
+16 	COM	 3 
+25 	PD 	12 
+25 	ED 	16 
+ 6 	SPD 	24 
+22 	REC	 - 
+86 	END	 - 
+73 	STUN	 - 
+
+Characteristic Rolls: STR: 22-, DEX: 16-, CON: 18-, INT: 12-, EGO: 12-, PER: 12-
+Run: 15", Swim: 2", Jump: 13", Lift: 200 ton
+
+Cost	Powers	END/Roll
+16 	1/2 End Str [3] 
+ 5 	5/5 Resistant Defense 
+25 	+9" Running=15", 1.2 End [1] 
+
+ 3 	+2d6 Hand Attack 0 End, OAF "Bo Staff" 
+ 6 	3/3 Armor OIF 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Breakfall 14-
+ 3	Climbing 14-
+ 3	Stealth 14- 
+ 3 	Tracking 12- 
+ 3 	Survival: Desert 11- 
+ 3 	+1 Perception   
+ 4 	Punch +0 / +2 Strike +2d6 = 15d6 / 17d6 
+ 5 	Kick -2 / +1 Strike +4d6 = 17d6 / 19d6 
+ 4 	Block +2 / +2 Block, Abort 
+ 3 	M Grab -1 / -1 Grab, +10 Str   
+ 8 	Combat Level 
+10 	2 HTH levels 
+
+100+	Disadvantages
+ 15 	Psych: Overconfident (com, str) 
+ 15 	Psych: Hunts whoever killed his tribe (unc, tot) 
+  5 	Love: Siryn 
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 28/3; ED/rED: 28/3  
+
+Costs:	Char.:	259   	Disad.:	35
+	Powers:	+ 107  	Base:	+ 100
+			Exp.:	+ 231
+	Total:	= 366  	Total:	= 366
+
+Background: 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)

@@ -1,0 +1,135 @@
+Name: Skids
+
+Val	Char	Cost
+5	STR	-5
+18	DEX	24
+15	CON	10
+12	BODY	4
+13	INT	3
+14	EGO	8
+10	PRE	0
+14	COM	2
+7	PD	6
+7	ED	4
+4	SPD	12
+4	REC	0
+30	END	0
+23	STUN	0
+
+Characteristic Rolls: STR: 10-, DEX: 13-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/8", Swim: 2", Jump: 1", Lift: 50kg
+
+Cost	Powers	END/Roll
+15	Elemental Control: Frictionless field. (19-pt reserve); Only in Hero 
+	ID: -¼
+a-18	14" Flight (NC: 28"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	42; Limited Power: Only just above the ground.: -½; Limited Power: No 
+	non-combat speed.: -¼; Usable By Others: Simultaneous Use, +½; Usable 
+	by Others Number: 2, +¼; Reduced END: Half, +¼; Only in Hero ID: -¼	1
+b-15	Knockback Resistance (-11"); Usable By Others: Simultaneous Use, +½; 
+	Usable by Others Number: 2, +¼; Only in Hero ID: -¼
+
+5	Mental Defense (8 pts); Add to Total
+
+90	Multipower: Personal Force Field (90-pt reserve)
+u-7	Armor (13 PD/13 ED); Multipower: Fixed Slot; Usable By Others: 
+	Simultaneous Use, +½; Usable by Others Number: 2, +¼
+u-6	Force Wall (12 PD/12 ED); Range: 0; Width: 18", +0; Multipower: Fixed 
+	Slot; No Range: -½; Reduced END: Zero, +½	0
+
+4	Power Defense (5 pts); Only in Hero ID: -¼
+4	Running (+2", 8", NC: 16"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 6	2
+
+Cost	Skills, Talents, Perks	Roll
+2	Knowledge Skill: Morlocks	11-
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Escape (OCV +0, DCV +0, STR 20)
+5	Sacrifice Disarm (OCV +2, DCV -2, STR 15)
+3	Streetwise	11-
+
+100+	Disadvantages
+25	Accidental Change: Armor turns on whenever distracted. (14-)
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+20	Hunted: by mutant hating groups (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Psych. Lim.: Dislikes super scene, would rather be normal. (Uncommon, 
+	Moderate)
+5	Psych. Lim.: Enjoys using powers. (Uncommon, Moderate)
+10	Psych. Lim.: Defensive. (Common, Moderate)
+15	Psych. Lim.: In love with Rusty Collins. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Public Identity: Sally Blevins
+10	Reputation: Former mutant terrorist. (8-, Extreme)
+10	2d6 Unluck
+10	Watched: by Professor X. (8-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 20/13; ED/rED: 20/13
+
+Costs:	Char.:	68	Disad.:	150
+	Powers:	+ 182	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+"Oh Rusty, you made my life better. Before I met you, my force field cut me
+off from everybody. You taught me to do this... to touch, to feel! I don't
+want to lose you. I love you." - X-Terminators #1.
+
+Real name: Sally Blevins
+Other known aliases: None
+Occupation: Unknown, former student, mutant hero and terrorist.
+Current group affiliation: None
+Past group affiliations: The Morlocks, X-Terminators II, New Mutants,
+Mutant Liberation Front, Acolytes of Magneto.
+Major enemies: Formerly Stryfe and Freedom Force.
+First appearance: X-Factor #7
+Origin: X-Factor #16
+Description: Sally is an attractive blonde haired, blue eyed woman who is
+5'5'' tall and weights 115 lbs.
+
+
+History: Sally was a runaway who joined up with the Morlocks. When another
+mutant named Rusty Collins was being persued by Freedom Force she acted to
+protect him. While she was being pursued by Freedom Force she was saved by
+X-Factor, and became one of their students. With them she learned to
+control her powers, which had been stuck on. Sally and Rusty became
+members of the X-Terminators, a group of young mutant trainees, and
+together they fought against N'astirh during the Inferno invasion of New
+York City. While diving with her teammates they discovered an ancient
+Atlantean horn that summoned sea monsters. After they accidentially called
+one they were joined by the New Mutants and Namor in defeating it (New
+Mutants #76).
+
+She then joined the New Mutants along with most of the other X-Terminators
+II. When Blevins learned that Freedom Force planned to turn over abducted
+mutant children to the federal government for exploitation, she and
+Collins tried to stop them but were captured instead. Blevins was freed
+from her prison cell by Collins, to help him stop the criminals known as
+Vulture and Nitro. She was able to defeat Nitro, but was injured and
+recaptured by Freedom Force. Blevins and Collins were set free by the
+Mutant Liberation Front and and brainwashed into serving their leader
+Stryfe. Blevins had been a member of the Mutant Liberation Front for a
+short time when she and Rusty Collins were captured by the government and
+was rescued by X-Force and brought to Magneto, who cured them of the mind
+control.
+
+Rusty and Skids then joined his Acolytes and tried living on his space
+station. During a battle with the mutant Holocaust, Rusty Collins was
+killed and Blevins was injured. Blevins was taken to the X-Men's mansion
+for medical attention. While there she left the mansion without being
+noticed and her current whereabouts are unknown.
+
+Powers: Skids is a mutant with the ability to completely cover herself in a
+frictionless and super-strong force field. Under training with X-Factor,
+she learned how to expand her field to protect others. For a time, the
+field could not be turned off, a weakness that turned out to be a
+psychological instead of mutagenic problem.
+
+                    Character created by Marvel Comics.
+         Page setup by Mathew R. Ignash - mathewignash@yahoo.com.
+                        Last Updated - April, 2001

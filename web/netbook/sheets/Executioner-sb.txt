@@ -1,0 +1,80 @@
+Name: Executioner (Skurge)
+
+Val	Char	Cost
+ 65 	STR	 40 
+ 20 	DEX	 30 
+ 63 	CON 	106 
+ 35 	BODY	 48 
+ 13 	INT	  3 
+ 20 	EGO	 20 
+ 25 	PRE	 15 
+ 16 	COM	  3 
+ 40 	PD	 28 
+ 40 	ED	 25 
+  5 	SPD	 20 
+ 25 	REC	  4 
+126 	END	  - 
+ 92 	STUN	  - 
+
+Characteristic Rolls: STR: 22-, DEX: 13-, CON: 22-, INT: 12-, EGO: 13-, PER: 12-
+Run: 9", Swim: 2", Jump: 11", Lift: 200ton
+
+Cost	Powers	END/Roll
+  7 	1 level Growth Always On 
+ 13 	2 Levels Density Increase Always On 
+ 60 	1/2 Resistant Physical & Energy Damage Reduction 
+ 30 	3/4 Resistant Physical & Energy Damage Reduction, only vs Bod 
+ 20 	20/20 resistant pd/ed 
+ 12 	Life Support: Pressure, Temperature, Aging, Disease 
+  6 	Regen: 1 body/hour 
+ 15 	15pts power defense 
+ 16 	1/2 End Str [3] 
+  6 	+3" Running 
+
+ 75 	Multipower 150pts OAF "Axe" 
+  7-u 	20d6 Energy Blast, Variable Special Effect, 1/2 End [5] 
+  3-u 	3 1/2d6 HKA, 1/2 End [2] 7d6+1 w/Str 
+  2-u 	+9d6 Hand Attack 1/2 End [1] 
+  2-u 	Extra-Dimensional movement, related group of dimensions, x8 Mass [4] 
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Breakfall 13- 
+  3 	Riding 13- 
+  2 	Weapon Famil: Viking (Sword, Axe, Mace, Spear) 
+ 20 	Universal Translator 17-, Human Languages Only (-1/2) 
+  3 	Survival: Sub-Arctic Forests 11- 
+ 24 	3 Combat levels 
+ 15 	3 levels w/Axe Multipower 
+
+100+	Disadvantages
+ 15 	Hunted: Odin 8- 
+ 10 	Psych: Unfamiliar with Earth 
+ 20 	Psych: Loyal to Amora (VC, str) 
+ 20 	Psych: Overconfident (VC, str) 
+ 20 	Psych: Likes to Fight (VC, str) 
+501 	Buttonfly Bonus 
+
+OCV: 7; DCV: 7; ECV: 7; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 40/20; ED/rED: 40/20 
+
+Costs:	Char.:	342   	Disad.:	586
+	Powers:	+ 344  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 686  	Total:	= 686
+
+Background: 
+
+Skurge is half frost giant, causing him to be larger and denser than your 
+average Asguardian. He can open a small spacewarp with his Axe and let 
+different materials through, causing his Variable Special Effect attack. This 
+could be lava or meteors or an icy blast, for example.
+
+Skurge spent most of his career being whipped by the Enchantress. Eventually 
+he had enough and redeemed himself. He gave his life in one of the most heroic
+sequences ever put into a comic.
+
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

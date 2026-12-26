@@ -1,0 +1,68 @@
+Name: Ferro Lad (Andrew Nolan)
+
+Val	Char	Cost
+88 	STR 	78 
+23 	DEX 	39 
+38 	CON 	56 
+18 	BODY	16 
+18 	INT	 8 
+14 	EGO	 8 
+20 	PRE 	10 
+ 0 	COM 	-5 
+55 	PD 	37 
+55 	ED 	47 
+ 5 	SPD 	17 
+26 	REC	 - 
+76 	END	 - 
+81 	STUN	 - 
+
+Characteristic Rolls: STR: 27-, DEX: 14-, CON: 17-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 18", Lift: 4850.5 kton
+
+Cost	Powers	END/Roll 
+ 54 	55pd/55ed resistant 
+ 41 	hardened resistant pd & ed 
+ 22 	Life Support: Self Contained Breathing, Pressure, Temperature, 
+	Radiation, Disease 
+ 10 	2 HTH levels 
+ 22 	1/2 End Str 9 -> 4 
+
+Cost	Skills, Talents, Perks	Roll
+  
+ 83 	Flight Ring 
+  4 	Telepathic Earplugs 
+ 11 	Transsuit 
+
+100+	Disadvantages
+ 20 	CVK 
+ 15 	Unusual looks 
+413 	Created to die bonus 
+
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 55/55; ED/rED: 55/55
+
+Costs:	Char.:	311   	Disad.:	35
+	Powers:	+ 247  	Base:	+ 100
+			Exp.:	+ 413
+	Total:	= 448  	Total:	= 448
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+Much like Colossus, Ferro Lad never seems to get caught in his vulnerable, 
+non-armored form, so I'm not giving him any limitation for it.
+
+See legion?cosmic_boy for notes on equipment.
+
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

@@ -1,0 +1,87 @@
+Name: Wasp
+
+Val	Char	Cost
+8	STR	-2
+20	DEX	30
+20	CON	20
+11	BODY	2
+13	INT	3
+14	EGO	8
+15	PRE	5
+16	COM	3
+8	PD	6
+8	ED	4
+5	SPD	20
+6	REC	0
+40	END	0
+30	STUN	5
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+20	EC: Bio-Wasp Powers (20-pt reserve)
+a-70	Shrinking-6 (DCV +12, Height 2.57813 cm/1.02"); Mass: 0.00024 kg/0.00052 
+        lbs; Knockback Increase: 18; PER Bonus: -12; Reduced END: Zero, +½	0
+b-41	7d6 Energy Blast; Range: 305; Versus: ED; Armor Piercing: 1, +½; Reduced 
+        END: Half, +¼	2
+c-13	16" Flight (NC: 32"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+        60; Reduced END: Half, +¼; Linked: -½	2
+
+Cost	Skills, Talents, Perks	Roll
+4	AK: New York	13-
+1	Computer Programming	8-
+3	Concealment	12-
+3	Conversation	12-
+4	French (Native Accent); Literacy: Standard, 0
+7	High Society	14-
+3	KS: Business	12-
+2	KS: Polo	11-
+2	KS: Fashion Trends	11-
+10	Money (Wealthy)
+1	Paramedic	8-
+3	Persuasion	12-
+3	Shadowing	11-
+1	Tactics	8-
+1	TF: Cars
+1	TF: Skiing
+1	TF: Horses
+4	+2 level w/Sting
+
+100+	Disadvantages
+5	DF: Wings; Concealability: Easily, 5; Reaction: Noticed and 
+        Recognizable, +0
+5	ENR: Hank Hurt (11-, 14-); Circumstances: Uncommon, +5
+30	HUN: Ultron (14-); Capabilities: More Powerful, 15; Non-combat Influence: 
+        Extensive, +5; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; 
+        Punishment: Harsh, 0
+20	HUN: Masters of Evil (11-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting, 
+        ×1; Punishment: Harsh, 0
+20	PSY: Code Against Killing (Common, Total)
+15	PSY: Frivolous (Very Common, Moderate)
+15	PSY: In Love with Hank (Common, Strong)
+5	REP: Avenger (8-)
+15	RIV: Giant-Man; Situation: Professional and Romantic, 10; Position: 
+        Equal, +0; Rival: PC, +5
+15	S-ID: Janet Van Dyne
+30	VUL: Physical Attacks (2× STUN); Attack: Very Common, +15
+
+OCV: 7; DCV: 7 / 19; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	104	Disad.:	175
+	Powers:	+ 198	Base:	+ 100
+			Exp.:	+ 27
+	Total:	= 302	Total:	= 302
+
+Height: 165cm (5'5"), Weight: 62kg (136 lbs)
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

@@ -1,0 +1,47 @@
+Name: Power Girl
+
+Val	Char	Cost
+75	STR	65
+29	DEX	57
+43	CON	66
+17	BOD	14
+28	INT	18
+23	EGO	26
+28	PRE	18
+28	COM	9
+45	PD	30
+45	ED	36
+7	SPD	31
+24	REC	-
+86	END	-
+77	STN	-
+
+Characteristic Rolls: STR: 24-, DEX: 15-, CON: 18-, INT: 15-, EGO: 14-, PER: 15-
+Run: 6", Swim: 2", Jump: 15", Lift: 800 ton
+
+Cost	Powers	END/Roll
+30	30/30 resistant pd/ed
+144	43" Flight, 0 End, x16 non-combat
+30	Full Life Support
+19	1/2 End Cost Str [3]
+
+Cost	Skills, Talents, Perks	Roll	
+3	Computer Programming 15-
+6	Sciences: Software Design, Multimedia, Artifical Intelligence 11-
+	
+10	Overall level
+16	2 Combat levels
+
+OCV: 10; DCV: 10; ECV: 8; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 45/30; ED/rED: 45/30
+
+Costs:	Char.:	370   	Disad.:	
+	Powers:	+ 258	Base:	+ 100
+	Total:	= 628	Total:	= 
+
+Background: 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

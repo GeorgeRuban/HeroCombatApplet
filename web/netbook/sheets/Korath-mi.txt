@@ -1,0 +1,122 @@
+Name: Korath The Pursuer
+
+Val	Char	Cost
+43	STR	33
+18	DEX	24
+21	CON	22
+10	BODY	0
+20	INT	10
+10	EGO	0
+14	PRE	4
+10	COM	0
+12	PD	3
+8	ED	4
+4	SPD	12
+13	REC	0
+42	END	0
+43	STUN	0
+
+Characteristic Rolls: STR: 18-, DEX: 13-, CON: 13-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 9", Lift: 9½ ton
+
+Cost	Powers	END/Roll
+18	Armor (6 PD/6 ED)
+
+18	Elemental Control: Pursuer Powers (27-pt reserve); OIF: -½
+a-22	11d6 Energy Blast: Beta-Batons; Range: 0; Versus: ED; Damage: Stun Only; 
+	No Range: -½; Limited Power: Accessible Focus: -½; Affects 
+	Desolidified: +½; OIF: -½	8
+b-18	13" Flight: Jet Boots (NC: 104"); Non-Combat Multiplier: ×8, +10; 
+	Non-Combat (MPH): 155; Reduced END: Zero, +½; OIF: -½	0
+c-19	7d6 Mind Scan: Psychic Helmet; Attack Roll Bonus: 20, 40; Number of 
+	Minds: 1,000,000; Concentrate: Throughout & ½ DCV, -½; Extra Time: full 
+	phase, -½; OIF: -½	7
+13	Life Support; OIF: -½
+(7)	Need Not Breathe; OIF: -½
+(2)	Life Support: High Pressure/Vacuum; OIF: -½
+(2)	Life Support: High Radiation; OIF: -½
+(2)	Life Support: Intense Heat/Cold; OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Bureaucratics	12-
+3	Computer Programming	13-
+3	Electronics	11-
+3	Forgery	11-
+4	English (Native Accent); Literacy: Standard, 0
+0	Kree (Native Accent); Literacy: Standard, 0
+3	Inventor	13-
+3	Science: Genetics	13-
+3	Science: Robotics	13-
+3	Systems Operation	13-
+2	Space Vehicles
+
+100+	Disadvantages
+15	Distinctive Features: Blue Kree cyborg.; Concealability: Concealable, 
+	10; Reaction: Always noticed & major reaction, +5
+15	Hunted: By enemies of the Kree. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Overconfident (Common, Strong)
+15	Psych. Lim.: Scientific curiosity. (Very Common, Moderate)
+20	Psych. Lim.: Duty to the Kree race. (Common, Total)
+10	Public Identity: Korath of the Starforce.
+5	Reputation: Mad Kree scientist turned cyborg. (8-)
+10	Rivalry: with the Kree Accusers.; Situation: Professional, 5; Position: 
+	Superior, +5; Rival: NPC, +0
+10	2d6 Unluck
+15	Watched: by Deathbird. (14-); Capabilities: More Powerful, 15; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 18/6; ED/rED: 14/6
+
+Costs:	Char.:	112	Disad.:	130
+	Powers:	+ 138	Base:	+ 100
+			Exp.:	+ 20
+	Total:	= 250	Total:	= 250
+
+Real name: Korath-Thak
+Other known aliases: None
+Occupation: Warrior, former scientist.
+Current group affiliation: Shi'ar Starforce.
+Past group affiliations: Kree Starforce.
+Major enemies: Avengers, Skrulls. Formerly the Shi'ar.
+First appearance: Quasar #32
+Origin: Quasar #32
+Description: Korath is a cybernetically enhanced blue Kree male standing 6'
+tall and weighing 290 lbs. He is covered in reddish brown armor, except
+for his eyes and lower face.
+
+Explanation of the conversion: Korath is an experimental Kree cyborg
+designed to pursue criminals. He uses his Mind Scan to determine the
+direction of his quary, flying to them and taking them down with his
+Beta-Batons.
+
+History: Korath-Thak was one of the most renoun cyber-geneticist of the
+Kree. He developed the Pursuer process that could turn Kree into
+cybernetic warriors, but his budget was cut and project ended. Korath was
+sent to oversee an automated factory. He refused to give up on the project
+and reprogrammed the factory to convert him into a Pursuer to prove how
+the process would be successful. It worked and he became Korath The
+Pursuer (Quasar #32).
+
+Korath The Pursuer then joined the Kree Starforce alongside Captain Atlas,
+Doctor Minerva, Shatterax, Supremor and Ultimus and fought the Avengers
+(Captain America #399). He survived the detonation of the nega-bomb, but
+the planet the fell under Shi'ar rule. Deathbird was assigned to rule the
+planet for the Shi'ar and she reformed the Kree Starforce into the Shi'ar
+Starforce, and Korath became a member. When Quasar III, Her and Makkari
+came to help the people of Kree-Lar, the Starforce turned them away
+(Quasar #35).
+
+Powers: Korath The Pursuer is a blue skinned Kree, a race of humanoid
+aliens from the planet Kree-Lar. They are similar to humans, but stronger
+thanks to the planet's higher gravity. Thanks to the cybernetics that are
+part of his body he is stronger, faster, can fly and has powerful scanning
+abilities. He can psionically locate any person he concentrates on. He
+carries a pair of Beta-Batons which can stun most any opponent.
+
+                    Character created by Marvel Comics.
+        Page layout by Mathew R. Ignash - mathewignash@comcast.net.
+                         Last Updated - July, 2002

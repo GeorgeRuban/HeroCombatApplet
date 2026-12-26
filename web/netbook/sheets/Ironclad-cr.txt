@@ -1,0 +1,70 @@
+Name: Iron Clad (U-Foes)
+
+Val	Char	Cost
+80/110	STR	70
+17	DEX	21
+50	CON	80
+20	BODY	20
+10	INT	0
+10	EGO	0
+18	PRE	8
+10	COM	0
+35/41	PD	19
+35/41	ED	25
+4	SPD	13
+25	REC	-2
+100	END	0
+100	STUN	15
+
+Characteristic Rolls: STR: 25/31-, DEX: 12-, CON: 19-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 22", Lift: 1600 ton/100 kton
+
+Cost	Powers	END/Roll
+40	Multipower: Density Manipulation (40-pt reserve)
+u-4	Density Increase: Mass Increase-6 (×64 mass); Mass: 16,000 kg/35,200 
+        lbs; Extra PD: +6; Extra ED: +6; Extra STR: +30; Knockback: -6"; 
+        Multipower: Fixed Slot; Reduced END: Half, +¼	1
+u-4	Desolidification: Mass Decrease; Vulnerability: Density/Gravity 
+        Attacks; Multipower: Fixed Slot	4
+u-1	5" Flight (NC: 10"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+        15; Levitation Only: -½	1
+25	Damage Resistance: Iron-Like Skin (25 PD/25 ED); Special Effect: 
+        Radiation
+27	Modified Characteristic: STR; Reduced END: Half, +¼
+20	Knockback Resistance (-10")
+15	Life Support: Metallic Life Form
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: High Radiation
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+(3)	Immune to Aging
+10	Power Defense (10 pts)
+5	Lack of Weakness (-5 to Roll)
+
+Cost	Skills, Talents, Perks	Roll
+3	Combat Driving	12-
+3	Combat Piloting	12-
+3	Mechanics	11-
+3	Navigation	11-
+3	Streetwise	13-
+8	Transport Familiarities
+(2)	Ground Vehicles
+(2)	Air Vehicles
+(2)	Water Vehicles
+(2)	Space Vehicles
+1	Vehicle Weapons
+25	+5 level w/HTH Combat
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 41/25; ED/rED: 41/25
+
+Costs:	Char.:	269	Disad.:	0
+	Powers:	+ 200	Base:	+ 100
+	Total:	= 469	Total:	= 100
+
+Height: 195cm (6'5"), Weight: 250/16000kg (550 lbs/35,200 lbs), Sex: Male, Age: 33, Race: Altered Human
+
+Appearance: Mike Steel is now a big, beefy fellow who has silver, metallic skin. He wears an egyptian skirt (also Silver) and a silver belt. His eyes are white with no pupils and he has no hair. His head is rather flat.
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

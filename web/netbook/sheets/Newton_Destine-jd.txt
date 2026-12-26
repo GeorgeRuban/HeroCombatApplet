@@ -1,0 +1,88 @@
+Name: Newton Destine
+
+Val	Char	Cost
+8	STR	-2
+10	DEX	0
+10	CON	0
+10	BODY	0
+40	INT	30
+20	EGO	20
+15	PRE	5
+10	COM	0
+2	PD	0
+2	ED	0
+3	SPD	10
+4	REC	0
+20	END	0
+19	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 11-, CON: 11-, INT: 17-, EGO: 13-, PER: 17-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+3	Immune to Aging
+100	Variable Power Pool (75-pt Pool); Control Cost: 37; Change Only 
+	Between Adventures: -½
+19	Variable Power Modify	25-
+
+Cost	Skills, Talents, Perks	Roll
+3	Paramedic	17-
+3	Computer Programming	17-
+3	Cryptography	17-
+3	Forensic Medicine	17-
+9	Inventor	20-
+9	Electronics	14-
+9	Mechanics	14-
+3	Security Systems	17-
+3	Systems Operation	17-
+3	Scientist
+2	Medicine	17-
+2	Aeronautics	17-
+2	Astronomy	17-
+2	Biology	17-
+2	Botany	17-
+2	Chemistry	17-
+2	Computer Science	17-
+2	Cybernetics	17-
+2	Electrical Engineer	17-
+2	Exobiology	17-
+2	Genetics	17-
+2	Geology	17-
+2	Linguistics	17-
+2	Mathematics	17-
+2	Mechanical Engineering	17-
+2	Physics	17-
+2	Robotics	17-
+2	Air Vehicles
+2	Ground Vehicles
+2	Space Vehicles
+2	Water Vehicles
+
+100+	Disadvantages
+15	Humble (Common, Strong)
+
+OCV: 3; DCV: 3; ECV: 7; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 2/0; ED/rED: 2/0
+
+Costs:	Char.:	63	Disad.:	15
+	Powers:	+ 212	Base:	+ 100
+			Exp.:	+ 160
+	Total:	= 275	Total:	= 275
+
+Background: Newton is one of the most mysterious Destine. All we know is that 
+he raised Dominic. Since he became the ruler of Ethera he has spent most of 
+his time there, he only returned to Earth when the clan was under attack and 
+Dominic asked for help. He was still on Earth to help against Synwraith, but 
+by now he might have returned to his throne. But if you have a problem that 
+not even Mr. Fantastic can solve, it would be a smart move to look for him. 
+
+Appearance: Take Woody Allen at 30, change hair color to light brown, keep 
+the glasses and receding hairline and you will have someone very similar to 
+Newton.
+
+===============================================================
+Hero System write-up by John Desmarais (john.desmarais@attglobal.net)
+Use as you please, but leave this note attached.
+
+
+

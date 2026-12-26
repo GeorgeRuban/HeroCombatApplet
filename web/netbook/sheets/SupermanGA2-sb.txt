@@ -1,0 +1,65 @@
+Name: Golden Age Superman (Clark Kent/Kal-L)
+
+Val	Char	Cost
+75 	STR 	65  
+33 	DEX 	69  
+30 	CON 	40  
+18 	BOD 	16  
+28 	INT 	18  
+20 	EGO 	20  
+35 	PRE 	25  
+18 	COM 	 4  
+40 	PD  	25  
+40 	ED  	34  
+ 8 	SPD 	37  
+21 	REC 	 -  
+60 	END 	 - 
+71 	STN 	 -  
+
+Characteristic Rolls: STR: 24-, DEX: 16-, CON: 15-, INT: 15-, EGO: 13-, PER: 15-
+Run: 26", Swim: 2", Jump: 51", Lift: 800 ton
+
+Cost	Powers	END/Roll 
+40 	40/40 Resistant Pd/Ed                        	 
+ 9 	Life Support: Temperature, Pressure, Disease 	 
+ 5 	Flash Defense                                	 
+20 	N-Ray Vision, Can't see through Lead         	 
+ 3 	Ultrasonic Hearing                           	 
+21 	7 levels Telescopic Hearing (x128 range)     	 
+30 	10 levels Telescopic Vision (x1024 range)    	 
+72 	4d6 RKA, 0 End, No KB "Heat Vision"          	 
+40 	Multipower                                   	 
+u-4	+20" Running = 26"                         	 
+u-4	+40" Superleap = 51"                       	 
+u-64	30" Flight, 0 End, x8 non-combat           	 
+                                                	 
+19 	1/2 End Str [4]                              	 
+                                               
+Cost	Skills, Talents, Perks	Roll
+ 2 	Prof Skill: Journalist 11-                   	 
+ 9 	Criminology, Deduction, Paramedic 15-        	 
+30 	3 Overall levels                                 	 
+
+100+	Disadvantages
+ 20 	Psyche Lim: Code vs Killing (Common, Total)
+ 15 	Psyche Lim: Overconfident (Common, Strong)
+ 20 	Psyche Lim: Superpatriot (Common, Total)
+ 15 	Secret ID
+ 15 	DNPC: Lois Lane (Normal, 11-)
+341 	Look! Up in the air! It's a bonus!
+
+OCV: 11; DCV: 11; ECV: 7; Mental Def.: 0; Phases: 2, 3, 5, 6, 8, 9, 11, 12
+PD/rPD: 40/40; ED/rED: 40/40 
+
+Costs:	Char.:	353   	Disad.:	625
+	Powers:	+  372 	Base:	+ 100
+	Total:	=  725 	Total:	= 725
+
+When appearing with the All-Star Squadron, he was like this.
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
+

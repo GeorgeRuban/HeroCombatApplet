@@ -1,0 +1,218 @@
+Name: MACH-2
+
+Val	Char	Cost
+8/38	STR	-2
+14	DEX	12
+13	CON	6
+12	BODY	4
+18	INT	8
+13	EGO	6
+13	PRE	3
+10	COM	0
+12	PD	4
+6	ED	3
+4	SPD	16
+11	REC	0
+26	END	0
+38	STUN	0
+
+Characteristic Rolls: STR: 11/17-, DEX: 12-, CON: 12-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 8", Lift: 76kg/4850½kg
+
+Cost	Powers	END/Roll
+8	Elemental Control: Stealth fighter. (12-pt reserve); OIF: -½
+a-8	Armor (8 PD/8 ED); OIF: -½
+b-31	Enhanced senses.; OIF: -½
+    	Active Sonar; OIF: -½
+   	Detect (+0 to PER); Time Required: Instant, +2; Range: Touch, +0; 
+		Substance; OIF: -½
+   	Infrared Vision; OIF: -½
+   	Radio Listen and Transmit; OIF: -½
+   	Telescopic Sense (Hearing, +6 to PER); OIF: -½
+   	Telescopic Sense (Sight, +6 to PER); OIF: -½
+   	360-Degree Sensing (Sight); OIF: -½
+c-60	24" Flight (NC: 768"); Non-Combat Multiplier: ×32, +20; Non-Combat 
+	(MPH): 1,143; Reduced END: Zero, +½; OIF: -½	0
+d-12	Invisibility (Radar); Reduced END: Zero, +½; OIF: -½	0
+
+3	Flash Defense (Sight, 5 pts); OIF: -½
+3	Flash Defense (Hearing, 5 pts); OIF: -½
+13	Life Support; OIF: -½
+   	Need Not Breathe; OIF: -½
+   	Life Support: High Pressure/Vacuum; OIF: -½
+   	Life Support: High Radiation; OIF: -½
+   	Life Support: Intense Heat/Cold; OIF: -½
+30	+30 STR; OIF: -½; Reduced END: Zero, +½	0
+
+83	Multipower: Onboard weapons systems. (124-pt reserve); OIF: -½
+u-6	7d6 Energy Blast: Gas grenades.; Range: 435; Versus: ED; Multipower: 
+	Fixed Slot; Charges: 8, +0; Continuing Charges: 1 Turn, -2 lev; No 
+	Normal Defense (Life support vs. breathing.): +1; Area Effect (One-hex):
+	1 hex(es), +½; OIF: -½	0
+u-5	8d6 Energy Blast: Tranq bullets.; Range: 400; Versus: ED; Multipower: 
+	Fixed Slot; Charges: 12, -¼; No Normal Defense (Having Armor.): +1; 
+	OIF: -½	0
+u-3	2d6 Flash (Normal Sight, Sight); Range: 0; Multipower: Fixed Slot; No 
+	Range: -½; Area Effect (Any Area): 5 hexes, +1; Reduced END: Zero, +½; 
+	OIF: -½	0
+u-4	2d6 RKA: Automatic rubber bullets.; Range: 300; Versus: PD; 
+	Multipower: Fixed Slot; Charges: 64, +½; Increased STUN Multiplier: 1, 
+	½; OIF: -½	0
+u-2	3d6 RKA: Explosive missles; Range: 225; Versus: PD; Multipower: Fixed 
+	Slot; Charges: 4, -1; OIF: -½	0
+u-4	3d6 Transform: EMP Grenades - Electronics/junk for 1 minute/extra BOD. 
+	(Major, Limited Class); Range: 620; Cumulative: +½; Multipower: Fixed 
+	Slot; Area Effect (Radius): 3" radius, +1; Charges: 2, -1½; OIF: -½    0
+
+Cost	Skills, Talents, Perks	Roll
+3	Combat Piloting	12-
+3	Computer Programming	13-
+3	Electronics	11-
+3	Inventor	13-
+3	Knowledge Skill: Super heroes.	13-
+3	Knowledge Skill: Super villains.	13-
+12	+4 level w/With weapons systems.
+7	Mechanics	13-
+3	Navigation	11-
+3	Professional Skill: Engineer	13-
+4	+2 level w/With weapons systems.
+3	Science: Aeronautics	13-
+3	Science: Metallurgy	13-
+3	Science: Robotics	13-
+3	Security Systems	13-
+3	Streetwise	12-
+3	Systems Operation	13-
+1	Tactics	8-
+2	Air Vehicles
+ 	MACH-2 armor:
+
+100+	Disadvantages
+15	Distinctive Features: Guy in power armor in hero ID.; Concealability: 
+	Concealable, 10; Reaction: Always noticed & major reaction, +5
+20	Hunted: Authorities and various enemies. (11-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Loves Songbird. (Common, Strong)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+10	Psych. Lim.: Fear of leadership. (Uncommon, Strong)
+10	Reputation: Runs with former villain group. (11-)
+15	Secret Identity: Abner Jenkins
+10	2d6 Unluck
+10	Watched: U.S. government and Avengers. (14-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 20/8; ED/rED: 14/8
+
+Costs:	Char.:	60	Disad.:	120
+	Powers:	+ 343	Base:	+ 100
+			Exp.:	+ 183
+	Total:	= 403	Total:	= 403
+
+
+''Gather 'round gentleman. Spider-Man wasn't in our plans - but as long as
+we've got him - let's finish him off!'' - Deadly Foes of Spider-Man #1 -
+May 1991
+
+''...and that building over there, Spider-Man kicked my can pretty good
+over there... and there, that narrow building, Daredevil clobbered me over
+there...'' - Thunderbolts #5 - August 1997
+
+Real name: Abner Jenkins
+Other known aliases: Beetle, MACH-1, Abe, Aaron Jeffries, Matthew Davis.
+Occupation: Adventurer, former criminal and engineer.
+Current group affiliation: Thunderbolts
+Past group affiliations: Sinister Syndicate, Masters of Evil III, he turned
+down membership in the Masters of Evil VI.
+Major enemies: Masters of Evil VI, Rhino, Boomerang, formerly Baron Zemo
+II.
+First appearance: Strange Tales #123
+Origin:
+Description: Abner is 5'11'' tall and weighs 175 lbs. He has brown eyes and
+hair. Because of advanced cosmetic surgery he appears to be black.
+
+
+Explanation of the conversion: Having Enhanced Senses in a Power Framework
+requires special permission from the Game Master.
+
+History: Abner Jenkins was a master mechanic at Precision Aircraft
+Parts of Queens, New York for seven years. Bored with his job, he tried to
+interest the company in a set of plans for some new innovative hydraulic
+technology he'd created that would allow him to create a personal flying
+suit. He was ignored by his superiors due to his lack of an engineering
+degree. Despondent over the lack of respect they showed him he used his
+plans as the basis for his first Beetle armor (Thunderbolts: Distant
+Rumblings #1).
+
+He turned to crime in hopes of winning the fame, wealth, and thrills denied
+him at work. His first super powered opponent was the Human Torch II, but
+he became a perennial foe of both Daredevil and Spider-Man. Later in his
+career he frequently allied himself with other super-criminals, both in
+the Masters of Evil III and his own Sinister Syndicate. While with the
+third Masters he first met Moonstone II, who would later become a fellow
+Thunderbolt. He has redesigned his armor over the years. He also worked
+for Justin Hammer as an enforcer. Due to his failures as a leader he made
+enemies of several other super villains, such as Boomerang and Rhino.
+Since that time, Jenkins became increasingly upset with his failure to
+achieve success in this career, either.
+
+Abe was approached by Baron Zemo II to become part
+of him Thunderbolts scheme, and become the hero MACH-1. His armor has been
+reworked turning it into the MACH-1 armor, with the considerable
+assistance of Techno. As MACH-1, which stands for Mobile Armored
+Cyber-Harness, he's capable of high-speed flight and maneuverability, and
+has a wide variety of on-board sensors, communications equipment and
+weaponry, including machine guns, missile launchers, and gas grenades. His
+armor is very maneuverable and capable of high speed flight. After
+spending a good deal of time with her Abe started a romance with fellow
+Thunderbolt Songbird. Abe sided with most of the other Thunderbolts when
+they rebelled against Zemo and became real heroes. Crimson Cowl III then
+offered the team the option to join her Masters of Evil VI, and gave them
+time to think about it.
+
+With the Thunderbolts, MACH-1 helped stop a bank robbery in
+Boulder, Colorado and were approached from some kids who escaped from
+Burton Canyon. They reported that an army called the Imperial Forces had
+taken over the town and no one would help. The Thunderbolts infultrated
+the town and were confronted with Charcoal The Burning Man. After allowing
+themselves to be captured in civilian identities, Moonstone II snuck in
+with their costumes and they broke out the other captives and fought
+Charcoal. During the fight the Masters arrived told them they had to make
+up their minds soon about joining them, and Charcoal escaped (Thunderbolts
+#19).
+
+With Hawkeye now leading the Thunderbolts, Abe was asked to turn himself in
+to do time for a murder he had committed as the Beetle, and served time in
+Seagate prison. Since the Vault had recently been destroyed he served with
+a number of other super villains.
+
+While in prison he foiled a prison break masterminded by Justin Hammer and
+involving the Rhino, Boomerang and Whirlwind. This was noticed by U.S.
+Government agents Peter Gyrich and Valorie Cooper, who arranged to get him
+out of prison if he agreed to work under cover for them. He built a new
+Beetle armor and pretended to audition as a mercenary for Hammer.
+
+After he returned to the Thunderbolts Techno (who was
+impersonating Thunderbolts member Ogre) helped Abe build a new armor
+called MACH-2 and operated on Abe to change his looks so no one would know
+it was Abe, who was supposedly still in prison. Abe took the name Matthew
+Davis.
+
+Abe was able to fineally gain a pardon thanks to a deal cut by Hawkeye, but
+under the agreement that he gave up his armor and agreed to avoid heroic
+activities. He and Songbird left the Thunderbolts together (Thunderbolts
+#50).
+
+Powers: Abe has no superhuman powers but he does wear a suit of power armor
+which he and Techno created. The Mobile Armored Cyber-Harness Mark 2
+allows Abe to fly, increases his strength, protects him from harm, offers
+a suite of enhanced sensors and is invisible to most conventional forms of
+electronic detection. His inbuilt weapon systems include gas grenades,
+tranq bullets, rubber bullets, explosive missles, electromagnetic pulse
+grenades, and an optical flash weapon to blind opponents. He can lift at
+least 5 tons while in the armor.
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - October, 2001

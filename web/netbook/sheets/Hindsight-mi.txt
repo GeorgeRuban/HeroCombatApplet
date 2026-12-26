@@ -1,0 +1,111 @@
+Name: Hindsight
+    
+Val	Char	Cost
+ 5	STR	-5
+12	DEX	 6
+10	CON	 0
+10	BODY	 0
+18	INT	 8
+20	EGO	20
+10	PRE	 0
+10	COM	 0
+ 7	PD	 6
+ 8	ED	 6
+ 3	SPD	 8
+ 3	REC	 0
+20	END	 0
+18	STUN	 0
+
+Characteristic Rolls: STR: 10-, DEX: 11-, CON: 11-, INT: 13-, EGO: 13-, PER: 13-
+Run: 8", Swim: 2", Jump: 1", Lift: 50kg
+
+Cost	Powers	END/Roll
+ 5	9 Mental Defense	
+ 4	8" Running								  2
+
+ 8	4/4 Armor,"Special costume",OIF(-1/2)	
+ 2	Radio XMIT/REC,"Communicator",OAF(-1)	
+
+Cost	Skills, Talents, Perks	Roll
+ 4	AK: Super-human trivia and history. 14-,(INT based)	
+ 3	Bureaucratics 11-	
+ 5	Computer Programming 14-	
+10	x2 Cramming	
+ 3	Deduction 13-	
+ 3	Flying Tackle	
+ 3	KS: Gaming 13-,(INT based)	
+ 4	Martial Dodge	
+ 4	Martial Escape	
+ 5	Money	
+ 3	Oratory 11-	
+ 3	SC: Physics 13-,(INT based)	
+ 3	Security Systems 13-	
+ 3	Systems Operation 13-	
+ 3	Tactics 13-	
+
+100+	Disadvantages
+10	Physical Lim,"Minor",infrequently,greatly
+10	Psych Lim,"Overconfident",common,moderate
+15	Psych Lim,"Annoying",very common,moderate
+20	Psych Lim,"Code vs. killing.",common,total
+ 5	Rep,"Annoying but effective support person.",occur 8-
+10	Rivalry,"With Night Thrasher.",professional,in superior position
+15	Secret ID,"Carlton Lafroyge"
+10	Watched,"by the Avengers and New Warriors.",more powerful, non-combat 
+	influence,mild,appear 11-
+
+OCV: 4; DCV: 4; ECV: 7; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 11/4; ED/rED: 12/4 
+
+Costs:	Char.:	49   	Disad.:	95
+	Powers:	+ 78   	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 127  	Total:	= 195
+
+''We don't know where our teammates have gone - but we do know who did it -
+and in that we also know why - because the Sphinx is terrified that the
+Warriors would tear his little house of cards down around his ankles! Well
+he made a mistake in considering Hindsight Lad unworthy of his attention -
+because if it's a team of Warriors that the Sphinx is afraid of - and a
+team of Warriors that is needed to bring our friends back home - then it
+is a team of Warriors which we will create!'' - New Warriors #48
+
+Real name: Carlton Lafroyge
+Other known aliases: Hindsight Lad
+Occupation: Student, occasional adventurer.
+Current group affiliation: Reserve member of the New Warriors.
+Past group affiliations: New Warriors
+Major enemies: Sphinx, Hydra.
+First appearance: New Warriors #35
+Origin:
+Description: Carlton is in his late teens and has sandy brown hair and
+freckles.
+
+History: Carlton was a classmate and neighbor Robbie Baldwin, also known as
+Speedball the Masked Marvel. After discovering Robbie's secret identity he
+blackmailed Speedball into allowing him to join the New Warriors as
+Hindsight Lad. He designed a silly hero costume and tagged around for a
+while assisting in administrative work. When the New Warriors team was
+abducted by the Sphinx and placed in various times in the past, Carlton
+was instrumental in organizing a new line-up of New Warriors to rescue
+them. The new team consisted of Dagger, Darkhawk, Hindsight Lad, Powerpax
+and Turbo and was led by Night Thrasher's half-brother Bandit (New
+Warriors #48). The original team was successfully rescued and Carlton was
+made a full time member, but restricted to non-combat duties. After
+realizing he needed to grow up a bit he designed a second costume and
+changed his name to Hindsight.
+
+Trivia: The American Heritage Dictionary defines hindsight as
+''Understanding of events after their occurance.''
+
+Powers: Although he has no super powers, Hindsight is a tactical analysis
+specialist. He also researches information for his fellow Warriors,
+maintains the facilities at the Crash Pad, budgets resources and orders
+pizza after missions. On occasion he designs costumes and invents code
+names for new members.
+
+			Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+			   Last Updated - February, 2001
+
+		    

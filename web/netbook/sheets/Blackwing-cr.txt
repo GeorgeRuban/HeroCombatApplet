@@ -1,0 +1,106 @@
+Name: Blackwing
+
+Val	Char	Cost
+20	STR	10
+23	DEX	39
+20	CON	20
+10	BODY	0
+15	INT	5
+11	EGO	2
+15	PRE	5
+10	COM	0
+8	PD	4
+8	ED	4
+5	SPD	17
+10	REC	4
+40	END	0
+30	STUN	0
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6/8", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+12	Armor (6 PD/6 ED); OIF: Reinforced Costume: -½
+10	Active Sonar; OIF: Cowl: -½
+8	Swinging (+10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 37; IIF: Swingline Guantlet: -¼	2
+6	12" Gliding (NC: 24"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 45; OAF: Glider Cape: -1
+4	Billy Club (3d6, Total 7d6); Range: 0; OAF: -1	1
+4	Running (+2", 8", NC: 16"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 7	2
+3	Radio Listen and Transmit; IAF: Guantlet Communicator: -½
+3	Infrared Vision; OIF: Cowl: -½
+3	Flash Defense (Sight, 5 pts); OIF: Cowl: -½
+
+Cost	Skills, Talents, Perks	Roll
+10	+2 level w/HTH Combat
+5	Acrobatics	15-
+3	Breakfall	14-
+3	Climbing	14-
+3	Contortionist	14-
+3	Lockpicking	14-
+3	Sleight of Hand	14-
+5	Stealth	15-
+3	Electronics	11-
+3	Lip Reading	11-
+3	Shadowing	11-
+3	Survival	11-
+3	Computer Programming	12-
+3	Concealment	12-
+3	Inventor	12-
+5	Security Systems	13-
+3	Tactics	12-
+3	Tracking	12-
+2	Knowledge Skill: Bats	11-
+2	Knowledge Skill: Circus Performers	11-
+2	Knowledge Skill: Karate	11-
+34	Karate; Clubs: +1
+(8)	+2 DC for Martial Attacks
+(4)	Punch (OCV +0, DCV +2, 8d6)
+(5)	Kick (OCV -2, DCV +1, 10d6)
+(4)	Block (OCV +2, DCV +2
+(4)	Chop (OCV -2, DCV +0, 2d6 HKA)
+(4)	Disarm (OCV -1, DCV +1
+(4)	Escape (OCV --, DCV +5
+28	Followers: Trained Bats (32, 15 pts, 0 Disad.); Number: 32, +25
+3	Interrogation	12-
+3	Streetwise	12-
+2	Professional Skill: Circus Performer	11-
+2	Biophysics	11-
+2	Sonics	11-
+2	Zoology	11-
+2	Common Martial Arts Weapons
+
+100+	Disadvantages
+15	Secret Identity
+5	Rivalry: Scarecrow; Situation: Professional, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+10	Reputation: Son of Famous Maggia Leader (11-)
+15	Overconfidence (Very Common, Moderate)
+10	Tries to be Dark and Mysterious (Common, Moderate)
+15	Greedy (Common, Strong)
+15	Hunted: NYPD (11-); Capabilities: As Powerful, 10; Non-combat Influence
+	: Extensive, +5; Geographical Area: Limited, -5; Actions: Hunting, ×1; 
+	Punishment: Harsh, 0
+20	Hunted: FBI (8-); Capabilities: More Powerful, 15; Non-combat Influence
+	: Extensive, +5; Geographical Area: Unlimited, -0; Actions: Hunting, 
+	×1; Punishment: Harsh, 0
+111	Villain Bonus
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 14/6; ED/rED: 14/6
+
+Costs:	Char.:	110	Disad.:	216
+	Powers:	+ 204	Base:	+ 100
+	Total:	= 314	Total:	= 316
+
+Height: 177cm (5'10"), Weight: 75kg (165 lbs), Sex: Male, Race: Human
+
+Appearance: Well built guy in a costume that resembles a cross between Batman 
+and Wolverine...where have I heard that one?
+
+Background: Donned the Blackwing costume to study other criminals. Recently 
+gave it up I hear. I can't remember who his father is, I think its Silvermane.
+
+

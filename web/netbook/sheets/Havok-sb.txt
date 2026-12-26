@@ -1,0 +1,64 @@
+Name: Havok (Alex Summers)
+
+Val	Char	Cost
+15 	STR	 5 
+20 	DEX 	30 
+15 	CON 	10 
+12 	BODY	 4 
+18 	INT	 8 
+13 	EGO	 6 
+18 	PRE	 8 
+14 	COM	 2 
+ 8	PD	 5 
+ 8	ED	 5 
+ 5	SPD 	30 
+ 6 	REC	 - 
+30 	END	 - 
+28 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200 kg
+
+Cost	Powers	END/Roll 
+210 	Multipower 
+u-21 	24d6 Energy Blast, 0 End, Personal Immunity 
+u-21 	18 1/2d6 Explosion, 0 End, Personal Immunity 
+
+  5 	8pt Mental Defense 
+
+  6 	3/3 Armor, OIF 
+  
+Cost	Skills, Talents, Perks	Roll
+  6 	+3 OCV w/Energy Blast 
+ 24 	3 Combat levels 
+  2 	+1" Running 
+  2 	Science: Geology 11- 
+
+100+	Disadvantages
+ 15 	Hunted: Mr. Sinister (MP, 8-) 
+ 20 	Hunted: misc mutant haters (AP, NCI, 11-) 
+ 20 	Normal Characteristic Max 
+ 15 	Psych: Code vs Killing (com, str) 
+ 15 	Psych: Protective of Teammates (com, str) 
+  5 	Psych: Wants to be as good as Scott (unc, mod) 
+ 15 	Secret ID 
+  5 	Love: Lorna 
+200 	Bonus 
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 8; Phases: 3, 5, 8, 10, 12
+PD/rPD: 11/3; ED/rED: 11/3
+
+Costs:	Char.:	113   	Disad.:	310
+	Powers:	+ 297	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 410	Total:	= 410
+
+Background: Alex seems to have conquered his old problem with controlling his 
+blasts. As far as I recall he hasn't had any problem with it for about a 
+decade. Note that by special effects Havok and Cyclops 'share' their personal 
+immunities, and are not affected by each other's attacks. 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

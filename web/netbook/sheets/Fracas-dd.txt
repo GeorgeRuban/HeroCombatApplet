@@ -1,0 +1,104 @@
+Name: Fracas
+Val	Char	Cost
+40 	STR 	30 
+27 	DEX 	51 
+25 	CON 	30 
+20 	BODY 	20 
+13 	INT	 3 
+14 	EGO	 8 
+20 	PRE 	10 
+14 	COM	 2 
+10 	PD	 2 
+10 	ED	 5 
+ 5 	SPD 	13 
+13 	REC	 - 
+50 	END	 - 
+53 	STUN	 - 
+
+Characteristic Rolls: STR: 17-, DEX: 14-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 8", Lift: 6400 kg
+
+Cost	Powers	END/Roll
+15 	Cyborg EC (subdermal armor) 
+15-a 	+10 PD/ED armor 
+25-b 	1/2 Nonresistant Damage Reduction, PD and ED 
+  
+45 	Gadget (Weapon) Pool 
+ 9 	Control Cost: Must be at least -1/2 in Focus, change in depot (-1/2), 
+        limited class (weapons and other action- hero gadgets, state of the 
+        art but not beyond) (-1/2) 
+
+Cost	Skills, Talents, Perks	Roll
+19 	Martial Arts: Commando Training
+ 	Martial Strike: 10d6
+ 	Martial Throw: 8d6 +v/5 +victim falls
+ 	Martial Dodge
+ 	Martial Block
+ 	Martial Disarm: STR 50 to disarm 
+ 8 	+1 in combat 
+ 5 	+1 in ranged combat 
+  
+ 3 	Breakfall 14-, 
+ 3	Climbing 14- 
+ 3 	Combat Driving 14-, 
+ 3	Demolition 11- 
+ 3 	Concealment 12-, 
+ 3	Security Systems 12- 
+ 5 	Interrogation 13-, 
+ 3	Survival 12- 
+ 7	Stealth 16-, 
+ 7	Tracking 14- 
+ 9 	Shadowing 14- 
+ 8 	Weapons Familiarities: Small Arms, Heavy Weapons, Flame Thrower, 
+        Grenade Launcher, Heavy Machinegun, Rocket Launcher 
+ 2 	Contact in Kill Corps 
+
+100+	Disadvantages
+15 	Secret ID: ??? Carter (can't recall, and forgot to look up) 
+15 	Watched: Kill Corps 14- 
+10 	Hunted: Man of War, 8- 
+10 	Reputation: Killer for hire 8- extreme (higher in Cuba) 
+20 	Psych: Killer 
+20 	Psych: Overconfident 
+15 	Psych: Hatred/Envy of brother (Man of War) 
+15 	Psych: Sadistic, likes to toy with victims 
+15 	Phys: Cyborg (only half of BOD taken can heal normally, needs frequent
+        maintenance work, etc) 
+
+OCV: 9; DCV: 9; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/10; ED/rED: 20/10
+
+Costs:	Char.:	174   	Disad.:	135
+	Powers:	+ 200  	Base:	+ 100
+			Exp.:	+ 139
+	Total:	= 374	Total:	= 374
+
+Typical Pool setup:
+
+22   2d6 RKA 16 shots, No Range Penalty OAF Sniper Rifle
+10   1d6+1 RKA 8 shots, OIF wristgun
+13   3d6 EKA laser 2 shots, OAF experimental laser carbine
+
+Background: When Clay Carter gained the power of Man of War, his brother began
+to slip into Clay's shadow. He was never as good as Clay, never as smart as 
+Clay, never as patriotic as Clay, and so on until he thought he'd explode. 
+When Castro was assassinated in the mid 80's, he jumped at the chance to 
+outshine Clay and joined the US forces helping set up the new government. His 
+bunker got hit, and he was listed as KIA.
+
+But that wasn't the end of the story. He survived the explosion, if only 
+barely, and was spirited away to a Kill Corps lab which was working on 
+cybernetic enhancement (perhaps on of Montag's projects). He was given the 
+chance to become a superhuman and kill for his country. He leapt (figuratively,
+as his legs had been blown off) at the chance, and became Fracas, the One Man
+Bad Part Of Town (my appelation).
+
+Fighting his brother in Cuba recently, he was nearly killed again, but Man of 
+War refused to finish the job. Fracas, who has abandoned his old name for good,
+is presumably recovering and looking forward to a rematch.
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Dave Van Domelen 
+(dvandom@magnus.acs.ohio-state.edu). Permission granted to duplicate and 
+transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

@@ -1,0 +1,86 @@
+Name: Black Queen (Selene)
+
+Val	Char	Cost
+30 	STR 	20 
+26 	DEX 	48 
+38 	CON 	56 
+20 	BODY 	20 
+23 	INT 	13 
+23 	EGO 	26 
+20 	PRE 	10 
+22 	COM	 6 
+20 	PD 	14 
+20 	ED 	12 
+ 6 	SPD 	24 
+14 	REC	 0 
+56 	END	 0 
+54 	STUN	 0 
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 17-, INT: 14-, EGO: 14-, PER: 14-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+ 10 	10/10 Resistant Pd/Ed 
+  3  	Life Support: Does not age 
+ 50 	5d6 Body Transfer -> End Reserve, 0 End, No Rng, Invis Effect (+1) 
+ 37 	5d6 Ego Transfer -> End Reserve, 0 End, No Rng, Invis Effect, Link 
+ 50 	Endurance Reserve: 500 End 
+ 10 	Invisibility vs Sight & Sound, x5 End Cost [30] 
+ 37 	60" Flight, Only along surface, x5 End Cost [60] 
+ 20 	25pts Mental Defense 
+
+125 	Multipower (all powers use End from End Reserve) 
+  8-u 	60 Strength Telekinesis, Fine Manipulation, 1/2 End, Only vs Inorganic
+	Substances (-1/2) [5] 
+  6-u 	20d6 Energy Blast, 1/2 End, No KB, Based on Available Fire (-1) 
+ 12-u 	7 1/2d6 NND, Does Body 1/2 End [6] 
+ 10-u 	20d6 Mind Control, 1/2 End [5], Only after transfer (-1/4) 
+
+ 90 	60pt Power Pool (Magic) 
+  
+Cost	Skills, Talents, Perks	Roll
+  3 	High Socieity 13- 
+  3 	Seduction 13- 
+  4 	English 
+  5 	Magic Skill 14- 
+  3 	Magician (Magical Scientist) 
+  1 	Summoning 11-
+  1 	Demonology 11-
+  1 	Mind Control 11-
+  1 	Illusions 11-
+  1 	Counterspells 11- 
+ 30 	3 Overall levels 
+
+OCV: 9; DCV: 9; ECV: 8; Mental Def.: 25; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 20/10; ED/rED: 20/10
+
+Costs:	Char.:	  249	Disad.:	
+	Powers:	+ 521	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 770	Total:	= 
+
+Background: 
+
+Notes:
+By draining the life essence of a large man (13 Bod, 10 Ego) she will get 104 
+active points of End (ie, 208 End) for her reserve before he dies. If she is 
+seriously depleted after a battle she will need to drain 2 or 3 people to get 
+full again. Her mind control only works against people who have been partially
+drained. 
+
+The "Based on Available Fire" simulates the way she controls available fire, 
+but does not produce it herself. Here's a rough guide to what she can do with 
+various levels of flame: 
+
+	Candle		2d6 energy blast
+	Torch	 	8d6    "     "
+	Bonfire        12d6    "     "
+	Burning House  20d6    "     "
+
+She can't do better than 20d6 no matter how much fire is available. 
+
+The invisibility and high speed movement is her quick getaway power. 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1998 by Sam Bell(sam@shonen.Eng.Sun.COM). Permission 
+granted to duplicate and transmit, as long as this note is not removed.

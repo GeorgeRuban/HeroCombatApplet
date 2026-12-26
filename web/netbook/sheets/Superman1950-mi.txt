@@ -1,0 +1,137 @@
+Name: Superman (1950s TV)
+
+Val	Char	Cost
+25/30	STR	15
+20	DEX	30
+20	CON	20
+12	BODY	4
+23	INT	13
+14	EGO	8
+10/23	PRE	0
+14	COM	2
+9	PD	3
+9	ED	5
+4	SPD	10
+10	REC	0
+40	END	0
+37	STUN	0
+
+Characteristic Rolls: STR: 14/15-, DEX: 13-, CON: 13-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 6", Lift: 800kg/1600kg
+
+Cost	Powers	END/Roll
+18	Elemental Control: Human rocket. (18-pt reserve)
+a-13	Armor (10 PD/10 ED); Limited Power: No when duplicated.: -½; 
+	Hardened: ×1, ¼
+b-18	5" Flight (NC: 2500"); Non-Combat Multiplier: ×500, +40; Non-Combat 
+	(MPH): 3,720; Concentrate: ½ DCV, -¼; Increased END: ×2, -½	2
+
+19	Life Support
+(10)	Need Not Breathe
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: High Radiation
+(3)	Life Support: Intense Heat/Cold
+
+32	Multipower (40-pt reserve); Concentrate: ½ DCV, -¼
+u-3	Desolidification; Multipower: Fixed Slot; Concentrate: ½ DCV, -¼	4
+u-1	Duplication: Superman Duplicate (1 75-point forms); Subsequent Form: 
+	*1/2; File Name: SM2; Multipower: Fixed Slot; Concentrate: ½ DCV, -¼
+u-2	N-Ray Vision; Substance: Lead; Multipower: Fixed Slot; Concentrate: ½ 
+	DCV, -¼
+u-2	8d6 Telepathy; Multipower: Fixed Slot; No Range: -½; Limited Power: 
+	Only to detect lies.: -½; Concentrate: ½ DCV, -¼	4
+u-1	Telescopic Sense (Sight, +6 to PER); Multipower: Fixed Slot; 
+	Concentrate: ½ DCV, -¼
+
+3	Ultrasonic Hearing
+9	+13 PRE: World famous costume.; OIF: -½
+3	+5 STR; Limited Power: No when duplicated.: -½	1
+
+Cost	Skills, Talents, Perks	Roll
+3	Acting	14-
+3	Conversation	14-
+1	Criminology	8-
+3	Deduction	14-
+1	Disguise	8-
+3	Navigation	11-
+2	Professional Skill: Reporter	11-
+
+100+	Disadvantages
+15	DNPC: Jimmy and Lois. (Normal, 14-); Skills: Useful, -5
+20	Hunted: by various super criminals. (14-); Capabilities: Less Powerful,
+	5; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+25	Psych. Lim.: Dedicated to truth, justice, etc. (Very Common, Total)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+20	Reputation: The hero of heroes. (14-, Extreme)
+5	Rivalry: with Lois.; Situation: Professional, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+15	Secret Identity: Clark Kent
+25	Susceptibility: Kryptonite (3d6 STUN/Phase); Condition: Uncommon, +5
+5	Watched: by Perry White. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 19/10; ED/rED: 19/10
+
+Costs:	Char.:	110	Disad.:	150
+	Powers:	+ 140	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+''Up, up and away!'' - Famous words of Superman.
+
+Real name: Clark Kent/Kal-El
+Other known aliases: Man of Steel, Last Son of Krypton.
+Occupation: Hero and reporter.
+Current group affiliation: None
+Past group affiliations: None
+Major enemies:
+First appearance:
+Origin:
+Description: Superman is a good looking man with slicked back dark hair. He
+wears a blue suit with a red cape.
+
+Explanation of the conversion: This version of Superman is loosely based on
+the George Reeves Superman from the television show The Adventurers of
+Superman. He was no where near as powerful as the later comic book or
+movie Supermen, but is a powerful force for good. The Presence based on
+his costume are because he really does come off as more confident and awe
+inspiring in costume then as Clark. His flight is entirely non-combat
+based because he only uses it to travel from one place to another. Once
+he's where he's going he always proceeds on foot. His Multipower requires
+Concentration. Having Enhanced Senses inside the Multipower in this way
+requires special Game Master permission. The Duplication power causes
+Superman to loose his Armor and as well as causing his Strength and
+Physical Defense to lower. The duplicate has the same statistics as the
+lowered ones of the original Superman and had no Multipower.
+
+History: Kal-El is the last son of the doomed planet Krypton. Sent as a
+baby to Earth in a rocket built by his parents, he landed near a small
+Kansas farm where he was found by the Kents. Since the Kents were unable
+to have children, they kept the baby then raised him as their own, calling
+him Clark. As Clark grew up he was instilled with the Kent's sense of
+responsibility and justice. He also developed amazing powers and strength,
+which he kept a secret to all but his adopted parents. When he grew up he
+moved to the city of Metropolis and became a reporter for the Daily Planet
+newspaper. There he met fellow reporter Lois Lane and young photographer
+Jimmy Olsen. The three became a loosely knit team for the Planet and were
+often sent after stories together. With Clark's coming to the big city
+there also came his heroic alter identity of Superman, saving the people
+of Metropolis from a variety of wrong doers and becoming an icon of truth,
+justice and the American way.
+
+Powers: Superman is faster then a speeding bullet, more powerful then a
+locomotive and able to leap tall buildings in a single bound. More
+accurately he is tremendously strong, is able to fly at supersonic speeds,
+and is nearly impervious to harm, although he can be shaken up by massive
+attacks. He can see through most substances (except lead). He can hear
+ultrasonic sounds and has telescopic vision. He can survive in almost any
+environment. Superman has displayed the ability to phase through solid
+matter and to spilt himself into two copies, who are much weaker then the
+original. Superman is vulnerable to the strange space substance called
+Kryptonite.
+
+                      Character created by DC Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                        Last Updated - March, 2002

@@ -1,0 +1,120 @@
+Name:  Nyoka Meredith aka "Jungle Girl"
+
+Source:  Republic Pictures 12-chapter serial, 1941
+
+Val	Char	Cost
+20	STR	10
+17	DEX	21 
+15	CON	10
+13	BODY	 6 
+15	INT	 5
+11	EGO	 2
+10	PRE	 0
+14	COM	 2
+10	PD	 6
+ 3	ED	 0
+ 3	SPD	 3
+ 7	REC	 0
+30	END	 0
+31	STUN	 0
+
+Characteristic Rolls: STR: 13 -, DEX: 12-, CON: 12-, INT: 12 -, EGO: 11-, PER: 12 -
+Run: 11 ", Swim:  7", Jump:  4 ", Lift:  400 kg
+
+Cost	Powers	END/Roll
+
+15	25% Physical Resistant Damage Reduction
+ 8 	Swinging 8"     1/5"
+10	+5" Running     1/5"
+ 5	+5" Swimming     1/5"
+
+Cost    Skills, Talents, Perks  Roll
+
+	Martial Maneuvers
+ 5	Punch (Martial Strike)		+2 DCV, STR+2d6
+ 3	Slam (Martial Throw)		+1 DCV, STR+v/5; opponent falls
+ 4	Disarm (Martial Disarm)		-1 OCV, +1 DCV, Disarm, +10 STR to Roll
+ 4	Escape (Martial Escape)		+15 STR vs. Grabs
+ 3	Sacrifice Throw (Sacrifice Throw)     +2 OCV, +1 DCV, STR; both attacker 
+					and opponent fall
+ 3	Hold (Martial Grab)		-1 OCV, -1 DCV, Grab, +10 STR for hold only
+
+ 3	Acrobatics 12-
+ 3	Acting 11-
+ 3	Breakfall 12-
+ 3	Climbing 12-
+ 3	Concealment 12-
+ 3	Paramedic 12-
+ 4	LS: Mossamba, idiomatic
+ 2	AK: Simbula Swamp region 11-
+ 3	Stealth 12-
+ 3	Tracking 12-
+ 3	Survival 11-
+ 2	KS: Mossamba Customs 11-
+ 2	KS: African Animals 11-
+ 2	KS: Medicine 11-
+ 2	KS: Native Plants 11-
+ 2	Fam. w/ Common Melee Weapons
+ 2	Fam. w/ Common Missile Weapons
+ 3	+1 w/ Knives
+ 3	Perk: Lightsleep
+
+75+	Disadvantages
+
+10	DNPC 11-, Kimbu, sponsored child, normal, useful skills
+10	Always wears some sort of fur, statuesque brunette
+10	Hunted 11-, Lion Guard, as powerful, limited to Africa
+20	Hunted 11-, Jewel Thieves, more powerful, want secret of Nakros diamonds
+15	Protects Kimbu
+20	Fear of Crowds
+15	Must Protect Secrets of Nakros
+
+
+OCV: 6 (7 w/ knife) ; DCV: 6  ; ECV: 4 ; Mental Def.: 0 ; Phases: 4, 8, 12
+PD/rPD:  10 /0  ; ED/rED:   3/0  
+
+Costs:  Char.:     65	Disad.:   100
+        Powers: + 110	Base:   +  75
+			Exp.:   +   0 
+        Total:  = 175	Total:  = 175
+
+Background: 
+
+Raised by her jungle doctor father in the Simbula Swamp region of central 
+Africa, Nyoka Meredith grew up as a civilized female Tarzan.  When her father, 
+Dr. John Meredith, saved the life of the Mossamba chieftain Lutembi,  he and 
+Nyoka were inducted into the tribe and introduced to the Mossamba’s secret 
+heritage:  the lost temple of Nakros.  Last vestige of an ancient civilization, 
+the temple of the lion goddess contains a fortune in diamonds and is protected 
+by Powers and Abilities
+
+As befits her background, Nyoka is a superb athlete and outdoorsman with the 
+grace and agility of an Olympic gymnast.  In the jungle she swung on vines; in 
+America she uses clotheslines, telephone cables, flagpoles, or anything else 
+available for propulsion.  Nyoka defends herself with a self-taught wrestling 
+method, a sort of jungle Judo.  She’s also good with a knife.  Her Damage 
+Reduction reflects her ability to get thrashed during an adventure and still 
+keep going.
+
+Disadvantages
+
+Nyoka is being sought after by both the diamond thieves and the Lion Guard.  
+Kimbu, while resourceful and clever, presents a weakness for her enemies to 
+exploit; an eight-year-old boy is simply no match for adult thugs.  Nyoka was 
+familiar with the several hundred members of the Mossamba tribe; the dense 
+crowds of humanity in urban America make her feel suffocated.  And despite the 
+enmity of the Lion Guard, she still feels a responsibility to protect the secret 
+of Nakros.
+
+
+Height:    cm (5 ' 4"), Weight:   kg (120 lbs), Sex:  Female, Race: Caucasian
+
+Appearance: 
+
+Nyoka is a statuesque woman in her early 20s with wavy, shoulder-length brown 
+hair.  Her buckskin dress and ankle boots are quite modest compared to what her 
+Vine-swinging sisters in the 1940s comics are wearing, or rather, not wearing.
+She has a hunting knife tucked in the leather belt that circles her waist.
+
+================================================================================
+Champions write-up by Kevin Scrivner <kevin_s_scrivner@juno.com>.

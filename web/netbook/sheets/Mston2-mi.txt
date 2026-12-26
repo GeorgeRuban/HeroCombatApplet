@@ -1,0 +1,205 @@
+Name: Moonstone II
+
+Val	Char	Cost
+43	STR	33
+24	DEX	42
+29	CON	38
+15	BODY	10
+15	INT	5
+20	EGO	20
+20	PRE	10
+20	COM	5
+23	PD	14
+17	ED	11
+4	SPD	6
+15	REC	0
+58	END	0
+52	STUN	0
+
+Characteristic Rolls: STR: 18-, DEX: 14-, CON: 15-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6/11", Swim: 2", Jump: 9", Lift: 9½ ton
+
+Cost	Powers	END/Roll
+!6	Armor (2 PD/2 ED)
+10	Armor (4 PD/4 ED); Only in Hero ID: -¼
+20	Change Environment (8" rad.); Effect: Fixed, +0; Description: Light; 
+        Special Effect: Light	2
+30	Elemental Control (30-pt reserve); Special Effect: Light
+a-20	Desolidification; Vulnerability: Sonics; Concentrate: Throughout & ½ 
+        DCV, -½; Reduced END: Zero, +½; Special Effect: Light	0
+b-30	12d6 Energy Blast; Range: 300; Versus: ED; Special Effect: Light; 
+        Special Effect: Light	6
+c-25	2d6 Flash (Normal Sight, Sight); Range: 0; Special Effect: Light; No 
+        Range: -½; Area Effect (Any Area): 4 hexes, +1; Reduced END: Half, +¼; 
+        Special Effect: Light	3
+d-91	33" Flight (NC: 528"); Non-Combat Multiplier: ×16, +15; Non-Combat
+        (MPH): 786; Reduced END: Zero, +½; Special Effect: Light	0
+4	Flash Defense (Sight, 5 pts); Only in Hero ID: -¼
+10	Instant Change; Clothes: Any Set, 10
+5	Mental Defense (9 pts)
+10	Running (+5", 11", NC: 22"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 15	2
+11	Modified Characteristic: STR; END: 2; Reduced END: Half, +¼	2
+4	Radio Listen and Transmit: Costume radio.; IIF: -¼
+
+Cost	Skills, Talents, Perks	Roll
+3	Acting	13-
+3	Breakfall	14-
+3	Deduction	12-
+4	Fast Strike (OCV +2, DCV +0, 10½d6)
+20	Find Weakness (with energy blast); Attack Type: One, +0	13-
+4	Martial Escape (OCV +0, DCV +0, STR 58)
+4	Nerve Strike (OCV -1, DCV +1, 2d6 NND)
+3	Persuasion	13-
+3	Professional Skill: Physician	12-
+3	Oratory	13-
+3	Paramedic	12-
+3	Science: Psychology	12-
+3	Seduction	13-
+3	Stealth	14-
+3	Streetwise	13-
+3	Tactics	12-
+
+100+	Disadvantages
+5	Distinctive Features: Good looking blonde.; Concealability: Easily, 5; 
+        Reaction: Noticed and Recognizable, +0
+20	Hunted: By authorities and various enemies. (11-); Capabilities: As 
+        Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+        Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: In love with Hawkeye. (Common, Strong)
+15	Psych. Lim.: Must control all people around her. (Common, Strong)
+15	Psych. Lim.: Seeks wealth and comfort. (Common, Strong)
+10	Public Identity: Dr. Karla Sofen
+10	Reputation: Former villain. (11-)
+10	Rivalry: With Hawkeye as leader of the Thunderbolts.; Situation: 
+        Professional, 5; Position: Superior, +5; Rival: NPC, +0
+5	Watched: by The Avengers (8-); Capabilities: As Powerful, 10; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+        Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 8; DCV: 8; ECV: 7; Mental Def.: 9; Phases: 3, 6, 9, 12
+PD/rPD: 29/6; ED/rED: 23/6
+
+Costs:	Char.:	194	Disad.:	105
+	Powers:	+ 344	Base:	+ 100
+			Exp.:	+ 333
+	Total:	= 538	Total:	= 538
+
+
+''I'm not feeling real hot - but to leave a helpless target unexployted -
+would go against my nature.'' - Fantastic Four Annual #23 - 1990
+
+Real name:  Doctor Karla Sofen
+Other known aliases:  Metorite II, Kate Sorenson.  She 
+ has impersonated Doorman of the Lightning Rods and 
+ Dominus.
+Occupation:  Freelance Hero, former freelance villain, 
+ former psychitrist.
+Current group affiliation:  The Thunderbolts
+Past group affiliations:  Masters Of Evil III and IV
+Major enemies:  Nefarius, Baron Zemo II, The Lightning 
+ Rods, Photon (Captain Marvel II)
+First appearance:  Captain America #192
+Origin:  Incredible Hulk II #228
+Description:  Karla appears to be a good looking woman of
+ 5'10'' weighing 130 lbs. with blonde hair and blue eyes.
+
+Explanation of the conversion: The characteristics for
+Moonstone II were arrived at by creating stats for her in the MSH RPG and
+and using the Champions Plus rules from Adventurers Club magazine to
+convert them. The Desolid being Penetrating is based on the fact that she
+was able to get inside Dominex, while the Vision II was unable to. The
+Instant Change to any costume was based on her demonstrated ability to
+change her costume with an act of will.
+
+History: Karla grew up in Hollywood as the daughter of a butler and maid of
+millionare producer Charles Stockbridge. She grew up seeing all the things
+power and money could buy, and wanted it for herself. After her father
+died at the age of 42 from a heart attack Karla and her mother left for
+Van Neys together. Her mother worked hard to send Karla to the best
+schools, where she became a psychology major. She was determined to
+exployt weakness in others and only look out for herself (recounted in
+Thunderbolts #25).
+
+As Dr. Karla Sofen she was a small time psychitrist who purposely perlonged
+her patents treatments to get more money out of them. She attended a
+convention where Dr. Leonard Samson gave a lecture on ethics
+(Thunderbolts: Distant Rumblings #1). She was assigned to evaluate Lloyd
+Bloch, and she hyptnotized him into giving her the Moonstone power and she
+became Moonstone II (recounted in Incredible Hulk II #229).
+
+Moonstone II was a member of the Masters of Evil IV
+during their seige of Avengers Mansion. After the the plan fell through,
+Moonstone attempted to flee, but was persued by Captain Marvel II.
+Moonstone paniked and ended up running head first into a stone wall in New
+Jersey, paralyzing herself. (Avengers #273-277).
+
+Karla became a permanent resident of Mercy Hospital in her paralyzed state
+until she was accidentially healed by Volcana, who was unknowingly
+weilding the power of the Molecule Man. After escaping the hospital she
+confronted Volcana and was defeated by her and taken into custody
+(Fantastic Four Annual #23).
+
+Lloyd, now calling himself Nefarius, made his way to the courthouse where
+Moonstone II was on trial for her criminal acts. He kidnapped her and
+intended to kill her, but Moonstone II was able to distract him until
+Quasar II and Captain America were able to follow him. Nefarius was
+eventually laid low by a twin blast of Moonstone II's energy beams
+directly in both ears. Nefarius and Moonstone II were taken to the Vault,
+a prison for super criminals (Captain America #379). She was serving time
+in the Vault she was among the prisoners who tried to break out of the
+Vault but were stopped by Freedom Force and the Avengers (The Vault
+Graphic Novel).
+
+Nefarius and Carla broke free again. Carla was among the super-powered
+women who attacked Captain America and Paladin abord the S.S. Superia
+(Captain America #389).
+
+Carla was eventually captured and sent to the Vault, and later so was
+Nefarius. Once Nefarius was there he broke free and attacked Moonstone II.
+Hercules, Giant-Man and Vision II managed to defeat Nefarius after a
+fierce battle, and Black Widow convinced Moonstone II to surrender and
+return to custody peacefully lest she face further charges (Avengers
+Unplugged #1).
+
+Karla was subsequently recruited by
+Baron Zemo II as part of the Thunderbolts scheme under the guise of
+Metorite II in a new costume (The original Metorite was a member of the
+Resistants formerly known as Lifter of The Mutant Force). Karla fought
+alongside the Thunderbolts and the Heroes For Hire to defeat the Super
+Adaptoid (Heroes For Hire #7). Karla turned on Zemo, helping Jolt and the
+rest of the Thunderbolts to defeat the Baron and save the Avengers and
+Fantastic Four. Karla then decided to return to her Moonstone II identity
+and design a third costume for herself. When kidnapped to another
+dimension with her fellow Thunderbolts Karla killed the Kosmosian Primotur
+in a plot to get them returned home (Thunderbolts #14). During a fight
+with the Lightning Rods, Karla brutally defeated Big Birtha and stole
+Doorman clothes to escape SHIELD (Thunderbolts #16). Karla was
+instrumental in accidentially freeing Graviton from a extra-dimensional
+prison, but helped stop his rampage by reasoning with him that the fight
+was pointless (Thunderbolts #17). Crimson Cowl III then offered the team
+the option to join her Masters Of Evil, and gave them time to think about
+it.
+
+With the Thunderbolts, Moonstone II helped stop a bank robbery in Boulder,
+Colorado and were approached from some kids who escaped from Burton
+Canyon. They reported that an army called the Imperial Forces had taken
+over the town and no one would help. The Thunderbolts infultrated the town
+and were confronted with Charcoal The Burning Man. After allowing
+themselves to be captured in civilian identities, Moonstone II snuck in
+with their costumes and they broke out the other captives and fought
+Charcoal. During the fight the Masters arrived told them they had to make
+up their minds soon about joining them, and Charcoal escaped (Thunderbolts
+#19).
+
+When the other Thunderbolts decided they needed a new leader, she
+reluctantly accepted Hawkeye, deciding that he could be manipulated to
+suit her plans. Karla was instrumental in bargining their escape from the
+police and intimidating Hydra into not persuing the Thunderbolts
+(Thunderbolts #0).
+
+---------------------------------------------------------------------------
+
+                     Character created by Marvel Comics.
+   Conversion to Champions rules by Mathew R. Ignash - mignash@rust.net.
+                         Last Updated - June, 2000

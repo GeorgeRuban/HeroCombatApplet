@@ -1,0 +1,63 @@
+Name: X-Ray (U-Foes)
+
+Val	Char	Cost
+15	STR	5
+20	DEX	30
+40	CON	60
+15	BODY	10
+10	INT	0
+10	EGO	0
+10	PRE	0
+10	COM	0
+8	PD	5
+8	ED	0
+5	SPD	20
+11	REC	0
+80	END	0
+43	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 17-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+112	Multipower (75-pt reserve); Special Effect: Radiation; Variable Special 
+        Effects (Any hard Radiation): +¼; Reduced END: Half, +¼
+u-11	15d6 Energy Blast: Ratiation Bolt; Range: 560; Versus: ED; Special 
+        Effect: Radiation; Multipower: Fixed Slot; Special Effect: Radiation; 
+        Variable Special Effects (Any hard Radiation): +¼; Reduced END: 
+        Half, +¼	4
+u-10	5d6 Entangle: Gamma Globe (DEF 5); Range: 500; Entangle Damage: 
+        Entangle Takes Damage, +0; Entangle Backlash: +½; Special Effect: 
+        Radiation; Multipower: Fixed Slot; Special Effect: Radiation; Variable 
+        Special Effects (Any hard Radiation): +¼; Reduced END: Half, +¼	4
+u-11	5d6 RKA: Radiation Blast; Range: 560; Special Effect: Radiation; 
+        Multipower: Fixed Slot; Special Effect: Radiation; Variable Special 
+        Effects (Any hard Radiation): +¼; Reduced END: Half, +¼	4
+u-6	Desolidification: Radioactive Form; Vulnerability: Radiation 
+        attacks/Lead Attacks; Special Effect: Radiation; Multipower: Fixed 
+        Slot; Special Effect: Radiation; Variable Special Effects (Any hard 
+        Radiation): +¼; Reduced END: Half, +¼	2
+45	Armor (10 PD/20 ED); Special Effect: Radiation
+30	Damage Reduction: Radiation Immunity (Energy, 75% Resistant); Special 
+        Effect: Radiation; Limited Power: Only Vs Radioactive Attacks: -1
+20	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+        37; Special Effect: Radiation	2
+
+Cost	Skills, Talents, Perks	Roll
+3	Climbing	13-
+3	Gambling	11-
+3	Lockpicking	13-
+3	Stealth	13-
+3	Streetwise	11-
+10	+2 level w/Multipower
+
+OCV: 7; DCV: 7; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 18/10; ED/rED: 28/20
+
+Costs:	Char.:	130	Disad.:	0
+	Powers:	+ 270	Base:	+ 100
+	Total:	= 400	Total:	= 100
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

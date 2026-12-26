@@ -1,0 +1,55 @@
+Name: Atmos
+
+Val	Char	Cost
+53 	STR 	43
+23 	DEX	39 
+20 	CON 	20 
+13 	BODY	 6 
+13 	INT	 3 
+14 	EGO	 8 
+25 	PRE 	15 
+14 	COM	 2 
+15 	PD	 4 
+15 	ED 	11 
+ 5 	SPD 	17 
+15 	REC 	 - 
+40 	END 	 - 
+50 	STUN 	 - 
+
+Characteristic Rolls: STR: 20-, DEX: 14-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 11", Lift: 38 ton
+
+Cost	Powers	END/Roll
+45 	Elemental Control: Nuclear Manipulation 
+a-45 	30/30 Forcefield, 0 End 
+b-45 	12d6 Energy Blast, 0 End 
+  
+50 	30" Flight, 0 End, x4 non-combat   
+30 	Full Life Support 
+  
+Cost	Skills, Talents, Perks	Roll
+24 	3 Combat levels 
+ 4 	+2 w/Energy Blast 
+ 3 	Persuasion 14- 
+
+100+	Disadvantages
+
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 45/30; ED/rED: 45/30  
+
+Costs:	Char.:	168   	Disad.:	
+	Powers:	+ 246  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 414  	Total:	= 414
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com)
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

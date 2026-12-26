@@ -1,0 +1,72 @@
+Name: Scarlet Witch (Wanda Maximoff / Wanda Frank)
+
+Val	Char	Cost	
+15	STR	5
+18	DEX	24
+15	CON	10
+12	BOD	4
+18	INT	8
+18	EGO	16
+18	PRE	8
+28	COM	9
+8	PD	5
+8	ED	5
+5	SPD	22
+6	REC	-
+30	END	-
+28	STN	-
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 13-, EGO: 13-, PER: 13-
+Run: 7", Swim: 2", Jump: 3", Lift: 200 kg
+
+Cost	Powers	END/Roll
+175	100pt Cosmic Power Pool, GM Chooses Powers (-1)
+	
+2	+1" Running
+
+4	Radio Listen/Transmit IIF (Avenger's Comm Card)
+
+Cost	Skills, Talents, Perks	Roll	
+6	Knowledge Skills: Sorcery, Elemental Magic, Nature Magic 11-
+	
+5	Jab +1 +3 Strike 3d6
+4	Punch +0 +2 Strike 5d6
+4	Block +2 +2 Block, Abort
+4	Dodge - +5 Abort
+	
+4	English (Some Central European Language Native)
+	
+15	+5 OCV w/ Power Pool
+	
+5	International Police Powers (Avenger's Clearance)
+
+100+	Disadvantages
+15	Hunted: Mutant Haters (AP, NCI, 8-)
+5	Hunted: Magneto worshipping Acolytes (AP, 8-, Watch Only)
+15	Psych: Code vs Killing (com, str)
+10	Psych: Uneasy around Vision (unc, str)
+10	Public ID
+189	Mutant Bonus
+
+OCV: 6; DCV: 6; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/0; ED/rED: 8/0  
+
+Costs:	Char.:	116   	Disad.:	244
+	Powers:	+  228 	Base:	+ 100
+	Total:	=  344 	Total:	= 344
+
+The GM must come up with an appropriate probability distortion effect every time the power pool is used. Some guidelines: 
+· The powers are almost always attacks (eb, flash, drain, etc). 
+· The powers are usually bought at 0 End cost. 
+· She tends to make use of the environment. 
+Examples: 
+· 10d6 Penetrating Energy Blast, 0 End "Broken Electric Lines hit foe" 
+· 8d6 NND, 0 End "Target suffers seizure" 
+· 5d6 Body Drain, @ Range, 0 End "Floor/Wall suddenly collapses" 
+· 5d6 Entangle, AOE hex, 0 End "Plants suddenly grow and entangle target" 
+The last one is an example of how she can use her socerous skills to cause more than just 'bad luck' things to happen. 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

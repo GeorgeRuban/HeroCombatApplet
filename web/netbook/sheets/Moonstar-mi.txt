@@ -1,0 +1,141 @@
+Name: Moonstar
+
+Val	Char	Cost
+8	STR	-2
+18	DEX	24
+13	CON	6
+10	BODY	0
+13	INT	3
+20	EGO	20
+13	PRE	3
+14	COM	2
+5	PD	3
+5	ED	2
+4	SPD	12
+6	REC	2
+26	END	0
+21	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 12-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+15	Mental Defense (19 pts); Add to Total
+
+96	Multipower (120-pt reserve); Concentrate: ½ DCV, -¼
+u-1	3d6 Aid (Fade/turn, Max. 18); Range: 0; Affects: Single Power, +0; 
+	Multipower: Fixed Slot; Concentrate: ½ DCV, -¼	1
+u-8	12d6 Ego Attack: Fear Arrows; Multipower: Fixed Slot; Gestures: Instant 
+	Power, -¼; Concentrate: ½ DCV, -¼	12
+u-10	12d6 Energy Blast: Quantum fire.; Range: 600; Versus: ED; Multipower: 
+	Fixed Slot; Reduced END: Half, +¼; Personal Immunity: +¼; Affects 
+	Desolidified: +½; Concentrate: ½ DCV, -¼	5
+u-5	10d6 Telepathy; Multipower: Fixed Slot; Limited Power: Can only send 
+	to animals, but can receive from anyone.: -¼; Invisible Power Effects 
+	(Mental): +½; Concentrate: ½ DCV, -¼	7
+
+8	Armor (4 PD/4 ED); OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Animal Handler	11-
+4	Cheyenne (Native Accent); Literacy: Standard, 0
+3	Knowledge Skill: American Indian legends and lore.	12-
+3	Knowledge Skill: Nordic legends and lore.	12-
+4	Martial Dodge (OCV --, DCV +5)
+3	Martial Throw (OCV +0, DCV +1, 1½d6+v/5)
+5	Offensive Strike (OCV -2, DCV +1, 5½d6)
+3	Survival	11-
+3	Tracking	12-
+1	Bows
+
+100+	Disadvantages
+5	Distinctive Features: Adept; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+20	Hunted: by mutant hating groups (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+5	Psych. Lim.: Unsure about her evolving powers. (Uncommon, Moderate)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Public Identity: Danielle Moonstar
+5	Reputation: Former mutant terrorist. (8-)
+10	2d6 Unluck
+10	Watched: By authorities. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6; ECV: 7; Mental Def.: 19; Phases: 3, 6, 9, 12
+PD/rPD: 9/4; ED/rED: 9/4
+
+Costs:	Char.:	75	Disad.:	115
+	Powers:	+ 175	Base:	+ 100
+			Exp.:	+ 35
+	Total:	= 250	Total:	= 250
+
+"Sacred Ancestors, did I do that?!!?" - Moonstar in New Mutants #36, when
+she casts a mirage and finds herself confronted with a six-story demon.
+
+Real name: Danielle Moonstar
+Other known aliases: Mirage II, Psyche, Dani
+Occupation: Full time hero, former student, Valkyrie, terrorist and spy.
+Current group affiliation: None
+Past group affiliations: X-Force, New Mutants, Valkyior, Mutant Liberation
+Front 2, agent of S.H.I.E.L.D.
+Major enemies: Hela, Black Queen and Loki.
+First appearance: Marvel Graphic Novel #4
+Origin: Marvel Graphic Novel #4
+Description: Danielle is an athletic Cheyenne woman of 5'6'' tall and
+weighs 105 lbs. She has black hair and dark brown eyes.
+
+Explanation of the conversion:
+
+History: Dani was raised by her grandparents. Her grandfather was wise and
+taught her much. Shortly after Dani's powers manifested and her
+grandfather died, Dani moved to New York to join Xavier's Institute For
+Higher Learning and to become a member of Xavier's mutant team, New
+Mutants. Dani was an original member of the New Mutants along with
+Cannonball II, Sunspot, Wolfsbane, and Karma (Marvel Graphic Novel #4).
+
+Dani was recruited by Professor X as a member of the New
+Mutants. Initially she had the ability to mind link with animals and
+animal-like mutants and form illusions based on her opponents fears or
+desires. During an encounter with the High Evolutionary her powers were
+boosted to the level where the illusions she created were solid. She used
+these powers during the Inferno to create duplicates of the Power Pack
+kids, when their parents had learned of their super powers. They then
+convinced the parents that the duplicates without powers were their
+children and the kids with powers were mutant duplicates that were planted
+to protect the kids from the Bogey Man. Thanks to a little telepathic
+convincing from Aerial II they believed it. After they went to bed she
+switched the kids and duplicates back (Power Pack #44).
+
+After Xavier's school was blown up, she and the other New Mutants
+encountered the X-Terminators II and their ship who were under attack by a
+sea monster. Along with the Namor the Submariner she helped stop the
+monster by wishing up enough dynamite to blow by the beast. She and the
+other New Mutants were invited by X-Factor to live on their ship (New
+Mutants #76).
+
+She left the New Mutants to become a Valkyrie, and later an under cover
+agent for S.H.I.E.L.D. infiltrating the second Mutant Liberation Front.
+Some time while she was either with the Valkyrie or M.L.F. her powers
+mutated to allow her to make psychic arrows that stunned her opponents
+with fear. From there she joined X-Force with a number of her old New
+Mutants friends. Dani participated in the assault on the home of the
+Gamesmaster in the Alps where the Gamesmaster mind controlled her into
+attacking Kymaera and Nova with her psychic arrows (New Warriors #46).
+
+Recently her powers have begun to alter again allowing her to summon
+quantum flame and to heal with a touch.
+
+Powers: Dani can make an opponent experience their deepest fears by
+striking them with her psychic arrows, stunning them. She can establish a
+mental rapport with most animals. She has lately started to exhibit new
+powers that she does not understand like the ability to heal with a touch
+and to project quantum fire blasts.
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - December, 2001

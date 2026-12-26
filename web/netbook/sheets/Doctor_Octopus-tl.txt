@@ -1,0 +1,83 @@
+Doctor Octopus (Otto Octavius)
+
+Val	Char	Cost
+50 	STR	 0 
+17 	DEX 	21 
+19 	CON 	18 
+13 	BODY	 6 
+20 	INT 	10 
+10 	EGO	 0 
+20 	PRE 	10 
+10 	COM	 0 
+ 2 	PD	 0 
+ 4 	ED	 0 
+ 5 	SPD 	23 
+ 8 	REC	 4 
+58 	END 	10 
+36 	STUN 	 8 
+
+Characteristic Rolls: STR: 19-, DEX: 12-, CON: 13-, INT: 13-, EGO: 11-, PER: 13-
+Run: 17", Swim: 2", Jump: 10", Lift: 25 ton
+
+Cost	Powers	END/Roll
+47 	Multipower (70 points); OIF robot arms, -1/2 
+7-m 	+40 STR; 1/2 END, +1/4 3 END 
+1-u 	Clinging; must be able to easily grip or damage material, -1/2 
+9-m 	9"x2 NC Stretching; 0 END, +1/2 0 END 
+4-m 	+11" running; 1/2 END, +1/4 1 END 
+
+33 	30 PD/ED armor; act. 10-, -1 1/4; OIF robot arms, -1/2 
+ 3 	Extra Limbs; OIF 
+
+Cost	Skills, Talents, Perks	Roll 
+ 7 	+3 OCV hand-to-hand; OIF robot arms   
+ 3 	Scientist 
+ 2 	Physics 13- 
+ 2 	Cybernetics 13- 
+ 2 	Nervous system 13- 
+ 2 	Robotics 13- 
+ 3 	PS: cyberneticist 
+ 2 	Computer programming 
+ 2 	Breakfall, OIF (robot arms) 
+
+100+	Disadvantages
+ 5 	Phys: myopic (always, slight, correct with glasses) 
+20 	DF: robot tentacles (nc,not) 
+   	Real ID: Otto Octavius 
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 2(32)/0(30); ED/rED: 4(42)/0(30)
+
+Costs:	Char.:	  110 	Disad.:	   25
+	Powers:	+ 129	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 239	Total:	= 125
+
+Background: Otto Octavius was a gifted scientist until the day that an 
+accident fused the robotic manipulator arms he was working with to become 
+fused to his spine. The accident unsettled his mind, and now he uses his 
+scientific genius to further criminal ends.
+
+Powers/Tactics:
+All of Doctor Octopus' powers derive from the four metal tentacles on his 
+back. They are composed of a nearly unbreakable material, and are extremely 
+flexible as well as telescoping. They end in three mutually opposing "fingers"
+granting him the ability to manipulate objects with them as easily as with his
+own hands. They are extremely strong, and can crush a normal man, or car, for 
+that matter, easily. He can reach across a room, or extend the arms to "walk" 
+with them.
+
+The fingers can grip into walls that he can inflict BODY on with casual STR 
+and thereby cling to them. His direct mental control of the tentacles enables 
+him to use them to cushion impacts and right himself quickly after falling.
+
+Appearance:
+Dr. Octopus is a rather ordinary-looking man with brown hair, and is slightly 
+overweight. He almost always wears prescription sunglasses nowadays rather 
+than normal eyeglasses. He favors the color green in his clothing.
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Tim Larson (spock@courtave.net);
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.

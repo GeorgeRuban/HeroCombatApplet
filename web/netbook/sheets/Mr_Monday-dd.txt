@@ -1,0 +1,81 @@
+Name: Mr. Monday
+
+Val	Char	Cost
+30 	STR	 7* 
+20 	DEX 	24* 
+30 	CON 	26* 
+20 	BODY 	13* 
+23 	INT 	13 
+14 	EGO	 8 
+25 	PRE	10* 
+16 	COM	 3 
+10 	PD	 6* 
+10 	ED	 6* 
+ 5 	SPD	14* 
+12 	REC	 - 
+60 	END	 - 
+50 	STUN	 - 
+  * - 25 STR, 12 DEX, 20 CON, 10 BOD, 15 PRE, 5 PD, 5 ED, and 2 SPD bought OIF.
+
+Characteristic Rolls: STR: 15-, DEX: 13-, CON: 13-, INT: 14-, EGO: 12-, PER: 14-
+Run: 11", Swim: 2", Jump: 6", Lift: 1600 kg
+
+Cost	Powers	END/Roll
+15 	EC - Armor Systems, OIF 
+15-a 	18" Flight 1/2 END 
+15-b 	+12 PD/ED armor hardened 
+25-c 	4d6 EKA Electrical 
+  
+ 6 	+1d6 EKA Electrical, OIF, act 11- 
+ 7 	HRRH OIF helmet running (can crawl at 1") 
+ 8 	+5" running, IIF legs (they are an Obvious Focus, but he is not 
+        obviously without real legs) 
+
+Cost	Skills, Talents, Perks	Roll
+ 9 	+3 with EKA 
+ 7 	Inventor 16- 
+ 3 	Scientist 
+15 	Genetics 17-, Cybernetics 17-, Psychoelectrics 14-, Physics 14-, Biology 11- 
+ 3 	Tactics 14- 
+
+100+	Disadvantages
+15 	Secret ID: Professor Erwin Montag 
+15 	Watched: Great Question (MP, NCI, 11-) 
+30 	Hunted: US Govt and the Protectors (MP, NCI, 11-) 
+15 	Reputation: Murderous villain, extreme 11- (killed Nightmask II on 
+        live TV) 
+10 	Distinctive Features: Horribly maimed (hidden by armor) 
+10 	Phys: No Legs (offset by armor) 
+20 	Psych: Hatred of Protectors and US Govt in general 
+15 	Psych: Unstable, verging on psychotic 
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 22/12; ED/rED: 22/12  
+
+Costs:	Char.:	130   	Disad.:	130
+	Powers:	+ 128	Base:	+ 100
+			Exp.:	+ 7
+	Total:	= 258	Total:	= 
+
+If BOD is done to his legs, they will be broken off on a roll of (9+BOD done) 
+or less on 3d6. If this happens, his flight power is lost as well as his 
+ability to walk. Only the armor from the EC counts for stopping this BOD 
+damage, not the base PD/ED.
+
+Background: "In 1985, Prof. Montag was assigned by agents of the U.S. 
+government [specifically the Kill Corps, after botching the supersoldier job 
+that created Toxin] to a research facility near the Arctic Circle, to work on 
+a proposed nuclear fusion reactor. A massive explosion occurred killing all 
+staff members. It is now [not quite yet, actually in the comic...he has yet 
+to be IDed] known that Prof. Montag survived the explosion. With the help of
+ master criminal, The Great Question, recovery was achieved, after which he 
+was given the identity of Mr. Monday and placed at the head of the Steel 
+Army." - Protectors Handbook
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Dave Van Domelen 
+(dvandom@magnus.acs.ohio-state.edu). Permission granted to duplicate and 
+transmit, as long as this note is not removed.
+------------------------------------------------------------------------------
+

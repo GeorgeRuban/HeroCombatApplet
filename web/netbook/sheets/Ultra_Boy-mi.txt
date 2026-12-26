@@ -1,0 +1,167 @@
+Name: Ultra Boy
+
+Val	Char	Cost
+10/70	STR	0
+18	DEX	24
+18	CON	16
+13	BODY	6
+13	INT	3
+13	EGO	6
+13	PRE	3
+12	COM	1
+6	PD	4
+6	ED	2
+4/8	SPD	12
+8	REC	4
+36	END	0
+27	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+15	Life Support; Linked (to Armor multipower slot.): -½
+ 	Need Not Breathe, Life Support: High Pressure/Vacuum, Life Support: 
+	High Radiation, Life Support: Intense Heat/Cold, Immune to Disease
+
+72	Multipower (90-pt reserve); Limited Power: Not near intense 
+	radioactivity. (affects all slots): -¼
+u-7	Armor (20 PD/20 ED); Multipower: Fixed Slot; Hardened: ×2, ½
+u-7	Speed Powers; Limited Power: Not near intense radioactivity.: -¼
+  (38)	11" Flight (NC: 88"); Non-Combat Multiplier: ×8, +10; Non-Combat (MPH):
+	262; Reduced END: Zero, +½;	0
+  (32)	+4 SPD
+u-7	+60 STR; Multipower: Fixed Slot; Reduced END: Zero, +½	0
+u-5	Vision Powers
+  (11)	N-Ray Vision; Substance: Radio activematerial.; Concentrate: Throughout
+	& ½ DCV, -½
+  (34)	4d6 RKA; Range: 300; No Knockback: -¼; Concentrate: ½ DCV, -¼	6
+  (5)	Telescopic Sense (Sight, +6 to PER); Concentrate: Throughout & ½ DCV, -½
+
+12	Armor: Trans-suit (6 PD/6 ED); OIF: -½
+24	10" Flight: Flight ring (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 60; IIF: -¼; Reduced END: Zero, +½	0
+9	Life Support; OIF: -½
+(7)	Need Not Breathe; OIF: -½
+(2)	Life Support: High Pressure/Vacuum; OIF: -½
+4	Radio Listen and Transmit: Flight ring.; IIF: -¼
+
+Cost	Skills, Talents, Perks	Roll
+5	International Police Powers
+1	Navigation	8-
+1	Small Spaceships
+
+100+	Disadvantages
+15	Hunted: by enemies of the Legion. (11-); Capabilities: As Powerful, 10;
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Cocky (Common, Moderate)
+15	Psych. Lim.: In love with Apparition. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+20	Psych. Lim.: Uses powers responsably. (Common, Total)
+10	Public Identity: Jo Nah
+15	Reputation: Legionnaire (14-)
+5	Rivalry: with Superboy.; Situation: Professional, 5; Position: Equal, 
+	+0; Rival: NPC, +0
+10	Vulnerability: to radio activity. (2× STUN); Attack: Uncommon, +5
+20	Vulnerability: to positive PRE attacks from women. (2× Effect); Attack:
+	Common, +10
+10	Watched: by galatic press. (14-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 2, 3, 5, 6, 8, 9, 11, 12
+PD/rPD: 32/26; ED/rED: 32/26
+
+Costs:	Char.:	81	Disad.:	150
+	Powers:	+ 169	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Jo Nah
+Other known aliases:
+Occupation: Hero and adventurer
+Current group affiliation: Legion of Super-Heroes
+Past group affiliations: Work Force
+Major enemies:
+First appearance: Superboy #98
+Origin: Superboy #98
+Description: Jo is a reasonably attractive man standing 5'8'' and weighing
+155 lbs. He has brown eyes and hair.
+
+Explanation of the conversion: Ultra Boys' Multipower represent the four
+different ways he can focus his Ultra powers. The first slot is when he
+makes himself nearly invulnerable. When he activates this slot his Life
+Support also kicks in, so he can survive most hostile environments. The
+second slot is for his speed related powers. This slot makes him faster
+and able to fly. The third slot is when he makes himself super strong. I
+made this strength cost no Endurance so he can use it pretty much at will,
+only paying Endurance for the first 10 Strength points. The fourth slot is
+for his vision related powers. He can shoot laser-like flash vision from
+his eyes, seen through objects with penetravision and has telescopic
+vision. The flash vision cost him Endurance, the other vision powers
+don't. It should be noted that having Enhanced Senses in a Multipower slot
+requires special permission of the Game Master.
+
+History: Once, when Jo Nah was travelling through
+space in his one-man space-speedster, he was swallowed by an energy-beast.
+Fortunately for him, a Galactic Patrol Cruiser saw his peril and rescued
+him by slicing the creature open with a ray. Jo escaped, but his body was
+charged by the radiation of that mighty monster. He tried using his energy
+and discovered that he could see through anything, even lead, with his
+penetravision. He used his new-found ability in behalf of the law. Before
+long, everyone called him Ultra Boy. Later, he tried to use his
+ultra-energy in other ways and after experimenting, he found that his it
+could be used for many different powers, but with one serious limitation.
+He could use his ultra-energy for ultra-strength, or ultra-speed, or
+ultra-invulnerability or vision, but he could only use it for one
+super-power at a time.
+
+Jo was contacted by Leland McCauley when he was seeking to assemble his own
+group of super-beings as a personal security force. Always interested in
+some extra spending money, Jo accepted his offer and joined McCauley's
+Workforce, taking the code-name Ultra Boy. During the first several weeks,
+he grew attached to Spider Girl, one of his fellow Workforce members. One
+of the first things he did was spy on the Legion of Super-Heroes to
+determine if any of their members could be useful to his new boss, and
+during this mission, he spotted Apparition in a heated discussion with her
+mother and felt pity for her. When he was spotted by Saturn Girl and
+thereafter attacked by Spark, the fight that ensued led to Live Wire's
+departure from the Legion, and Ultra Boy convinced him to join the
+Workforce.
+
+Ultra Boy, upon meeting the Legion on a
+Workforce mission to Planet Hell, became further attracted to Apparition,
+and the feeling turned out to be mutual, much to Spider Girl's dismay. In
+time, they developed a true relationship, exchanging gifts and dating, but
+one thing came between them... Jo's inability, or unwillingness, to see
+working for McCauley as a morally reprehensible idea. Only after they
+fought together against the White Triangle Daxamites were they willing to
+fully declare their love for one another... but to late, as Apparition
+died in that battle in Jo's arms. Jo felt cheated of his chance to prove
+himself worthy of Apparition in life, and the shock and guilt of that
+knowledge made him resolve to do so after her death. He severed ties with
+McCauley and would have joined the Legion of Super-Heroes if not for
+President Chu's moratorium on new members. Despite his inability to gain
+actual membership to the Legion, he has been hanging around the Legion in
+the hopes that he can help them, and on some occasions, has actually been
+able to help, such as the effort to rescue Valor from the Stasis Zone.
+Cosmic Boy, unable, at the time, to make him a Legionnaire, had him
+recruited by Live Wire to join the Legion rescue squad, which saved the
+Legion from the Fatal Five. Immediately upon the arrest of President Chu
+and new president R. J. Brande's relaxation of membership restrictions
+upon the Legion, Jo became a full-fledged member.
+
+Powers: Ultra Boy is capable of focusing his Ultra power to
+gain similar powers to those of the original Superboy. While Ultra Boys
+powers are superior, he can only gain them one at a time. He can become
+invulnerable to harm, gain superior speed and flight powers, become
+incredibly strong, or have visions powers which include laser-like flash
+vision, pentravision and telescopic vision. Ultra Boy's powers can be
+negated by certain forms of intense radioactivity.
+
+Ultra Boy wears a Legion flight ring which allows him to fly effortlessly
+and acts as a communicator. He wears a Legion trans suit which protects
+him from harm and in hostile environments such as outer space.
+
+                      Character created by DC Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                        Last Updated - March, 2002

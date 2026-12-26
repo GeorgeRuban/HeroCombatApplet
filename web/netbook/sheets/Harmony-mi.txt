@@ -1,0 +1,142 @@
+Name: Harmony Kendall
+
+Val	Char	Cost
+21	STR	11
+18	DEX	24
+18	CON	16
+13	BODY	6
+8	INT	-2
+10	EGO	0
+10/20	PRE	0
+20	COM	5
+6	PD	2
+6	ED	2
+4	SPD	12
+8	REC	0
+36	END	0
+33	STUN	0
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 4", Lift: 459½kg
+
+Cost	Powers	END/Roll
+5	Discriminatory Sense (Smell)
+5	Elemental Control: Vampire powers (5-pt reserve)
+a-5	Damage Reduction (Physical, 25%)
+b-14	Life Support
+    	Need Not Breathe
+   	Life Support: High Radiation
+   	Immune to Disease
+   	Immune to Aging
+c-3	+10 PRE; Limited Power: Only for negative uses.: -½; Only in Hero ID: -¼
+d-3	Regeneration (1 BODY/5 min.); Regenerate: Standard, +0
+e-5	Tracking Scent
+5	Instant Change: Game face!; Clothes: One Set, 5
+5	Lack of Weakness (-5 to Roll)
+5	Ultraviolet Vision
+
+Cost	Skills, Talents, Perks	Roll
+2	Area Knowledge: Sunnydale	11-
+5	Choke Hold (OCV -2, DCV +0, Grab, 2d6 NND)
+3	High Society	13-
+3	Martial Grab (OCV -1, DCV -1, STR 31)
+3	Persuasion	13-
+3	Seduction	13-
+
+75+	Disadvantages
+15	Accidental Change: Vamps out when fighting. (8-)
+10	Phys. Lim.: Cannot enter a home without an invitation. (Infrequently, 
+	Greatly)
+5	Psych. Lim.: Amoral. (Uncommon, Moderate)
+10	Psych. Lim.: In love with Spike. (Uncommon, Strong)
+1	Other: Quirk - Dislikes fire.
+1	Other: Quirk - Fashion slave.
+1	Other: Quirk - Says dumb things constantly.
+1	Other: Quirk - Smokes.
+1	Other: Quirk - Think's she's a "big bad", but isn't.
+10	Reputation: Vampire bimbo. (8-, Extreme)
+15	Susceptibility: To holy items. (1d6 STUN/Phase); Condition: 
+	Uncommon, +5
+35	Susceptibility: To sunlight (3d6 STUN/Phase); Condition: Very 
+	Common, +15
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 6/0; ED/rED: 6/0
+
+Costs:	Char.:	76	Disad.:	105
+	Powers:	+ 74	Base:	+ 75
+	Total:	= 150	Total:	= 180
+
+Out Of My Mind - Spike: ''Taking up smoking, are you?''
+Harmony: ''I am a villain, Spike. Hello!''
+
+Real name: Harmony Kendall
+Other known aliases: See the list.
+Occupation: Vampire, former student.
+Current group affiliation: None
+Past group affiliations: Former ally of the Scooby Gang, partner to Spike,
+head of her own band of vampires, ally of Angel Investigations.
+Major enemies: Scooby Gang, Angel Investigations, formerly Mayor Wilkins
+and Marcie Ross.
+First appearance: The Harvest
+Origin:
+Description: Harmony appears to be a busty young year old woman with long,
+blonde hair and hazel eyes. Although she is 20 years old, she stopped
+aging at 18.
+
+
+Explanation of the conversion: It should be noted that Harmony was written
+up to be a Follower for Spike, not a player character. The Elemental
+Control contains several special powers and should be approved by the Game
+Master.
+
+History: Harmony Kendall was a student of Sunnydale Highschool, class of
+1999, and good friend of Cordelia Chase for many years. A mostly clueless
+fashion slave she worked her way up the pecking order of snobby girls at
+the school.
+
+Harmony was among the snobby in crowd that was targeted by student Marcie
+Ross when Marcie turned invisible from being ignored by everyone. Harmony
+was pushed down the stairs, but survived with only minor injuries
+(Invisible Girl 1.11).
+
+At her graduation ceremony she was approached by Xander Harris about aiding
+Buffy Summers in her fight against the Mayor, who planned to turn into a
+giant demon during the ceremony and eat all the students. She aided them,
+but during the fight she was killed and sired by a vampire henchman of the
+Mayor's (Graduation Day Part 1 & 2 3.21 & 3.22).
+
+She left Sunnydale after that, only to return with her new
+boyfriend Spike, looking for the Gem of Amara. She actually found the gem,
+but quickly gave the gem up to Spike (The Harsh Light Of Day 4.03).
+
+When Spike escaped custody of the Initiative, he made his way
+back to the cave he and Harmony shared, where she accepted him back, but
+he was obsessed with killing Buffy Summers (The Initiative 4.07).
+
+They suffered a rocky breakup, with Harmony fineally taking a
+stand against him. She moved into a cave near U.C. Sunnydale, which she
+redecorated to suit her unvampire-like tastes (Pangs 4.08).
+
+Harmony started her own vampire gang with a plan to kill Buffy, and
+although she did kidnap Dawn Summers, Buffy showed up and killed the gang
+(Real Me 5.02).
+
+After that Harmony kept a low profile, joined up with Spike and they
+resided together in the crypt he called home.
+
+After Spike left her for both Drusilla and later Buffy Summers,
+Harmony became fed up with Spike's abuse and left Sunnydale.
+
+She then arrived in Los Angeles. There she caught up with her old
+schoolmate Cordelia. Cordelia was shocked to learn her old friend was now
+a vampire, but was determined to help her anyway. After Harmony betrayed
+Cordelia and her co-workers at Angel Investigations to a cult of vampires,
+Cordelia told her to leave Los Angeles and never return (Disharmony 2.17).
+
+Powers: Harmony has the standard powers and vulnerabilities of a vampire.
+She is immortal and regenerates damage, is stronger and faster then most
+human beings. She is vulnerable to holy items and the sun, and feeds on
+blood to survive.
+
+  Conversion by Mathew R. Ignash - August, 2001 (mathewignash@yahoo.com)

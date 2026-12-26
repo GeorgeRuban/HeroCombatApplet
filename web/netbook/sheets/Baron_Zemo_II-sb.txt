@@ -1,0 +1,68 @@
+Name: Baron Zemo II (Helmut Zemo)
+
+Val	Char	Cost
+20 	STR 	10 
+20 	DEX 	30 
+18 	CON 	16 
+15 	BODY	10 
+18 	INT	 8 
+20 	EGO 	20 
+20 	PRE 	10 
+ 4 	COM 	-3 
+10 	PD	 6 
+10 	ED	 6 
+ 5 	SPD 	20 
+ 8 	REC	 - 
+36 	END	 - 
+34 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 13-, EGO: 13-, PER: 13-
+Run: 7", Swim: 2", Jump: 4", Lift: 400kg 
+
+Cost	Powers	END/Roll
+  2 	+1" Running 
+ 42 	5d6 RKA, OAF, No KB 32ch "Disintegrator Gun" 
+125 	25d6 Entangle, OAF, 16ch "Adhesive-X Gun" 
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Breakfall 13- 
+  3 	Bureacratics 13- 
+  3 	Interrogation 13- 
+  3 	Oratory 13-   
+  3	Mechanics 11- 
+  3 	Electronics 11- 
+  3 	Weaponsmith 11- 
+  8 	4pt English, 4pt Spanish (German native)   
+ 30 	3 Overall levels 
+	Karate 
+  4 	Martial Strike +0 / +2 Strike+2d6= 10d6 
+  5 	Off Strike -2 / +1 Strike+4d6= 12d6 
+  4 	Block +2 / +2 Block, Abort 
+  4 	Disarm -1 / +1 Disarm, +10 Str to disarm 
+  4 	Dodge - / +5 Abort 
+ 16 	4 Damage Classes 
+
+100+	Disadvantages
+ 20 	Distinctive Features: Bag on Head (Not Concealable, Major Reaction) 
+ 15 	Psych: Superpatriot (com, str) 
+ 10 	Public ID 
+ 15 	Psych: Hates Captain America (com, str) 
+238 	Points inherited from Dad   
+
+OCV: 7; DCV: 7; ECV: 7; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 10/  ; ED/rED: 10/  
+
+Costs:	Char.:	133   	Disad.:	298
+	Powers:	+ 265  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 398  	Total:	= 398
+
+Background: 
+
+He is in slightly better shape, but he is not the scientific genius his father
+was.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

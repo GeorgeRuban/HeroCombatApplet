@@ -1,0 +1,92 @@
+                            Fuse for Champions
+
+Real name: Brennan Mulwray
+Other known aliases:
+Occupation: Hero, former thief.
+Current group affiliation: Mutant X
+Past group affiliations:
+Major enemies: Genomex
+First appearance: The Shock of the New
+Origin: The Shock of the New
+Description: Brennan is an attractive tall man with dark hair.
+
+Characteristics
+
+13     STR      3
+18     DEX     24
+13     CON      6
+13     BODY     6
+13     INT      3
+13     EGO      6
+13     PRE      3
+14     COM      2
+ 7     PD       4
+ 7     ED       4
+ 4     SPD     12
+ 8     REC      4
+26     END      0
+27     STUN     0
+Characteristics Cost: 77
+
+Powers, Skills and Equipment
+
+ 6     0/8 Armor,Only vs. electricity.(-1)     
+50     8D6 EB (Electricity),1/2 END(+1/4)    2
+20     4D6 Luck     
+ 5     +5" Superleap (Electricity)           2
+ 3     Acrobatics 13-     
+ 2     11- Contact: Street criminals     
+ 3     Criminology 12-     
+ 3     Electronics 11-     
+ 3     Legsweep     
+ 8     1 Levels,all combat     
+ 6     4 Levels: with EB.,Gestures(-1/4)     
+ 3     Lockpicking 13-     
+ 4     Martial Dodge     
+ 5     Off Strike     
+ 3     Security Systems 12-     
+ 3     Seduction 12-     
+ 3     Sleight Of Hand 13-     
+ 3     Streetwise 12-     
+ 5     Takeaway   
+ 1     TF,Planes       
+ 4     Radio XMIT/REC,IIF(-1/4),personal focus     
+Powers Cost: 143
+
+Disadvantages
+
+Base Points: 100
+ 5     DNPC,"Mutants on the run.",less powerful,useful skills,
+        appear 11-
+30     Hunted,"by Genomex.",more powerful,non-combat influence,
+        harsh,appear 14-
+20     Normal Stats
+15     Psych Lim,"In love with Shadowcat.",common,strong
+15     Psych Lim,"Enjoys his powers.",very common,moderate
+15     Psych Lim,"Overconfident",common,strong
+ 5     Rep,"Acomplished thief.",occur 8-
+ 5     Rep,"Mutant revolutionary.",occur 8-
+10     Susc,"If he uses powers while wet.",uncommon,effect is
+        instant,2D6
+Disadvantages Total: 120
+
+Experience Spent: 0
+Total Points: 220
+
+Trivia: On the Mutant X television show, the part of Fuse is played by
+actor Victor Webster. Victor has an official web site at
+http://www.victorwebster.com/.
+
+Powers: Brennan Mulwray is a tough, yet vulnerable, street-smart wiseguy in
+his late 20s with the astonishing ability to generate enough electricity
+from his own body to power a small city. A fast talking cavalier with an
+ingratiating grin, Brennan is a master of electricity, who throws bolts of
+energy from his fingertips. Brennan loves being a New Mutant, throwing off
+sparks is an absolute blast. Recently Brennan has developed the ability to
+used electrical jolts to launch himself in super-leaps.
+
+Brennan recieves a powerful backlash from his powers if he uses them while
+he is wet.
+
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                         Last Updated - June, 2002

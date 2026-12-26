@@ -1,0 +1,402 @@
+Name: Thor
+
+Val	Char	Cost
+10/60	STR	0
+14/24	DEX	12
+14/44	CON	8
+12/18	BODY	4
+13	INT	3
+20	EGO	20
+15/28	PRE	5
+16	COM	3
+16/17	PD	5
+15/16	ED	6
+4	SPD	6
+20	REC	0
+88	END	0
+68	STUN	0
+
+Characteristic Rolls: STR: 11/21-, DEX: 12/14-, CON: 12/18-, INT: 12-, EGO: 13-, PER: 16-
+Run: 6/11", Swim: 2", Jump: 12", Lift: 100kg/100 ton
+
+Cost	Powers	END/Roll
+14	Armor (8 PD/6 ED); Linked (To CON bonus.): -½
+8	+6 BODY; Linked (To CON bonus.): -½
+48	+30 CON; Only in Hero ID: -¼
+!7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; Linked (To CON bonus.): -½; Reduced END: Zero & Persistent, +1	0
+20	+10 DEX; Linked (To CON bonus.): -½
+8	Enhanced Perception (all) (+4 to PER); Limited Power: Only to detect illusions.: -½
+5	Instant Change: To Thor outfit.; Clothes: One Set, 5
+10	Life Support; Linked (To CON bonus.): -½
+(2)	Life Support: High Pressure/Vacuum; Linked (To CON bonus.): -½
+(2)	Life Support: High Radiation; Linked (To CON bonus.): -½
+(2)	Life Support: Intense Heat/Cold; Linked (To CON bonus.): -½
+(2)	Immune to Disease; Linked (To CON bonus.): -½
+(2)	Immune to Aging; Linked (To CON bonus.): -½
+10	Mental Defense (14 pts); Add to Total
+9	+13 PRE; Linked (To CON bonus.): -½
+4	Running (+2", 11", NC: 22"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 6	2
+5	Running (+3", 11", NC: 22"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 9; Only in Hero ID: -¼	2
+45	+45 STR; Only in Hero ID: -¼; Reduced END: Half, +¼	2
+3	Reduced END: Half, for Base + DI supplied STR
+2	Radio Listen and Transmit: Avengers ID card.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Animal Handler	11-
+3	Breakfall	14-
+3	Climbing	14-
+3	Flying Tackle (OCV +0, DCV -1, 12+v/5)
+4	International Police Powers; Only in Hero ID: -¼
+5	Knowledge Skill: Norse mythology.	14-
+6	English (Imitate Dialects); Literacy: Literate (if not standard), 1
+0	Old Norse (Native Accent); Literacy: Standard, 0
+64	+10 level w/All Combat; Only in Hero ID: -¼
+2	Member of the Lower Nobility; Only in Hero ID: -¼
+4	Martial Block (OCV +2, DCV +2
+4	Martial Disarm (OCV -1, DCV +1
+3	Martial Throw (OCV +0, DCV +1, 12d6+v/5)
+3	Navigation	11-
+3	Oratory	15-
+3	Paramedic	12-
+3	Professional Skill: Physician	12-
+3	Survival	11-
+3	Tactics	12-
+1	Planes
+3	Weapon Familiarities
+(2)	Common Melee Weapons
+(1)	Bows
+46	Vehicle: Mjolnir: 230; File Name: Mjolnir
+
+100+	Disadvantages
+15	Accidental Change: To Jake Olson if away from hammer for 1 min. (14-)
+10	Distinctive Features: Norse Thunder God!; Concealability: Easily, 5; Reaction: Always noticed & major reaction, +5
+20	Hunted: By various enemies and villains. (11-); Capabilities: As Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Heavy in hero ID. (Infrequently, Slightly)
+10	Psych. Lim.: Play the hero to the extreme. (Common, Moderate)
+15	Psych. Lim.: Prideful. (Common, Strong)
+15	Psych. Lim.: Boastful. (Very Common, Moderate)
+15	Reputation: God-like Avenger! (14-)
+15	Secret Identity: Jake Olson
+
+OCV: 8; DCV: 8; ECV: 7; Mental Def.: 14; Phases: 3, 6, 9, 12
+PD/rPD: 25/8; ED/rED: 22/6
+
+Costs:	Char.:	72	Disad.:	120
+	Powers:	+ 370	Base:	+ 100
+			Exp.:	+ 222
+	Total:	= 442	Total:	= 442
+
+
+Mjolnir
+
+Cost	Vehicle Characteristics
+14	STR 24	
+42	DEX 24
+2	BODY 12
+6	SPD 4
+0	½ hexes (22 sq ft), ¼ inside, 1 passengers, 1" long x ½" wide, 100 kg,
+	KB 0, DCV 8 (Mod 0)
+0	Ground Movement (6", NC: 12", 18mph); Non-Combat Multiplier: ×2, +0
+54	DEF 20; Coverage: Complete, -0; Protects: Top and Bottom, -0
+83	Multipower (125-pt reserve); Gestures: Instant Power, -¼; 
+	Concentrate: ½ DCV, -¼
+u-3	Change Environment (1000" rad.); Effect: Fixed, +0; Description: 
+	Weather; Multipower: Fixed Slot; Gestures: Instant Power, -¼; 
+	Concentrate: ½ DCV, -¼	5
+u-8	10d6 Energy Blast; Range: 625; Versus: ED; Special Effect: 
+	Electricity; Multipower: Fixed Slot; Variable Advantage: Max. 
+	Advantage ½, +1½; Gestures: Instant Power, -¼; Concentrate: 
+	½ DCV, -¼	12
+u-6	12d6 Energy Blast: Hammer throw.; Range: 450; Versus: PD; Multipower: 
+	Fixed Slot; Armor Piercing: 1, +½; Gestures: Instant Power, -¼; 
+	Concentrate: ½ DCV, -¼	9
+u-8	14d6 Energy Blast: God-Force; Range: 610; Versus: ED; Special Effect: 
+	Magic; Multipower: Fixed Slot; Double Knockback: +¾; Gestures: 
+	Instant Power, -¼; Concentrate: ½ DCV, -¼	12
+u-6	Flight (42", NC: 168", 250mph); Non-Combat Multiplier: ×4, +5; Stall: 
+	None, -0; Special Effect: Magic; Multipower: Fixed Slot; Gestures: 
+	Instant Power, -¼; Concentrate: ½ DCV, -¼
+u-7	Missile Deflection (All Ranged Attacks, At Anyone, OCV 9); Deflect 
+	Attacks: Adjacent, +½; Deflection Bonus: 9, 18; OCV: 9; Special 
+	Effect: Magic; Multipower: Fixed Slot; Gestures: Instant Power, -¼; 
+	Concentrate: ½ DCV, -¼
+u-3	Extra-Dimensional Movement; Dimensions: Any, +20; Mass Multiplier: 4, 
+	15; Mass: 800; Special Effect: Magic; Multipower: Fixed Slot; 
+	Gestures: Instant Power, -¼; Concentrate: ½ DCV, -¼	5
+27	Shrinking-2 (DCV +4, Height 0 cm/0"); Mass: 1 kg/2.20 lbs; Knockback 
+	Increase: 6; PER Bonus: -4; Always On: -½; Reduced END: Zero & 
+	Persistent, +1	0
+269	Vehicle Cost
+
+229+	Disadvantages (Cost: 229/5 = 46)
+10	Distinctive Features: The hammer of Thor.; Concealability: Easily, 5; 
+	Reaction: Always noticed & major reaction, +5
+5	Phys. Lim.: Small (Infrequently, Slightly)
+10	Public Identity: Mjolnir
+15	Reputation: Powerful Norse artifact. (14-)
+
+40	Disadvantages Total
+
+
+
+Real name:  Thor
+Other known aliases:  Doctor Donald Blake, Sigurd
+ Jarlson, Jake Olson. 
+Occupation:  Adventurer and hero.
+Current group affiliation: Reserve member of the 
+ Avengers. 
+Past group affiliations:  Army Of The Goddess,
+ Secret Wars Heroes.
+Major enemies:  Loki, Ultron. 
+First appearance:  Journey Into Mystery #83
+Origin:  
+Description:  Thor is a powerhouse standing
+ 6'6'' tall and weighing 640 lbs. He has blue 
+ eyes and blonde hair.
+    
+Explanation of the conversion: The characteristics for the Thor were
+arrived by taking his latest stats in the MSH RPG and MU and using the
+Champions Plus rules from Adventurers Club magazine to convert them.
+
+History: Thor is the son of Odin, ruler of the Norse Gods. Being the son of
+Odin, and the Earth goddess Joord, also known as Gaea, Thor posseses
+greater abilities than his fellow Asgardians. Thor was raised by Odin as a
+warrior, and trained in their fighting skills, including the use of the
+enchanted hammer, Mjolnir. Thor traveled to Earth as a young God, and
+promoted his worship among the Norsemen until he witnessed the atrocities
+commited in his name. Shamed by their actions, Thor left Earth and would
+not returnfor many years.
+
+During this period, Thor led an active life in the realm of Asgard. He
+battled the enemies of the Golden City many times. and eventually his many
+triumphs made him headstrong and prideful. Odin saw this development, and
+realized that if Thor were not taught humility, it could lead to the death
+of his favored son. Odin subsequently sent Thor to 20th century Earth in
+the guise of medical student Donald Blake. Blake eventually uncovered his
+heroic identity after a vacation to Norway. After happening upon a budding
+invasion by aliens, Blake ran and became trapped in a cave in which he
+found a gnarled walking-stick. In frustration, Blake struck the cane
+against the collapsed cave entrance, unleashing a nimbus of energy that
+transformed him into Thor, and revealing the cane to be his mallet,
+Mjolnir. In the guise of Thor, Blake repelled the alien invasion and
+subsequently returned to the United States.
+
+Due to his love of Earth, Thor remained for many years, and fought many
+battles to save his adopted home. Several of his battles brought him into
+direct conflict with Thanos of Titan. The first instance took place during
+Thanos' attempt to snuff out every star in the cosmos. Thor, along with
+the Avengers, was compelled to join the effort against the Titan by
+Warlock and Captain Mar-Vell. Thor's first battle with Tyanos occurred
+upon the duplicate version of the Titan's starship, The Sanctuary. Warlock
+had been fatally wounded by Thanos, and was subsequently engaged by Thor,
+while Iron-Man destroyed the Titan's Stellar Projector, his device
+designed to detonate all stars throughout the universe. Thanos escaped,
+and went on to stun the Thunder God with a bolt from one of the cannons
+adorning the original Sanctuary starship. Thor was then captured along
+with the remaining Avengers, and Thanos pilfered Warlock's Soul Gem. With
+Warlock's gem he possessed enough Power to at least destroy the Earth's
+Sun. But before he could do so, a wild card was introduced in the form of
+The Thing, and Spider Man, who was compelled to find the battleground by
+Lord Chaos and Master Order. Spider Man freed the Avengers and in the
+melee' that followed shattered the sphere holding the Soul-Gem. The gem
+hit the floor and in a flash of light the Soul of Adam Warlock appeared
+from within the Gem. Now a being of pure energy, Warlock lunged for the
+panicked Thanos, and killed him, turning the Titan's body into solid
+Granite. Afterwards, the spirit of Warlock retreated back into the verdant
+world inside the Gem itself.
+
+Several years later, Odin would enter his Odin-sleep, and noble Heimdall
+would take over as Asgard's ruler during this time. During this period,
+Thor had taken on another guise, residing in the body of a man named Eric
+Masterson. However, Thor's half-brother Loki would then enter into a
+gambit that eventually left one of Thor's friends dead. Enraged, Thor used
+his hammer to seemingly kill Loki. However...that possibility had been
+forseen, and to prepare for that eventuality, Loki had enetered into an
+alliance with the demon Mephisto. As Loki perished, his own soul displaced
+that of the sleeping Odin to Mephisto's realm. Then Loki, who now
+inhabited Odin's body, awoke and declared to Heimdall that Thor should be
+banished. Heimdall argued against it, but was compelled to obey. He
+banished Thor deep inside the psyche of Masterson himself. Thus, Masterson
+took over as Thor, controlling the Thunder God's own body when he
+transformed.
+
+Shortly afterwards, Mistress death would resurrect Thanos and order him to
+kill half of all sentient beings throughout the universe. In order to
+accomplish this task, Thanos gained the legendary infinity gems once more
+and assembled them onto his left hand into the almighty Infinity Gauntlet,
+making him the supreme being in this universe. Soon afterwards he fufilled
+the wishes of his beloved mistress death and instantly and randomly
+extinguished half of the sentient population of the Universe. Opposed by
+the reborn Adam Warlock along with some of Earth's Mightiest remaining
+heroes, including Thor, and the Universe's most powerful cosmic entities,
+Thanos triumphed, seemingly transforming Thor into glass and subsequently
+shattering him. and briefly ascended as the center of all reality.
+However, as with every other time Thanos seemingly triumphed, he
+subconciously supplied the means of his own undoing once more, and was
+usurped by a soul even less worthy of Godhood than he. His granddaughter
+Nebula. Nebula was eventually deposed with the help of Thanos himself, and
+the mantle of Supreme fell upon the shoulders of Adam Warlock. Eventually
+the gems were split among different guardians, to protect them from a
+similar occurance. The Eric Masterson version of Thor would again become
+involved in events regarding Warlock during the Infinity War, when
+Warlock's banished evil nature would reform as the Magus and attempt
+universal domination. With Thanos' aid, Warlock and the heroes of Earth
+would gain victory over the Magus
+
+[Mighty Thor #411] Later still, Odin would awaken, still controlled by
+Loki, and would banish Heimdall. However, Loki would give himself away
+with his rash judgements and actions, including the persecution of the
+Warriors Three. Mephisto would then betray Loki, giving the soul of Odin
+over to Masterson, the Lady Sif, and Balder the Brave. Masterson, as Thor,
+then promptly battled Loki, who was slowly absorbing the mighty
+Odin-power. Thor was crushed by Loki and left near-death. However, with
+Mjolnir in Loki's hands, Thor transformed back into Masterson after one
+minute had elapsed. Before Loki could then kill Masterson, he was attacked
+by Balder, Sif and the Warriors Three. Masterson used the distraction to
+regain the hammer and transform back into Thor. He struck savagely and
+suddenly with his mallet, stunning Loki. Sif then promptly released Odin,
+who went on to defeat Loki and thus regain his own body. Loki, for his
+troubles, was then claimed by Mephisto...the true goal of the demon Lord
+all along. Odin then went on to reveal that Thor lay within Eric's own
+mind. Eric decided to face down his own demons and free the Thunder God.
+This left Thor and Masterson as seperate beings once more. However,
+Masterson was still able to transform into a version of Thor, and would
+eventually go on to become the hero known as Thunderstrike.
+
+However, the recent events had left Thor unbalanced and vulnerable. A
+beautiful Valkrye started to appear before him and convinced him to reject
+his beliefs and start looking out for himself. During this time Warlock's
+expelled good nature would resurface as the being known as the Goddess.
+She would convince the unbalanced Thor to join her cause. Warlock would
+again gain his victory, but Thor's mania remained.
+
+Eventually, Thor would truly go off the deep end. Sif managed to gain an
+ally in her quest to find a cure for Thor, whom she feared was loosing
+himself to the incurable Warrior's Madness. She recruited Beta Ray Bill to
+help her, but Thor rejected their offers of aid, and heeded only the words
+of the mysterious Valkrye, an being who existed only in Thor's mind.
+Before Thor could kill Sif and Bill, the Silver Surfer intervened...but he
+too was defeated by the mad God. Enter Adam Warlock, who attempted to use
+his soul Gem to deternine the cause of Thor's malady. He too would find
+himself at Thor's mercy, and would soon lay in defeat. As Thor departed,
+swearing to destroy the cosmos, Warlock enlisted the aid of the mystic Dr.
+Strange. However, as Warlock did this, Pip told the Infinity Watch of
+Thor's insanity. Without Warlock, the Watch engaged Thor en masse' but
+could not defeat him. Moondragon attempted to cure Thor with her Mind
+Gem... however, she succeeded only in making the Valkrye a physical being.
+Making matters worse, over the course of the subsequent battle, Thor
+caused Drax the Destoyer to loose the gem of power, which Thor quickly
+claimed. Realizing the danger, the Watch retreated to find Warlock. They
+found him in Strange's sanctum sanctorium, and together the group went off
+in search of Thor. They found him in an abandoned part of Asgard's realm.
+The engaged him in abttle and fell one by one to his rage and power.
+Panicked, Pip decided to teleport Thor, along with himself and the Surfer,
+to the home of the one being who might be capable of halting Thor's
+rampage... Thanos.
+
+Thor battled Thanos, who eventually managed to restrain the mad god in a
+block of pure force. Following the battle, the Watch arrived via Strange's
+magics. Together, the entire group attempted to excise Thor's mania.
+However, they failed and nearly became lost in madness themselves,
+returning to reality only when Thanos asserted his willpower. The
+resulting backlash caused the Valkrye to vanish into Thor's mind once
+more. The group then decided the only way to cure Thor was to take him to
+Odin. The arrival of the group was misconstrued as an act of agression,
+and Asgard attacked. Thanos himself eventually battled Odin, wrecking a
+portion of Asgard in the process. However, before events could escalate
+further, Sif and Beta Ray Bill appeared and told Odin of their suspicions.
+Odin entered Thor's mind in an attempt to cure Thor. This gambit failed.
+However, Dr Strange and Warlock convinced Odin to try a new tactic.
+Instead of battling Thor's mind, he decided to journey across his mental
+ladscape in a search for the source of the mania. There, Odin found his
+son chained unto a mountain. There Odin realized that by continually
+attempting to teach his headstrong son humility, he had driven Thor to
+madness by splitting off his power amoung others such as Beta Ray Bill and
+Eric Masterson. Odin freed his son, but then was faced with the Valkrye.
+Odin dubbed her a bit of debris birthed by Thor's mind. However, the
+Valkrye had gained considerable power inside Thor's mind and would not
+stand down. Odin began to battle her, but feared destroying her since such
+an outcome could harm Thor. As the pair battled, Thor watched on and
+decided to take matters into his own hands. He then asked Odin to stand
+aside while he fought his own madness. He quickly bested the Valkrye and
+destroyed her, thus curing his madness. Returned to reality, Thor tahnked
+the Surfer, the Watch and Dr. Strange for aiding him in a time of need.
+Thor even acknowledged Thanos' role in his eventual cure.
+
+Afterwards, Thor dreamed of Ragnarok...the Twilight of the Gods. He grew
+angry at his father's past efforts to discipline him and decided to leave
+Asgard. Thor would soon afterwards become allied with the High
+Evelutionary and his newly created godlike beings. Thor accepted the
+Evolutionary's offer to lead the group, now dubbed the Godpack. During
+this period, Thor returned to Asgard to find another Thor taking his place
+there. This imposter Thor was man named Roger Norvell, a man who had once
+before held the mantle of the Thunder God, and had died defending the
+realm. After Thor had departed, Odin decided that should Ragnarock come,
+he needed Thor at his side. Thus, Odin joureyed inside the Hall of
+Valhalla to find Roger Norvell. Then, Odin bestowed upon him the power of
+Thor, and even gave him a new version of Mjolnir. Then, Odin declared
+Roger "Red" Norvell his own son and thus disowned the true Thor. In the
+aftermath of Odin's latest descision, Odin told Thor the truth bout Donald
+Blake, leading to a split with his father. During this time, others
+possessing the powers of Thor fell ill or died. This culminated in the
+fall of Asgard, and the banishment of its Gods to Earth. Before Thor could
+help restore the Golden Realm, and return its Gods to their immortal
+status, he fell in battle to the creature known as Onslaught. Thor
+vanished, along with members of the Avengers and the Fantastic Four. But,
+like them, he has appeared again in another dimension and was eventually
+returned to our own universe.
+
+When Thor returned, he found the Golden realm overtaken by an overwhealming
+evil force. A group of Dark Gods had conquered Asgard, following the
+return of the Asgardians from their banishment, and now held Odin, along
+with the remaining Asgardians, captive. During this time, the Asgardian
+destroyer began a rampage on Earth. Thor, along with the Avengers battled
+the animated suit of armor. Over the course of the battle, Thor's
+obsessive desire to stop the destroyer resulted in the death of a mortal
+man named Jake Olsen. The Avengers fell, and Thor battled the armor
+alone... he was defeated and left near death. A mysterious being named
+Marnot appeared to Thor and offered him a chance to return to the land of
+the living if he would take the place of the mortal Jake Olsen. Thor
+accepted and returned. There he banished the destoyer to another
+dimension, and began to try to live up to his bargain with Marnot. Later
+still, Thor and Hercules journeyed to Olympus to find it in ruins. There
+Thor found that the Olympians had been attacked by the Dark Gods,
+masquerading as the Asgardians. Thor became even more detremined to defeat
+the Dark Pantheon, and eventually discovered that they had invaded
+centuries before when Thor was but a child. That time they had been
+defeated and banished. Now, they held Asgard in their sway. Eventually,
+the Dark Gods were defeated, and Asgard freed. Then, Marnot was revealed
+to be Hescamar... one of Odin's ravens. After the Dark Gods had been
+defeated the first time, Odin had prepared for their return by casting a
+spell on Hescamar that would transform the raven into a powerful being
+named Marnot should Asgard fall. This being was then to find a way to
+defeat the Dark Gods...a mission Marnot eventually fufilled by aiding
+Thor. Afterwards, Thor decided to continue living up to his obligation by
+retaining the mortal guise of Jake Olsen.
+
+Thor resigned his active status as an Avenger when he was asked to
+apologize to news reporters for breaking their camera (Avengers III #26).
+
+Thor was among the reserve Avengers who responded to Quasar III's call for
+assistance in investigating the destruction of a Rigelian outpost world.
+He traveled with Photon and Moondragon to the outpost world and met up
+with Tigra and Starfox, where they found the only survivor to be the
+wounded Jack Of Hearts. Together they fought a Servator of The Infinities
+(Avengers Infinity #1).
+
+Powers: Thor is a member of the immortal human-like race native to Asgard.
+He is one of the finest physical specimens their species has ever
+produced, and a skilled fighter. He carries an enchanted hammer which
+grants him a number of powers, including the ability to fly, open
+dimensional doors, control the weather, shoot lightning bolts, and summon
+the God-Force, an attack which has damaged beings as powerful as the
+Juggernaut! Currently Thor shares his existance with Jake Olson. He can
+only become Thor with the use of his hammer, and becomes Olson again if
+away from the hammer for more then a minute.
+
+------------------------------------------------------------------------------
+                     Character created by Marvel Comics.
+               Most of the history text was written by Corvus.
+            Page layout by Mathew R. Ignash - mignash@rust.net.
+                         Last Updated - July, 2000
+-------------------------------------------------------------------------------

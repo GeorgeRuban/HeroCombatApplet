@@ -1,0 +1,86 @@
+Name: Joystick
+
+Val	Char	Cost
+35	STR	25
+30	DEX	60
+25	CON	30
+19	BODY	18
+10	INT	0
+11	EGO	2
+15	PRE	5
+14	COM	2
+20	PD	13
+20	ED	15
+6	SPD	20
+12	REC	0
+50	END	0
+50	STUN	0
+
+Characteristic Rolls: STR: 16-, DEX: 15-, CON: 14-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6/7", Swim: 2", Jump: 7/12", Lift: 3200kg
+
+Cost	Powers	END/Roll
+64	Battlesuit; OIF: -½
+(22)	3d6 RKA: Energy Swords; Range: 0; No Range: -½; OIF: -½	4
+(20)	Armor (10 PD/10 ED); OIF: -½
+(3)	Infrared Vision; OIF: -½
+(3)	Radio Listen and Transmit; OIF: -½
+(3)	Flash Defense (Sight, 5 pts); OIF: -½
+(7)	Force Field: Inertia Field (5 PD/5 ED); OIF: -½	1
+(2)	Life Support: High Pressure/Vacuum; OIF: -½
+(2)	Life Support: High Radiation; OIF: -½
+(2)	Life Support: Intense Heat/Cold; OIF: -½
+2	Running (+1", 7", NC: 14"); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): 4	1
+5	Superleap (+5", 12", NC: 24"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 22	1
+
+Cost	Skills, Talents, Perks	Roll
+2	Area Knowledge: New York Area	11-
+16	+2 level w/All Combat
+10	+2 level w/HTH Combat
+3	Acrobatics	15-
+3	Breakfall	15-
+3	Climbing	15-
+3	Stealth	15-
+2	Knowledge Skill: Pit Fighting	11-
+2	Knowledge Skill: Underground Combat Arenas	11-
+20	Comic Book Martial Arts
+(4)	Punch (OCV +0, DCV +2, 9d6)
+(5)	Kick (OCV -2, DCV +1, 11d6)
+(4)	Block (OCV +2, DCV +2
+(3)	Throw (OCV +0, DCV +1, 7d6+v/5)
+(4)	Dodge (OCV --, DCV +5
+1	Oratory	8-
+3	Seduction	12-
+2	Professional Skill: Gladiator	11-
+
+100+	Disadvantages
+20	Hunted: Operation Manhunter (8-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Overconfidence (Very Common, Moderate)
+15	Greedy (Common, Strong)
+15	Thrill Seeker (Very Common, Moderate)
+5	Reputation: Greedy Supervillainess (8-)
+15	Secret Identity
+146	Villain Bonus
+
+OCV: 10; DCV: 10; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 35/15; ED/rED: 35/15
+
+Costs:	Char.:	190	Disad.:	231
+	Powers:	+ 141	Base:	+ 100
+	Total:	= 331	Total:	= 331
+
+Background: Joystick is a pay for play fighter. She sees this as a game. She's 
+in it for the money honey, and likes the fight to boot.
+
+Height: 175cm (5'9"), Weight: 75kg (165 lbs), Sex: Female, Race: Altered Human
+
+Appearance: Fairly attractive young woman with shortish brown hair and blue 
+eyes. Skin tight costume (doesn't wear undies).
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

@@ -1,0 +1,55 @@
+Name: Dinah Soar
+
+Val	Char	Cost
+10	STR	0
+21	DEX	33
+10	CON	0
+10	BODY	0
+10	INT	0
+11	EGO	2
+13	PRE	3
+10	COM	0
+6	PD	4
+6	ED	4
+4	SPD	9
+4	REC	0
+20	END	0
+20	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 11-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+25	Elemental Control: Sonic Cries (25-pt reserve)
+a-65	10d6 Dispel Sonics; Range: 450; Affects: All Powers of Special 
+	Effect, +2	9
+b-25	10d6 Calming Cry (Mind Control); Communication: Telepathic, +¼; Single 
+	Command "Calm Down": -½	6
+3	Ultrasonic Hearing
+24	12" Flight (NC: 24"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 36	2
+
+Cost	Skills, Talents, Perks	Roll
+6	+2 level w/Aerial Combat
+6	+2 level w/Sonic Cries
+4	Sign Language/Braile (Completely Fluent w/accent); Literacy: Literate 
+	(if not standard), 1
+
+100+	Disadvantages
+15	Distinctive Features: Reptilian Woman; Concealability: Concealable, 10; 
+	Reaction: Always noticed & major reaction, +5
+20	Can't Speak (All the Time, Greatly)
+10	Can't use hands while flying (Frequently, Slightly)
+20	Code Against Killing (Common, Total)
+15	Protective of Friends (Common, Strong)
+5	Reputation: Second Rate Superhero (8-)
+28	Badly named Bonus
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 6/0; ED/rED: 6/0
+
+Costs:	Char.:	55	Disad.:	113
+	Powers:	+ 158	Base:	+ 100
+	Total:	= 213	Total:	= 213
+
+

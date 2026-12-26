@@ -1,0 +1,131 @@
+Name: Gladiator
+
+Val	Char	Cost
+100	STR	90
+35	DEX	75
+75	CON	130
+19	BODY	18
+21	INT	11
+21	EGO	22
+35	PRE	25
+16	COM	3
+50	PD	30
+50	ED	35
+7	SPD	25
+35	REC	0
+150	END	0
+150	STUN	43
+
+Characteristic Rolls: STR: 29-, DEX: 16-, CON: 24-, INT: 13-, EGO: 13-, PER: 17-
+Run: 6/10", Swim: 2/10", Jump: 20", Lift: 25 kton
+
+Cost	Powers	END/Roll
+125	Multipower: Offensive Capabilities (100-pt reserve); Reduced END: 
+        Half, +¼
+u-11	11d6 Energy Blast: Hyper Breath; Range: 550; Versus: ED; Double 
+        Knockback: +¾; Reduced END: Half, +¼	5
+u-7	11d6 Energy Blast: Sonic Slam; Range: 0; Versus: PD; Explosion 
+        (Extended Area +2"/DC): +1; No Range: -½; Concentrate: ½ DCV, -¼; 
+        Reduced END: Half, +¼	5
+u-12	20d6 Energy Blast: Eye Beams; Range: 625; Versus: ED; Reduced END: 
+        Half, +¼	5
+73	Enhanced Senses
+(12)	Enhanced Perception (all) (+4 to PER)
+(5)	Infrared Vision
+(12)	Microscopic Vision (×10000)
+(20)	N-Ray Vision
+	Can't see through Gold or ForceFields
+(3)	Radio Hearing
+(4)	Radio Listen and Transmit: Ear Plug; IIF: -¼
+(9)	Telescopic Sense (Sight, +6 to PER)
+(3)	Ultrasonic Hearing
+(5)	Ultraviolet Vision
+60	Multipower: Movement Powers (60-pt reserve)
+u-6	30" Flight (NC: 60"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 156	6
+u-3	Supersonic Flight (Mach 3, 2,250 MPH)	1
+u-1	Faster-Than-Light Travel (1 LY/Year)
+u-2	Running (+4", 10", NC: 80"); Non-Combat Multiplier: ×8, +10; Non-Combat 
+        (MPH): 83	2
+u-2	Swimming (+8", 10", NC: 80"); Non-Combat Multiplier: ×8, +10; Non-
+        Combat (MPH): 167	2
+54	Imperial Guard Flight Ring; IIF: -¼
+(3)	Radio Hearing
+(20)	Mind Link: Other Guardsmen/Tactical Command; Minds: Related Group, +10; 
+        Number of Minds: 32, +25; Distance: Any, +5; Dimension: Current, +0; 
+        Link with: Those with Mind Link, -1
+(20)	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 52	2
+(3)	Absolute Time Sense
+(3)	Bump of Direction
+!(18)	Universal Translator	12-
+50	Damage Resistance (50 PD/50 ED)
+30	Life Support (total)
+30	Damage Reduction: Incredible Toughness (Physical, 50% Resistant)
+30	Damage Reduction: Incredible Toughness (Energy, 50% Resistant)
+20	Power Defense (20 pts)
+16	Mental Defense (20 pts)
+10	Knockback Resistance (-5")
+5	Lack of Weakness (-5 to Roll)
+5	Flash Defense (Sight, 5 pts)
+
+Cost	Skills, Talents, Perks	Roll
+3	Bureaucratics	16-
+3	Criminology	13-
+3	Cryptography	13-
+3	Deduction	13-
+3	High Society	16-
+3	Interrogation	16-
+5	Knowledge Skill: Shi'ar Law	14-
+0	Shi'ar (Native Accent); Literacy: Standard, 0
+3	English (Completely Fluent w/accent); Literacy: Standard, 0
+3	Security Systems	13-
+3	Systems Operation	13-
+3	Tactics	13-
+3	Tracking	13-
+20	+4 level w/HTH Combat (Brawling/Wrestling)
+10	+2 level w/Ranged Combat: Flinging
+10	+2 level w/Aerial Combat
+10	Praetor of Shi'ar Imperial Guard
+5	Money (Well Off)
+3	Lilandra; Usefulness: Very, +1	11-
+4	Shi'ar Military; Usefulness: Very, +1	12-
+
+150+	Disadvantages
+20	Reputation: Leader of Shi'ar Imperial Guard (14-, Extreme)
+5	Rivalry: Anyone he sees as a threat; Situation: Professional, 5; 
+        Position: Equal, +0; Rival: NPC, +0
+15	Always Obeys Orders of Superiors (Very Common, Moderate)
+15	Overconfidence (Very Common, Moderate)
+20	Superpatriot (Common, Total)
+15	Distinctive Features: Large Purple man with mowhawk; Concealability: 
+        Easily, 5; Reaction: Extreme, +10
+15	Hunted: Enemies of Shi'ar (8-); Capabilities: As Powerful, 10; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+        Actions: Hunting, ×1; Punishment: Harsh, 0
+
+OCV: 12; DCV: 12; ECV: 7; Mental Def.: 20; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 50/50; ED/rED: 50/50
+
+Costs:	Char.:	507	Disad.:	105
+	Powers:	+ 652	Base:	+ 150
+	Total:	= 1159	Total:	= 255
+
+Background: Kallark, the Gladiator is the Praetor (Leader) of the Imperial 
+Guard, the organization that is made up of practically evey superhuman Shi'ar 
+Citizen in the empire. He is also the greatest and most powerful Praetor ever 
+to hold the position.
+
+Height: 200cm (6'7"), Weight: 228kg (502 lbs), Sex: Male, Race: Shi'ar
+
+Appearance: Kallark, the Gladiator is the Praetor (Leader) of the Imperial 
+Guard, the organization that is made up of practically evey superhuman Shi'ar 
+Citizen in the empire. He is also the greatest and most powerful Praetor ever 
+to hold the position. And as such he looks snazzy. He is approximately six and 
+a half feet tall weight a quarter ton and has a really cool mohawk. His skin is 
+purple. His costume is blue with red and glod trim and a long cape with a high 
+V collar. He looks righteous.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

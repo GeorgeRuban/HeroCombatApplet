@@ -1,0 +1,105 @@
+Name: Martian Manhunter
+
+Val	Char	Cost
+45	STR	35
+20	DEX	30
+30	CON	40
+13	BODY	6
+25	INT	15
+30	EGO	40
+20	PRE	10
+10	COM	0
+25	PD	16
+20	ED	14
+6	SPD	30
+15	REC	0
+60	END	0
+55	STUN	4
+
+Characteristic Rolls: STR: 18-, DEX: 13-, CON: 15-, INT: 14-, EGO: 15-, PER: 14-
+Run: 6", Swim: 2", Jump: 9", Lift: 12½ ton
+
+Cost	Powers	END/Roll
+20	Shape Shift to any humanoid form (Limited Group)	2
+22	Damage Resistance (25 PD/20 ED)
+30	Life Support (total)
+29	12" Flight (NC: 48"); Non-Combat Multiplier: ×4, +5; Non-Combat 
+	(MPH): 107	2
+45	9d6 Telepathy	4
+35	Invisibility (Normal Sight, IR Vision, No Fringe)	3
+32	Desolidification; Not vs Fire: -¼	4
+12	Telescopic Sense (Sight, +8 to PER)
+
+Cost	Skills, Talents, Perks	Roll
+1	Knowledge Skill" Martial Culture	8-
+1	Area Knowledge: Mars	8-
+1	Martian (Native Accent); Literacy: Literate (if not standard), 1
+20	+2 level w/Overall Level
+6	+2 level w/Disguise, Mimic
+3	Concealment	14-
+3	Conversation	13-
+3	Deduction	14-
+9	Shadowing	14-
+1	Professional Skill: Detective	8-
+6	English (Imitate Dialects); Literacy: Literate (if not standard), 1
+2	Knowledge Skill: American Culture	11-
+2	Area Knowledge: America	11-
+3	Combat Driving	13-
+30	Universal Translator; No roll required: +½	14-
+
+100+	Disadvantages
+15	Secret Identity - John Jones, Detective
+5	Distinctive Features - Apparently humorless; Concealability: Easily, 5;
+	Reaction: Noticed and Recognizable, +0
+25	Code of good and law (Very Common, Total)
+15	Fear of fire (Common, Strong)
+10	Fondness for humans (Common, Moderate)
+10	Love of dry humor (Common, Moderate)
+10	Vulnerability: Fire (2× STUN); Attack: Uncommon, +5
+10	Vulnerability: Fire (2× BODY); Attack: Uncommon, +5
+3	Watched by criminals (8-); Capabilities: Less Powerful, 5; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Only Watching: 
+	×½; Punishment: Harsh, 0
+5	Watched by Government (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Only Watching: 
+	×½; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7; ECV: 10; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 25/25; ED/rED: 20/20
+
+Costs:	Char.:	240	Disad.:	108
+	Powers:	+ 313	Base:	+ 100
+			Exp.:	+ 345
+	Total:	= 553	Total:	= 553
+
+Background: 
+Writer's Notes:  Here is the promised hacked version of the Martian Manhunter, 
+the "Green Superman". This was converted from the first version of the DC 
+Heroes game, and things seen in the comics. This was done about 7 yrs ago (I 
+think) using Champions III, and various characters, including an entire alien 
+race, The Hounds, derived from him.This version was hacked together from the 
+various derived characters and converted to Champions IV; things have almost 
+certainly been lost in the translation.  Suggestions and corrections gratefully
+accepted. Incidentally, this is the original version who was also called 
+something like "J'onn J'onns" (I think).
+
+Shapeshift: possibly this should be restricted to humanoids; some Growth, 
+Shrinking and Density Increase for use with it (probably not more than 
+Growth 3, Shrinking 1, and Density Increase 2) might be a good idea; maybe 
+even 3" of Stretching.
+
+Damage Resistance: maybe this should be hardened (along with the PD & ED).
+
+Life Support: less than this might be appropriate.
+
+Flight: no idea if this is correct.
+
+Translator: is "Universal Translator" with a non-standard +1/2 advantage to 
+remove the INT roll, and probably works by some sort of telepathy.
+
+Telepathy: note his opinions on privacy.
+
+=========================================================
+Hero System writeup by Rory O. McLean (rory@mrrl.lut.ac.uk)
+
+

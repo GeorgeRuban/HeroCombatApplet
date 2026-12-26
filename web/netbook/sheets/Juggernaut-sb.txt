@@ -1,0 +1,59 @@
+Name:  Juggernaut
+
+Val	Char	Cost
+100 	STR	 80 
+ 14 	DEX	 12 
+ 63 	CON 	106 
+ 20 	BODY	 18 
+ 13 	INT	  3 
+ 20 	EGO	 20 
+ 28 	PRE	 18 
+ 10 	COM	  0 
+ 80 	PD	 61 
+ 80 	ED	 76 
+  4 	SPD	 16 
+ 31 	REC	  0 
+126 	END 	  0 
+ 97 	STUN	  0 
+ 
+Characteristic Rolls: STR: 29-, DEX: 12-, CON: 22-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 18", Lift: 25kton
+
+Cost	Powers	END/Roll
+  7 	1 level Growth, Always On 
+  7 	1 level Density Increase, Always On 
+ 50 	0 End Str 
+140 	Fully Hardened Resistant Pd & Ed 
+ 70 	2x Hardened Resistant 40/40 Pd/Ed 
+ 10 	Lack of Weakness 
+ 10 	Flash Def vs Visual 
+ 10 	Power Defense 
+ 10 	Flash Def vs Hearing group 
+ 30 	Full Life Support 
+ 11 	20pts Mental Defense, OIF "Skullcap" 
+  5 	+10 Mental Defense, OAF "Outer Helmet" 
+ 20 	10" Knockback Resistance 
+ 27 	+20" Knockback Resistance, Only vs being pushed backwards (-1/2) 
+ 62 	1" Tunneling, 20 Def 
+
+Cost	Skills, Talents, Perks	Roll
+30 	+20d6 Hand Attack, 0 End, Only w/Move Throughs (-1/2), Body Only 
+	(-1/2), Only to insure at least 1" of Knock-back (-1) 
+35 	7 OCV levels 
+
+OCV: 5; DCV: 5; ECV: 7; Mental Def.: 20; Phases: 3, 6, 9, 12
+PD/rPD:   /  ; ED/rED:   /  
+
+Costs:	Char.:	  410	Disad.:	
+	Powers:	+ 534  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 944  	Total:	= 
+
+Background: 
+
+Here's Cain before his recent trip inside the Ruby. He claims to be tougher 
+now, but I haven't seen it yet. 
+------------------------------------------------------------------------------
+Write-up copyright © 1998 by Sam Bell(sam@shonen.Eng.Sun.COM). Permission 
+granted to duplicate and transmit, as long as this note is not removed.
+

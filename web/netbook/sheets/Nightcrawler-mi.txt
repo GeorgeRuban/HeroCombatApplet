@@ -1,0 +1,146 @@
+Name: Nightcrawler
+
+Val	Char	Cost
+14	STR	4
+20	DEX	30
+14	CON	8
+12	BODY	4
+13	INT	3
+18	EGO	16
+18	PRE	8
+12	COM	1
+6	PD	3
+6	ED	3
+4	SPD	10
+6	REC	0
+28	END	0
+26	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 174kg
+
+Cost	Powers	END/Roll
+10	Clinging (Clinging STR +0)
+11	1d6 Energy Blast; Range: 85; Versus: ED; Linked (to Teleportation.): 
+	-½; Damage Shield: +½; Attack vs. Limited Defense: Power Defense: +1½; 
+	Reduced END: Zero, +½	0
+5	Extra Limbs: Prehensil tail. (1); Number: 1
+10	Mental Defense (14 pts); Add to Total
+50	10" Teleportation (Long Range 640"); Increased Range: ×64, +30; Long 
+	Range: 640"; Long Range (miles): 0.79; Mass Multiplier: ×1, +0; Fixed 
+	Locations: 0; Floating Locations: 0	2
+3	Teleportation - Mass x4.; END: 5; Increased END: ×5, -2	5
+8	Armor (4 PD/4 ED); OIF: -½
+7	Instant Change: Image inducer.; Clothes: Any Set, 10; IAF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Double-Jointed
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Combat Piloting	13-
+3	Contortionist	13-
+1	High Society	8-
+3	English (Completely Fluent w/accent); Literacy: Standard, 0
+0	German (Native Accent); Literacy: Standard, 0
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+3	Mechanics	11-
+5	Offensive Strike: Fusillade of blows. (OCV -2, DCV +1, 6½d6)
+3	Paramedic	12-
+2	Science: Theology	11-
+11	Stealth	17-
+3	Tactics	12-
+1	Planes
+1	Swords
+
+100+	Disadvantages
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+15	Distinctive Features: Blue, fuzzy demon.; Concealability: Easily, 5; 
+	Reaction: Extreme, +10
+20	Hunted: by mutant haters and various enemies. (11-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Wants to be a swashbuckler. (Common, Moderate)
+10	Psych. Lim.: Devout religious beliefs. (Uncommon, Strong)
+20	Psych. Lim.: Code vs. killing (Common, Total)
+15	Psych. Lim.: In love with Amanda Sefton or Cerise. (Common, Strong)
+10	Reputation: X-Men acrobat/teleporter hero. (8-, Extreme)
+15	Secret Identity: Kurt Wagner
+5	1d6 Unluck
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 14; Phases: 3, 6, 9, 12
+PD/rPD: 10/4; ED/rED: 10/4
+
+Costs:	Char.:	90	Disad.:	150
+	Powers:	+ 160	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+Real name: Kurt Wagner
+Other known aliases: Fuzzy Elf
+Occupation: Hero, adventurer and priest, former circus performer.
+Current group affiliation: X-Men
+Past group affiliations: Excalibur (leader)
+Major enemies: Magneto, Shadow King.
+First appearance: Giant Size X-Men #1
+Origin:
+Description: Kurt is a muscular man standing 5'9'' tall and weighing 195
+lbs. His body is covered with a dark blue fur, he has solid yellow eyes.
+His hands only have two fingers and a thumb each and his feet have only
+two large toes. He has a prehensile tail.
+
+History: Since birth, Kurt Wagner has resembled a demon appearance, but his
+powers of self-teleportation did not emerge until puberty. His unusual
+physical characteristics, including indigo-colored fur, a prehensile tail,
+pointed ears, fang-like canine teeth, three-fingered hands and two-toed
+feet, caused his mother to abandon him, because the people of their
+village wanted to kill the newborn. Margali Szardos, a sorceress and gypsy
+queen, found Wagner less than an hour after his birth in a roadside
+shelter in the Bavarian Alps. Margali took the baby to the small Bavarian
+circus where she worked as a fortune teller, a cover for her activities as
+a sorceress. There, circus performers who harbored no prejudices against
+so-called freaks raised Wagner, and Margali acted as his foster mother.
+
+Nightcrawler since has discovered his birth mother to be the X-Men's
+adversary Mystique, which makes the X-Man Rogue his foster sister and
+assassinated presidential candidate Graydon Creed his half-brother.
+
+When a Texas millionaire who wanted to cast Wagner in his American freak
+show bought the Bavarian circus, the young mutant quit and made his way
+toward Winzeldorf, Germany, where his foster brother, Stefan, was living.
+Wagner discovered Stefan had gone mad and slain several children. Two
+nights after leaving the circus, Wagner found Stefan and fought him,
+hoping to end his rampage. During the struggle, Wagner unintentionally
+broke Stefan's neck. When the villagers discovered Wagner, he was assumed
+to be a demon responsible for the killings. They were about to kill him
+when psionically paralyzed by Professor Charles Xavier, who had come to
+recruit Wagner into the X-Men.
+
+Kurt dated the young sorceress Amanda Sefton.
+
+Believing the X-Men had died in battle, Nightcrawler joined with the
+shapeshifter Meggan, Shadowcat, Captain Britain and Phoenix III to form
+Excalibur, England's premier team of heroes. While with Excalibur
+Nightcrawler dated the alien warrior Cerise. Excalibur disbanded following
+the wedding of Captain Britain and Meggan, and Wagner returned to the
+United States to rejoin the X-Men.
+
+Note: The character of Nightcrawler appeared in the X-Men:
+Evolution television series.
+
+Powers: Nightcrawler can teleport himself, his clothing and a certain
+amount of additional mass from one point to another almost
+instantaneously. During teleportation, he leaves behind smoke and the
+smell of burning brimstone, actually part of the atmosphere from the
+unknown dimension through which he travels. In addition to tremendous
+natural agility, Nightcrawler possesses the ability to blend into deep
+shadows by partially moving his body into another dimension. His hands and
+feet have have micro-suction adaptions which allow him to cling to almost
+any surface. His tail is very strong, able to holdhis body weight, and can
+be used as an extra limb.
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                      Last Updated - September, 2001

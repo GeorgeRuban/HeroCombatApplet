@@ -1,0 +1,56 @@
+Name: Boomslang
+
+Val	Char	Cost
+20 	STR 	10 
+20 	DEX 	30 
+18 	CON 	16 
+15 	BODY 	10 
+13 	INT	 3 
+11 	EGO	 2 
+20 	PRE 	10 
+14 	COM	 2 
+10 	PD	 6 
+10 	ED	 6 
+ 6 	SPD 	30 
+ 8 	REC	 - 
+36 	END	 - 
+34 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 7", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+ 2 	+1" running   
+30 	2d6 AP RKA 6 retrievable charges No KB "Serpent-Rangs" 
+
+Cost	Skills, Talents, Perks	Roll
+ 4 	Punch +0 +2 Strike+2d6=10d6 
+ 5 	Kick -2 +1 Strike+4d6=12d6 
+ 4 	Block +2 +2 Block, Abort 
+ 4 	Dodge - +5 Abort 
+ 5 	Choke -2 +0 Grab, 2d6 NND 
+ 4 	Escape +0 +0 +15 Str vs Grabs 
+16 	4 Martial Damage Classes 
+ 3 	Breakfall 13- 
+  
+16 	2 Combat levels 
+
+100+	Disadvantages
+
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 10/  ; ED/rED: 10/  
+
+Costs:	Char.:	125   	Disad.:	0
+	Powers:	+ 93   	Base:	+ 100
+			Exp.:	+ 118
+	Total:	= 218	Total:	= 218
+
+Background: 
+
+He really calls them Serpent-Rangs. I'm not making this up. 
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to 
+duplicate and transmit, as long as this note is not removed.

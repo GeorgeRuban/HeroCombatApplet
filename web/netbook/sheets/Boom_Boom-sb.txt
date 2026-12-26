@@ -1,0 +1,63 @@
+Name: Boom Boom (Tabitha Smith)
+
+Val	Char	Cost
+13 	STR	 3 
+18 	DEX 	24 
+13 	CON 	 6 
+10 	BODY	 - 
+13 	INT	 3 
+11 	EGO	 2 
+15 	PRE	 5 
+24 	COM	 7 
+ 8 	PD	 5 
+ 8 	ED	 5 
+ 5	SPD 	22 
+ 6 	REC	 - 
+26 	END	 - 
+24 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 151.5 kg
+
+Cost	Powers	END/Roll
+110 	8d6 Explosive Energy Blast, Triggered (time delay) 0 End 
+ 70 	+8d6 Explosion, Triggered [7, from battery] 
+  
+ 10 	Endurance Battery: 50 End, 5 Rec 
+  2 	+1" Running 
+  
+Cost	Skills, Talents, Perks	Roll
+  5 	Jab +1 / +3 Strike 
+  4 	Punch +0 / +2 Strike +2d6 
+  4 	Block +2 / +2 Block, Abort 
+  4 	Dodge - / +5 Abort 
+  3 	Throw +0 / +1 Strike +v/5 
+ 
+ 16 	2 Combat levels 
+  4 	+2 OCV w/"Time Bombs" 
+
+100+	Disadvantages
+ 20 	Hunted: misc mutant haters (AP, NCI, 11-) 
+ 20 	Psych: CVK (com, tot) 
+ 10 	Psych: Acts like a stupid Valley Girl (com, mod) 
+ 15 	Secret ID 
+ 10 	Love: Sam Guthrie 
+139 	Bonus 
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/0; ED/rED: 8/0  
+
+Costs:	Char.:	 82   	Disad.:	214
+	Powers:	+ 232  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 314	Total:	= 314
+
+I gave her 10pts for her Love disad, since she recently blew off a mission 
+just so she could stay behind with Sam, so it seems pretty limiting.
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

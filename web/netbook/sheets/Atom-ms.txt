@@ -1,0 +1,94 @@
+Name: Atom
+
+Val	Char	Cost
+10/30	STR	0
+20	DEX	30
+18	CON	16
+11	BODY	2
+18	INT	8
+14	EGO	8
+15	PRE	5
+14	COM	2
+6/10	PD	4
+6/10	ED	2
+5	SPD	20
+6	REC	0
+36	END	0
+30	STUN	5
+
+Characteristic Rolls: STR: 11/15-, DEX: 13-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 6", Lift: 100kg/1600kg
+
+Cost	Powers	END/Roll
+192	Shrinking-12 (DCV +24, Height 0.04468 cm/0.017"); Mass: 0. 
+        kg/0.0000000026 lbs; Knockback Increase: 36; PER Bonus: -24; Reduced 
+        END: Zero & Persistent, +1; IIF: Dwarfstar Belt: -¼	0
+32	Density Increase-4 (×16 mass); Mass: 1,312 kg/2,886 lbs; Extra PD: +4; 
+        Extra ED: +4; Extra STR: +20; Knockback: -4"; Reduced END: Zero & 
+        Persistent, +1; IIF: Dwarfstar Belt: -¼	0
+7	10" Gliding (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 37; Linked to full shrinking: -½
+4	Faster-Than-Light Travel (1 LY/Year); Only Along Telephone Lines: -1; 
+        Linked to full shrinking: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	AK: Ivy Town	12-
+3	Breakfall	13-
+3	Bureaucratics	12-
+3	Computer Programming	13-
+3	Cryptography	13-
+3	Deduction	13-
+5	Inventor	14-
+2	KS: Colleges	11-
+2	KS: Scientific Community	11-
+1	KS: New England History	8-
+5	Luck (1d6)
+3	Oratory	12-
+3	PS: Professor	12-
+4	SC: Subatomic Physics	14-
+3	SC: Physics	13-
+5	Shadowing	12-
+3	Speed Reading
+1	Systems Operation	8-
+1	TF: Cars
+10	+1 level w/Overall Level
+9	+3 level w/Punch, Grab & Haymaker
+
+100+	Disadvantages
+10	AC: Gravity Fields (11-)
+15	DNPC: Jean Loring (Normal, 11-); Skills: Normal, +0
+20	HUN: Royal Flush Gang (11-); Capabilities: More Powerful, 15; Non-
+        combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+20	HUN: Vandal Savage (11-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+10	HUN: Captain Cold (8-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+20	PSY: Code Against Killing (Common, Total)
+10	PSY: Overconfidence (Common, Moderate)
+10	PSY: Scientificly Curious (Common, Moderate)
+10	In Love with Jean (Common, Moderate)
+15	S-ID: Ray Palmer
+15	SUS: Intense Gravity Fields (1d6 STUN/Phase); Condition: Uncommon, +5
+150	Hero Bonus
+
+OCV: 7; DCV: 7 / 31; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 10/0; ED/rED: 10/0
+
+Costs:	Char.:	102	Disad.:	305
+	Powers:	+ 310	Base:	+ 100
+			Exp.:	+ 7
+	Total:	= 412	Total:	= 412
+
+Height: 183cm (6'0"), Weight: 82/1312kg (180 lbs/2,886 lbs)
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

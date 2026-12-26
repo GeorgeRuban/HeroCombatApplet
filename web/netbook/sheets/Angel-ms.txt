@@ -1,0 +1,97 @@
+Name: Angel
+
+Val	Char	Cost
+15	STR	5
+27	DEX	51
+20	CON	20
+9	BODY	-2
+12	INT	2
+14	EGO	8
+15	PRE	5
+20	COM	5
+7	PD	4
+6	ED	2
+5	SPD	13
+7	REC	0
+40	END	0
+35	STUN	8
+
+Characteristic Rolls: STR: 12-, DEX: 14-, CON: 13-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+37	Multipower (56-pt reserve); Foulable: -½
+u-4	20" Flight (NC: 80"); Non-Combat Multiplier: ×4, +5; Non-Combat (MPH): 
+        149; Reduced END: Half, +¼; Foulable: -½	2
+u-2	Telekinesis (STR 30); Range: 280; Manipulation: Coarse, +0; Reduced END: 
+        Half, +¼; Only to push away: -1; Foulable: -½	2
+u-1	15" Gliding (NC: 60"); Non-Combat Multiplier: ×4, +5; Non-Combat (MPH): 
+        112; Foulable: -½
+4	Telescopic Sense (Sight, +3 to PER)
+5	LS: Breathe at High Altitudes
+5	Extra Limbs: Wings (2); Number: 2
+5	Stretching (2", NC: 4"); Non-Combat Multiplier: ×2, +0; Wings Only: -1	1
+
+Cost	Skills, Talents, Perks	Roll
+2	AK: Los Angeles	11-
+2	AK: New York	11-
+3	Breakfall	14-
+1	Bureaucratics	8-
+3	Conversation	12-
+3	Contortionist	14-
+3	Double-Jointed
+16	Flight Fighting Style
+        (4)	Martial Dodge (OCV --, DCV +5
+        (5)	Passing Strike (OCV +1, DCV +0, 4d6+v/5)
+        (3)	Basic Strike (OCV +1, DCV +0, 6d6)
+        (4)	+1 DC for Martial Attacks
+3	High Society	12-
+3	KS: Corporate Business	12-
+2	KS: Stock Market	11-
+1	KS: Mutant Ideologies	8-
+10	Money (Wealthy)
+3	PS: Business	12-
+1	Systems Operation	8-
+2	TF: Air Vehicles
+1	TF: Cars
+1	TF: Skiing
+10	+2 level w/HTH Combat
+
+100+	Disadvantages
+15	DF: Wings; Concealability: Concealable, 10; Reaction: Always noticed & 
+        major reaction, +5
+5	DF: Scans as a Mutant; Concealability: Easily, 5; Reaction: Noticed and 
+        Recognizable, +0
+20	HUN: Brotherhood of Evil Mutants (11-); Capabilities: More Powerful, 15; 
+        Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+        Actions: Hunting, ×1; Punishment: Harsh, 0
+20	HUN: Sentinels (8-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+20	PSY: Code Against Killing (Common, Total)
+15	PSY: Loyal to X-Men (Common, Strong)
+10	PSY: Doesn't take heroing seriously (Common, Moderate)
+5	PSY: Attracted to Jean (Uncommon, Moderate)
+10	RIV: Iceman; Situation: Professional, 5; Position: Equal, +0; Rival: PC, +5
+15	S-ID: Warren Worthington III
+15	VUL: Physical (1½× BODY); Attack: Very Common, +15
+
+OCV: 9; DCV: 9; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 7/0; ED/rED: 6/0
+
+Costs:	Char.:	121	Disad.:	150
+	Powers:	+ 133	Base:	+ 100
+			Exp.:	+ 4
+	Total:	= 254	Total:	= 254
+
+Height: 180cm (5'11"), Weight: 68kg (150 lbs)
+
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

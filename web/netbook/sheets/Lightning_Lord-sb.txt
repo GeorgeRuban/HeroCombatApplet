@@ -1,0 +1,63 @@
+Name: Lightning Lord (Mekt Ranzz)
+
+Val	Char	Cost
+23 	STR 	13 
+26 	DEX 	48 
+23 	CON 	26 
+12 	BODY	 4 
+15 	INT	 5 
+11 	EGO	 2 
+23 	PRE 	13 
+16 	COM	 3 
+15 	PD 	10 
+15 	ED 	10 
+ 5 	SPD 	14 
+10 	REC	 - 
+46 	END	 - 
+36 	STUN	 - 
+
+Characteristic Rolls: STR: 14-, DEX: 14-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 5", Lift: 606.5 kg
+
+Cost	Powers	END/Roll
+62 	125 pt Electric Elemental Control 
+a-50 	20d6 Energy Blast 1/2 End [5] No KB 
+b-31 	+83 Ed Armor, Only vs Electricity (+1) 
+c-31 	8d6 Energy Absorbtion, (1/2 -> Energy Blast, 1/2 -> End), +170 to 
+	Max (Max= +218pts), Only vs Electric Attacks (+1) 
+
+Cost	Skills, Talents, Perks	Roll  
+ 3 	Bump of Direction (senses magnetic field) 
+ 2 	Science: Electricity 11- 
+ 2 	Science: Physics 11- 
+ 3 	Electronics 11-   
+10 	1 Overall level 
+ 8 	+4 OCV w/Energy Blast 
+
+100+	Disadvantages
+
+
+OCV: 9; DCV: 9; ECV: 9; Mental Def.: 0; Phases: 3, 5, 8, 10, 2
+PD/rPD: 15/  ; ED/rED: 15/  
+
+Costs:	Char.:	148   	Disad.:	0
+	Powers:	+ 202  	Base:	+ 100
+			Exp.:	+ 250
+	Total:	= 350  	Total:	= 350
+
+Background: 
+
+The evil older brother of Garth & Ayla. Mekt was one of the driving 
+personalities of the most recent incarnation of the Legion of Super-Villains. 
+He wants to kill his brother and win over his sister and is willing to kill 
+anyone who gets in his way. 
+
+Mekt is often shown flying, but nothing in his Who's Who entry indicates that 
+he has that power. His brother can't fly under his own power. Also, his 
+write-up in the LSH sourcebook does not include flight. Maybe he had Ol-Vir 
+make him a flight ring? 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

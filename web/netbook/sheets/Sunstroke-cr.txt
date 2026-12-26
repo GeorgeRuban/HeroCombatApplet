@@ -1,0 +1,69 @@
+Name: Sunstroke
+
+Val	Char	Cost
+20	STR	10
+20	DEX	30
+20	CON	20
+10	BODY	0
+10	INT	0
+10	EGO	0
+15	PRE	5
+10	COM	0
+8	PD	4
+8	ED	4
+5	SPD	20
+10	REC	4
+50	END	5
+50	STUN	20
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+15	Elemental Control: Light/Heat (15-pt reserve)
+a-35	10d6 Energy Blast: Light/Heat; Range: 250; Versus: ED	5
+b-35	4d6 Energy Blast: Heat Wave; Range: 250; Versus: ED; Invisible: One 
+	Sense Group, +½; No Normal Defense: +1	5
+	Blast can be seen by IR vision. Defense is LS: Heat
+c-35	2d6 Flash (Normal Sight, Sight); Range: 0; Area Effect (Radius): 
+	4" radius, +1; Personal Immunity: +¼; No Range: -½	7
+d-37	Force Field (15 PD/15 ED); Invisible: One Sense Group, +½; Reduced 
+	END: Half, +¼	2
+e-15	15" Flight (NC: 30"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 56	3
+5	Infrared Vision
+5	Flash Defense (Sight, 5 pts)
+
+Cost	Skills, Talents, Perks	Roll
+3	Electronics	11-
+3	Systems Operation	11-
+10	+2 level w/Ranged Combat
+6	+2 level w/Ariel Combat
+2	Contact: Masters of Evil (5); Usefulness: Normal, +0	11-
+2	Contact: Criminal Underworld; Usefulness: Normal, +0	11-
+
+100+	Disadvantages
+15	Secret Identity
+15	Power Hungry (Common, Strong)
+15	Overconfidence (Very Common, Moderate)
+185	Villain Bonus
+
+OCV: 7; DCV: 7; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 23/15; ED/rED: 23/15
+
+Costs:	Char.:	122	Disad.:	230
+	Powers:	+ 208	Base:	+ 100
+	Total:	= 330	Total:	= 330
+
+Background: Given his powers by Dominus I believe, battled West Coast Avengers 
+along with Gila, Butte, and Cactus...
+
+Height: 180cm (5'11"), Weight: 89kg (196 lbs), Sex: Male, Age: 28, 
+Race: altered human
+
+Appearance: White costume with orange sunburst. Orange wings under the arms, 
+yellow boots, gloves, and belt.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

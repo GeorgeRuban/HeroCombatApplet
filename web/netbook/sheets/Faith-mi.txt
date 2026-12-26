@@ -1,0 +1,220 @@
+Name: Faith
+
+Val	Char	Cost
+30	STR	20
+26	DEX	48
+20	CON	20
+18	BODY	16
+13	INT	3
+10	EGO	0
+18	PRE	8
+16	COM	3
+15	PD	9
+11	ED	7
+5	SPD	14
+10	REC	0
+40	END	0
+43	STUN	0
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+8	Damage Reduction (Physical, 25%); Limited Power: Only from attacks she 
+	sees coming.: -¼
+!3	Damage Resistance (3 PD/3 ED)
+5	Detect (+0 to PER); Time Required: Instant, +2; Range: Touch, +0; 
+	Substance
+5	Lack of Weakness (-5 to Roll)
+5	Mental Defense (7 pts); Add to Total
+5	Range (Detect)
+6	Regeneration (1 BODY/hour); Regenerate: Standard, +0
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	14-
+3	Breakfall	14-
+1	Deduction	8-
+3	Combat Sense	12-
+5	Defense Maneuver
+4	Fast Strike (OCV +2, DCV +0, 8d6)
+3	Interrogation	13-
+3	Knowledge Skill: Demons & Vampires	12-
+4	+2 level w/Martial strike, fast strike and haymaker.; Limited Power: 
+	Only works the second time she fights someone.: -½
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+3	Martial Grab (OCV -1, DCV -1, STR 40)
+3	Martial Throw (OCV +0, DCV +1, 6d6+v/5)
+5	Seduction	14-
+3	Streetwise	13-
+1	Tactics	8-
+3	Tracking	12-
+6	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Common Missile Weapons
+(2)	Small Arms
+
+100+	Disadvantages
+10	DNPC: Various innocents. (Normal, 11-); Skills: Useful, -5
+5	Distinctive Features: Cleavegy slut bomb.; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+5	Berserk: If made to look like a fool. (11-, 14-, Enraged Only); 
+	Circumstances: Uncommon, +5
+25	Hunted: By the forces of darkness (14-); Capabilities: As Powerful, 10;
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Occasionally overuses STR in normal use. (Infrequently, 
+	Slightly)
+10	Psych. Lim.: Code vs. killing (humans). (Uncommon, Strong)
+10	Psych. Lim.: Totally messed up socially. (Common, Moderate)
+15	Psych. Lim.: Obligation to stop the forces of darkness. (Common, Strong)
+15	Psych. Lim.: Making amends for her past crimes. (Common, Strong)
+1	Other: Quirk - Bad taste in men.
+1	Other: Quirk - Flirts with bisexuality.
+1	Other: Quirk - Gets horny and hungy after slaying.
+1	Other: Quirk - Ignores authority.
+1	Other: Quirk - Wishes she had family and friends.
+15	Reputation: Absolute bad-ass. (11-, Extreme)
+10	Rivalry: Buffy Summers; Situation: Professional, 5; Position: Superior,
+	+5; Rival: NPC, +0
+15	Secret Identity
+5	Watched: By The Council of Watchers and Angel. (11-); Capabilities: 
+	Less Powerful, 5; Non-combat Influence: Extensive, +5; Geographical 
+	Area: Unlimited, -0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 9; DCV: 9; ECV: 3; Mental Def.: 7; Phases: 3, 5, 8, 10, 12
+PD/rPD: 15/3; ED/rED: 11/3
+
+Costs:	Char.:	148	Disad.:	150
+	Powers:	+ 102	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Faith, Hope and Trick 3.03 - Faith: ''Isn't it crazy how slayin' just
+always makes you hungry and horny?''
+
+Real name: Faith (last name unknown)
+Other known aliases: See the list.
+Occupation: Vampire Slayer.
+Current group affiliation: None, ally of Angel Investigations.
+Past group affiliations: Ally of the Scooby Gang, agent of Mayor Richard
+Wilkins III, assassin for Wolfram & Hart.
+Major enemies: Wolfram & Hart, formerly Angel Investigations and the Scooby
+Gang.
+First appearance: Faith, Hope & Trick 3.03
+Origin: Unrevealed
+Description: Faith is a shapely teenage woman with long, brown hair and
+brown eyes.
+
+Explanation of the conversion: In Champions terms Faith is a martial artist
+with slightly enhanced strength and speed. The Damage Reduction is based
+on her ability to roll with punches as to not take full damage, she
+doesn't get it is she is taken by surprise. The combat levels that kick in
+only the second time she fights someone are based on her ability to learn
+from a foe. When she faces a powerful foe a second time they don't seem to
+give her as much of a problem.
+
+History: Little is knows about Faith's history before she was called as the
+Slayer in 1998, after the death of Kendra. Even her last name is unknown,
+but she has mentioned her mother, who is deceased. After becoming a
+Slayer, Faith jumped right in and enjoyed her new powers. Her first major
+defeat came as the hands of an ancient vampire named Kakistos, who
+captured her and her Watcher. Although Faith escaped and managed to mame
+Kakistos, her Watcher was tortured and killed, which freaked out the young
+Slayer.
+
+Not knowing where to turn, and with Kakistos wanting revenge,
+Faith made her way to Sunnydale, where she knew she could find the other
+Vampire Slayer, Buffy Summers. Once there Faith got a motel room and took
+up hunting vampires by hanging out at the Bronze and letting vampires ask
+her out, thinking they would make a meal of her. While she was being
+attacked by one outside the Bronze Buffy and friends tried to save her,
+but soon realized she didn't need any help. She introduced herself and
+immediately befriended Buffy's friends Xander Harris and Willow Rosenberg,
+but Buffy and Cordelia Chase seemed to be a bit jealous of the attention
+she was getting. Faith and Buffy met up with Rupert Giles and were
+assigned to patrol together in Sunset Ridge. Buffy also invited Faith to
+dinner. When out on patrol they were attacked by vampires claiming to work
+for Kakistos. Faith seemed to snap and attacked one vampire repeatedly
+with her fists, but not killing it, while Buffy was left to face the
+others by herself. They eventually faced Kakistos and defeated him
+together (Faith, Hope and Trick 3.03).
+
+Although things were tense between the two Slayers, they seemed
+to get along as best as can be expected. The real trouble for Faith
+started when she and Buffy were planning an assault on the lair of a demon
+named Balthazar. While fighting his vampire guardians, Faith accidentally
+killed the Deputy Mayor of Sunnydale, who happened to be nearby. She tried
+to hide the death, and got Buffy to help her (Bad Girls 3.15).
+
+After she couldn't hide it any more she tried to blame the death on Buffy.
+After a conflict with the Watcher's Council over the incident, Faith
+pretended to agree to their demands, but secretly went to mayor Wilkins
+and started to work for him. She informed the mayor of the gang's plans
+and helped cover for him. For a while she played both sides of the fence
+until she was discovered trying to remove Angel's soul and get him to work
+for the Mayor too. She went to work for the mayor full time (Enemies
+3.17).
+
+Faith was sent to kill Professor Lester Worth by the mayor because
+Lester had discovered the remains of a supposed dinosaur on a recent dig,
+and this dinosaur was actually the same type of demon the mayor planned to
+becoming during his ascension. To keep Buffy distracted Faith shot Angel
+with a poison arrow, for which the cure turned out to be the blood of a
+Slayer. Buffy intended to feed Faith to Angel, but ended up putting her in
+a coma instead. Faith remains in a coma, and the doctors don't expect her
+to ever recover. In Buffy's dreams she was visited by a vision of Faith,
+who helped her defeat the Mayor (Graduation Day Part 1 3.21 & Graduation
+Day Part 2 3.22).
+
+While in a coma in the hospital, Faith was visited by a bird which
+contained the spirit of the mayor, which communicated to her it's
+intention to kill Buffy (recounted in Buffy The Vampire Slayer: Haunted
+#1-#3).
+
+Faith eventually did wake up from her coma months later, and proceded to
+cause havok in Sunnydale. She learned the mayor had been killed and their
+plans stopped by Buffy. A demon delivered a package to her containing a
+magical device the mayor wanted her to have and a message. The message
+said that if he died there would be no place in the world for Faith any
+more, but this device would take care of that. Faith took Buffy's mother
+Joyce hostage and when Buffy came to rescue her Faith used the device to
+switch bodies with Buffy. Faith then knocked out Buffy, inside Faith's
+body, and turned her in to the police (This Year's Girl 4.15).
+
+Although Buffy, trapped in Faith's body, was captured by
+police and later by the Watcher's Council, she managed to escape and
+regain her own body, but not before Faith had started to take over Buffy's
+life. Faith had even had sex with Buffy's boyfriend Riley Finn. Faith left
+Sunnydale (Who Are You 4.16).
+
+Faith arrived weeks later in Los Angeles where she was approached
+by Wolfram & Hart about killing a vampire who had become trouble for them.
+As it turned out that vampire was Buffy's old boyfriend Angel. Faith also
+learned Angel's employees were her old Watcher Welsey and one of Buffy's
+highschool friends, Cordelia Chase. She captured and tortured them and
+forced Angel into a fight, but in the end it was discovered that Faith had
+a death wish and wanted Angel to finish her off. Angel didn't kill her and
+decided to try to help her (Five by Five 1.18).
+
+After Angel took Faith into his care he attempted to
+rehibilitate her. They were assaulted from all sides by Faith's enemies,
+including the Council of Watchers, the police, Wolfram & Hart and even
+Buffy Summers, who wanted revenge. In the end Faith turned herself in to
+the police and confessed to her crimes (The Sanctuary 1.19).
+
+Faith was sentenced to prison and although she had some incidents
+with guards and other inmates, she is determined to keep from killing
+again and serve her time, with Angel occasionally visiting her (Judgement
+2.01).
+
+Over the months Faith asked Angel visit less often, but as she started to
+remember the dreams of the mayor she had while in a coma, she told him
+about them and warned him that Buffy might be in danger (Buffy The Vampire
+Slayer: Haunted #1-#3).
+
+Powers: Faith is the Slayer, and has the usual powers of one. She has
+enhanced strength, toughness and speed and a natural fighting ability
+augmented by her years of training in combat.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

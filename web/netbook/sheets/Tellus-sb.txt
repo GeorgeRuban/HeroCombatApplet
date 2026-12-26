@@ -1,0 +1,66 @@
+Name: Tellus (Ganglios)
+
+Val	Char	Cost
+30 	STR 	20 
+14 	DEX 	12 
+25 	CON 	30 
+13 	BODY	 6 
+30 	INT 	20 
+18 	EGO 	16 
+18 	PRE	 8 
+10 	COM	 - 
+20 	PD 	14 
+20 	ED 	15 
+ 5 	SPD 	26 
+11 	REC	 - 
+50 	END	 - 
+41 	STUN	 - 
+
+Characteristic Rolls: STR: 15-, DEX: 12-, CON: 14-, INT: 15-, EGO: 13-, PER: 15-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600 kg
+
+Cost	Powers	END/Roll
+82 	Multipower 
+ 8-u 	11d6 Telepathy 0 End 
+ 5-u 	35 Str Telekinesis, 0 End 
+  
+25 	Mind Link: Any 8 minds   
+ 7 	Life Support: Self Contained Breathing OIF   
+10 	14pts Mental Defense 
+
+
+Cost	Skills, Talents, Perks	Roll
+25 	+5 w/underwater activity 
+10 	1 Overall level 
+ 2 	PS: Freighter Crewman 
+  
+83 	Flight Ring 
+ 4 	Telepathic Earplugs 
+11 	Transsuit 
+
+100+	Disadvantages
+20 	CVK 
+20 	Unusual looks 
+10 	No fine manipulation 
+
+OCV: 5; DCV: 5; ECV: 6; Mental Def.: 14; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/  ; ED/rED: 20/  
+
+Costs:	Char.:	167   	Disad.:	
+	Powers:	+ 272  	Base:	+ 100
+			Exp.:	+ 289
+	Total:	= 439  	Total:	= 439
+
+Background: 
+
+Tellus is a methane breather and needs his life support human to survive in an 
+oxygen-nitrogen atmosphere. 
+
+See Rokk for notes on equipment.
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

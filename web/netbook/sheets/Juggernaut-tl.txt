@@ -1,0 +1,77 @@
+Name: Juggernaut (Cain Marko)
+
+Val	Char	Cost
+90 	STR 	10* 
+20 	DEX 	30 
+25 	CON 	30 
+15 	BODY 	10 
+10 	INT 	 - 
+ 7 	EGO 	-6 
+28 	PRE 	18 
+10 	COM	 - 
+17 	PD	 - 
+17 	ED 	12 
+ 5 	SPD 	20 
+18 	REC 	-8 
+74 	END 	12 
+70 	STUN	 - 
+
+Characteristic Rolls: STR: 27-, DEX: 13-, CON: 14-, INT: 11-, EGO: 10-, PER: 11-
+Run: 10", Swim: 2", Jump: 18", Lift: 6400 ton
+
+Cost	Powers	END/Roll
+68 	EC-magic enhancement 
+69 	+70 STR; STR fully penetrating, +1/2; 0 END on penetrating   
+138 	55 PD/ED armor; hardened, +1/4 
+
+ 20 	25-pt mental def; hardened, +1/4; OIF helmet, -1/2 
+  8 	+4" running 
+ 10 	5" KB resistance 
+  5 	5-pt power defense 
+ 10 	+20 STR; only vs grabs/entangles, -1  
+
+Cost	Skills, Talents, Perks	Roll
+15 	Unknown skills 
+ 6 	+3 w/ grab 
+ 3 	+1 w/ grab, move through, strike 
+
+100+	Disadvantages
+	Real ID: Cain Marko 
+ 5 	Psych: greed (unc, mod) 
+20 	Psych: Hates brother Charles (VC, str) 
+10 	Psych: Overconfident (com, mod) 
+ 4	Vuln: mental powers only when w/o helmet (-1 3/4) 
+
+
+OCV:   ; DCV:   ; ECV:  ; Mental Def.:  ; Phases: 
+PD/rPD:   /  ; ED/rED:   /  
+
+Costs:	Char.:	  128	Disad.:	   39
+	Powers:	+ 352  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 480	Total:	= 139
+
+Background: Cain Marko is the step-brother of the leader of the X-Men, 
+Professor Charles Xavier. He resents him because Charles was always the 
+well-liked and intelligent one, always favored by their parents. He wants 
+nothing more than to see his brother destroyed or even killed. The magic of 
+Cyttorak (sp?) transformed Cain into the Juggernaut. Cain has a good working 
+relationship with Black Tom Cassidy; Juggernaut provides the muscle for Tom's 
+schemes.
+
+Powers/Tactics:
+Juggernaut is virtually unstoppable. He's like a force of nature; once he puts
+his body in motion it is extremely difficult for outside forces to change that
+motion.
+
+It's almost impossible to do damage to him, except psionically, and then only 
+if his helmet can be removed from his armor. There's nothing subtle about the 
+Juggernaut, as his name implies, and not much finesse or style. When you're as
+powerful as the Juggernaut, you don't need it.
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Tim Larson (spock@courtave.net);
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.
+

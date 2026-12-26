@@ -1,0 +1,117 @@
+Name: Gaster
+
+Val	Char	Cost
+18/34	STR	8
+20	DEX	30
+20	CON	20
+12/13	BODY	4
+13	INT	3
+13	EGO	6
+18	PRE	8
+10	COM	0
+7	PD	1
+7	ED	3
+4	SPD	10
+10	REC	0
+40	END	0
+37/38	STUN	0
+
+Characteristic Rolls: STR: 13/16-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/20", Swim: 2", Jump: 7", Lift: 303kg/2786kg
+
+Cost	Powers	END/Roll
+12	Active Sonar; Only in Hero ID: -¼
+10	Armor (5 PD/5 ED); Linked (to Shapeshift): -½
+7	Growth-1 (×2 mass, ×1.2 height); Mass: 0 kg/0.00 lbs; Height: 0 cm/0"; 
+	Extra STR: 5; Knockback Reduction: -1; Extra BODY: 1; Extra STUN: 1; DCV 
+	Penalty: -1; PER Penalty: +1; Add to Characteristics: Yes; Linked (to 
+	Shapeshift): -½; Reduced END: Zero & Persistent, +1	0
+
+36	Multipower (45-pt reserve); Only in Hero ID: -¼
+ u-3	2d6 RKA: Bio-missles; Range: 225; Versus: PD; Multipower: Fixed Slot; 
+	Charges: 16, +0; Autofire: 5 shots, ½; Only in Hero ID: -¼	0
+ u-3	1d6+1 RKA: Explosive liquid discharge.; Range: 200; Versus: PD; 
+	Multipower: Fixed Slot; Area Effect (One-hex): 1 hex(es), +½; 
+	Penetrating: +½; Charges: 16, +0; Only in Hero ID: -¼	0
+
+22	Running (+14", 20", NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 42; Only in Hero ID: -¼	4
+11	Shape Shift (Single Form); Concentrate: ½ DCV, -¼; Extra Time: full 
+	phase, -½; Reduced END: Zero & Persistent, +1	0
+9	+11 STR; Only in Hero ID: -¼	1
+2	Ultrasonic Hearing; Linked (to Shapeshift): -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Climbing	13-
+5	Defensive Block (OCV +1, DCV +3)
+4	Fast Strike (OCV +2, DCV +0, 8½d6)
+3	Knowledge Skill: Chronos and Zoaforms.	12-
+4	+2 level w/missles.
+4	Martial Disarm (OCV -1, DCV +1)
+4	+3 level w/bio-missles.
+3	Security Systems	12-
+3	Stealth	13-
+3	Streetwise	13-
+
+100+	Disadvantages
+10	Accidental Change: Explosize chemicals go off if he takes half BOD. 
+	(11-)
+15	Distinctive Features: Horrifying monster in combat form.; 
+	Concealability: Easily, 5; Reaction: Extreme, +10
+15	Hunted: by anti-Chronos forces. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Overconfident (Common, Strong)
+15	Psych. Lim.: Enjoys his powers. (Common, Strong)
+20	Psych. Lim.: Loyal to Chronos. (Common, Total)
+5	Rivalry: with the Lost Unit and other Hyperzoanoids.; Situation: 
+	Professional, 5; Position: Equal, +0; Rival: NPC, +0
+15	Secret Identity: Corperate bodyguard.
+5	1d6 Unluck
+20	Vulnerability: All mental powers. (2× Effect); Attack: Common, +10
+15	Watched: by the Zoalords. (14-); Capabilities: More Powerful, 15; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7 / 6; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/5; ED/rED: 12/5
+
+Costs:	Char.:	93	Disad.:	150
+	Powers:	+ 157	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+Real name: Unrevealed
+Other known aliases: None
+Occupation: Bodyguard
+Current group affiliation: Hyperzoanoid Team 5
+Past group affiliations: None
+Major enemies: Guyver I, Guyver III
+First appearance:
+Origin:
+Description: In combat form Gaster appears to be a large humanoid reptile
+with sacks on it's shoulders and red hide. He stands 7'4'' tall and weighs
+423 lbs.
+
+
+Explanation of the conversion: The two sets of Characteristics represent
+him in human and combat form.
+
+History: The Gaster hyperzoanoid, designed by Doctor Hamilcal Valkus, is
+one of the original design types for the Hyperzoanoid Team 5. What this
+type lacked in physical strength, it more than made up in raw firepower.
+Armed with telepathically guided bio-missile pods and explosive liquid arm
+launchers, the Gaster hyperzoanoid could very easily destroy any opponent
+foolish enough to get within range.
+
+Powers: Like most zoanoids Gaster can change from a human form into that of
+a powerful monster. In his combat form he is able to lift about 3.3 tons.
+He can run at about 60 mph. In combat form Gaster has access to bio
+missles as well as the ability to fire an explosive chemical spray from
+his arms. He also has enhanced hearing and sonar capabilities.
+
+                   Character created by Yoshiki Takaya.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                       Last Updated - October, 2001

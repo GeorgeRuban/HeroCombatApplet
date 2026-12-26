@@ -1,0 +1,109 @@
+Name: Dennis Pearson
+
+Val	Char	Cost
+10	STR	0
+11	DEX	3
+10	CON	0
+10	BODY	0
+10	INT	0
+13	EGO	6
+10	PRE	0
+10	COM	0
+5	PD	3
+5	ED	3
+3	SPD	9
+4	REC	0
+22	END	1
+20	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 11-, CON: 11-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+20	Elemental Control: Ghost (30-pt reserve); Always On: -½
+a-33	Desolidification; Vulnerability: Magic; Reduced END: Zero & 
+	Persistent, +1; Always On: -½	0
+b-20	Invisibility (Normal Sight, No Fringe); Reduced END: Zero & 
+	Persistent, +1; Always On: -½	0
+30	Life Support
+20	Modified Characteristic: STR; END: 3; Useable while desol.: +2	3
+
+Cost	Skills, Talents, Perks	Roll
+2	Professional Skill: Housekeeper	11-
+
+75+	Disadvantages
+5	Distinctive Features: Adept; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+15	Phys. Lim.: Mute (Frequently, Greatly)
+20	Phys. Lim.: Cannot leave Cordelia's Apartment. (All the Time, Greatly)
+20	Psych. Lim.: In love with Cordelia. (Common, Total)
+5	Reputation: Supernatural spirit. (8-)
+5	Rivalry: with any man Cordelia dates.; Situation: Romantic, 5; 
+	Position: Equal, +0; Rival: NPC, +0
+1	Other: Quirk - Eager to please.
+1	Other: Quirk - Likes it cold.
+1	Other: Quirk - Neat freak.
+1	Other: Quirk - Sensitive about the word "ghost".
+1	Other: Watches a lot of television.
+
+OCV: 4; DCV: 4; ECV: 4; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 5/0; ED/rED: 5/0
+
+Costs:	Char.:	25	Disad.:	75
+	Powers:	+ 125	Base:	+ 75
+	Total:	= 150	Total:	= 150
+
+Real name: Dennis Pearson
+Other known aliases: Phantom Dennis
+Occupation: Homemaker and haunt.
+Current group affiliation: Ally of Angel Investigations.
+Past group affiliations: None
+Major enemies: Formerly Maude Pearson.
+First appearance: Rm w/a Vu 1.05
+Origin: Rm w/a Vu 1.05
+Description: Dennis Pearson has no appearance, he is invisible. When he was
+first released from the wall that imprisoned his spirit he was a white fog
+vaguely shaped like a human face.
+
+
+Explanation of the conversion: Dennis Pearson was written to be a Follower
+for Cordelia Chase.
+
+History: Dennis Pearson was raise by his mother Maude Pearson in
+thier home in California, part of an apartment complex she owned. In 1946
+he met a woman, and the two planned to move away together, but Maude
+wouldn't hear of it. Unable to talk her son out of marrying the woman,
+Maude trapped her son and bricked him up alive in a wall in her home so
+that he would never leave his mother. Shortly after Maude Pearson died of
+a heart attack. Since Dennis was no where to be found, the police
+suspected he had somehow murdered his mother and run off.
+
+Over the years many strange events occured in that apartment. Single women
+who moved in there quickly moved out or committed suicide. The deaths
+included Margo Dressner in 1959, Jenny Kim in 1965 and Natalie Davis in
+1994. What no one knew is that the ghost of Maude Pearson was haunting the
+apartment, and still ''protecting'' her son from these women.
+
+In 1999 Allen Francis Doyle got into financial trouble with some
+demons as his friend Cordelia Chase was shopping for a new apartment.
+Their mutual friend Angel agreed to help Doyle if he found Cordelia a nice
+place to move into. The place they found was Maude Pearson's old place,
+which had a surprisingly low cost. When Cordelia learned her house was
+haunted, she decided to fight back rather then run away. As they were
+exercising the ghost some hitmen came looking for Doyle. In the fight
+Cordelia released Dennis from the wall, his spirit had been trapped in for
+all those years. Dennis destroyed the ghost of his mother. Cordelia got a
+roommate, the ghost of Dennis Pearson (Rm w/a Vu 1.05).
+
+Cordelia and Dennis ended up hitting it off well as roommates. He cares
+for, protects and cleans up after her, and they always have each other.
+
+When the rogue Vampire Slayer Faith attempted to ambush Cordelia in her
+apartment, Dennis did his best to warn Cordelia off, but failed (Five by
+Five 1.18).
+
+Powers: Dennis Pearson is a ghost, and as such is immaterial and invisible.
+He can move about the home he haunts, and move objects.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)
+

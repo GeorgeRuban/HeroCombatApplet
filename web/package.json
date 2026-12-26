@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "golden": "sh ../tools/golden/build.sh",
+    "netbook": "node netbook/build.mjs",
     "benchmark": "node benchmark/benchmark.mjs"
   },
   "dependencies": {

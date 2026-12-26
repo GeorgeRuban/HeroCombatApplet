@@ -1,0 +1,118 @@
+Name: Starstreak II
+
+Val	Char	Cost
+5	STR	-5
+18	DEX	24
+20	CON	20
+8	BODY	-4
+13	INT	3
+13	EGO	6
+14	PRE	4
+14	COM	2
+8	PD	7
+8	ED	4
+4	SPD	12
+5	REC	0
+40	END	0
+22	STUN	1
+
+Characteristic Rolls: STR: 10-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2/4", Jump: 1", Lift: 50kg
+
+Cost	Powers	END/Roll
+10	Armor (4 PD/4 ED); Only in Hero ID: -¼
+6	Force Field (3 PD/3 ED); Linked (to Flight.): -½; Reduced END: 
+	Zero, +½	0
+4	Instant Change; Clothes: One Set, 5; Incantation: Instant Power, -¼
+2	Swimming: Swim fins on underwater costume. (+2", 4", NC: 8"); 
+	Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 6; Only in Hero ID: -¼	1
+
+15	Life Support; Only in Hero ID: -¼
+   	Need Not Breathe; Only in Hero ID: -¼
+   	Life Support: High Pressure/Vacuum; Only in Hero ID: -¼
+   	Life Support: High Radiation; Only in Hero ID: -¼
+   	Life Support: Intense Heat/Cold; Only in Hero ID: -¼
+
+105	Multipower (105-pt reserve)
+u-1	3d6 Aid (Fade/turn, Max. 18); Range: 0; Affects: Single Power, +0; 
+	Multipower: Fixed Slot; Concentrate: Throughout & 0 DCV, -1; Extra 
+	Time: full phase, -½	1
+u-8	25" Flight (NC: 400"); Non-Combat Multiplier: ×16, +15; Non-Combat 
+	(MPH): 595; Multipower: Fixed Slot; Reduced END: Half, +¼	2
+!u-7	5" Teleportation (Long Range 625,000"); Increased Range: ×125000, +85; 
+	Long Range: 625,000"; Long Range (miles): 776.69; Mass Multiplier: ×4, 
+	+10; Fixed Locations: 0; Floating Locations: 0; Multipower: Fixed Slot;
+	Concentrate: 0 DCV, -½	1
+
+Cost	Skills, Talents, Perks	Roll
+3	Flying Tackle (OCV +0, DCV -1, 1+v/5)
+3	Knowledge Skill: American Literature	12-
+4	Martial Escape (OCV +0, DCV +0, STR 20)
+5	Navigation	12-
+3	Stealth	13-
+
+100+	Disadvantages
+5	Distinctive Features: Brightly colored costume.; Concealability: 
+	Easily, 5; Reaction: Noticed and Recognizable, +0
+5	Distinctive Features: Flying leaves a long rainbow trail.; 
+	Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+20	Hunted: Various villains. (8-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Phys. Lim.: Minor (Frequently, Greatly)
+15	Psych. Lim.: Protective mother-hen of the group. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+5	Rivalry: Siblings; Situation: Professional, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+15	Secret Identity: Julie Power
+10	2d6 Unluck
+15	Watched: by her parents. (14-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 15/7; ED/rED: 15/7
+
+Costs:	Char.:	74	Disad.:	125
+	Powers:	+ 176	Base:	+ 100
+			Exp.:	+ 25
+	Total:	= 250	Total:	= 250
+
+
+Real name: Julie Power
+Other known aliases: Lightspeed, Molecula, the Mistress of Density.
+Occupation: Student and adventurer.
+Current group affiliation: Power Pack
+Past group affiliations: None
+Major enemies: Snarks
+First appearance: Power Pack #1
+Origin: Power Pack #1
+Description: Julie is a girl in her mid teens standing 5' tall and weighing
+94 lbs. She has strawberry blonde hair and blue eyes.
+
+Explanation of the conversions: The Incantation to activate her Instant
+Change is saying "Costume On" or "Costume Off".
+
+History: Julie was granted her power by a dying Kymelian,
+along with her sister and two brothers. First gaining the power to fly at
+amazing speeds she took the codename Lightspeed (Power Pack #1). After the
+Snark Jakel tried to steal the Power kids powers the her powers were
+switched with those her brother Jack had and she became Molecula the
+Mistress of Density. Her sister Katie got her powers (Power Pack #25). Her
+original power was eventually returned to her and she changed her code
+name Starstreak II (Power Pack #52).
+
+Powers: Julie has control over the force of acceleration and can fly at
+speeds in excess of the speed of sound. She can also create a force field
+around herself that protects her from friction and wind at high speeds.
+When she flies she leaves a rainbow trail behind her. With concentration
+she is able to heal herself and others. She recently discovered how to use
+her power to teleport great distances.
+
+Julie was given a suit by the Kymelians that she can summon at will from
+another dimension. It acts as insulation and minor body armor, and can
+optionally come equiped for under-sea and outerspace survival when needed.
+
+                    Character created by Marvel Comics.
+            Page setup by Mathew R. Ignash - mignash@rust.net.
+                       Last Updated - October, 2001

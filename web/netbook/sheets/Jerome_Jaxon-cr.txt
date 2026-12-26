@@ -1,0 +1,91 @@
+Name: Jerome "Jerry" Jaxon
+
+Val	Char	Cost
+8/85	STR	-2
+5/18	DEX	-15
+10/50	CON	0
+10/26	BODY	0
+15	INT	5
+12	EGO	4
+15/25	PRE	5
+10	COM	0
+2/5	PD	0
+2/5	ED	0
+2/4	SPD	-8
+4/19	REC	0
+20/100	END	0
+19/91	STUN	0
+
+Characteristic Rolls: STR: 11/26-, DEX: 10/13-, CON: 11/19-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 17/30", Lift: 76kg/3200 ton
+
+Cost	Powers	END/Roll
+486	Battlesuit: BOX Robotic "Psiborg"
+321	Agumented Characteristics
+(38)	+57 STR; Doesn't Affect Figured: -½	6
+(39)	+13 DEX
+(53)	+40 CON; Doesn't Affect Figured: -½
+(20)	+15 BODY; Doesn't Affect Figured: -½
+(10)	+10 PRE
+(20)	+2 SPD
+(30)	+15 REC
+(40)	+80 END
+(71)	+71 STUN
+(50)	21d6 Dispel Force Field; Range: 630; Affects: One Power, +0; Area Effect
+	(Radius): 6" radius, +1; Extra Time: full phase, -½; Increased END: ×2, 
+	-½; Activation: 14-, -½	26
+	Only works against mechanically/technologically generated Force Fields
+(20)	Density Increase-3 (×8 mass); Mass: 536 kg/1,179 lbs; Extra PD: +3; 
+	Extra ED: +3; Extra STR: +15; Knockback: -3"; Reduced END: Zero & 
+	Persistent, +1; Always On: -½	0
+(7)	Growth-1 (×2 mass, ×1.2 height); Mass: 134 kg/295 lbs; Height: 220.8 
+	cm/7'3"; Extra STR: 5; Knockback Reduction: -1; Extra BODY: 1; Extra 
+	STUN: 1; DCV Penalty: -1; PER Penalty: +1; Reduced END: Zero & 
+	Persistent, +1; Always On: -½	0
+(75)	Armor (25 PD/25 ED)
+(13)	Superleap (+13", 30", NC: 60"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 39	3
+2	Instant Change; Clothes: One Set, 5; OAF - Psiborg Helmet: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Business/Finance	12-
+3	Trading	14-
+5	Money (Well Off)
+5	Contact: Roxxon Oil; Usefulness: Very, +1	13-
+5	Leader of Omega Flight I
+2	Contact: Canadian Government; Usefulness: Normal, +0	11-
+
+100+	Disadvantages
+20	Hunted: Alpha Flight (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Watched: Roxxon Oil (14-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+	Watching: ×½; Punishment: Harsh, 0
+15	Secret Identity: Leader of Omega Flight I
+20	Normal Characteristic Maxima
+20	Unable to Walk
+15	Hatred of Alpha Flight (Common, Strong)
+15	Obsessed with destroying James MacDondald Hudson (Common, Strong)
+15	Reputation: Black Balled Businessman In Canada (11-, Extreme)
+265	Villain Bonus
+
+OCV: 6; DCV: 6 / 5; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 30/25; ED/rED: 30/25
+
+Costs:	Char.:	-11	Disad.:	400
+	Powers:	+ 511	Base:	+ 100
+	Total:	= 500	Total:	= 500
+
+Background: Jerry Jaxon was a thin man confined to a wheelchair. He typically 
+wore tailored suits and dresses as a successful businessman. The Box Armor is a 
+huge humanoid robot with a blue torso, and silver limbs and head.
+
+Height: 184/221cm (6'0"/7'3"), Weight: 67/1072kg (147 lbs/2,358 lbs), 
+Sex: Male, Age: 47, Race: Human
+
+Appearance: Eyes: Blue, Hair: White
+
+===============================================================================
+Chad Riley <chadriley01@sprynet.com>
+

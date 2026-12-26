@@ -1,0 +1,82 @@
+Name: Anvil
+
+Val	Char	Cost
+15/75	STR	5
+15	DEX	15
+15/40	CON	10
+14	BODY	8
+8	INT	-2
+11	EGO	2
+15	PRE	5
+10	COM	0
+8/30	PD	-7
+8/20	ED	0
+3	SPD	5
+23	REC	0
+80	END	0
+80	STUN	16
+
+Characteristic Rolls: STR: 12/24-, DEX: 12-, CON: 12/17-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 15", Lift: 200kg/800 ton
+
+Cost	Powers	END/Roll
+11	Elemental Control: Energy Synthecon (16-pt reserve); OIF: -½
+a-19	5d6 Absorption vs Kinetic Energy (Fade/hour, Max. 30); Affects: Single Power, +0; OIF: -½
+	Abosorbtion Goes Half to Endurance and Half to Strength
+b-29	+60 STR; OIF: -½	6
+c-23	+25 CON; OIF: -½
+36	Durability; OIF: -½
+(22)	+22 PD
+(12)	+12 ED
+10	Hardened Defense (21 PD/21 ED); Hardened: 1, ¼
+(10)	Damage Resistance (10 PD/10 ED)
+
+Cost	Skills, Talents, Perks	Roll
+2	City Knowledge: Los Angeles	11-
+2	City Knowledge: New York City	11-
+3	Climbing	12-
+20	+4 level w/HTH Combat
+21	Brawling
+(4)	Punch (OCV +0, DCV +2, 17d6)
+(5)	Roundhouse (OCV -2, DCV +1, 19d6)
+(4)	Low Blow (OCV -1, DCV +1, 2d6 NND)
+(4)	Disarm (OCV -1, DCV +1)
+(4)	Kidney Blow (OCV -2, DCV +0, 1d6+1 HKA)
+3	Streetwise	12-
+
+100+	Disadvantages
+15	Distinctive Features: Chained to Hammer; Concealability: Concealable, 
+	10; Reaction: Always noticed & major reaction, +5
+15	Hunted: FBI (11-); Capabilities: Less Powerful, 5; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Hunted: Scourge (11-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+20	Can't be more than 1" From Hammer (All the Time, Greatly)
+15	Bigot (Common, Strong)
+15	Overconfidence (Very Common, Moderate)
+30	Susceptibility: Death of Hammer (3d6 BODY/Segment); Condition: 
+	Uncommon, +5
+6	Villain Bonus
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 30/10; ED/rED: 20/10
+
+Costs:	Char.:	57	Disad.:	126
+	Powers:	+ 169	Base:	+ 100
+	Total:	= 226	Total:	= 226
+
+Background: Prison escapee accidentally saves alien being. Given great power at
+the price of never being free of partner. Killed by Scourge.
+
+Height: 188cm (6'2"), Weight: 97½kg (215 lbs), Sex: Male, Age: 30, 
+Race: Augmented Human
+
+Appearance: Red neck looking white fellow with short blonde hair. Nice costume 
+though, white body suit with blue trunks boots, and glove. The alien weapon is 
+gold and resembles a high tech shackle. He wears no mask.
+
+===============================================================================
+Chad Riley <chadriley01@sprynet.com>

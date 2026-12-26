@@ -1,0 +1,127 @@
+Name: Stinger V
+
+Val	Char	Cost
+6	STR	-4
+18	DEX	24
+13	CON	6
+10	BODY	0
+18	INT	8
+14	EGO	8
+18	PRE	8
+16	COM	3
+6	PD	5
+6	ED	3
+4	SPD	12
+8	REC	8
+26	END	0
+20	STUN	0
+
+Characteristic Rolls: STR: 10-, DEX: 13-, CON: 12-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 1", Lift: 57½kg
+
+Cost	Powers	END/Roll
+10	Armor: Protective costume. (5 PD/5 ED); OIF: -½
+
+33	Elemental Control: Wasp powers. (33-pt reserve)
+a-25	8d6 Energy Blast: Sonics, darts or electricty.; Range: 350; Versus: ED;
+	OIF: -½; Reduced END: Zero, +½; Variable Special Effects: Certain 
+	Group, +¼	0
+b-45	Shrinking-5 (DCV +10, Height 0 cm/0"); Mass: 0 kg/0.00 lbs; Knockback 
+	Increase: 15; PER Bonus: -10; OIF: -½; Reduced END: Zero & 
+	Persistent, +1	0
+c-23	20" Flight (NC: 80"); Non-Combat Multiplier: ×4, +5; Non-Combat (MPH): 
+	119; Limited Power: Restrainable: -½; Reduced END: Zero, +½	0
+
+11	Life Support; OIF: -½
+(7)	Need Not Breathe; OIF: -½
+(2)	Life Support: High Pressure/Vacuum; OIF: -½
+(2)	Life Support: Intense Heat/Cold; OIF: -½
+3	Radio Listen and Transmit; OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+2	Local Police Powers
+3	Electronics	11-
+4	+2 level w/stingers.
+3	Navigation	11-
+3	Science: Biology	13-
+3	Science: Physics	13-
+1	Other Air Vehicles
+
+100+	Disadvantages
+10	Distinctive Features: Pixie-like hero ID.; Concealability: Easily, 5;
+	Reaction: Always noticed & major reaction, +5
+20	Hunted: by various enemies. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Scientific curiosity. (Uncommon, Strong)
+10	Psych. Lim.: Rebelious (Uncommon, Strong)
+10	Psych. Lim.: Suspecious nature. (Common, Moderate)
+15	Psych. Lim.: In love with Kristoff. (Common, Strong)
+10	Public Identity: Cassandra Lang
+10	Reputation: Wasp-like Avenger. (11-)
+10	Rivalry: with her father.; Situation: Professional, 5; Position: 
+	Superior, +5; Rival: NPC, +0
+10	2d6 Unluck
+10	Watched: by the press and government. (14-); Capabilities: As Powerful, 
+	10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6 / 16; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 11/5; ED/rED: 11/5
+
+Costs:	Char.:	81	Disad.:	145
+	Powers:	+ 169	Base:	+ 100
+			Exp.:	+ 5
+	Total:	= 250	Total:	= 250
+
+
+Real name: Doctor Cassandra Lang
+Other known aliases: Cassie
+Occupation: Hero and scientist.
+Current group affiliation: Avengers
+Past group affiliations: None.
+Major enemies: Loki.
+First appearance: A Next #1 (as Stinger V)
+Origin: A Next #1
+Description: Cassie is a thin but attractive woman with short light brown
+hair.
+
+History: Casandra Lang is the daughter of Ant-Man II, Scott
+Lang. When Ant-Man II spent time as an employee of the Fantastic Four,
+Cassie lived with them and met Kristoff Vernard, heir to Doctor Doom.
+
+Cassie became a scientist when she grew up. She and her father built the
+Stinger suit as an attempt to improve on the designs for the original Wasp
+and Ant-Man outfits designed by Henry Pym.
+
+After confronting Loki, Stinger V joined up with several other new heroes
+in forming a new rouster of the Avengers. These included J2, Mainframe and
+Thunderstrike (A Next #1).
+
+Stinger V was a member of the Avengers contingent that investigated the
+possible return of Doctor Doom to Latveria, only to discover it was
+actually her old love Kristoff Vernard (A Next #5).
+
+When Spider-Girl tried out as a member of the Avengers, Spider-Girl was
+beaten by Stinger V in combat. Spider-Girl was made a reserve Avenger
+(Spider-Girl #13).
+
+The Avengers were asked by Tony Stark to capture the hero known as the
+Buzz, thinking he was a thief and murderer, but he was assisted by
+Spider-Girl and Raptor who thought he was innocent (Spider-Girl #31).
+
+Note: The first Stinger was a mutant with electrical powers and member of
+the Alliance of Evil. The second was a clone of Cassie's father created by
+the Master of the World.
+
+Powers: Initially Cassie had no super powers, but later she got synthetic
+wings implants, similar to those used by the Wasp. The stinger armor
+protects her from harm, acts as a flight suit, and launch a variety of
+attacks and allows her to shrink in size. The suit has an independent air
+supply and can even allow her to survive in the vacuum of space for a
+short time.
+
+                    Character created by Marvel Comics.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                         Last Updated - July, 2002

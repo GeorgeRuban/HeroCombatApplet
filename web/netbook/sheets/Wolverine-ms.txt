@@ -1,0 +1,134 @@
+Name: Wolverine
+
+Val	Char	Cost
+30	STR	20
+26	DEX	48
+33	CON	46
+20	BODY	20
+11	INT	1
+15	EGO	10
+15	PRE	5
+10	COM	0
+25	PD	19
+20	ED	13
+6	SPD	24
+20	REC	14
+66	END	0
+60	STUN	8
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 16-, INT: 11-, EGO: 12-, PER: 16-
+Run: 6/9", Swim: 2", Jump: 6/8", Lift: 1600kg
+
+Cost	Powers	END/Roll
+80	4d6 HKA (Claws) (Total 5d6+1); Range: 0; Armor Piercing: 1, +½; 
+        Reduced END: Zero, +½; Foulable: -½	0
+!2	Damage Resistance (2 PD/2 ED)
+38	Enhanced Senses
+       (15)	Enhanced Perception (all) (+5 to PER)
+       (10)	Tracking Scent
+       (5)	Discriminatory Sense (Smell)
+       (5)	Ultraviolet Vision
+       (3)	Ultrasonic Hearing
+5	Heavy Skeleton
+       !(3)	Hand-to-Hand Attack (1d6, Total 7d6); Range: 0	1
+       (2)	0 End on Hth
+5	Life Support
+       (3)	Immune to Disease
+       (2)	Slow to Age
+!2	Lack of Weakness (-2 to Roll)
+20	Mental Defense (53 pts); Telepathy Only: -1½
+10	Missile Deflection (Bullets, None, OCV 9); Deflect Attacks: Normal, 
+        +0; Deflection Bonus: 0; OCV: 9; Foulable: -½
+15	Regeneration (2 BODY/5 hours); Regenerate: Lost Limbs and Organs, +10
+6	Running (+3", 9", NC: 18"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 13	2
+2	Superleap (+2", 8", NC: 16"); Non-Combat Multiplier: ×2, +0; Non-
+        Combat (MPH): 9	1
+
+Cost	Skills, Talents, Perks	Roll
+3	Ambidexterity
+3	Animal Handler	11-
+3	Breakfall	14-
+3	Climbing	14-
+7	Concealment	13-
+20	Comic Book Martial Arts
+(4)	Punch (OCV +0, DCV +2, 8d6)
+(5)	Kick (OCV -2, DCV +1, 10d6)
+(4)	Block (OCV +2, DCV +2
+(3)	Throw (OCV +0, DCV +1, 6d6+v/5)
+(4)	Dodge (OCV --, DCV +5
+20	Danger Sense (Against All Attacks, Self); Works: Against All Attacks, 
+        +10; Range: Self, +0	11-
+5	Defense Maneuver
+3	Fast Draw	14-
+15	Find Weakness; Attack Type: One, +0	12-
+3	Lightsleep
+5	Security Systems	12-
+9	Shadowing	14-
+5	Stealth	15-
+7	Streetwise	14-
+9	Survival	14-
+3	Systems Operation	11-
+7	Tracking	13-
+3	Trading	12-
+4	Transport Fam.
+(2)	Ground Vehicles
+(1)	Boats
+(1)	Parachuting
+6	Weapons Fam.
+(2)	Common Melee
+(2)	Common Missile
+(2)	Small Arms
+16	+2 level w/All Combat
+15	+3 level w/HTH Combat
+10	+1 level w/Overall Level
+
+100+	Disadvantages
+10	BER: When at 1/2 Body (11-, 14-, Berserk); Circumstances: Uncommon, +5
+10	DF: Cold & Distant; Concealability: Concealable, 10; Reaction: Noticed 
+        and Recognizable, +0
+15	DF: Short; Concealability: Not Concealable, 15; Reaction: Noticed and 
+        Recognizable, +0
+10	ENR: When in Combat  (8-, 11-); Circumstances: Very Common, +15
+20	HUN: Wendigo (14-); Capabilities: As Powerful, 10; Non-combat         
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	HUN: Sabertooth (11-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	HUN: Hulk (8-); Capabilities: More Powerful, 15; Non-combat Influence: 
+        None, +0; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; 
+        Punishment: Harsh, 0
+10	PHY: Amnesia (Frequently, Slightly)
+20	PSY: Casual Killer (Very Common, Strong)
+15	PSY: Loner (Common, Strong)
+10	PSY: Vengeful (Uncommon, Strong)
+5	PSY: Overconfidence (Uncommon, Moderate)
+10	REP: Animalistic (8-, Extreme)
+5	RIV: Sasquatch; Situation: Professional, 5; Position: Equal, +0; 
+        Rival: NPC, +0
+15	S-ID: Logan
+10	SUS: Strong Magnetic Fields (1d6 STUN/Turn); Condition: Uncommon, +5
+5	VUL: Magnetics (1½× Effect); Attack: Uncommon, +5
+10	WAT: Canadian Government (11-); Capabilities: As Powerful, 10; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+        Only Watching: ×½; Punishment: Harsh, 0
+275	Hero Bonus
+
+OCV: 9; DCV: 9; ECV: 5; Mental Def.: 53; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 25/2; ED/rED: 20/2
+
+Costs:	Char.:	228	Disad.:	485
+	Powers:	+ 369	Base:	+ 100
+			Exp.:	+ 12
+	Total:	= 597	Total:	= 597
+
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

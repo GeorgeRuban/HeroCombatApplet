@@ -1,0 +1,57 @@
+Name: Silver Slasher (Ki-Lan)
+
+Val	Char	Cost
+25 	STR 	15 
+32 	DEX 	66 
+23 	CON 	26 
+12 	BODY	 4 
+13 	INT	 3 
+12 	EGO	 4 
+20 	PRE 	10 
+20 	COM	 5 
+35 	PD 	30 
+35 	ED 	30 
+ 6 	SPD	18 
+10 	REC	 - 
+46 	END	 - 
+37 	STUN	 - 
+
+Characteristic Rolls: STR: 14-, DEX: 15-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 9", Swim: 2", Jump: 5", Lift: 800kg
+
+Cost	Powers	END/Roll
+35 	35/35 Resistant Pd/Ed 
+5 	Lack of Weakness 
+10 	Flash Def 
+72 	3d6 AP HKA, 0 End, No KB, 4d6 w/Str 
+6 	+3" Running 
+
+
+Cost	Skills, Talents, Perks	Roll
+16 	2 Combat levels   
+ 6 	+3 OCV w/Claws 
+ 3 	Breakfall 15- 
+ 3 	Climbing 15- 
+
+100+	Disadvantages
+ 20 	2x Stun & Body from Cold Attacks (Uncommon) 
+ 20 	Psyche Lim: Bitter & Hateful (Very Common, Strong) 
+ 25 	Distinctive Features: Not concealable, Extreme Fear 
+  5 	Phys LiM: Poor sense of touch: Infrequent, Slightly 
+197 	Every-team-needs-a-psychopathic-killing-machine bonus
+
+OCV: 11; DCV: 11; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 35/35; ED/rED: 35/35 
+
+Costs:	Char.:	211   	Disad.:	267
+	Powers:	+ 156  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 367  	Total:	= 367
+
+Background: 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to 
+duplicate and transmit, as long as this note is not removed.
+

@@ -1,0 +1,132 @@
+Name: Lyja
+
+Val	Char	Cost
+11/21	STR	1
+14	DEX	12
+14	CON	8
+12/14	BODY	4
+13	INT	3
+14	EGO	8
+20	PRE	10
+20	COM	5
+7	PD	5
+8	ED	5
+4	SPD	16
+5	REC	0
+28	END	0
+25/27	STUN	0
+
+Characteristic Rolls: STR: 11/13-, DEX: 12-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/10", Swim: 2", Jump: 4", Lift: 115kg/459½kg
+
+Cost	Powers	END/Roll
+10	Elemental Control: Shapeshifter (10-pt reserve)
+a-9	13" Flight (NC: 26"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH):
+	39; Limited Power: Winged flight.: -¼; Increased END: ×2, -½	6
+b-10	Growth-2 (×4 mass, ×1½ height); Mass: 0 kg/0.00 lbs; Height: 0 cm/0"; 
+	Extra STR: 10; Knockback Reduction: -2; Extra BODY: 2; Extra STUN: 2; 
+	DCV Penalty: -1; PER Penalty: +1; Add to Characteristics: Yes; 
+	Reduced END: Zero & Persistent, +1	0
+c-50	Shape Shift (Any); Reduced END: Zero & Persistent, +1	0
+d-10	Shrinking-1 (DCV +2, Height 0 cm/0"); Mass: 0 kg/0.00 lbs; Knockback 
+	Increase: 3; PER Bonus: -2; Reduced END: Zero & Persistent, +1	0
+6	Hand-To-Hand Attack: Claws (2d6, Total 6d6); Range: 0	1
+4	Regeneration (1 BODY/day); Regenerate: Standard, +0
+8	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 12	2
+10	Armor (4 PD/4 ED); IIF: -¼
+
+Cost	Skills, Talents, Perks	Roll
+5	Acting	14-
+3	Area Knowledge: Earth culture.	12-
+7	Disguise	13-
+3	Double-Jointed
+10	Eidetic Memory
+6	English (Imitate Dialects); Literacy: Literate (if not standard), 1
+0	Skrull (Native Accent); Literacy: Standard, 0
+3	Mimicry	11-
+3	Perfect Pitch
+3	Persuasion	13-
+3	Seduction	13-
+3	Shadowing	11-
+3	Simulate Death
+3	Stealth	12-
+1	Small Spaceships
+
+100+	Disadvantages
+10	Distinctive Features: Skrull.; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+15	Hunted: Skrull military. (8-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Secretive (Common, Moderate)
+15	Psych. Lim.: In love with or hates the Human Torch II. (Common, 
+	Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+5	Reputation: Hangs with FF. (8-)
+15	Secret Identity: Bridget O'Neil
+10	2d6 Unluck
+
+OCV: 5; DCV: 5 / 4 / 7; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 11/4; ED/rED: 12/4
+
+Costs:	Char.:	77	Disad.:	120
+	Powers:	+ 173	Base:	+ 100
+			Exp.:	+ 30
+	Total:	= 250	Total:	= 250
+
+Real name: Lyja
+Other known aliases: The Lazerfist, Alicia Masters Storm, Bridget O'Neil.
+For a long while she impersonated Alicia Masters.
+Occupation: Adventurer, former warrior and spy.
+Current group affiliation: None
+Past group affiliations: Ally of the Fantastic Four and Fantastic Force.
+Member of the Skrull military.
+Major enemies: Paibok, formerly the Fantastic Four.
+First appearance: Fantastic Four #265 (impersonating Alicia Masters),
+Fantastic Four #357 (as Lyja).
+Origin: Fantastic Four #358
+Description: The true form of Lyja is a green reptilian humanoid standing
+5'6'' tall and weighing 130 lbs. She has green eyes and green hair. As a
+shapeshifter Lyja has complete control of her form.
+
+History: Lyja was chosen to replace Alicia Masters, the Thing's girlfriend,
+in order to spy on the Fantastic Four for the Skrull military. She
+replaced Alicia during the Secret Wars, but was sad to discover that the
+Thing didn't return to the Fantastic Four afterwards, so she started to
+date the Human Torch II. She eventually fell in love with him and married
+him in the guise of Alicia (Fantastic Four #300).
+
+Years later she was discovered by the Thing and forced to show her true
+identity (Fantastic Four #357). She helped the Fantastic Four on a rescue
+mission to save Alicia, but was seemingly killed in the attempt by Paibok,
+The Power Skrull (Fantastic Four #358).
+
+She was actually saved by Paibok and altered to give her super powers, and
+took the name Lazerfist. She returned to Earth and attacked the Human
+Torch II, but then betrayed Paibok and helped the Fantastic Four
+(Fantastic Four #374).
+
+She then aided the Fantastic Four for some time, battling foes including
+Doctor Doom, Devos, Klaw and Huntara. After the Fantastic Four were
+seemingly killed she decided to take up a human guise full time and live
+out her life on Earth.
+
+Trivia: In the alternate future depicted in the M2 series of comics, Lyja
+is a member of the Fantastic Five who goes by the name Ms. Fantastic. She
+has increased shapeshifting powers. She is married to the Human Torch II
+and they have a son.
+
+Powers: Lyja is a skilled member if the Skrull race. Skrulls are reptilian
+shape shifting humanoids. They can grow or shrink somewhat and change
+their appearance to any living thing. She has shown the ability to grow
+claws and a functional pair of wings. All Skrulls have photographic
+memories and the ability to regenerate damage and can enter a deathlike
+trance. For a time Lyja had implants that allowed her to generate energy
+blasts from her hands and to fly, but that implant was removed. For a
+short time Lyja was granted a rock-like hide and superhuman strength.
+
+       Character created by Marvel Comics. 
+            Page setup by Mathew R. Ignash - mignash@rust.net.
+                         Last Updated - July, 2001

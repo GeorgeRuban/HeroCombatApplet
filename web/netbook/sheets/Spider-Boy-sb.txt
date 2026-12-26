@@ -1,0 +1,67 @@
+Name: Spider Boy (Pete Ross) [Amalgam]
+
+Val	Char	Cost	
+45	STR	35
+32	DEX	66
+23	CON	26
+12	BODY	4
+23	INT	13
+14	EGO	8
+23	PRE	13
+16	COM	3
+15	PD	6
+15	ED	10
+7	SPD	28
+14	REC	0
+46	END	0
+47	STUN	0
+Characteristic Rolls: STR: 18-, DEX: 15-, CON: 14-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 14", Lift: 12.5ton
+
+Cost	Powers	END/Roll
+10	Clinging
+5	+5" Superleap = 14"
+2	PS: Photographer 11-
+4	Punch +0 / +2 Strike +2d6 = 11d6
+5	Kick -2 / +1 Strike +4d6 = 13d6
+4	Dodge - / +5 Abort
+4	Disarm -1 / +1 Disarm, +10 Str
+11	1/2 End Str [2]
+9	Breakfall, Climbing, Stealth 15-
+82	Multipower (web-shooter) 165 active, OAF
+3u	8d6 Energy Blast vs pd, 0 End
+8u	10d6 entangle, impervious to sight group, 0 End
+8u	10d6 entangle, 0 End
+4u	Darkness, 1" radius, imperv to sight, usable against others, at range, 
+        0 End, uncontrolled continuous
+2u	20" Swinging, x2 non-combat, 0 End
+
+Cost	Skills, Talents, Perks	Roll	
+1	Press Pass
+
+OCV: 10; DCV: 10; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 15/0; ED/rED: 15/0
+
+Costs:	Char.:	  212 	Disad.:	
+	Powers:	+ 162 	Base:	+ 100
+	Total:	= 374  	Total:	= 
+
+Notes:
+An amalgamation of Spider-Man and Super-Boy. 
+The darkness is for when Spiderboy webs over someone's face. The reasonably 
+common way to turn it off is to destroy it, treating it as a 10d6 entangle. 
+
+I made the web-shooter 0 End because they almost never run out, even when he's 
+been swinging around Manhattan all day. I gave him a 5pt disad so a GM could 
+say "You're low on fluid, you've only got enough for about 10 more entangles". 
+
+Note that unlike Spider-man, Spider-boy can only create one web at a time, so 
+he can't swing and entangle someone at the same time. 
+
+
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

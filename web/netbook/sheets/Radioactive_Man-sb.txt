@@ -1,0 +1,73 @@
+Name: Radioactive Man (Chen Lu)
+
+Val	Char	Cost
+33 	STR 	23 
+18 	DEX 	24 
+33 	CON 	46 
+20 	BODY 	20 
+18 	INT	 8 
+14 	EGO	 8 
+25 	PRE 	15 
+ 8 	COM 	-1 
+20 	PD 	13 
+20 	ED 	13 
+ 5 	SPD 	22 
+14 	REC	 - 
+66 	END	 - 
+54 	STUN	 - 
+
+Characteristic Rolls: STR: 16-, DEX: 13-, CON: 16-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 7", Lift: 2425 kg
+
+Cost	Powers	END/Roll
+140 	Multipower 
+ 14-u 	8d6 NND, Does Body, 0 End (def: Radiation LS) "Hard Radiation" 
+ 11-u 	18d6 Energy Blast No KB, 0 End "Heat" 
+  9-u 	5 1/2 d6 Flash, AOE Radius 0 End No Rng 
+ 29-m 	+45/45 Forcefield, 0 End & 10" Knockback resistance 
+ 10-u 	+70 Str, 0 End 
+  
+ 60 	20/20 Forcefield, 0 End 
+ 40 	Change Environ: Rad level 1, 8" Radius, No Range, 0 End, Persistent, 
+	Can Only turn off with Harness (-1/4) 
+ 35 	Change Environ: +1 Rad level, 8" Radius, 0 End, Persistent, No range, 
+	Turns on If and Only If Multipower is used (-1/2) 
+  6 	Life Support vs Radiation, Temperature 
+ 10 	Flash Defense 
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Scientist 
+  4 	Sciences: Physics, Radiation, Mutation, Genetics 11- 
+  4 	Science: Nuclear Physics 14- 
+ 10 	1 Overall level 
+  3 	3pts English
+  3	3pts Vietnamese 
+
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 40/20; ED/rED: 40/20  
+
+Costs:	Char.:	191   	Disad.:	
+	Powers:	+ 391  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 582  	Total:	= 
+
+Background: 
+
+
+Lu Chen was one of Communist China's foremost authorities on Nuclear Radiation
+and Mutation. When Thor prevented a Chinese invasion of India, Lu Chen 
+volunteered to mutate himself so he could get revenge for his country. Later 
+in his career he had a falling out (get it?) with his superiors.
+
+Radiation levels are from the Champions Almanac 2. At level 1, unprotected 
+people take 1d6 NND does body for every day of exposure, along with increased 
+risk of cancer and radiation accidents. At level 2, they take 1d6/6 hours of 
+exposure.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

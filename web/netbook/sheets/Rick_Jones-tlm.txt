@@ -1,0 +1,97 @@
+Name: Rcik Jones
+
+Val	Char	Cost
+14	STR	4
+18	DEX	24
+16	CON	12
+12	BODY	4
+13	INT	3
+25	EGO	40
+12	PRE	2
+16	COM	3
+8	PD	5
+8	ED	5
+4	SPD	12
+8	REC	4
+50	END	9
+50	STUN	23
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 12-, EGO: 14-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 174kg
+
+Cost	Powers	END/Roll
+222	Variable Power Pool (200-pt Pool); Control Cost: 100; No Choice of how 
+	Powers Change: -½; No Conscious Control: -3 
+	Unleashed powers of the mind.  These are the powers Rick used in the 
+	Kree-Skrull war as well as in the Avengers Forever strory.
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Acrobatics	13-
+ 3	Acting	11-
+ 3	Breakfall	13-
+ 3	Climbing	13-
+ 3	Combat Driving	13-
+10	+2 level w/HTH Combat
+ 1	Computer Programming	8-
+ 3	Concealment	12-
+ 9	Conversation	14-
+ 6	Knowledge Skill: SuperHeroes	15-
+32	Comic Book Martial Arts
+(12)	+3 DC for Martial Attacks
+(4)	Punch (OCV 0, DCV +2, 7½d6)
+(5)	Kick (OCV -2, DCV +1, 9½d6)
+(4)	Block (OCV +2, DCV +2)
+(3)	Throw (OCV +0, DCV +1, 5½d6+v/5)
+(4)	Dodge (OCV --, DCV +5)
+ 7	Mechanics	13-
+11	Persuasion	15-
+ 3	Professional Skill: Musician	12-
+	
+ 4	Professional Skill: Mechanic	13-
+ 7	Security Systems	14-
+ 5	Stealth	14-
+ 5	Streetwise	12-
+ 5	Survival	12-
+ 3	Well-Connected
+ 3	Contact; Usefulness: Very, +1: The Avengers	12-
+ 3	Contact; Usefulness: Very, +1: Captain America	12-
+ 1	Contact; Usefulness: Normal, +0: THE HULK	11-
+ ½	Favor: THE HULK
+ ½	Favor: THE AVENGERS
+ ½	Favor: Capt. America
+ ½	Favor: Nick Fury of S.H.I.E.L.D.
+
+100+	Disadvantages
+20	DNPC (Normal, 14-); Skills: Normal, +0
+	Wife Marlo
+20	Normal Characteristic Maxima
+20	Unable to Walk
+15	In Love with Wife Marlo (Common, Strong)
+15	Overconfidence (Very Common, Moderate)
+20	Wierdness Magnet (Common, Total); Situation: common, +10; 
+	Intensity: Total, +10
+10	Public Identity
+30	DNPC Bonus
+
+OCV: 6; DCV: 6; ECV: 8; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+COSTS:	Char.:	150	Disad.:	150
+	Powers:	+ 135	Base:	+ 100
+			Exp.:	+ 35
+	Total:	= 285	Total:	= 285
+
+Rick Jones is Marvel Comics most prolific character they have ever had.
+He really has no super-powers except for the time that the Supreme 
+Intelligence untapped his full psychic potential.  He first appeared in the 
+first appearance of the HULK.  He has since then hung out with the Avengers, 
+Captian America, Captian Marvel, ROM, and many others.  He has rather 
+exceptional combat skills because he has been trained by the best;
+Captain America.
+
+Recently of this writing Rick has merged together with the new Captain Marvel
+and probably doesn't have the unable to walk limitations so feel free to 
+eliminate that.
+
+===============================================================================
+Hero System write-up by Timothy LeMaster [starblaze1900@yahoo.com]

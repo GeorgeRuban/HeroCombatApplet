@@ -1,0 +1,78 @@
+Name: Cyclone III
+
+Val	Char	Cost
+15	STR	5
+18	DEX	24
+15	CON	10
+10	BODY	0
+15	INT	5
+9	EGO	-2
+15	PRE	5
+16	COM	3
+8	PD	5
+8	ED	5
+7	SPD	42
+10	REC	8
+30	END	0
+30	STUN	4
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+20	Elemental Control: Air Control (20-pt reserve)
+a-20	8d6 Energy Blast: Wind  Rush; Range: 200; Versus: PD	4
+b-36	20" Flight (NC: 80"); Non-Combat Multiplier: ×4, +5; Non-Combat (MPH): 
+	208; Reduced END: Half, +¼	2
+15	Missile Deflection (Bullets, None, OCV 6); Deflect Attacks: Normal, +0;
+	Deflection Bonus: 0; OCV: 6
+10	Supersonic Flight (Mach 1, 750 MPH)	1
+
+Cost	Skills, Talents, Perks	Roll
+9	+3 level w/Flight
+10	+5 level w/Turn Modifier
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Lockpicking	13-
+3	Stealth	13-
+3	Demolitions	11-
+3	Electronics	11-
+3	Navigation	11-
+5	Shadowing	12-
+3	Concealment	12-
+3	Security Systems	12-
+2	Knowledge Skill: Theivery	11-
+3	English (Completely Fluent w/accent); Literacy: Standard, 0
+0	French (Native Accent); Literacy: Standard, 0
+1	Seduction	8-
+3	Streetwise	12-
+
+100+	Disadvantages
+5	Distinctive Features: French Accent; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+15	Hunted: Thunderbolts (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Secret Identity
+10	French (Frequently, Slightly)
+15	Greedy (Common, Strong)
+15	Overconfidence (Very Common, Moderate)
+100	FrenchBonus
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	114	Disad.:	175
+	Powers:	+ 161	Base:	+ 100
+	Total:	= 275	Total:	= 275
+
+Background: Not much do I know. He's fairly pragmatic, cutting out when things 
+don't look so good.
+
+Height: 185cm (6'1"), Weight: 75kg (165 lbs), Sex: Male, Age: 22
+Appearance: Irritatingly handsome man with long blonde hair and green eyes. 
+Speaks with a French accent
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

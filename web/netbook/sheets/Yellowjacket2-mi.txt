@@ -1,0 +1,144 @@
+Name: Yellowjacket II
+
+Val	Char	Cost
+5/65	STR	-5
+14	DEX	12
+13	CON	6
+10/22	BODY	0
+18	INT	8
+10	EGO	0
+13	PRE	3
+18	COM	4
+6	PD	5
+6	ED	3
+4	SPD	16
+4	REC	0
+26	END	0
+20/32	STUN	0
+
+Characteristic Rolls: STR: 10/22-, DEX: 12-, CON: 12-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 13", Lift: 50kg/200 ton
+
+Cost	Powers	END/Roll
+10	Armor (5 PD/5 ED); OIF: -½
+
+20	Elemental Control: Yellowjacket (30-pt reserve); OIF: -½
+a-15	8d6 Energy Blast: Sting; Range: 300; Versus: ED; Beam Attack: -¼; 
+	Special Effect: Electricity; Gestures: Instant Power, -¼; Reduced END: 
+	Zero, +½; OIF: -½	0
+b-22	16" Flight (NC: 128"); Non-Combat Multiplier: ×8, +10; Non-Combat 
+	(MPH): 190; Reduced END: Zero, +½; OIF: -½	0
+
+2	Elemental Control: Growth (5-pt reserve); Linked (to Growth.): -½; 
+	OIF: -½
+a-6	Armor (12 PD/0 ED); Linked (to Growth.): -½; OIF: -½
+b-6	Armor (0 PD/12 ED); Linked (to Growth.): -½; OIF: -½
+c-2	Damage Reduction (Physical, 25%); Linked (to Growth.): -½; OIF: -½
+d-2	Damage Reduction (Energy, 25%); Linked (to Growth.): -½; OIF: -½
+
+80	Multipower: Size control. (140-pt reserve); OIF: -½; Concentrate: 
+	½ DCV, -¼
+u-7	Growth-12 (×4000 mass, ×16 height); Extra STR: 60; Knockback 
+	Reduction: -12; Extra BODY: 12; Extra STUN: 12; DCV Penalty: -8; PER 
+	Penalty: +8; Add to Characteristics: Yes; Multipower: Fixed Slot; 
+	Reduced END: Zero & Persistent, +1; OIF: -½; Concentrate: ½ DCV, -¼	0
+u-8	Shrinking-7 (DCV +14, Height 0 cm/0"); Mass: 0 kg/0.00 lbs; Knockback 
+	Increase: 21; PER Bonus: -14; Multipower: Fixed Slot; Reduced END: 
+	Zero & Persistent, +1; OIF: -½; Concentrate: ½ DCV, -¼	0
+
+3	Radio Listen and Transmit; OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Computer Programming	13-
+4	+2 level w/Stingers
+3	Paramedic	13-
+5	Security Systems	14-
+
+100+	Disadvantages
+5	Distinctive Features: Good looking woman in yellow battlesuit.; 
+	Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+15	Hunted: By various villains and enemies. (8-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+15	Psych. Lim.: Reluctant to grow because of health. (Common, Strong)
+10	Psych. Lim.: Code vs. killing. (Uncommon, Strong)
+10	Public Identity: Rita Demara
+5	Reputation: Former criminal (8-)
+15	Susceptibility: Growing over 30 feet tall. (2d6 STUN/Turn); Condition: 
+	Uncommon, +5
+10	2d6 Unluck
+10	Watched: by the Avengers. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5 / 0 / 19; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 23/17; ED/rED: 23/17
+
+Costs:	Char.:	52	Disad.:	115
+	Powers:	+ 198	Base:	+ 100
+			Exp.:	+ 35
+	Total:	= 250	Total:	= 250
+
+Real name: Rita DeMara
+Other known aliases: Lovely Rita Meter Maid
+Occupation: Freelance hero, former thief.
+Current group affiliation: None at time of death.
+Past group affiliations: Masters of Evil V, Guardians of the Galaxy,
+Avengers, Masters of Evil IV.
+Major enemies: Rancor and her lieutenants, formerly the Avengers.
+First appearance: Avengers #264
+Origin: Avengers #264
+Description: Rita is an attractive woman who, when not employing her size
+shifting powers, stands 5'5'' tall and weighs 115 lbs. She has
+reddish-blonde hair and blue eyes.
+
+History: Rita DeMara's first known activity showed her
+talent of engineering as she stole a copy of the Yellowjacket suit from
+the Avengers Mansion via remote control. She clashed with the Wasp when
+she caught Rita modifying the Yellowjacket costume for herself, and the
+Wasp defeated her easily when Rita collapsed in hysteria the first time
+she tried shrinking (Avengers #264).
+
+She was recruited by Baron Helmut Zemo as an analyst for the Masters of
+Evil IV, and she worked with the Fixer II on assuring that all of the
+Avengers were where they wanted them when they wanted them (Avengers
+#273-276).
+
+The Fixer II had a bit of a crush on her, but she
+loathed him, and most of her fellow Masters. After her stint in the
+Masters, she tried to go straight, but the Fixer II was always trying to
+get her to join him in his plots (Solo Avengers #12).
+
+Rita eventually succeeded in becoming a hero, and
+even joined the Avengers against the High Evolutionary (Avengers Annual
+#17).
+
+Rita was among the super-powered women who attacked Captain America and
+Paladin aboard the S.S. Superia (Captain America #389).
+
+She joined Dr. Octopus's Masters of Evil V, but turned against them in
+battle (Guardians of the Galaxy #28-29).
+
+[Guardians of the Galaxy #34] She then stowed away on the Guardians of the
+Galaxy's ship when they visited the 20th century and traveled to their
+future. He first act was to help save Charlie 27's life (Guardians of the
+Galaxy #34).
+
+She became a valued member of their team and fought a number of villains.
+She started to miss the 20th century and sought help from aliens who she
+hired to transport her back in time. When she arrived in at the Avengers
+headquarters she was killed by Iron Man.
+
+Powers: Rita is a normal human who wears a suit based on the designs of
+Henry Pym, and later modified by future technology utilized by the
+Guardians of the Galaxy. She can fly, change her size and fire electrical
+blasts from her hands. Her suit has a built in radio.
+
+As a member of the Guardians of the Galaxy she wore a Guardians star, which
+worked as both a communicator and allowed her to access their ships
+teleporters.
+
+                    Character created by Marvel Comics.
+Conversion to Champions rules by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - February, 2002

@@ -1,0 +1,69 @@
+Name: Awkward Man
+
+Val	Char	Cost
+50	STR	40
+3	DEX	-21
+30	CON	40
+20	BODY	20
+6	INT	-4
+6	EGO	-8
+8	PRE	-2
+10	COM	0
+20	PD	10
+20	ED	14
+3	SPD	17
+16	REC	0
+60	END	0
+60	STUN	0
+
+Characteristic Rolls: STR: 19-, DEX: 10-, CON: 15-, INT: 10-, EGO: 10-, PER: 10-
+Run: 6/10", Swim: 2/10", Jump: 10", Lift: 25 ton
+
+Cost	Powers	END/Roll
+15	Damage Resistance (15 PD/15 ED)
+8	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 9	2
+8	Swimming (+8", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 18	2
+5	Breathe underwater
+
+Cost	Skills, Talents, Perks	Roll
+15	Luck (3d6)
+2	Professional Skill: Beachcomber	11-
+
+100+	Disadvantages
+25	Unbelievably clumsy (All the Time, Fully)
+15	Secret Identity: Leander Brent 
+10	Must immerse in water once a day (Infrequently, Greatly)
+20	Psych: Code Against Killing (Common, Total)
+15	Psych: Really, really, really wants to be hero (Responsibility of 
+	Power) (Common, Strong)
+
+OCV: 1; DCV: 1; ECV: 2; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 20/15; ED/rED: 20/15
+
+Costs:	Char.:	106	Disad.:	85
+	Powers:	+ 53	Base:	+ 100
+	Total:	= 159	Total:	= 185
+
+Height: 184cm (6'0"), Weight: 100kg (220 lbs), Sex: Male, Age: 22, 
+Race: Human-Atlantean Hybrid
+
+Appearance: Awkward Man wears a skin-tight blue costume with an A 
+superimposed over an M inside an oval on his chest. His head is covered by 
+the costume, in the style of the Flash, with little "ears" sticking out the 
+top. He also either has webbed feet or wears swimming fins (On his first 
+adventure, the "AM" was on his belt instead of his chest). 
+
+Background: His parents were Mr. Might and the Mermaid. Mr. Might looks like 
+Superman with red gloves and the Flash's chest symbol. The Mermaid looks a 
+bit like a female Aquaman. He has all the agility of a hippopotamus with 
+St. Vitus dance. No one suspects that clumsy, oafish Leander Brent is really 
+clumsy, oafish Awkwardman. 
+
+Modified 6-Sep-2001 to incorporate suggestions from Bob Greenwade
+
+=======================================
+Champions adaptation by John Desmarais <john.desmarais@attglobal.net>
+for no good reason.
+

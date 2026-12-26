@@ -1,0 +1,117 @@
+Name: Hobgoblin
+
+Val	Char	Cost
+15/85	STR	5
+15/23	DEX	15
+30	CON	40
+15/21	BODY	10
+15	INT	5
+15	EGO	10
+15	PRE	5
+10	COM	0
+10	PD	-1
+10	ED	4
+4/6	SPD	7
+10	REC	-14
+60	END	0
+60/86	STUN	2
+
+Characteristic Rolls: STR: 12/26-, DEX: 12/14-, CON: 15-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/12", Swim: 2/10", Jump: 17/34", Lift: 200kg/3200 ton
+
+Cost	Powers	END/Roll
+262	Variable Power Pool (150-pt Pool); Control Cost: 75; No Skill Required 
+        for Change: +1; Change Powers as 0 Phase Action: +1; Only Physical 
+        Powers: -½; No Choice of how Powers Change: Powers Dictated By Form: -½
+256	Variable Power Pool Powers
+(16)	+8 DEX: Agile Creatures
+(20)	+2 SPD: Fast Creatures
+(27)	+40 STR: Max Str Increase	4
+(20)	+20 STUN
+(30)	Armor: Scaled Skin/Stone Skin/Metallic Skin etc., (10 PD/10 ED)
+(12)	Hand-to-Hand Attack: Blunt Body Weaponry (4d6, Total 21d6); Range: 0	1
+(30)	2d6 HKA: Sharp Body Weaponry (Total 4d6); Range: 0	3
+(5)	Extra Limbs: Variable with Shape (5); Number: 5
+(20)	15" Flight: Wings (NC: 30"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 67; Foulable: -½	3
+(8)	Swimming: Fins (+8", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-
+        Combat (MPH): 36	2
+(3)	Life Support: High Pressure/Vacuum
+(20)	Missile Deflection (All Ranged Attacks, None, OCV 8); Deflect Attacks: 
+        Normal, +0; Deflection Bonus: 0; OCV: 8
+(12)	Running: Multiple Legs (+6", 12", NC: 24"); Non-Combat Multiplier: ×2, 
+        +0; Non-Combat (MPH): 27	2
+(17)	Superleap: Extra Legs/Pogo Body (+17", 34", NC: 68"); Non-Combat 
+        Multiplier: ×2, +0; Non-Combat (MPH): 76	3
+(3)	Life Support: High Radiation
+(3)	Life Support: Intense Heat/Cold
+(10)	Need Not Breathe
+15	Elemental Control: Shape Shifting (15-pt reserve)
+a-30	Shape Shift (Any); Reduced END: Zero, +½	0
+b-15	Growth-6 (×64 mass, ×4 height); Mass: 4,800 kg/10,560 lbs; Height: 800 
+        cm/26'3"; Extra STR: 30; Knockback Reduction: -6; Extra BODY: 6; Extra 
+        STUN: 6; DCV Penalty: -4; PER Penalty: +4	3
+c-15	Shrinking-3 (DCV +6, Height 25 cm/10"); Mass: 0.14648 kg/0.32 lbs; 
+        Knockback Increase: 9; PER Bonus: -6	3
+d-15	Stretching (6", NC: 12); Non-Combat Multiplier: ×2, +0	3
+55	Imperial Guard Flight Ring; IIF: -¼
+(3)	Radio Hearing
+(20)	Mind Link: Other Guardsmen/Tactical Command; Minds: Related Group, +10; 
+        Number of Minds: 32, +25; Distance: Any, +5; Dimension: Current, +0; 
+        Link with: Those with Mind Link, -1
+(20)	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 45	2
+(3)	Absolute Time Sense
+(3)	Bump of Direction
+(20)	Universal Translator	12-
+
+Cost	Skills, Talents, Perks	Roll
+20	Imperial Guardsman Training/Perks (20)
+!(1)	Paramedic	11-
+(5)	Imperial Guardsman
+(5)	Money (Well Off)
+(5)	Interrogation	13-
+(2)	Knowledge Skill: Imperial Guard 	11-
+(2)	Knowledge Skill: Shi'ar Law	11-
+5	Acting	13-
+3	Contortionist	14-
+11	Disguise	15-
+5	Forgery	12-
+3	High Society	12-
+11	Mimicry	15-
+3	Seduction	12-
+3	Stealth	14-
+3	Shadowing	11-
+
+100+	Disadvantages
+10	Distinctive Features: Odd Smell; Concealability: Concealable, 10; 
+        Reaction: Noticed and Recognizable, +0
+10	Hunted: Skrull Assassin (8-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: Enemies of The Empire (8-); Capabilities: As Powerful, 10; Non-
+        combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	Always Obeys Orders of Superiors (Very Common, Moderate)
+10	Prankster (Common, Moderate)
+15	Fun Loving/Thrill seeker (Very Common, Moderate)
+10	Reputation: Guardsman (8-, Extreme)
+15	Secret Identity: Cell Vees
+15	Watched: Imperial Command (14-); Capabilities: More Powerful, 15; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+
+OCV: 8; DCV: 8 / 4 / 14; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 20/10; ED/rED: 20/10
+
+Costs:	Char.:	88	Disad.:	110
+	Powers:	+ 474	Base:	+ 100
+			Exp.:	+ 352
+	Total:	= 562	Total:	= 562
+
+Height: 200/800cm (6'7"/26'3"), Weight: 75/4800kg (165 lbs/10,560 lbs), 
+Sex: Male, Race: Non Skrullian Shape Shifter
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

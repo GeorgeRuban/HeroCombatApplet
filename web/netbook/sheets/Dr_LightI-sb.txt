@@ -1,0 +1,52 @@
+Name: Dr Light (Dr Arthur Light)
+
+Val	Char	Cost
+13 	STR 	 3
+18 	DEX 	24
+18 	CON 	16
+12 	BODY	 4
+23 	INT 	13
+13 	EGO 	 6
+20 	PRE 	10
+12 	COM 	 1
+ 8 	PD  	 5
+ 8 	ED  	 4
+ 5 	SPD 	22
+ 7 	REC 	 -
+36 	END 	 -
+28 	STUN	 -
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 3", Lift: 151.5 kg
+
+Cost	Powers	END/Roll
+100 	150pt Multipower: OIF 
+ 10 	10d6 Flash, 0 End
+ 10 	20d6 Energy Blast vs PD 0 End "Solid Light Ram"
+  7 	Images: Sight & Touch, -10 to Per Rolls 16" Radius, 0 End
+  9 	4d6 AP RKA No Range Mod 0 End No KB
+
+ 30 	Elemental Control: Light (90 Active, OIF)
+ 30 	30/30 Forcefield, 0 End
+ 30 	30" Flight, 0 End
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Inventor 14-
+  6 	Electronics, Weaponsmith 11-
+  5 	Science Skill: Light/Optics 14-
+ 20 	2 Overall levels
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 38/30; ED/rED: 38/30
+
+Costs:	Char.:	108   	Disad.:	
+	Powers:	+ 260  	Base:	+ 100
+	Total:	= 368  	Total:	= 
+
+Background: A failure as a villain, Dr Light decided to become a hero and was
+killed halfway through his first heroic act.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

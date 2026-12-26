@@ -1,0 +1,62 @@
+Name: Brute (Reed Richards of Counter-Earth)
+
+Val	Char	Cost
+100 	STR 	 80
+ 20 	DEX 	 30
+ 73 	CON 	126
+ 20 	BODY	 18
+ 28 	INT 	 18
+ 18 	EGO 	 14
+ 25 	PRE 	 15
+ 12 	COM 	  1
+ 40 	PD  	 21
+ 35 	ED  	 20
+  5 	SPD 	 20
+ 33	REC 	  -
+106	END 	  -
+102	STUN	  -
+
+Characteristic Rolls: STR: 29-, DEX: 13-, CON: 24-, INT: 15-, EGO: 13-, PER: 15-
+Run: 9", Swim: 2", Jump: 18", Lift: 25 Kton
+
+Cost	Powers	END/Roll
+ 7 	1 level Density Increase, Always On
+ 7 	1 level Growth, Always On
+60 	1/2 Resistant Physical & Energy Damage Reduction
+20 	20/20 Resistant
+ 9 	Life Support: Radiation, Pressure, Temperature
+ 7 	Life Support: Self Contained Breathing, 10 min max (-1/2)
+
+25 	1/2 End Cost Str [5]
+ 6 	+3" Running
+
+Cost	Skills, Talents, Perks	Roll
+21 	Computer Programming, Criminology, Deduction, Forensic Medicine, 
+	Inventor, Paramedic, Security Systems 15-
+ 9 	Climbing, Contortionist, Lockpicking 12-
+12 	Disguise, Electronics, Mechanics, Weaponsmith 11-
+ 3 	Scientist
+12 	Astrophysics, Biophysics, Chemistry, Exobiology, Mathematics,
+	Metallurgy, High Energy Physics, Aeronautics, Subatomic 
+	Physics, Robotics, Computer Design, Dimensional Physics 11-
+20 	+4 w/Int Skills
+30 	+6 w/Sciences
+20 	2 Overall levels
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 40/20; ED/rED: 35/20
+
+Costs:	Char.:	363   	Disad.:	
+	Powers:	+ 268	Base:	+ 100
+	Total:	= 631	Total:	= 
+
+This guy only showed up for one arc in the Fantastic Four, but they were
+the first issues I bought of that comic so I remember them well.  At the
+end the Brute was marooned in the negative zone.  I hope someday he is
+brought back.  He would make an excellent opponent for the Hulk (both
+physically and intellectually).
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

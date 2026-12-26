@@ -1,0 +1,88 @@
+Name: Doctor Spectrum
+
+Val	Char	Cost
+15	STR	5
+20	DEX	30
+25	CON	30
+15	BODY	10
+15	INT	5
+23	EGO	26
+15	PRE	5
+16	COM	3
+8	PD	5
+8	ED	3
+5	SPD	20
+10	REC	4
+50	END	0
+50	STUN	14
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 14-, INT: 12-, EGO: 14-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+219	Power Prism; OIF: -½
+120	Solid Light Powers (60-pt Pool); Control Cost: 30; Change Powers as 0 
+	Phase Action: +1
+(26)	Detect: Energy (+8 to PER); Time Required: Instant, +2; Range: 
+	Ranged, +5
+(15)	Telescopic Sense (Sight, +10 to PER)
+(15)	Elemental Control: Prismatic Abilities (15-pt reserve)
+a-25	Force Field (10 PD/10 ED); Reduced END: Zero & Persistent, +1	0
+b-35	20" Flight (NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 74; Reduced END: Half, +¼	2
+c-10	Life Support; Linked (To Force Field): -½
+d-25	Desolidification; Vulnerability: Light and Darkness Based attacks	4
+(12)	Microscopic Vision (×10000)
+(10)	Instant Change; Clothes: Any Set, 10
+(10)	High Range Radio Hearing
+(10)	Flash Defense (Sight, 10 pts)
+(5)	Mental Defense (10 pts); Add to Total
+(5)	Full Spectrum Vision
+(5)	Energy Analysis (Descriminatory) (Detect)
+
+Cost	Skills, Talents, Perks	Roll
+9	Cosmic Control	17-
+3	Combat Piloting	13-
+3	Navigation	11-
+2	Professional Skill: Instructor	11-
+3	Science: Aeronautics	12-
+3	Systems Operation	12-
+4	Transport Familiarities
+(2)	Air Vehicles
+(2)	Space Vehicles
+20	+2 level w/Overall Level
+
+100+	Disadvantages
+10	Public Identity: Joseph Ledger
+20	Code Against Killing (Common, Total)
+15	Loves Excitement/Exploration (Very Common, Moderate)
+15	Reputation: Tyrant (11-, Extreme)
+20	Hunted: New World Order (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7; ECV: 8; Mental Def.: 10; Phases: 3, 5, 8, 10, 12
+PD/rPD: 18/10; ED/rED: 18/10
+
+Costs:	Char.:	160	Disad.:	80
+	Powers:	+ 266	Base:	+ 100
+			Exp.:	+ 246
+	Total:	= 426	Total:	= 426
+
+Background: Origin/History: While on a mission in outer space, Joe Ledger's 
+space capsule encountered a crippled alien starship. Ledger flew to the 
+starship to explore it and found an alien still trapped inside. Without a 
+moment's hesitation, Ledger rescued the alien. The alien was alive and 
+benevolent. In gratitude for rescuing him, the alien gave Ledger the Power 
+Prism, an energy-synthesizer his race had created. The alien's name was 
+Sk'ym'x and he returned to Earth with Ledger and became known as The 
+Skrullian Skymaster. With the ability of the Power Prism, Ledger became the 
+super-hero known as Dr. Spectrum. 
+
+Information adapted from S Michael Martin's Squadron Supreme Web page. Check 
+it out, it is very very good.
+
+============================
+Hero System writeup by Chad Riley
+
+

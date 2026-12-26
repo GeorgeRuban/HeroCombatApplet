@@ -1,0 +1,58 @@
+Name: Dr. Fate (Nabu)
+
+Val	Char	Cost
+50	STR	40
+23	DEX	39
+28	CON	36
+14	BOD	8
+38	INT	28
+28	EGO	36
+25	PRE	15
+12	COM	1
+40	PD	30
+40	ED	34
+6	SPD	27
+16	REC	-
+56	END	-
+53	STN	-
+
+Characteristic Rolls: STR: 19-, DEX: 14-, CON: 15-, INT: 17-, EGO: 15-, PER: 17-
+Run: 6, Swim: 2", Jump: 10", Lift: 25ton
+
+Cost	Powers	END/Roll
+6	Life Support: Temperature, Aging
+40	40/40 resistant pd/ed
+75	30" Flight, 1/2 End [3]
+12	1/2 End Str [2]
+94	50 Str Telekinesis 1/2 End [2]
+61	Sense Magic at Range, 360 degree, Targeting, Discriminatory,
+        +8 Perception
+20	26pts Mental Defense - 20 20pts Power Defense
+500	200pt Cosmic Power Pool
+
+Cost	Skills, Talents, Perks	Roll
+3	Scholar
+9	Knowledge Skills: Archaeology, Occult, Sorcery, Cosmic History,
+        Philosophy (Order), Cosmic Entities, Metaphysics 11-
+30	+6 w/Knowledge Skills
+	
+OCV: 8; DCV: 8; ECV: 9; Mental Def.: 26; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 40/40; ED/rED: 40/40
+
+Costs:	Char.:	  294 	Disad.:
+	Powers:	+ 850  	Base:	+ 100
+	Total:	= 1144 	Total:	= 1144
+
+
+The above is Dr. Fate as he was prior to and shortly after WWII, when he was 
+wearing the real helmet of Nabu.
+
+Unlike the Spectre, Nabu doesn't get too fancy when he's using his power pool.
+He often just whips up a 32d6 Energy Blast at 1/2 End, or a 16d6 Entangle. If
+he or his friends are in trouble he'll abort to put up a 23/22 forcewall,
+hardened, 0 End.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit,
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

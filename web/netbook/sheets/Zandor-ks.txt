@@ -1,0 +1,120 @@
+Name:  Zandor
+
+Val	Char	Cost
+18	STR	8
+15	DEX	15
+13	CON	6
+10	BODY	
+13	INT	3
+11	EGO	2
+15	PRE	5
+14	COM	2
+ 8	PD	4
+ 8	ED	5
+ 3	SPD	5
+ 7	REC	
+26	END	
+26	STUN	
+
+Characteristic Rolls: STR: 13-, DEX: 12-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run:  9", Swim:  2", Jump:  3-1/2", Lift: 300 kg
+
+Cost	Powers	END/Roll
+6	+3" Running (Total 9")
+
+7	Multipower, -1/2 limit OIF Buckler
+1-u	+3 DCV
+1-u	Gliding 9"
+1-u	+3D6 HA with Punch
+1-u	1D6-1 RKA (when thrown; always ricochets back into Zandor's hands)
+
+22	6D6 EB, +1/2 adv Explosion, -1 limit OAF Sling
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics 12-
+3	Animal Handler (Herculoids) 11-
+3	Breakfall 12-
+3	Climbing 12-
+3	Concealment 12-
+2	AK:  Quasar 11-
+3	Riding (Herculoids) 12-
+3	Stealth 12-
+5	Survival 12-
+3	Tactics 12-
+3	Tracking 12-
+2	Transport Familiarity:  Small Spaceships
+2	Familiar with Missile Weapons
+2	Familiar with Common Melee Weapons
+6	+2 Levels with Buckler
+6	+2 Levels with Slings
+3	Contatct:  Space Ghost 11-
+
+100+	Disadvantages
+10	DNPC 11-:  Wife Tara, normal, useful skills
+10	Reputation 11-:  King of Amzot
+20	Protector of Quasar, total
+10	Protects Herculoids, uncommon, strong
+25	Hunted 14-:  Weird Invader of the Week, more powerful
+
+OCV: 5 (7-sling); DCV: 5 (8-buckler); ECV: 4; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 8/0; ED/rED: 8/0  
+
+Costs:	Char.:	55 	Disad.:	74
+	Powers:	+ 94	Base:	+ 75
+			Exp.:	+ 
+	Total:	= 149 	Total:	= 149
+
+Source:  "The Herculoids," Hanna-Barbera, 1967
+
+Background: 
+
+Zandor is "king" of the region of Amzot on the planet Quasar in much the same 
+way that Tarzan of the Apes is lord of the jungle.  He'd prefer to live a quiet
+bucolic life with wife Tara and son Dorno.  Unfortunately, Amzot is apparently 
+one of the more desirable pieces of real estate in the galaxy and is 
+continuously invaded both by creatures from the cosmos and by beings from 
+other regions of Quasar itself.  Like Tarzan, Zandor calls upon his animal 
+friends to help him repel the invaders, five bizarre monsters known as The 
+Herculoids.
+
+In combat Zandor snipes at enemies from cover while calling out instructions 
+to the Herculoids.  This isn't as cowardly as it sounds since he's frequently 
+up against either a platoon of space pirates or a giant space monster.  
+Occasionally he will direct a battle while riding Zok, the space dragon, 
+overhead.
+
+Powers and Abilities:
+
+Zandor is a crack shot with a sling and uses pieces of an unstable mineral 
+unique to Quasar as shot.  With a bag of these exploding rocks at his belt 
+he's effectively a human grenade launcher.  It doesn't have a Charges 
+limitation since he never seems to run out of ammunition.  If Zandor ever were 
+forced to use normal rocks, the sling would do the usual 1D6 RKA damage 
+instead.  A round buckler strapped to his left arm is capable of deflecting 
+energy weapons fire as well as bullets and blades.  Zandor can also hurl the 
+buckler like a discus, deliver a devastating punch with it, or catch the air 
+with its concave surface to slow his descent when falling or leaping.  He does 
+a lot of the latter, using a common species of elastic vine to hurl himself 
+into the air.  Despite his primitive lifestyle, Zandor is able to comprehend 
+and operate his opponents' sophisticated technology; he's flown "borrowed" 
+spaceships on more than one occasion.
+
+Disadvantages:
+
+Obviously Zandor's major motivation is to protect his beloved family and his 
+homeworld from the seemingly endless invaders that keep raiding Amzot.  
+Perhaps not surprisingly, he's also grown attached to the Herculoids and will 
+risk injury to himself to aid one of the creatures should it be injured during 
+a battle.
+
+Height:    cm (5' 10"), Weight:   kg (167 lbs), Sex:    Male, Race: Amzotian
+
+Appearance: 
+
+Zandor is a muscular Caucasian human with red, chin-length hair which is kept 
+out out of his eyes by a steel diadem.  He wears a blue loincloth with a belt 
+that supports his ammo bag and the holster for his sling, a collar of leather 
+or metal draped over his shoulders, wrist bands, and ankle boots.
+
+==========
+Hero System write-up by Kevin Scrivner

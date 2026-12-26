@@ -1,0 +1,80 @@
+Name: Captain Marvel (Billy Batson)
+
+Val	Char	Cost   
+175 	STR 	167+ 
+ 26 	DEX 	 38* 
+143 	CON 	213* 
+ 15 	BODY	  8* 
+ 10 	INT	  0 
+ 20 	EGO	 16* 
+ 20 	PRE	  8* 
+ 20 	COM	  4* 
+100 	PD	 52* 
+100 	ED	 57* 
+  8 	SPD	 35* 
+ 64 	REC	  0 
+286 	END 	  0 
+174 	STUN	  0 
+
+* - only in Hero ID.
++ - 1/2 END; only in hero ID.
+
+Characteristic Rolls: STR: 43-, DEX: 14-, CON: 38-, INT: 11-, EGO: 13-, PER: 11-
+Run: 6", Swim: 2", Jump: 35", Lift: 819200 ton
+
+Cost	Powers	END/Roll
+20 	20 PD/ED Damage Resistance 
+60 	1/2 P/E Damage Reduction 
+85 	30"x8 NC flight; 1/2 END, +1/4 
+
+ 4 	Instant Change; incantations, -1/4 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	PS: newspaper 
+ 3 	PS: radio 
+ 3 	PS: television 
+
+100+	Disadvantages
+15 	Secret ID: Billy Batson 
+20 	Psych: CVK 
+20 	Psych: Dumber than a box of rocks 
+15 	Psych: 10-yr old mentality (vc, mod) 
+ 5 	Poor 
+15 	DNPC: Uncle Dudley 
+10 	Hunted: Black Adam (AP, 8-) 
+10 	Hunted: Dr. Sivana (LP, 8-, NCI) 
+ 8 	Watched: Shazam (Mo Pow, 8-) 
+
+OCV: 9; DCV: 9; ECV: 7; Mental Def.: 0; Phases: 2, 3, 5, 6, 8, 9, 11, 12
+PD/rPD: 100/20; ED/rED: 100/20
+
+Costs:	Char.:	  598	Disad.:	  118
+	Powers:	+ 178  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 776	Total:	= 218
+
+Background: Billy Batson was granted his powers by the aged wizard Shazam. By
+speaking the wizard's name, Billy is transformed by a flash of lightning into 
+the world's mightiest mortal, the Big Red Cheese himself, Captain Marvel. In 
+secret ID Billy is at various times a newspaper, radio, or TV reporter in 
+Fawcett City. 
+
+Identifying Quote:
+"Holy Moley!" 
+
+Powers/Tactics:
+Captain Marvel has the wisdom of Solomon, the strength of Hercules, the might 
+of Achilles, the power of Zeus, the endurance of Atlas, and the speed of 
+Mercury. 
+
+Appearance:
+Cap is a well-built, handsome, dark-haired man. His costume is red with yellow
+boots, wrists, and belt, with a yellow lightning bolt on the chest. His cape 
+is white with yellow trim. 
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Tim Larson (spock@courtave.net);
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.
+

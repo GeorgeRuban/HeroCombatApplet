@@ -1,0 +1,61 @@
+Name: Matter Eater Lad (Tenzil Kem)
+
+Val	Char	Cost
+18 	STR	 8 
+18 	DEX 	24 
+18 	CON 	16 
+12 	BODY	 4 
+15 	INT	 5 
+13 	EGO	 6 
+18 	PRE	 8 
+14 	COM	 2 
+ 8 	PD	 4 
+ 8 	ED	 4 
+ 4 	SPD 	12 
+ 8 	REC	 - 
+36 	END	 - 
+30 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 7", Swim: 2", Jump: 4", Lift: 303 kg
+
+Cost	Powers	END/Roll
+20 	2d6 NND Does Body 0 End, No Rng 1/2 DCV (-1/4) 
+ 2 	+1" Running 
+ 2 	Life Support: Doesn't Need to Eat/Excrete/Sleep, Doesn't Eat Only (-1/2)
+	Needs matter (-1/2) 
+
+Cost	Skills, Talents, Perks	Roll
+ 2 	KS: Bismollian Politics 11- 
+ 3 	Conversation (Jokes) 13- 
+  
+83 	Flight Ring 
+ 4 	Telepathic Earplugs 
+11 	Transsuit 
+
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	93   	Disad.:	
+	Powers:	+ 127  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 220  	Total:	= 220
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+The defense to Tenzil's NND is to not be made from matter, or to have a 
+forcefield that keeps him out of mouth's reach, or to taste awful.
+
+Quote: "Hey, Mon-El, do you need some help?"
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

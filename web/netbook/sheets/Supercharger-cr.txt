@@ -1,0 +1,75 @@
+Name: Supercharger
+
+Val	Char	Cost
+20/40	STR	10
+20	DEX	30
+20	CON	20
+10	BODY	0
+10	INT	0
+11	EGO	2
+15	PRE	5
+10	COM	0
+8	PD	4
+8	ED	4
+5	SPD	20
+8	REC	0
+40	END	0
+40	STUN	10
+
+Characteristic Rolls: STR: 13/17-, DEX: 13-, CON: 13-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 8", Lift: 400kg/6400kg
+
+Cost	Powers	END/Roll
+15	Elemental Control: Electrical Control (15-pt reserve)
+a-52	9d6 Energy Blast: Shock Blast; Range: 335; Versus: ED; Explosion 
+	(Extended Area +0"/DC): +½	7
+b-45	4d6 RKA: Lightning Bolt; Range: 300	6
+c-45	8d6 Energy Blast: Taser Touch; Range: 300; Versus: ED; Damage 
+	Shield: +½	6
+d-22	Damage Reduction (Energy, 75% Resistant); Only Vs Electrical Attacks: 
+	Half, -1
+e-21	Force Field (12 PD/12 ED); Reduced END: Zero, +½	0
+f-15	2d6 Flash (Normal Sight); Range: 150; Explosion (Extended 
+	Area +0"/DC): +½	3
+g-15	END Reserve (150 END, 15 REC/turn)
+h-10	+20 STR; Doesn't Affect Figured: -½; Reduced END: Half, +¼	1
+
+Cost	Skills, Talents, Perks	Roll
+3	Electronics	11-
+3	Mechanics	11-
+3	Systems Operation	11-
+5	+1 level w/HTH Combat
+25	+5 level w/Ranged Combat
+
+100+	Disadvantages
+10	Didstain for Superbeings (Common, Moderate)
+20	Hunted: Opertaion Manhunter (8-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Hunted: Acolytes (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Vulnerability: Water Based Attacks (2× STUN); Attack: Uncommon, +5
+10	Vulnerability: Magnetic Attacks (2× STUN); Attack: Uncommon, +5
+199	Villain Bonus
+10	Vengeful (Uncommon, Strong)
+10	Wants to Save Humanity from Superbeings (Common, Moderate)
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/12; ED/rED: 20/12
+
+Costs:	Char.:	105	Disad.:	284
+	Powers:	+ 279	Base:	+ 100
+	Total:	= 384	Total:	= 384
+
+Background: All I really know is that he hates Superhumans. I altered his 
+powers to make him somewhat different than Shockwave, who I felt was very 
+similar. All I know is that he shoots electricity, everything else is all me.
+
+Height: 175cm (5'9"), Weight: 75kg (165 lbs), Sex: Male, Race: Altered Human
+
+Appearance: Blue costume with gold trim. Has short blonde hair.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

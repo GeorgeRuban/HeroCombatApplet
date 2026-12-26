@@ -1,0 +1,117 @@
+Name: Superman (Clark Kent)
+
+Val	Char	Cost
+125 	STR 	115 
+ 75 	DEX 	195 
+ 90 	CON 	160 
+ 45 	BODY 	 70 
+ 20 	INT	 10 
+ 25/88 	EGO	 30 
+ 75 	PRE	 65 
+ 16 	COM	  3 
+ 45 	PD	 20 
+ 37 	ED	 19 
+ 10 	SPD	 15 
+ 43 	REC	  0 
+200 	END	 10 
+160 	STUN	  7 
+
+Characteristic Rolls: STR: 34-, DEX: 24-, CON: 27-, INT: 13-, EGO: 14/27-, PER: 17-
+Run: 25", Swim: 13", Jump: 25", Lift: 800 kton
+
+Cost	Powers	END/Roll
+ 31 	1/2 END on STR (+1/4) 
+ 21 	Hardened PD/ED (+1/4) 
+ 51 	45 rPD/37 rED Damage Resistance, hardened (+1/4) 
+  
+210 	50" Flight, x256 NCM, 0 END (+1/2) 
+ 14 	14 pts. FTL (4xc) 
+ 30 	Total Life Support 
+ 43 	+19" Running (25" total), x2 NCM 
+ 18 	+13" Swimming (15" total), x2 NCM 
+ 42 	+63 EGO (88 total), not vs. mental powers (-2)   
+  5 	IR vision 
+  9 	Microscopic vision (x1000) 
+ 20 	N-ray Vision, not vs. lead 
+ 21 	+14 Telescopic vision 
+ 75 	Heat Vision: 15d6 EB 
+  3 	Ultrasonic Hearing 
+ 12 	+8 Telescopic Hearing 
+ 12 	+4 Perception 
+  8 	+4 Perception w/ hearing 
+ 24 	12 pts. Flash Defense: sight/hearing 
+ 10 	10 pts. Power Defense 
+ 20 	-10" Knockback Resistance 
+ 15 	-15 Lack of Weakness 
+  
+120 	180 pt. MP: Super Breath, no range (-1/2) 
+ u-13 	12d6 EB, area effect: 27" thin cone (+1), 1/2 END (+1/4), x2 KB 
+	(+3/4), does no damage (-11/4) 
+ u-24 	8d6, 8 DEF Entangle (ice), area effect: 27" thin cone (+1), 
+	1/2 END (+1/4)
+
+Cost	Skills, Talents, Perks	Roll
+ 30 	10 levels with flight 
+ 10 	Eidetic Memory 
+  
+  3 	Area knowledge: Metropolis, 13- 
+  3 	Area knowledge: Smallville, KS, 13- 
+  3 	Persuasion, 24- 
+  3 	KS: Krypton, 13- 
+  3 	KS: Kryptonian technology, 13- 
+  3 	PS: writer/journalist, 13- 
+  
+ 34 	Fortress of Solitude: 800 hex, 15 BODY, 30 Def base 
+  1 	Press Pass 
+  8 	Contact: Lois Lane, 17- 
+  8 	Contact: Perry White, 17- 
+  6 	Contact: Professor Emil Hamilton, 15- 
+  6 	Contact: Guardian/Cadmus Project, 15- 
+  1 	Contact: Gangbuster (Jose Delgado), 8- 
+  1 	Contact: Lex Luthor, only in civilian ID (-1/2), 8- 
+  6 	Contact: Justice League, 15- 
+  3 	Contact: Batman, 12- 
+  3 	Contact: Green Lantern, 12- 
+  3 	Contact: Wonder Woman, 12- 
+  1 	Contact: Supergirl, 8- 
+  1 	Contact: Superboy, 8- 
+  4 	Contact: White House, 13- 
+
+100+	Disadvantages
+  5 	DNPC: Lois Lane, wife, 8- 
+  5 	DNPC: Ma & Pa Kent, parents, 8- 
+  5 	DNPC: Perry White, editor, 8- 
+  5 	DNPC: Jimmy Olsen, buddy, 8- 
+  5 	DNPC: Ron Troupe, reporter, 8- 
+ 10 	DNPC: Lana Lang, old flame, 8- 
+ 15 	Floating DNPC, 11- 
+  5 	Hunted: Brainiac, 8- 
+ 10 	Hunted: Cyborg/Man of Tomorrow, 8- 
+  5 	Hunted: Darkseid, minor, 8- 
+  5 	Hunted: Doomsday, 8- 
+ 15 	Hunted: Lex Luthor, 14- 
+ 10 	Hunted: Mr. Mxyzptlk, non-lethal, 11- 
+ 15 	Secret ID 
+ 20 	Extreme reputation, 14- 
+ 20 	Psych: code vs. killing 
+ 20 	Psych: honorable 
+ 15 	Psych: in love w/ Lois Lane 
+ 25 	Susc: 3d6/segment from Kryptonite 
+125 	Susc: 11/2d6 Drain/ph: Kryptonite; affects all powers (+2), affects 
+	all physical characteristics (+2) 
+ 25 	Susc: 1d6 Suppress: magic; affects all powers (+2), affects all 
+	physical characteristics (+2) 
+
+OCV: 25; DCV: 25; ECV: 8; Mental Def.: 0; Phases: 2,3,4,5,6,8,9,10,11,12
+PD/rPD: 45/45; ED/rED: 37/37
+
+Costs:	Char.:	719   	Disad.:	265
+	Powers:	+ 995	Base:	+ 100
+			Exp.:	+ 1349
+	Total:	= 1714	Total:	= 
+
+Background: 
+------------------------------------------------------------------------------
+Write-up copyright © 1996 by Eric Langendorff (eric.langendorff@3do.com)
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.

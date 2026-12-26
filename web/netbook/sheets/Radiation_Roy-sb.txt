@@ -1,0 +1,54 @@
+Radiation Roy (Roy Travich)
+
+Val	Char	Cost
+18 	STR	 8 
+18 	DEX 	24 
+18 	CON 	16 
+12 	BODY	 4 
+13 	INT	 3 
+10 	EGO	 - 
+18 	PRE	 8 
+ 8 	COM 	-1 
+ 8 	PD	 4 
+ 8 	ED	 4 
+ 4 	SPD 	12 
+ 8 	REC	 - 
+36 	END	 - 
+30 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 4", Lift: 303kg
+
+Cost	Powers	END/Roll
+100 	Multipower: Paralysis Radiation, 125 Active, Not vs characters with 
+	non-focused Radiation Life Support (-1/4) 
+ 10-u 	5d6 Entangle, Transparent, vs Con instead of Str (+1/2), 0 End Cost 
+  7-u 	3d6 Entangle, Transparent, vs Con instead of Str (+1/2), 0 End Cost, 
+	AOE Cone, x4 Area (12") No Rng 
+  
+Cost	Skills, Talents, Perks	Roll
+  4 	+2 OCV w/5d6 Entangle 
+
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	82   	Disad.:	0
+	Powers:	+ 121  	Base:	+ 100
+			Exp.:	+ 103
+	Total:	= 203  	Total:	= 203
+
+Background: 
+
+Radiation Roy has a dependence: he must use his powers from time to time or 
+suffer pain as his radiation level builds up too high. Unfortunately, using 
+the present 'Dependence' disad I came up with a -5 pt Disad, ie it costs him 
+five points to have this problem. I guess it is better to just make it a 
+physical limitation.... 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

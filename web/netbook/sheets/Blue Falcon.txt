@@ -1,0 +1,158 @@
+Name:  Blue Falcon
+
+Val	Char    Cost
+18	STR	8
+17	DEX	21
+13	CON	6
+10	BODY    
+18	INT	8
+11	EGO	2
+15	PRE	5
+16	COM	3
+ 8	PD	4
+ 8	ED	5
+ 3	SPD	3
+ 7	REC	
+26	END	
+26	STUN    
+
+Characteristic Rolls: STR:   13-, DEX:  12 -, CON:   12-, INT:  13 -, EGO:  11 -, PER:  13 -
+Run: 10", Swim:  2", Jump:   3-1/2", Lift:  300 kg
+
+Cost    Powers  END/Roll
+
+20	4D6 Entangle, +1/2 adv Takes No Damage From Attack, -1 limit OAF Lariat/Bolo Gadget, -1 limit 4 Charges
+12	Armor 6PD/6ED, -1/2 limit OIF Costume
+10	Flash Defense (15 Points) vs. Hearing, -1/2 limit OIF Hard Ear Coverings on Costume
+15	Swinging 15"
+ 8	Running 4" (Total 10")
+
+Cost    Skills, Talents, Perks  Roll
+	Generic Martial Maneuvers
+4	Punch (Martial Strike), +2 DCV, STR + 2D6 Strike
+4	Block (Martial Block), +2 OCV, +2 DCV, Block, Abort
+5	Kick (Offensive Strike), -2 OCV, +1 DCV, STR + 4D6 Strike
+4	Dodge (Martial Dodge), +5 DCV, Dodge, affects all attacks, Abort
+3	Throw (Martial Throw), +1 DCV, STR + velocity/5 Strike; Target Falls
+
+3	Acrobatics 12-
+3	Breakfall 12-
+3	Bureaucratics 12-
+3	Climbing 12-
+3	Combat Piloting:  Falconcar 12-
+3	Computer Programing 13-
+3	Concealment 13-
+3	Conversation 12-
+3	Criminology 13-
+3	Electronics 13-
+2	Forgery 13-:  Art Objects
+3	High Society 12-
+3	Inventor 13-
+3	Mechanics 13-
+3	Scholar
+2	KS:  Fine Arts 12-
+2	KS:  Art History 12-
+2	KS:  Art Fraud 12-
+2	KS:  Art Methods and Materials 12-
+1	KS:  The Fine Arts Community 11-
+3	Scientist
+2	SS:  Aircraft Engineering 12-
+2	SS:  Artificial Intelligence 12-
+2	SS:  Robotics 12-
+3	Shadowing 13-
+3	Security Systems 13-
+3	Stealth 12-
+3	Systems Operation 13-
+3	Trading 12-
+5	+1 with Hand to Hand Combat
+10   	Perk:  Wealthy
+20   	Perk:  Follower, 100-point Base, Dynomutt
+24   	Perk:  120-point Vehicle, the Falconcar
+
+150+    Disadvantages
+25	Psychological Limitation:  Won't Give Up On Dynomutt, very common, total
+15	Psychological Limitation:  Wants To Be Taken Seriously As A Superhero, 
+	common, strong
+15	Psychological Limitation:  Stuffed Shirt, common, strong
+15	Secret ID:  Radley Crown, millionaire art dealer
+10	Reputation 11-:  World's Unluckiest/Most Durable Superhero
+10	Professional Rivalry with Batman; Rival is Significantly More Powerful, 
+	Unaware of Rivalry
+20	Hunted 11-:  Disrespectful Villain of the Week, more powerful
+10	Watched 11-:  The Police, more powerful
+20	Normal Characteristics Maximums
+
+OCV: 6 (7 in HTH Combat); DCV: 6; ECV: 4; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 8/6; ED/rED: 8/6  
+
+Costs:  Char.:  65	Disad.:  140
+	Powers: + 221	Base:   + 150
+			Exp.:   + 
+	Total:  =	Total:  = 286
+
+Source:  "The Scooby Doo/Dynomutt Hour," Hanna-Barbera, 1976
+
+Identifying Quote:  "Not now, Dog Wonder!  Noooo!"
+
+Background: 
+
+Blue Falcon's checkered history is a case study in the perils of not sticking 
+with what one knows.  Art dealer Radley Crown's first foray into crime-fighting
+occurred when a potential buyer questioned the authenticity of a painting he had
+on consignment.  Using devices of his own design (patent pending), Crown was 
+able to determine that the painting was indeed a forgery.  Police succeeded in 
+apprehending the culprit before he could flee the city.  Next, Crown was called
+in by a museum's insurance company when a priceless Mesoamerican vase apparently
+vanished from its display case and then reappeared a few minutes later.  Crown 
+discovered that the vase was genuine but that a number of the museum's other 
+pottery exhibits had been replaced with look-alikes.  Had he been content with 
+these triumphs, Crown could have enjoyed a long, successful career as a 
+consultant in art fraud cases.
+
+Instead, Crown decided that he should use his wealth and technical skills to 
+become a superhero.  He built a small arsenal of non-lethal weapons, designed 
+a sleek hovercraft he called the Falconcar, and donned an impressive hawk-themed
+blue costume.  With his gizmos and athletic build, the Blue Falcon could have 
+perhaps become a moderately successful minor hero.  Unfortunately, he decided 
+that he needed a sidekick.  Even more unfortunately, he decided to build that 
+sidekick -- a talking robotic dog.
+
+The rest, as they say, is history.  Blue Falcon spends much of his time escaping
+from deathtraps triggered by his partner, Dynomutt.  Fortunately, association 
+with Dynomutt is as disasterous for the crooks as it is for Blue Falcon.  He 
+usually manages to win, if only by a technicality.
+
+Powers and Abilities:
+
+Blue Falcon's abilities are pretty much what you'd expect from a Batman rip-off.
+He's a martial artist and inventor, has some detective skills, and packs a few 
+odd gadgets such as a set of magnetic bolos to entangle crooks with.  The 
+Falconcar is appropriately fast and spiffy.  Crown is also knowledgeable about
+art, art history and techniques, and art forgery.
+
+Disadvantages:
+
+Radley Crown's greatest weakness is the pride that prevents his from scrapping 
+or at least reprograming Dynomutt.  He's also disgustingly grim in his hero 
+persona; constant humiliation at the paws of his sidekick has caused him to 
+try too hard to seek recognition as a "serious" hero.  Blue Falcon has been 
+successful enough that criminals sometimes seek to put him out of the way 
+before they attempt their big heist.  He's been unsuccessful enough (and 
+Dynomutt has caused property damage enough) that the police keep a wary eye
+on his activities.
+
+Height:  cm (6' 3"), Weight:   kg (209 lbs), Sex: Male, Race: Caucasian
+
+Appearance: 
+
+Radley Crown is a tall, muscular man who looks vaguely like Roger Moore and 
+projects a similar sense of roguish charm.  He wears Armani suits in public and 
+a smoking jacket and ascot in private.  As Blue Falcon, he wears a blue, caped 
+costume with a red letter "F" on the chest, a yellow belt, and yellow gloves 
+and boots shaped like talons.  His cowl looks like a distorted falcon head, 
+with red "eyes" acting as ear protectors and the yellow beak covering his 
+forehead and chin.  Presumably, this is enough to conceal his identity.  It 
+certainly conceals his personality; Crown loses his charm and sense of humor 
+while in costume.
+=======
+Hero System write-up by Kevin Scrivner

@@ -1,0 +1,54 @@
+Name: Medusa (Medusalith Amaquelin)
+
+Val	Char	Cost
+23	STR	13
+23	DEX	39
+23	CON	26
+13	BODY	6
+18	INT	8
+10	EGO	0
+20	PRE	10
+28	COM	9
+15	PD	10
+15	ED	10
+5	SPD	17
+10	REC	0
+46	END	0
+37	STUN	0
+
+Characteristic Rolls: STR: 14-, DEX: 14-, CON: 14-, INT: 13-, EGO: 11-, PER: 13-
+Run: 7", Swim: 2", Jump: 5", Lift: 606.5 kg
+
+Cost	Powers	END/Roll
+10	2" Stretching
+5	5" Swinging
+2	+1" Running
+5	Extra Limbs
+11	+15 Str, Only for Holding/Lifting (-1/2), Doesn't Add to Fig (-1/2), 0 End
+9	+15 Str, Only for Holding (-1), Doesn't Add to Fig (-1/2), 0 End
+36	Multipower
+3u	+8d6 Hand Attack, 0 End "Hair Whip"
+2u	Missile Deflection, Thown & Projectiles, +5 to Roll
+2u	10 Str TK, AOE hex, 0 End, 0 Rng
+
+Cost	Skills, Talents, Perks	Roll	
+24	3 Combat levels
+10	+5 OCV w/Grab
+3	Lang: French
+2	KS: Inhuman Sign Language 11-
+
+100+	Disadvantages	
+20	2xEffect Pollution, Poison based attacks (Uncommon)
+15	Physical Lim: Will sicken and die when exposed to pollution over a long period of time.
+
+OCV: 8; DCV: 8; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD:   /  ; ED/rED:   /  
+
+Costs:	Char.:	148   	Disad.:	35
+	Powers:	+ 124  	Base:	+ 100
+	Total:	= 272  	Total:	= 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

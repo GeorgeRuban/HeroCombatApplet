@@ -1,0 +1,77 @@
+Name: Green Arrow (Oliver Queen)
+
+Val	Char	Cost	
+20	STR	10
+26	DEX	48
+18	CON	16
+13	BODY	6
+23	INT	13
+17	EGO	14
+23	PRE	13
+16	COM	3
+8	PD	4
+8	ED	4
+5	SPD	14
+8	REC	-
+36	END	-
+32	STUN	-
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 14-, EGO: 12-, PER: 14-
+Run: 7", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+36	Multipower: 90 active points, OIF, 4charges/slot
+ 4-u	12d6 Explosive Eb "Explosive Arrow"
+ 3-u	3d6+1 AP RKA vs Pd No KB "Normal Arrowhead"
+ 3-u	4d6 Penetrating RKA vs Pd No KB "Drill Arrow"
+ 2-u	45 Str AOE Radius TK, Only vs Metal (-1) Only Towards Center (-1/4) "Magnetic Arrow"
+ 3-u	9d6 Entangle, Only 1 Body (-1/2) "Bolo Arrow"
+ 4-u	9d6 Flash "Flare Arrow"
+ 4-u	6d6 Entangle AOE hex "Net Arrow"
+ 4-u	15d6 Dispel AOE Radius (5") "Fire Extinguisher Arrow"
+ 4-u	3 1/2d6 Entangle Sticky AOE Radius (3") "Glue Arrow"
+ 4-u	6d6 NND AOE radius (3" R), def=5pt Life support "Tear Gas Arrow"
+ 4-u	Darkness vs Sight Group, 5" Radius, Uncontrolled, ! 2ch/1turn ea "Smoke Arrow"
+	
+ 2	+1" running
+
+Cost	Skills, Talents, Perks	Roll
+	Martial Arts (generic)
+ 5	Defensive Strike +1 OCV +3 DCV Strike, 8d6
+ 5	Offensive Strike -2 +1 Strike, 12d6
+ 4	Block +2 +2 Block, Abort
+ 4	Dodge - +5 Abort
+ 3	Martial Grab -1 -1 +10 Str to Hold
+16	4 Martial Damage Classes
+	
+20	2 Overall levels
+20	4 levels w/Multipower
+	
+ 6	Breakfall, Stealth 14-
+15	Criminology, Forensic Med, Concealment, Deduction, Paramedics 12-
+ 5	Weaponsmith: Bows & Arrows 12-
+
+100+	Disadvantages
+20	Overconfident
+20	Psych: Brash Blowhard (he's bought this down recently)
+ 5	Love: Dinah Drake (???)
+
+OCV: 9; DCV: 9; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	145  	Disad.:	45
+	Powers:	+ 180  	Base:	+ 100
+			Exp.:	+ 180
+	Total:	= 325  	Total:	= 325
+
+Oliver's quiver of arrows is OIF, but the bow is OAF. If his bow is taken away 
+he can still throw arrows by hand (-1 OCV/1", max range 5").
+
+The smoke arrows have the same charge limitation as the rest of the multipower 
+(-1), but it is 2 charges of 1 turn duration each rather than four arrows. 
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

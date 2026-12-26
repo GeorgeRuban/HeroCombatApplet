@@ -1,0 +1,63 @@
+Name: Sandman (William Baker/Sylvester Mann)
+
+Val	Char	Cost	
+85	STR	75
+17	DEX	21
+43	CON	66
+20	BODY	20
+10	INT	0
+10	EGO	0
+23	PRE	13
+8	COM	-1
+15	PD	-2
+15	ED	6
+4	SPD	13
+26	REC	0
+86	END	0
+85	STUN	0
+
+Characteristic Rolls: STR: 26-, DEX: 12-, CON: 16-, INT: 11-, EGO: 11-, PER: 11-
+Run: 7", Swim: 2", Jump: 16", Lift: 3200 ton
+
+Cost	Powers	END/Roll
+15	15/15 Resistant Pd/Ed
+10	1 Level Density Increase, Persistant (not added in)
+30	Full Life Support
+13	2 Body Regen: Only is Sand Available (-1/2)
+120	3/4 Damage Reduction
+32	+24 Recovery, Only is Sand Available (-1/2)
+22	1/2 End on 90 Str [4]
+100	Multipower
+7u	8d6 Entangle, No Rng, 1/2 End [4]
+10u	16d6 Energy Blast vs Pd, 1/2 End [4]
+5u	Desolid, 0 End Persistant, Can't reform if dispersed (-1/4) Can't pass airtight barriers (-1/4)
+	
+15	3" Stretching
+2	+1" Running
+
+Cost	Skills, Talents, Perks	Roll
+15	3 OCV levels
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 15/15; ED/rED: 15/15  
+
+Costs:	Char.:	211	Disad.:	
+	Powers:	+ 396	Base:	+ 100
+	Total:	= 607	Total:	= 
+
+
+Notes:
+Sandman goes desolid by turning into a mass of sand. He is still vulnerable to 
+things that would affect sand (Disintegration, Extreme Heat) and can be knocked 
+back but not hurt by most attacks. If a substantial portion of his mass (more 
+than 10%) is isolated from the rest of him (put in an airtight container) he 
+cannot reform. If he is hit by an attack that would be large enough to do body 
+to him (19 or more body) he cannot reform on his next phase. Thus it is 
+possible to keep him desolid by continually pounding sand. 
+
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

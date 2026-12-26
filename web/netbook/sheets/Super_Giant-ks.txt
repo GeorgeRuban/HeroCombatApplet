@@ -1,0 +1,189 @@
+Name:  Super Giant aka Starman
+
+Val	Char    Cost
+30	STR	20
+26	DEX	48
+28	CON	36
+15	BODY    10
+15	INT	 5
+11	EGO	 2
+20	PRE	10
+14	COM	 2
+30	PD	24
+30	ED	24
+ 6	SPD	24
+12	REC	
+56	 END	
+44	STUN    
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 15-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim:  2", Jump: 6", Lift: 1600 kg
+
+Cost    Powers  END/Roll
+
+"Android Body"
+30	Damage Resistance 30 PD/30 ED
+30	Full Life Support
+10	"Gravitic Attraction," Clinging
+ 5	"Holographic Circuit," Instant Change (into "Starman" uniform)
+
+"The Globemeter"
+21	Universal Translator 15-, -1/4 limit Inobvious, Inaccessible Focus
+20	Sense Radiation, Discriminatory, At Range, 360-Degrees, -1/4 limit 
+	Inobvious, Inaccessible Focus
+20	Flight 10", x2 Noncombat Velocity, -1/4 limit Inobvious, Inaccessible 
+	Focus
+
+Cost    Skills, Talents, Perks  Roll
+
+	Jiu-Jitsu Maneuvers
+3	Slam (Martial Throw), +1 DCV, STR + v/5; opponent falls
+3	Sacrifice Throw, +2 OCV, +1 DCV, STR; you fall, opponent falls
+3	Disarm (Martial Disarm), -1 OCV, +1 DCV, Disarm, + 10 STR to Roll
+4	Escape (Martial Escape), + 15 STR vs. Grabs
+
+	Karate Maneuvers
+4	Dodge (Martial Dodge), +5 DCV, Dodge, Affects all attacks, Abort
+4	Punch (Martial Strike), +2 DCV, STR+2D6, Strike
+5	Kick (Offensive Strike), -2 OCV, +1 DCV, STR+4D6, Strike
+4	Block (Martial Block), +2 OCV, +2 DCV, Block, Abort
+
+3	Acrobatics 14-
+3	Breakfall 14-
+3	Eavesdropping 12-
+3	Combat Piloting:  Rocketship 14-
+3	Concealment 12-
+3	Conversation13-
+2	KS:  Galactic Culture 11-
+2	KS:  Space Villains 11-
+0	Language:  Emeraldian, native
+4	Language:  Japanese, idiomatic
+2	Language:  English, fluent
+3	Navigation 12-
+3	Stealth 14-
+3	Survival:  Outer Space 11-
+3	Systems Operation 12-
+2	Familiar with Energy Weapons
+2	Familiar with Rocketship-Mounted Weapons
+10	+2 Levels with Hand-to-Hand Combat
+3	Talent:  Combat Sense 12-
+5	Talent:  Defensive Maneuver
+
+100+    Disadvantages
+ 20	Honorable, total
+ 15	Always Obeys Orders of Superiors, very common, moderate
+ 15	Protects Innocents, common, strong
+ 20	Hunted 11-:  Evil Invader of the Week, more powerful
+ 20	Hunted 11-:  The Yakuza, as powerful, noncombat influence
+ 12	Watched 11-:  Various National Intelligence Agencies, more powerful, 
+	noncombat influence
+ 15	DNPC 8-:  Helpful Child (varies per adventure), incompetent
+ 10	Reputation 11-:  Defender of Earth
+ 10	Professional Rivalry:  Superman, rival in superior position
+ 10	Accidental Change To True Form 11- When Takes BODY, Recover 8-, 
+	uncommon circumstances
+  5	Distinctive Features:  Bushy Brows, Words Don't Match Mouth Movements 
+	(Badly Dubbed), easily concealable
+177	Badly Dubbed Bonus
+
+OCV: 9 (11 w/HTH); DCV: 9; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 30/30; ED/rED: 30/30  
+
+Costs:  Char.:  205	Disad.:  152
+	Powers: + 224	Base:   + 100
+			Exp.:   + 177
+	Total:  = 429	Total:  = 429
+
+Source:  "Super Giant," Shin Toho, 1956-1959, nine-chapter television serial.  
+It was released in the United States in 1964 as four feature films: "Atomic 
+Rulers of the World," "Invaders From Space," Attack From Space," and "Evil 
+Brain From Outer Space."
+
+Background: 
+
+The interstellar community became alarmed when Earth's barbaric inhabitants 
+developed rocketry and atomic weaponry within the same decade.  A vision of 
+humans rampaging across the galaxy armed with weapons of mass destruction 
+caused the High Council of the Emerald Planet to dispatch an investigator at 
+once.  Super Giant's mission was to determine the progress of the various 
+tribal groups' atomic weapons programs and to encourage mankind to cease 
+nuclear testing.  He arrived in Japan to discover that the militaristic 
+Sapphirians had also sent spies to Earth as a prelude to invasion.  The 
+Sapphire Planet's navy managed to bomb the Tower of London and the Empire 
+State Building before Super Giant defeated the fleet.  The people called the 
+creature who had saved them "Starman."
+
+Almost immediately, however, a homegrown threat appeared.  American gangsters 
+constructed an atomic bomb out of stolen radioactive material and plotted to 
+hold Japan for ransom.  Super Giant tracked them down before they could level 
+Tokyo.  Next, the amphibious Caprians decided to protect themselves from 
+potential radioactive contamination from Earth by introducing a plague that 
+would wipe out all human life.  Super Giant foiled that plot by capturing the 
+salamander men's chief scientist/magician.  Since the situation on Earth 
+appeared to be stabilized, Super Giant returned to his home.
+
+Bad timing.  The dying dictator of the robotic Ziman empire, an evil genuis 
+known as Balazar, instructed his brain to be transferred to a device that 
+would keep it alive.  He decided that Earth -- with its population of warlike, 
+easily manipulated primitives -- would be an inconspicuous place from which to 
+regroup and launch his conquest of the galaxy.  Getting wind of his plans, the 
+High Council again sent Super Giant to Earth.  By the time he arrived, however,
+Balazar's brain had already infiltrated and gained telepathic control of the 
+Japanese mafia.  Augmenting his gunmen with hideous alien mutants, Balazar 
+began a reign of terror that ended only when Super Giant slew the monsters and 
+shut off the disembodied mastermind's life support.
+
+Powers and Abilities:
+
+An alien "man of steel" (or whatever alloy serves that function on the Emerald 
+Planet), Super Giant is impervious to harm from most physical and energy 
+attacks as well as from any environment he might encounter while traveling in 
+outer space.  The holographic circuit that enables him to pass for human also 
+enables him to assume his "Starman" guise instantly.  His minor control of 
+gravitic fields enables him to cling to surfaces so that he can walk normally 
+on the exterior of rocketships hurtling through the void.  In addition, the 
+High Council has entrusted him with the Globemeter, an unobtrusive device that 
+enables Super Giant to understand all Earth languages, to fly, and to sense and
+analyze all types of radiation.
+
+Super Giant is much stronger than a human being, although he's not as powerful 
+as that other extraterrestrial Man of Steel.  He makes up the difference with 
+his mastery of an odd martial art that looks like a mixture of Jiu-jitsu and 
+Karate.  He's fully capable of tackling 20 opponents at a time -- a good thing 
+since the cosmic mutant scum he's up against usually travel in swarms.  It 
+also helps that they line up single file to attack him.
+
+DIsadvantages:
+
+Quite the dutiful hero, Super Giant never takes advantage of an opponent, 
+always obeys his superiors, and protects innocent bystanders.  Those 
+bystanders often include small children eager to assist their idol.  Super 
+Giant's adult foes are less appreciative.  In addition to the would-be 
+invaders he continually thwarts, the android is sought by the Japanese 
+mafia -- which is still aching from from his battle with Balazar.  The United 
+States and the Soviet Union aren't thrilled by Super Giant's anti-nuclear 
+agenda and are trying to gather as much information about his activities as 
+possible.  The Japanese Secret Service, under pressure from the U.S., does its 
+own share of spying on him.  Also, in the unlikely event that he becomes 
+injured, there is a chance for Super Giant to revert to his true Emeraldian 
+form, an occurrence sure to startle the youngsters who admire him.
+
+Height: cm (5' 3"), Weight: kg (140 lbs), Sex: Male, Race: Emeraldian Construct
+
+Appearance: 
+
+Super Giant's true visage is moot since he simulates human form for the 
+duration of his mission on Earth.  He appears to be a muscular, clean-shaven 
+Japanese man with bushy eyebrows in his early thirties.  He wears a business 
+suit while investigating mutant incursions.  When he springs into action as 
+"Starman," he dons a white leotard that includes a wing-like cape beneath his 
+arms.  A white hood covers his head but leaves his face exposed.  It has either
+a rounded clear plastic fin or an antenna on the top.  A narrow black belt with
+a disc-shaped buckle circles his waist.  Although movie posters show him 
+brandishing a brace of ray guns, he typically defeats the bad guys with flashy 
+fisticuffs.
+
+==========
+Hero System write-up by Kevin Scrivner. Information on Super Giant was culled 
+from several web sites, most notably from 
+http://www.sixtiescity.velnet.com/SciFilm/SuperG.htm.

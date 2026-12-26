@@ -1,0 +1,100 @@
+Name: Mr. Fantastic (Reed Richards)
+
+Val	Char	Cost
+15 	STR	 5 
+14 	DEX 	12 
+23 	CON 	26 
+25 	BODY 	30 
+28 	INT 	18 
+18 	EGO 	16 
+18 	PRE	 8 
+12 	COM	 1 
+30 	PD 	27 
+15 	ED 	10 
+ 4 	SPD 	16 
+ 8 	REC	 - 
+46 	END	 - 
+45 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 14-, INT: 15-, EGO: 13-, PER: 15-
+Run: 21", Swim: 3", Jump: 5", Lift: 200kg
+
+Cost	Powers	END/Roll
+20 	40pt Elemental Control: Elastic Body 
+ a-153 	20" Stretching, x16 non-combat 0 End, x2 non-combat x10 End [5] 
+ b-40 	3/4 Physical Damage Reduction 
+ c-10 	Desolid, Only for getting though non-airtight barriers (+1) 
+ d-13 	+40 Str, only for holding, throwing & catching (+1/2) 
+ e-20 	+8 levels w/grab OCV 
+ f-47 	Missile Reflection, Self & Adjacent hexes, towards any target 
+  
+10 	Multipower 
+ 1 	10" Gliding 
+21 	+15" Running=21" 
+  
+15 	20pd/10ed resistant 
+20 	+5d6 Hand Attack 
+ 5 	Extra Limbs (can use body to carry things) 
+20 	Shapeshift - Any shape, can't change texture/color (+1/2) 
+
+ 6 	3/3 Armor OIF 
+   
+Cost	Skills, Talents, Perks	Roll
+ 3	Computer Programming, 15-
+ 3	Criminology, 15- 
+ 3	Deduction, 15- 
+ 3	Forensic Medicine, 15- 
+ 3	Inventor, 15- 
+ 3	Paramedic, 15- 
+ 3	Security Systems, 15- 
+ 3 	Climbing, 12- 
+ 3	Contortionist, 12- 
+ 3	Lockpicking, 12- 
+ 3 	Disguise, 11- 
+ 3 	Electronics, 11- 
+ 3	Mechanics,  1- 
+ 3	Weaponsmith, 11- 
+ 3 	Scientist 
+ 1	SS: Astrophysics, 11- 
+ 1	SS: Biophysics, 11- 
+ 1	SS: Chemistry, 11- 
+ 1	SS: Exobiology, 11- 
+ 1	SS: Mathematics, 11- 
+ 1	SS: Metallurgy, 11- 
+ 1	SS: High Energy Physics, 11- 
+ 1	SS: Aeronautics, 11- 
+ 1	SS: Subatomic Physics, 11- 
+ 1	SS: Robotics, 11- 
+ 1	SS: Computer Design, 11- 
+ 1	SS: Dimensional Physics, 11- 
+20 	+4 w/Int Skills 
+30 	+6 w/Sciences 
+20 	2 Overall levels 
+
+100+	Disadvantages
+15 	Hunted, AP, 11- (Dr Doom) 
+15 	Psych: Comes up with really dangerous inventions all the time 
+20 	Psych: CVK (wouldn't even kill Galactus) 
+10 	Public ID 
+ 5 	Love: Susan Storm/Invisible Woman 
+
+OCV: 5; DCV: 5; ECV: 6; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 30/20; ED/rED: 15/10
+
+Costs:	Char.:	  169 	Disad.:	   65
+	Powers:	+ 528  	Base:	+ 100
+			Exp.:	+ 532
+	Total:	= 697  	Total:	= 697
+
+Background: 
+
+Here's an example of an EC with a lot of bad things in it (Strength, Levels, 
+Damage Reduction) but the conception, and general inefficiency of the 
+character justifies it, IMHO.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.
+

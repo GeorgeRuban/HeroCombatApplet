@@ -1,0 +1,96 @@
+Name: Bravado
+
+Val	Char	Cost
+55	STR	45
+18	DEX	24
+20	CON	20
+15	BODY    10
+13	INT	 3
+18	EGO	16
+18	PRE	 8
+18	COM	 4
+10	PD	-1
+ 8	ED	 4
+ 4	SPD	12
+15	REC	 0
+40	END	 0
+53	STUN	 0
+
+Characteristic Rolls: STR: 20-, DEX: 13-, CON: 13-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 11", Lift: 50 ton
+
+Cost	Powers	END/Roll
+15	5/5 Armor	
+ 6	Life Support,immune to disease,immune to aging	
+ 5	9 Mental Defense	
+ 5	5 Power Defense	
+ 4	1 BODY Regen,recovery rate: per day	
+42	VPP (30),Concentrate(-1/4)	
+
+Cost	Skills, Talents, Perks	Roll
+ 4	KS: Norse magic. 13-,(INT based)	
+ 3	KS: Norse myths. 12-,(INT based)	
+ 2	Lang: Old Norse,fluent conversation	
+ 8	1 Levels,all combat	
+ 3	Martial Grab	
+ 5	Off Strike	
+ 3	Persuasion 13-	
+
+100+	Disadvantages
+ 5	Distinctive,"Norse god perfection.",easily concealable,minor
+10	Enraged,"If trapped.",uncommon,occur 14-,recover 11-
+10	Hunted,"By various enemies.",as powerful,harsh,appear 8-
+10	Psych Lim,"Strong headed.",common,moderate
+10	Psych Lim,"Protective of innocents.",common,moderate
+15	Psych Lim,"Wants to prove himself "worthy".",common,strong
+20	Psych Lim,"Code vs. killing.",common,total
+10	Public ID,"Balder Blake"
+ 5	Rep,"Son of the thunder god.",occur 8-
+10	Rivalry,"with Crusader.",professional,in superior position
+10	Unluck,2D6
+10	Vuln,"to dark magic.",uncommon,x2 effect
+
+OCV: 6; DCV: 6; ECV: 6; Mental Def.: 9; Phases: 3, 6, 9, 12
+PD/rPD: 15/5; ED/rED: 13/5 
+
+Costs:	Char.:	145   	Disad.:	125
+	Powers:	+ 105  	Base:	+ 100
+			Exp.:	+ 25
+	Total:	= 250  	Total:	= 250
+
+Real name: Balder Blake
+Other known aliases: None
+Occupation: Hero and adventurer.
+Current group affiliation: Avengers.
+Past group affiliations: None.
+Major enemies:
+First appearance: What If II #114
+Origin: What If II #114.
+Description: Balder is a strong jawed, good looking 18 year old man with
+blonde hair.
+
+Explanation of the conversion:
+
+History: After the Beyonder died the heroes and villains he had brought to
+Battleworld were stranded there. A few years later Thor and the
+Enchantress had a son, and named him Balder Blake. The Enchantress
+eventually left Thor for Doctor Doom, fathering him a son named Vincent.
+Balder and Vincent grew up as rivals. Their mother taught them both
+Asgardian magic, but Balder wasn't as proficient in it as Vincent was.
+Since Balder was a full god and not half, he has physically more powerful,
+which Vincent resented. Balder's greatest wish was to one day lift the
+hammer of his father, but despite all his attempts he always failed, even
+on his 18th birthday. Luckily his friends, also children of heroes,
+consoled him. When he learned Vincent was going to try to take over the
+world, Balder joined up with his friends in forming a new Avengers group
+to defeat him. Lead by Crusader III, Balder joined Firefly, Torrent and
+Mustang.
+
+Powers: Bravado is an full blooded Asgardian god with all the benefits of
+that heritage. He is stronge enough to lift 50 tons, is resistant to harm
+and disease, does not age and heals quickly. He knows a great deal of
+Asgardian magic from his mother.
+
+		Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+		   Last Updated - February, 2001

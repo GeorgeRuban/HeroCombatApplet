@@ -1,0 +1,99 @@
+Name: Kodachi
+
+Val	Char	Cost
+13	STR	3
+39	DEX	87
+14	CON	8
+11	BODY	2
+17	INT	7
+19	EGO	18
+20/40	PRE	10
+25	COM	7
+6	PD	3
+6	ED	3
+5	SPD	1
+6	REC	0
+40	END	6
+30	STUN	5
+
+Characteristic Rolls: STR: 12-, DEX: 17-, CON: 12-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 151½kg
+
+Cost	Powers	END/Roll
+13	+20 PRE; Only to inspire fear: -½
+21	5d6 Energy Blast; Range: 185; Versus: PD; Autofire: 5 shots, ½; OIF - 
+	martial gymnastics pins: -½; Reduced by Range: -¼	4
+7	Hand-to-Hand Attack (5d6, Total 7½d6); Range: 0; OAF - martial 
+	gymnastics ball: -1	1
+17	6d6 Entangle (DEF 6); Range: 300; OAF - Ribbon: -1; Charges: 1, -1¼; 
+	Recoverable Charges: -2 lev; Reduced range (4"): Slightly, -¼	0
+27	4d6 Energy Blast; Range: 0; Versus: ED; No Normal Defense (Life 
+	Support, self contained breathing or immune to poison): +1; No 
+	Range: -½	4
+
+Cost	Skills, Talents, Perks	Roll
+19	Aikido
+(3)	Throw (OCV +0, DCV +1, 2½d6+v/5)
+(3)	Hold (OCV -1, DCV -1, STR 23)
+(5)	Strike (OCV +1, DCV +3, 2½d6)
+(4)	Dodge (OCV --, DCV +5)
+(4)	Escape (OCV +0, DCV +0, STR 28)
+25	Karate
+(4)	Punch (OCV +0, DCV +2, 4½d6)
+(5)	Kick (OCV -2, DCV +1, 6½d6)
+(4)	Block (OCV +2, DCV +2)
+(4)	Chop (OCV -2, DCV +0, 1d6+1 HKA)
+(4)	Disarm (OCV -1, DCV +1)
+(4)	Escape (OCV --, DCV +5)
+11	Acrobatics	21-
+7	Breakfall	19-
+6	Knowledge Skill: Poisons	15-
+2	Knowledge Skill: Cooking	11-
+2	Weapon Familiarity: Blunt Weapons
+15	Money (Filthy Rich)
+20	Follower: Sasuke (1, 100 pts, 0 Disad.); Number: 1, +0
+1	Contact: Kuno; Usefulness: Normal, +0	8-
+1	Area Knowledge: Nerima	8-
+4	Professional Skill: acrobat	18-
+
+100+	Disadvantages
+15	Merciless (Common, Strong)
+15	Vengeful (Common, Strong)
+10	Overconfidence (Common, Moderate)
+5	Obsessed with Ranma (Uncommon, Moderate)
+5	Rivalry with Akane Tendo; Situation: Professional, 5; Position: Equal, 
+	+0; Rival: NPC, +0
+5	Rivalry with Shampoo; Situation: Professional, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+5	Rivalry with Ukyou; Situation: Professional, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+10	Reputation (8-, Extreme)
+5	Distinctive Features: Black Rose; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+5	Watched by Kunou (8-); Capabilities: Less Powerful, 5; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+	Watching: ×½; Punishment: Harsh, 0
+177	Psycho Sister bonus
+
+OCV: 13; DCV: 13; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 6/0; ED/rED: 6/0
+
+Costs:	Char.:	160	Disad.:	257
+	Powers:	+ 197	Base:	+ 100
+	Total:	= 357	Total:	= 357
+
+Background: Kodachi is Kunou's sister, and a master of martial gymnastics. In 
+many ways, she is the complete opposite of Kunou.  Kunou is noble (even if he's
+also overbearing and pompous), but Kodachi is willing to resort to any means in
+order to win.  (She's been known to attack her competitors before the 
+tournament, putting them out of commission, and to use poison.)  Kunou is 
+fairly benevolent (so long as you're not on his bad side), Kodachi is outright 
+dangerous.  Kunou will bluster, threaten, and spout bad poetry; Kodachi will 
+press right on into the attack, possibly topping for a chilling maniacal cackle.
+
+Powers/Tactics:  She's not really much of a fighter, but her speed and dodging 
+ability can keep her out of harm's way, and her underhanded tricks often give 
+her that extra edge.
+
+==============================================================
+Hero System writeup by by Sarah Himmel (sd@irony.resnet.upenn.edu)

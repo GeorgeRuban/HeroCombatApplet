@@ -1,0 +1,90 @@
+Name:  Fah Lo Suee
+
+Val	Char    Cost
+10	STR	
+14	DEX	12
+12	CON	 4
+10	BODY    
+15	INT	 5
+14	EGO	 8
+18	PRE	 8
+18	COM	 4
+ 4	PD	 2
+ 3	ED	 1
+ 3	SPD	 6
+ 4	REC	
+24	END	
+21	STUN    
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 11-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100 kg
+
+Cost    Powers  END/Roll
+
+Cost    Skills, Talents, Perks  Roll
+3	Acting 13-
+3	Bugging (Eavesdropping) 12-
+3	Concealment 12-
+3	Conversation 13-
+3	Disguise 11-
+3	High Society13-
+3	Lockpicking 12-
+3	Persuasion 13-
+3	Security Systems 12-
+3	Seduction 13-
+3	Shadowing 11-
+3	Sleight of Hand 12-
+3	Stealth 12-
+3	Streetwise 13-
+3	Systems Operation (Radio) 12-
+2	Fam. w/ Small Arms
+2	Fam. w/ Common Melee Weapons
+1	Fam. w/ Throwing Knives
+
+50+    Disadvantages
+15	Obeys Father, common, strong
+10	Develops Crushes on Male PCs, common
+15	Berserk 11-, recover 11- When Rejected, uncommon
+10	Watched 11- by Si Fan
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 4/0; ED/rED: 3/0  
+
+Costs:  Char.:  50	Disad.: 
+	Powers: + 50	Base:   + 50
+			Exp.:   + 
+	Total:  = 100	Total:  = 100
+
+Background: 
+
+Fah Lo Suee is Dr. Fu Manchu's impetuous daughter by a Russian mother, born 
+around the turn of the 19th century.  A classic femme fatale, she's his chief 
+agent and also his chief headache.  Although she's adept at getting close to the 
+doctor's prospective victims, she can't resist trying to pull off plots of her 
+own, which often botches up daddy's well-laid schemes.  Also, although Fah Lo 
+Suee is an accomplished seductress, she occasionally develops a crush on 
+handsome Occidental men she's supposed to be manipulating.
+
+This nubile, exotic beauty has inherited her father's intellect, will to power, 
+and eerie green eyes but hasn't yet developed his judgment.  Raised as a 
+goddess in a remote Tibetan temple, she's arrogant, lazy, and selfish, willing 
+to sacrifice Fu Manchu's goals for her own gratification.  Because of this, 
+relations with her imperious sire are often strained; Fu Manchu admires her 
+initiative but severely punishes her disobedience.
+
+
+Height:    cm (5' 1"), Weight:   kg (89 lbs), Sex:    Female, Race: Chinese
+
+Appearance: 
+
+Depending on her mood and her mission, Fah Lo Suee can appear a frightened waif, 
+an irresistable sex kitten, a regal queen, or a maddened attacker.  She has 
+silky ivory-colored skin, jet black hair,  hypnotic green eyes, and the slim 
+figure of a ballerina or ice skater.  Her movements, like her mocking laugh, 
+are light and airy.  Her apparent age depends on whether she's attempting to 
+appeal to a man's libido or to his protective instincts.  Since it is likely 
+that she has ingested the same drug that gives her father his immortality, her 
+true age may be impossible to determine.
+
+===============
+Hero System write-up by Kevin Scrivner

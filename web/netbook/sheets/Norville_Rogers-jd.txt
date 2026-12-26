@@ -1,0 +1,90 @@
+Name: Norville "Shaggy" Rogers
+
+Val	Char	Cost
+9	STR	-1
+12	DEX	6
+14	CON	8
+11	BODY	2
+13	INT	3
+12	EGO	4
+12	PRE	2
+11	COM	0
+2	PD	0
+3	ED	0
+3	SPD	8
+5	REC	0
+28	END	0
+23	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 11-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6/11", Swim: 2", Jump: 2", Lift: 87kg
+
+Cost	Powers	END/Roll
+8	Running (+5", 11", NC: 22"); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): 11; Only when frightened: Seriously, -½	2
+
+Cost	Skills, Talents, Perks	Roll
+2	Anthropology	11-
+3	Trading	11-
+3	Concealment	12-
+3	Disguise	11-
+3	Pharmacology	12-
+3	Conversation	11-
+2	Occultism	11-
+3	Acrobatics	11-
+3	Breakfall	11-
+3	Stealth	11-
+5	Ventriloquism	12-
+8	+4 level w/Dodge
+
+50+	Disadvantages
+20	Coward (Common, Total)
+20	Compulsive Eater (Common, Total)
+
+OCV: 4; DCV: 4; ECV: 4; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 2/0; ED/rED: 3/0
+
+Costs:	Char.:	32	Disad.:	40
+	Powers:	+ 49	Base:	+ 50
+	Total:	= 81	Total:	= 90
+
+Height: 184cm (6'0"), Weight: 73kg (161 lbs), Sex: Male, Age: 17
+Appearance: Tall, skinny, unkept hair, with a pointed chin sporting half a 
+	dozen scraggly hairs the Shaggy refers to as a beard.
+
+Standard Clothing: Pea Green V-Neck T-Shirt, Bell-Bottoms, Black Boots 
+
+Background: 
+Likes: Whatever's Edible 
+Dislikes: Being Scared 
+Ambition: None 
+Trademark Statement: "Zoinks!" 
+
+A model for cowards everywhere and, perhaps the "grooviest" guy in cartoon 
+history, he's Scooby's best buddy and a fellow Scooby Snack-lover. He's also 
+the "comic relief," running from his own shadow, dressing up in silly 
+costumes, and eating three times his weight in food. All the while, though, 
+he never loses his trademark look: scraggly goatee, bell bottoms, and green 
+T-shirt. He's introduced generation after generation to the always useful 
+term zoinks! 
+
+ROLE-PLAYING NOTES
+
+You are interested in two things: food and conciousness expansion. The later 
+pastime may explain why you are always the first to see the ghosts. 
+Familiarity with the supernatural (even when it proves to be a fake) has not 
+bred contempt: the creepies still scare the willies out of you! Your courage 
+is as thin as you are and nust be nurtured with ample quantities of food, 
+especially Scooby-Snacks. You and Velma are sort of a couple, though you 
+remain a bit fuzzy on the whole "date" thing. Your ambition is to attend UC 
+Berkeley, study Ethno-Pharmacology, and go to the Amazon for some really 
+weird drugs.
+
+Adapted in part from information found at 
+http://www.mindspring.com/~ernestm/cthulhu/
+=======================================
+Hero System write-up by John Desmarais - no one knows exactly why.  Do with it
+as you will, but please leave this note attached. 8-Nov-2000 
+(revised 2-Jan-2001)
+
+

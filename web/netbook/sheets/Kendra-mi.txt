@@ -1,0 +1,137 @@
+Name: Kendra
+
+Val	Char	Cost
+30	STR	20
+26	DEX	48
+20	CON	20
+18	BODY	16
+13	INT	3
+10	EGO	0
+18	PRE	8
+16	COM	3
+15	PD	9
+11	ED	7
+5	SPD	14
+10	REC	0
+40	END	0
+43	STUN	0
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+8	Damage Reduction (Physical, 25%); Limited Power: Only from attacks she 
+	sees coming.: -¼
+!3	Damage Resistance (3 PD/3 ED)
+5	Detect (+0 to PER); Time Required: Instant, +2; Range: Touch, +0; 
+	Substance
+!4	Lack of Weakness (-4 to Roll)
+5	Mental Defense (7 pts); Add to Total
+5	Range (Detect)
+6	Regeneration (1 BODY/hour); Regenerate: Standard, +0
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	14-
+3	Breakfall	14-
+3	Deduction	12-
+3	Combat Sense	12-
+5	Defense Maneuver
+4	Fast Strike (OCV +2, DCV +0, 8d6)
+3	Interrogation	13-
+5	Knowledge Skill: Demons & Vampires	14-
+4	+2 level w/Martial strike, fast strike and haymaker.; Limited Power: 
+	Only works the second time she fights someone.: -½
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+3	Martial Grab (OCV -1, DCV -1, STR 40)
+3	Martial Throw (OCV +0, DCV +1, 6d6+v/5)
+3	Streetwise	13-
+3	Tactics	12-
+3	Tracking	12-
+6	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Common Missile Weapons
+(2)	Small Arms
+
+100+	Disadvantages
+10	DNPC: Various innocents. (Normal, 11-); Skills: Useful, -5
+5	Distinctive Features: Jamacian bombshell.; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+5	Berserk: If made to look like a fool. (11-, 14-, Enraged Only); 
+	Circumstances: Uncommon, +5
+25	Hunted: By the forces of darkness (14-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Occasionally overuses STR in normal use. (Infrequently, 
+	Slightly)
+10	Psych. Lim.: Code vs. killing (humans). (Uncommon, Strong)
+10	Psych. Lim.: Totally messed up socially. (Common, Moderate)
+15	Psych. Lim.: Obligation to stop the forces of darkness. (Common, Strong)
+15	Psych. Lim.: Follows the rules. (Common, Strong)
+1	Other: Quirk - Insecure around boys.
+1	Other: Quirk - Only has one shirt.
+1	Other: Quirk - Gets horny and hungy after slaying.
+1	Other: Quirk - Very formal.
+1	Other: Quirk - Wishes she had family and friends.
+15	Reputation: Absolute bad-ass. (11-, Extreme)
+10	Rivalry: Buffy Summers; Situation: Professional, 5; Position: Superior,
+	+5; Rival: NPC, +0
+15	Secret Identity
+5	Watched: By the Council of Watchers. (11-); Capabilities: Less 
+	Powerful, 5; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 9; DCV: 9; ECV: 3; Mental Def.: 7; Phases: 3, 5, 8, 10, 12
+PD/rPD: 15/3; ED/rED: 11/3
+
+Costs:	Char.:	148	Disad.:	150
+	Powers:	+ 102	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+What's My Line Part 2 2.10 - Kendra: ''I don't hug.''
+
+Real name: Kendra
+Other known aliases: See the list.
+Occupation: Vampire Slayer.
+Current group affiliation: Was an agent of the Council of Watchers and an
+ally of the Scooby Gang at time of death.
+Past group affiliations: None
+Major enemies: Vampires and other demons.
+First appearance: What's My Line Part 1 2.09
+Origin: What's My Line Part 2 2.10
+Description: Kendra is a shapely black teenage woman with long, dark hair
+and brown eyes.
+
+
+Explanation of the conversion: In Champions terms Kendra is a martial
+artist with slightly enhanced strength and speed. The Damage Reduction is
+based on her ability to roll with punches as to not take full damage, she
+doesn't get it is she is taken by surprise. The combat levels that kick in
+only the second time she fights someone are based on her ability to learn
+from a foe. When she faces a powerful foe a second time they don't seem to
+give her as much of a problem.
+
+History: Kendra was the Slayer called after Buffy Summers
+was killed in a fight with the Master. In an unusual twist Buffy was then
+saved with C.P.R. by Xander Harris and there were two Slayers in the world
+at the same time. Kendra met Buffy when Kendra went to Sunnydale,
+California under the instruction of her Watcher because signs pointed to
+the rising of a great evil. That evil ended up being the return of the
+vampire Drusilla to health through a ritual Spike conducted using
+Drusilla's sire Angel. Kendra and Buffy teamed up to stop Spike, but were
+only partly successful. Kendra left Sunnydale on good terms with her
+sister Slayer (What's My Line Part 1 2.09 & Part 2 2.10).
+
+Kendra returned to Sunnydale when signs pointed to the rise of the
+demon Acathla. She brought a sword that could be used to slay the demon,
+but Kendra was killed by Drusilla. Buffy used the sword to stop Acathla
+(Becoming Part 1 2.21 & Becoming Part 2 2.22).
+
+The death of Kendra lead to the calling of the Slayer known as Faith.
+
+Powers: Kendra is the Slayer, and has the usual powers of one. She has
+enhanced strength, toughness and speed and a natural fighting ability
+augmented by her years of training in combat.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

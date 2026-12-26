@@ -1,0 +1,84 @@
+Name: Hammer
+
+Val	Char	Cost
+15/75	STR	5
+17	DEX	21
+18/43	CON	16
+14	BODY	8
+10	INT	0
+11	EGO	2
+15	PRE	5
+10	COM	0
+8/30	PD	-7
+8/20	ED	-1
+3	SPD	3
+24	REC	0
+86	END	0
+80	STUN	12
+
+Characteristic Rolls: STR: 12/24-, DEX: 12-, CON: 13/18-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 15", Lift: 200kg/800 ton
+
+Cost	Powers	END/Roll
+11	Elemental Control: Energy Synthecon (16-pt reserve); OIF: -½
+a-19	5d6 Absorption vs Kinetic Energy (Fade/hour, Max. 30); Affects: Single 
+	Power, +0; OIF: -½
+	Abosorbtion Goes Half to Endurance and Half to Strength
+b-29	+60 STR; OIF: -½	6
+c-23	+25 CON; OIF: -½
+36	Durability; OIF: -½
+(22)	+22 PD
+(12)	+12 ED
+10	Hardened Defense (21 PD/21 ED); Hardened: 1, ¼
+(10)	Damage Resistance (10 PD/10 ED)
+
+Cost	Skills, Talents, Perks	Roll
+2	City Knowledge: New York City	11-
+3	Climbing	12-
+20	+4 level w/HTH Combat
+3	Streetwise	12-
+3	Lockpicking	12-
+3	Sleight of Hand	12-
+3	Stealth	12-
+21	Boxing
+(4)	+1 DC for Martial Attacks
+(5)	Jab (OCV +1, DCV +3, 16d6)
+(5)	Hook (OCV -2, DCV +1, 20d6)
+(4)	Block (OCV +2, DCV +2)
+(3)	Clinch (OCV -1, DCV -1, STR 90)
+
+100+	Disadvantages
+15	Distinctive Features: Chained to Anvil; Concealability: Concealable, 
+	10; Reaction: Always noticed & major reaction, +5
+15	Hunted: FBI (11-); Capabilities: Less Powerful, 5; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Hunted: Scourge (11-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+20	Can't be more than 1" From Anvil (All the Time, Greatly)
+15	Greedy (Common, Strong)
+15	Overconfidence (Very Common, Moderate)
+30	Susceptibility: Death of Anvil (3d6 BODY/Segment); Condition: 
+	Uncommon, +5
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 30/10; ED/rED: 20/10
+
+Costs:	Char.:	64	Disad.:	150
+	Powers:	+ 176	Base:	+ 100
+	Total:	= 240	Total:	= 250
+
+Background: Prison escapee accidentally saves alien being. Given great power at
+the price of never being free of partner. Killed by Scourge.
+
+Height: 186cm (6'1"), Weight: 100kg (220 lbs), Sex: Male, Age: 29, 
+Race: Augmented Human
+
+Appearance: Large, bald black man with white costume, blue trunks, boots and 
+glove. A black hammer symbol is on his chest. Like Anvil, he is chained by the 
+device that gives them power.
+
+===============================================================================
+Chad Riley <chadriley01@sprynet.com>

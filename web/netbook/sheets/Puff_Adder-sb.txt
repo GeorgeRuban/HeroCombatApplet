@@ -1,0 +1,47 @@
+Name: Puff Adder
+
+Val	Char	Cost
+30 	STR 	20 
+14 	DEX 	12 
+28 	CON 	36 
+18 	BODY 	16 
+10 	INT	 - 
+13 	EGO	 6 
+20 	PRE 	10 
+ 8 	COM 	-1 
+30 	PD 	24 
+30 	ED 	24 
+ 4 	SPD 	16 
+12 	REC	 - 
+56 	END	 - 
+49 	STUN	 - 
+
+Characteristic Rolls: STR: 15-, DEX: 12-, CON: 15-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+ 7 	1 Level Growth, 0 End 
+15 	2 Levels Density Increase, 0 End   
+40 	3d6 RKA, +1 Stun Mult, AOE Hex, No Rng, 8ch No KB "Acid Breath" 
+15 	15/15 resistant pd/ed 
+ 7 	1/2 End 30 Str [1] 
+
+Cost	Skills, Talents, Perks	Roll
+15 	3 Hand to Hand levels 
+
+100+	Disadvantages
+
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 30/15; ED/rED: 30/15  
+
+Costs:	Char.:	163   	Disad.:	0
+	Powers:	+ 99  	Base:	+ 100
+			Exp.:	+ 162
+	Total:	= 262  	Total:	= 262
+
+Background: 
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to 
+duplicate and transmit, as long as this note is not removed.

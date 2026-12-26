@@ -1,0 +1,114 @@
+Name: Wild Thing
+
+Val	Char	Cost
+38	STR	28
+20	DEX	30
+20	CON	20
+12	BODY	4
+13	INT	3
+18	EGO	16
+18	PRE	8
+16	COM	3
+8	PD	0
+8	ED	4
+4	SPD	10
+12	REC	0
+40	END	0
+41	STUN	0
+
+Characteristic Rolls: STR: 17-, DEX: 13-, CON: 13-, INT: 12-, EGO: 13-, PER: 14-
+Run: 6/10", Swim: 2", Jump: 8", Lift: 4850½kg
+
+Cost	Powers	END/Roll
+6	Enhanced Perception (all) (+2 to PER)
+3	Immune to Disease
+10	Regeneration (1 BODY/Turn); Regenerate: Standard, +0
+8	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 12	2
+10	Tracking Scent
+8	Armor (4 PD/4 ED); OIF: -½
+
+40	Multipower: Psychic claws. (60-pt reserve); No Range: -½
+u-3	6d6 Ego Attack; Multipower: Fixed Slot; Visible: -¼; No Range: -½	6
+u-3	4d6 RKA; Range: 0; Multipower: Fixed Slot; No Knockback: -¼; No 
+	Range: -½	6
+
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Climbing	13-
+3	Demolitions	11-
+3	Lockpicking	13-
+4	Martial Dodge (OCV --, DCV +5)
+3	Martial Throw (OCV +0, DCV +1, 7½d6+v/5)
+1	Security Systems	8-
+3	Stealth	13-
+3	Tracking	12-
+4	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Common Missile Weapons
+
+100+	Disadvantages
+5	Distinctive Features: Good looking woman in hero outfit.; 
+	Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+5	Berserk: If she takes BOD. (8-, 14-, Enraged Only); Circumstances: 
+	Common, +10
+15	Hunted: By her brother and other villains. (11-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: None, +0; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Minor (Infrequently, Slightly)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+15	Psych. Lim.: Wild and impulsive. (Common, Strong)
+5	Reputation: Daughter of Wolverine. (8-)
+15	Secret Identity: Rina Logan
+10	2d6 Unluck
+20	Vulnerability: to Flashes. (2× Effect); Attack: Common, +10
+10	Watched: By her parents. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/4; ED/rED: 12/4
+
+Costs:	Char.:	126	Disad.:	130
+	Powers:	+ 124	Base:	+ 100
+			Exp.:	+ 20
+	Total:	= 250	Total:	= 250
+
+Real name: Rina Logan
+Other known aliases: Ferret Girl
+Occupation: Student and hero.
+Current group affiliation: None
+Past group affiliations: She turned down membership in the hero group being
+put together by Magneta and also the Uncanny X-People.
+Major enemies: Sabreclaw, Enthralla.
+First appearance: J2 #5
+Origin:
+Description: Rina is an attractive and athletic teenage girl of mixed
+Oriental and European descent. She has brown hair and eyes.
+
+History: Rina is the daughter of Wolverine and the ninja assassin Electra.
+She first hit the hero scene when she attempted to subdue J2 to learn if
+he knew anything about the whereabouts of the original Juggernaut (J2 #5).
+
+Wild Thing and J2 met up again when they were approached by Magneta about
+discovering the truth about rumors of the return of Black Tom Cassady. The
+three traveled to Cassady Keep, where they were attacked by Enthralla and
+Sabreclaw, but defeated them. Both Wild Thing and J2 declined membership
+in a new supergroup Magneta proposed forming (J2 #8). She tried out for
+the Jubilee's superhero team, the Uncanny X-People, at the request of her
+father, and although she passed their test she declined to join.
+
+Powers: Rina has a number of mutant superhuman powers. She has superhuman
+strength enabling her to lift 5 tons. She has a healing factor and
+enhanced senses similar to her father's. She also has psionic potential
+which she brought out with the help of her godmother Psylocke in the form
+of psychic claws. These claws can either cause mental damage to her foes
+or physical damage.
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                         Last Updated - July, 2001

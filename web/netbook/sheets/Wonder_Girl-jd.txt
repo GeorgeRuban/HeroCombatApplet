@@ -1,0 +1,110 @@
+Name: Wonder Girl
+
+Val	Char	Cost
+10/55	STR	0
+15	DEX	15
+10/40	CON	0
+10/15	BODY	0
+15	INT	5
+15	EGO	10
+13	PRE	3
+12	COM	1
+11/31	PD	0
+8/28	ED	0
+4	SPD	15
+19	REC	0
+80	END	0
+63	STUN	0
+
+Characteristic Rolls: STR: 11/20-, DEX: 12-, CON: 11/17-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 11", Lift: 100kg/50 ton
+
+Cost	Powers	END/Roll
+156	Zeus granted powers; Powers may be taken away by Mother: Seriously, -½
+(10)	Damage Resistance (15 PD/15 ED); Powers may be taken away by Mother: 
+        Seriously, -½
+(30)	+45 STR; Powers may be taken away by Mother: Seriously, -½	4
+(40)	+30 CON; Powers may be taken away by Mother: Seriously, -½
+(7)	+5 BODY; Powers may be taken away by Mother: Seriously, -½
+(13)	+20 PD; Powers may be taken away by Mother: Seriously, -½
+(13)	+20 ED; Powers may be taken away by Mother: Seriously, -½
+(43)	25" Flight (NC: 400"); Non-Combat Multiplier: ×16, +15; Non-Combat 
+       (MPH): 595; Powers may be taken away by Mother: Seriously, -½	5
+
+Cost	Skills, Talents, Perks	Roll
+15	+3 level w/HTH Combat
+2	Knowledge Skill: Greek Mythology	11-
+3	Contact - Wonder Woman; Usefulness: Very, +1	11-
+1	Contact - Artemis ; Usefulness: Normal, +0	8-
+1	Contact - Donna Troy; Usefulness: Normal, +0	8-
+
+100+	Disadvantages
+15	Secret Identity - Cassie Sandsmark 
+20	Psych: Code Against Killing (Common, Total)
+15	Psych: Crush on Superboy (Common, Strong)
+10	Psych: Self-asteem problems (feels she's not a REAL superhero like 
+        past Wonder Girl, not a pretty as Arrowette, not as smart as Robin, 
+        etc, etc) (Common, Moderate)
+5	Phys: Young (Infrequently, Slightly)
+13	Watched by JLA / Red Tornado (11-); Capabilities: More Powerful, 15; 
+        Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+        Only Watching: ×½; Punishment: Harsh, 0
+10	Dependent NPC: Mother (Normal, 8-); Skills: Normal, +0
+20	Vulnerability to Edged weapons (1½× STUN and BODY); Attack: Common, +10
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 31/15; ED/rED: 28/15
+
+Costs:	Char.:	49	Disad.:	108
+	Powers:	+ 178	Base:	+ 100
+			Exp.:	+ 19
+	Total:	= 227	Total:	= 227
+
+Background: Cassie has been a long running character while younger in the 
+Wonder Woman comic. Originally, she "borrowed" from Wonder Woman the Sandals 
+of Hermes, as well as a magical belt, to go adventuring. These items granted 
+her the ability to fly, and some degree of superhuman strength. She did not 
+fare very well on these early adventures, encountering the protomatrix 
+Doomsday on the first. She was wounded during each of her early fights, but 
+persevered. 
+
+Later, during a visit to Mount Olympus, she sought out Zeus for a private 
+audience. Amused by her audacity, Zeus granted her metapowers, most likely 
+for his own amusement. She has since adventured several times with Young 
+Justice, becoming good friends with Cissie Jones, also known as Arrowette
+
+Cassie is an outgoing, headstrong young woman. She is not quite as forthright 
+as Cissie, but is not as shy as Secret. Since she has reached adolescence, 
+she has lost much of her younger audacity, at least when around her peers. 
+Indeed, now she appears somewhat unsure of herself. The following quotes, 
+when she was asked by Wonder Woman why she wasn't wearing the costume given 
+to her by Donna Troy, are the best example of this new uncertainty. "Its a 
+genuine superhero uniform worn by a genuine superhero ! I'd feel like a little
+leaguer using an autographed Babe Ruth baseball for batting practice." 
+
+She is one of the combat powerhouses of Young Justice, and she is not afraid 
+of Physical Combat. However, she is a follower, and not a leader, generally 
+following the lead of one of the other team members. 
+
+At this point, she is presently "suffering" under a crush on Superboy, and 
+could very well have a minor irrational attraction to SB. 
+
+Height: 162cm (5'4"), Weight: 46kg (101 lbs), Sex: Female, Age: 15
+
+Appearance: Blue eyes, blond hair. As Wondergirl, Cassie wears a shoulder 
+length black wig, along with large sports goggles. Her jacket is a black 
+leather jacket, which is open in the front, to show the Wonder woman symbol 
+on her black tshirt. A red G marks the lower right hand side of the symbol. 
+She has a wide black belt, and wears white gloves with large cuffs. Typically,
+her lower arms are bare (the jacket being pushed up to just below the elbows. 
+Her shorts are a dark red, and appear to be thicker spandex. They reach to 
+mid thigh. Often, but not always, she wears large white kneepads, to go with 
+her white sneakers and socks. 
+
+
+=======================================
+Character write-up by Jonh Desmarais <john.desmarais@attglobal.net>. 
+Character copyright and trademark DC Comics
+
+
+

@@ -1,0 +1,270 @@
+Name: Angel
+
+Val	Char	Cost
+28	STR	18
+27	DEX	51
+23	CON	26
+18	BODY	16
+13	INT	3
+13	EGO	6
+13/23	PRE	3
+14	COM	2
+8	PD	2
+8	ED	3
+5	SPD	13
+11	REC	0
+46	END	0
+44	STUN	0
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 14-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 6", Lift: 1212½kg
+
+Cost	Powers	END/Roll
+5	Discriminatory Sense (Smell)
+5	Elemental Control: Vampire powers (5-pt reserve)
+a-5	Damage Reduction (Physical, 25%)
+b-14	Life Support
+    	Need Not Breathe
+   	Life Support: High Radiation
+   	Immune to Disease
+   	Immune to Aging
+c-3	+10 PRE; Limited Power: Only for negative uses.: -½; Only in Hero ID: -¼
+d-3	Regeneration (1 BODY/5 min.); Regenerate: Standard, +0
+e-5	Tracking Scent
+5	Instant Change: Game face!; Clothes: One Set, 5
+5	Lack of Weakness (-5 to Roll)
+10	Missile Deflection (Arrows, None, OCV 9); Deflect Attacks: Normal, +0; 
+	Deflection Bonus: 0; OCV: 9
+5	Ultraviolet Vision
+
+Cost	Skills, Talents, Perks	Roll
+1	Acting	8-
+3	Climbing	14-
+1	Criminology	8-
+3	Deduction	12-
+3	Interrogation	14-
+3	Knowledge Skill: Demons & vampires.	12-
+1	German (Fluent Conv.); Literacy: Standard, 0
+1	Korean (Fluent Conv.); Literacy: Standard, 0
+1	Latin (Fluent Conv.); Literacy: Standard, 0
+1	Romanian (Fluent Conv.); Literacy: Standard, 0
+1	Russian (Fluent Conv.); Literacy: Standard, 0
+1	Spanish (Fluent Conv.); Literacy: Standard, 0
+1	Tibetan (Fluent Conv.); Literacy: Standard, 0
+3	Linguist
+4	Martial Dodge (OCV --, DCV +5)
+3	Martial Throw (OCV +0, DCV +1, 5½d6+v/5)
+3	Shadowing	11-
+3	Streetwise	14-
+3	Survival	11-
+2	Common Melee Weapons
+
+100+	Disadvantages
+15	Accidental Change: Vamps out when fighting. (8-)
+20	Hunted: By the forces of darkness. (11-); Capabilities: As Powerful, 
+	10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Phys. Lim.: Cannot enter a home without an invitation. (Infrequently, 
+	Greatly)
+5	Psych. Lim.: Has a strong evil streak he must suppress. (Uncommon, 
+	Moderate)
+10	Psych. Lim.: Helps the helpless. (Common, Moderate)
+10	Psych. Lim.: In love with Buffy Summers. (Uncommon, Strong)
+10	Psych. Lim.: Willing to let evil humans redeem themselves. (Uncommon, 
+	Strong)
+1	Other: Quirk - Dislikes fire.
+1	Other: Quirk - Hates to vamp out or eat when watched.
+1	Other: Quirk - Loves fine art.
+1	Other: Quirk - Neat freak.
+1	Other: Quirk - Shy about dating.
+10	Reputation: Bad ass vampire. (8-, Extreme)
+5	Rivalry: With Kate Lockley.; Situation: Professional, 5; Position: 
+	Equal, +0; Rival: NPC, +0
+15	Susceptibility: To holy items. (1d6 STUN/Phase); Condition: Uncommon, +5
+35	Susceptibility: To sunlight (3d6 STUN/Phase); Condition: Very 
+	Common, +15
+
+OCV: 9; DCV: 9; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	143	Disad.:	150
+	Powers:	+ 107	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+Rm w/a Vu 1.05 - Kate: ''Well, you see the thing about detectives is that
+they have resumes and business licenses and last names. Pop stars and
+popes, those are the one-name guys.''
+Angel: ''You got me. I'm a pope.''
+
+Real name: Liam (Last name unrevealed.)
+Other known aliases: See the list.
+Occupation: Demon hunter and private investigator. Former would-be
+destroyer of the world.
+Current group affiliation: Angel Investigations
+Past group affiliations: Ally of the Scooby Gang, Spike, Drusilla, Penn,
+Darla, the Judge and the Master.
+Major enemies: First Evil, Spike, Darla, Drusilla, Wolfram & Hart.
+First appearance: Welcome To The Hellmouth.
+Origin: Becoming Part 1 2.21 & The Prodigal 1.15
+Description: Angel is a strongly built male Vampire with dark hair. He
+stopped aging at 26.
+
+
+Explanation of the conversion: It should be noted that the Elemental
+Control contains several special powers and should be approved by the Game
+Master.
+
+History: Liam was born in 1727, the son of a rich merchant.
+
+He was sired as a vampire in his home town of Galway, Ireland in
+1753 by Darla. He took the name Angelus when his little sister saw him
+return from the dead and thought he was an angel. Angelus terrorized and
+killed his entire family and many of the people of his home town. Darla
+then took him under his wing and trained him in the ways of being a bad
+ass vampire (Becoming Part 1 2.21 & The Prodigal 1.15).
+
+In 1760 Darla took Angelus to London to meet her sire, the Master. Angelus
+showed nothing but contempt for the ancient vampire who was more demonic
+then most vampires and lived below ground. He managed to talk Darla into
+leaving with him (Darla 2.07).
+
+Angelus and Darla visited France in 1765, and were hunted by a mob and a
+vampire hunter named Daniel Holtz. Darla betrayed Angelus and left him to
+die (The Trial 2.09).
+
+In 1767 Angelus and Darla, alongside vampire lovers James and Elisabeth
+visit Marsellles, kill the Count De Leon and burn his ville. They are
+attacked by Holtz but escape (Heartthrob 3.01).
+
+In 1771 Holtz captered Angelus in Rome and tortured him to try to find
+Darla, but Darla rescues him (The Offspring 3.07).
+
+Angelus sired Penn 1800 and taught him to be a serial killer.
+
+In 1856 Angelus was captured by police in London for the murder of a little
+girl. He killed the guard and escaped. (Angel #2)
+
+Darla introduced him to an innocent girl with the gift of visions named
+Drusilla in 1860. Angelus proceeded to torment her and kill her family.
+When Drusilla joined a convent Angelus killed every nun in front of her,
+driving Drusilla insane, then sired her as a vampire so she would suffer
+eternal torment (Becoming Part 1 2.21 and Dear Boy 2.05).
+
+Angelus, Darla and Drusilla eventually added Spike to their vampire family
+in 1880, and the four traveled together (Fool For Love 5.07 & Darla 2.07).
+
+In 1892 Angels, Spike and Drusilla visited Vienna. Angelus sired Catherine
+and they fought and wounded the Hollower (Buffy The Vampire Slayer: Angel
+#1-3).
+
+In 1898 the four visited Romania and Darla captured a birthday present for
+him, a gypsy, which he drained and killed. Unknown to Angelus the girl was
+a gypsy princess, and her death so enraged the gypsy elders that they
+crafted a curse that would eternally torment him, they gave Angelus a
+human soul, which would give him unbearable guilt for all his evil acts.
+
+He then wandered the world looking to make his place in it. He was
+eventually approached by a demon named Whistler. Whistler said he could go
+either way, for good or evil. He introduced Angel to the latest Vampire
+Slayer to be called, Buffy Summers. Angel fell for her at first sight and
+followed her to Sunnydale when she moved there.
+
+Using the name Angel, he started helping Buffy in a round about way, the
+two became attracted to each other, but when Buffy learned Angel was a
+vampire she was horrified. Darla attacked Buffy's mother and set up Angel
+in an attempt to lure Angel back to evil, but Angel and Buffy worked it
+out. In a fight the followed Angel staked Darla (Angel 1.07).
+
+Hormones eventually won out over reason in Buffy and Angel's relationship.
+After fighting the Judge, Buffy made a tragic mistake in sleeping with
+Angel on her 17th birthday (Surprise 2.13).
+
+Angel's curse was set to return to him to his evil soulless self if he ever
+experienced a moment of true happiness. Buffy gave him a whole night of it
+and the next morning their was a new soulless bloodsucker with a talent
+for destruction in town (Innocence 2.14).
+
+Buffy settled her differences with Angel by sending him to hell,
+but she did it right as her friend Willow Rosenberg was successful in
+duplicating the curse that gave Angel his human soul (Becoming Part 2
+2.22).
+
+Angel eventually returned to Earth, although it's still not known
+exactly how or why (Faith, Hope and Trick 3.03).
+
+Angel tried to make it work with Buffy again, but the two
+seemed doomed. The rogue Vampire Slayer Faith shot Angel with a poison
+arrow that would kill him slowly. The only cure for the poison was to
+drain the blood of a Vampire Slayer. Although Buffy attempted to capture
+and feed Faith to Angel to cure him, Faith got away. Buffy then forced
+Angel to drink her own blood. Angel stopped himself from draining her
+completely and took her to the hospital. After Buffy recovered Angel
+assisted her in combating the mayor of Sunnydale in his bid to become a
+true demon. After the fight Angel left for Los Angeles (Graduation Day
+Part 1 3.21 & Graduation Day Part 2 3.22).
+
+After graduating high school, Buffy's friend Cordelia Chase moved
+to Los Angeles to pursue an acting career. She was unable to find work in
+that field, but came across Angel, and helped him start a detective
+agency, in which she manages the daily affairs. There she met Angel's
+friend Allan Francis Doyle (City Of 1.01).
+
+Angel, Cordelia and Doyle teamed up to fight a burrower demon named
+Talamour who was jumping into bodies at a local night club (Lonely Hearts
+1.02).
+
+When Buffy sent the Daniel "Oz" Osborne with the magical Gem of
+Amara to Angel, Spike kidnapped Angel and told Cordelia and Doyle to get
+him the ring if they wanted to get Angel back. Cordelia, Doyle and Oz
+rescued Angel, but then Angel decided to destroy the ring because it was
+too dangerous (In The Dark 1.03).
+
+When Melissa Burns came to Angel Investigations because she was
+being stalked by the psychic surgeon Ronald Metzler, Angel, Cordelia and
+Doyle protected her. Ronald was cut into pieces and buried in cement to
+keep him from putting himself back together with his powers. (I Fall To
+Pieces 1.04).
+
+Doyle got into financial trouble with some demons
+as Cordelia was shopping for a new apartment. Angel agreed to help Doyle
+is he found Cordelia a nice place to move into. The place they found ended
+up being haunted by the ghost of Maude Pearson, and as they were
+exercising the ghost some hit men came looking for Doyle. In the fight the
+ghost was destroyed, although Cordelia got a roommate, the ghost of Dennis
+Pearson, Maude's son who she murdered (Rm w/a Vu 1.05).
+
+When mob big-wig Tony Papazian was captured with Angel's help, he
+hired a magic wielding sensitivity trainer to throw the L.A.P.D. into
+chaos. Angel was also effected and Cordelia and Doyle had to help him stop
+Tony while Angel got in touch with his emotions (Sense and Sensitivity
+1.06).
+
+Cordelia was starting to date about this time, but despite being
+able to attract rich potential boyfriends, she learned to her display she
+wanted something more. She wanted a heroic man. When Doyle saved Cordelia
+from a vampire attack and she became attracted to him. This was blown to
+pieces when Doyle's estranged wife walked back into his life looking for a
+divorce so she could marry someone else. Doyle agreed, despite the fact
+that the other man was an Anomovic demon named Richard Straley. Doyle and
+Angel were invited to the bachelor party, but Doyle barely survived when
+Richard tried to eat Doyle's brain as part of a ceremony to insure a
+successful marriage (Bachelor Party 1.07).
+
+Angel, Cordelia and Doyle helped a group of half demons escaping
+the country who were being hounded by the Scourge. Although she learned
+that Doyle himself was half demon she finally gave in to her attraction to
+him. Sadly their first kiss was also their last as Doyle sacrificed
+himself to save Cordelia, Angel and all those nearby when a bomb that
+killed anything with human blood was set by the Scourge. Doyle disarmed it
+but died in the process (Hero 1.09).
+
+When Angel learned that Buffy's mother passed away, he visited
+Sunnydale to comfort Buffy in her grief.
+
+Powers: Angel has the standard powers and vulnerabilities of a vampire. He
+is immortal and regenerates damage, is stronger and faster then most human
+beings. He is vulnerable to holy items and the sun, and feeds on blood to
+survive.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

@@ -1,0 +1,70 @@
+Name: Dumb Bunny
+
+Val	Char	Cost
+50	STR	40
+9	DEX	-3
+30	CON	40
+18	BODY	16
+5	INT	-5
+6	EGO	-8
+10	PRE	0
+16	COM	3
+20	PD	10
+16	ED	10
+3	SPD	11
+16	REC	0
+60	END	0
+58	STUN	0
+
+Characteristic Rolls: STR: 19-, DEX: 11-, CON: 15-, INT: 10-, EGO: 10-, PER: 10-
+Run: 6", Swim: 2", Jump: 10", Lift: 25 ton
+
+Cost	Powers	END/Roll
+5	Damage Resistance (5 PD/5 ED)
+
+Cost	Skills, Talents, Perks	Roll
+1	Contact: Angel and the Ape; Usefulness: Normal, +0	8-
+1	Acting	8-
+2	Professional Skill: Model	11-
+1	Seduction	8-
+
+100+	Disadvantages
+20	Psych: Code Against Killing (Common, Total)
+15	Secret Identity: Athena Tremor
+10	Distinctive Features: Steriotypical dumb blonde; Concealability: 
+        Concealable, 10; Reaction: Noticed and Recognizable, +0
+
+OCV: 3; DCV: 3; ECV: 2; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 20/5; ED/rED: 16/5
+
+Costs:	Char.:	114	Disad.:	45
+	Powers:	+ 10	Base:	+ 100
+	Total:	= 124	Total:	= 145
+
+Background: Pre-Crisis background: the daughter of Princess Power (and, 
+presumably, Steve Tremor), Dumb Bunny inherited her mother's strength. 
+(Princess Power looks like Wonder Woman without the tiara). 
+
+Post-Crisis background (as seen in Angel & the Ape): Professor O'Day married 
+an Amazon from a lost subterranean tribe that he discovered. Though super-
+strong, they bred with normal men, but NOT until they loved them or, as they 
+put it, had been conquered by them (otherwise, they might squish their 
+would-be paramour). This amazon's costume only looks vaguely like Wonder 
+Woman's. He left her after Athena was born, to marry Angel's mother. When 
+Angel's mother died, the Amazon returned, and he took her in, along with 
+Athena. Athena grew up with her mother and her step-sister Angel, as Professor
+O'Day was often away, exploring. Later, Athena's mother died. The Professor is
+still apparently alive. Why Athena's last name is Tremor (mentioned again in 
+A&A) is unknown; perhaps the amazon married a Steve Tremor (after being dumped
+by O'Day, and before returning) who gave his last name to Athena. After being 
+rejected (sort of) by Sam Simeon (the Ape), she began a romace with Merryman. 
+
+Height: 168cm (5'6"), Weight: 65kg (143 lbs), Sex: Female, Age: 22
+Appearance: A tall, sexy blonde in a skintight red outfit with the letters 
+"DB" on her belt, Dumb Bunny also wears a cap with rabbit ears on top, even 
+though they don't help her television reception like she thought they would. 
+She also has a cottontail on her butt.
+
+=======================================
+Champions adaptation by John Desmarais <john.desmarais@attglobal.net>
+for no good reason.

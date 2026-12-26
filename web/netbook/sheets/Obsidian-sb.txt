@@ -1,0 +1,64 @@
+Name: Obsidian (Todd James Rice)
+
+Val	Char	Cost	
+25	STR	15
+20	DEX	30
+13	CON	6
+10	BOD	-
+15	INT	5
+15	EGO	10
+25	PRE	15
+10	COM	-
+20	PD	15
+35	ED	32
+5	SPD	20
+8	REC	-
+26	END	-
+30	STN	-
+
+Characteristic Rolls: STR: 14-, DEX: 13-, CON: 12-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 5", Lift: 800 kg
+
+Cost	Powers	END/Roll
+100	6d6 NND, Affects Solid, AOE Hex, 0 End, No Range, Defense = No fear of dark side (robots, demons, etc)
+60	Desolid: 0 End, (affected by light based attacks)
+20	Invisible vs Normal Sight: 0 End, leaves a shadow (-1/2)
+14	7" Flight [1]
+22	3 levels growth, 0 End
+5	Mind Link w/Jade
+
+Cost	Skills, Talents, Perks	Roll	
+5	Jab +1 / +3 Strike 5d6
+4	Punch +0 / +2 Strike +2d6 = 7d6
+4	Dodge - / +5 Abort
+3	Breakfall 13-
+16	2 Combat Levels
+
+100+	Disadvantages
+20	Psych: Code vs Killing (Common, Total)
+15	Psych: Pessimist (Common, Strong)
+15	Psych: Resents Rich a/o Beautiful people (Common, Strong)
+15	Psych: Protective towards Jennie (Common, Strong)
+20	Psych: Dislikes using NND (Very Common, Strong)
+20	Vulnerable: 2x Stun & Body from Light-based attacks (Common)
+20	Suceptibility: 3d6 from Light-based Flashes (Common)
+176	Bonus
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 20/0; ED/rED: 35/0
+
+Costs:	Char.:	148   	Disad.:	301
+	Powers:	+ 253  	Base:	+ 100
+	Total:	= 401	Total:	= 401
+
+Background: The son of Golden Age Green Lantern, his father did not know about
+him and he was separated from his sister and raised in a foster home. He did 
+not learn about his powers or family until adulthood. 
+
+His powers seem to have changed since he joined the JLA; this write-up is for 
+his Infinity Inc days only.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

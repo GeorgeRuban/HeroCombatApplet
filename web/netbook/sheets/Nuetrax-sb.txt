@@ -1,0 +1,56 @@
+Name: Nuetrax (Wi Kan Muur)
+
+Val	Char	Cost
+ 5 	STR	 5 
+10 	DEX	 - 
+10 	CON	 - 
+10 	BODY	 - 
+23 	INT	 - 
+17 	EGO 	14 
+15 	PRE	 5 
+ 8 	COM 	-1 
+ 4 	PD	 3 
+ 4 	ED	 2 
+ 4 	SPD 	20 
+ 3 	REC	 - 
+20 	END	 - 
+17 	STUN	 - 
+
+Characteristic Rolls: STR: 10-, DEX: 11-, CON: 11-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 1", Lift: 50kg
+
+Cost	Powers	END/Roll
+766 	438 Cosmic Power Pool, Only for 25d6 Suppress vs All Powers with a 
+	given special effect @ 0 End (-1) 
+ 23 	Detect Superpowers @ Range, Discriminatory, +5 Per 
+ 30 	15" Flight, 0 End, OIF "Anti-Grav Chair" 
+  
+  3 	5pts Flash Def, OIF 
+
+Cost	Skills, Talents, Perks	Roll
+ 30 	+15 OCV w/Suppress 
+
+100+	Disadvantages
+
+
+OCV: 3; DCV: 3; ECV: 6; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 4/  ; ED/rED: 4/  
+
+Costs:	Char.:	48   	Disad.:	0
+	Powers:	+ 852  	Base:	+ 100
+			Exp.:	+ 800
+	Total:	= 900  	Total:	= 900
+
+Background: 
+
+
+The Power Pool is large enough to make a 25d6 Suppress against all powers of a
+given special effect at 0 End. He uses his detect to figure out what someone's
+special effect is then suppresses almost 90 active points of all their powers.
+A one-trick pony of the first order, but pretty effective as part of a team. 
+
+-------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+

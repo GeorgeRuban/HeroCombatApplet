@@ -1,0 +1,117 @@
+Name: Yellowjacket II
+
+Val	Char	Cost
+ 5/65	STR	-5
+   14	DEX	12
+   12	CON	 4
+11/23	BODY	 2
+   13	INT	 3
+   10	EGO	 0
+   13	PRE	 3
+   18	COM	 4
+    7	PD	 6
+    7	ED	 5
+    4	SPD	16
+    3	REC	 0
+   24	END	 0
+20/32	STUN	 0
+
+Characteristic Rolls: STR: 10/22-, DEX: 12-, CON: 11-, INT: 12-, EGO: 11-, PER: 12-
+Run: 10", Swim: 2", Jump: 13", Lift: 50kg/200 ton
+
+Cost	Powers	END/Roll
+ 8	10" Running	2
+
+10	5/5 Armor,OIF(-1/2)	
+20	EC (30),"Yellowjacket",OIF(-1/2)	
+15a)	8D6 EB (Electricity),"Sting",beam attack,Gestures(-1/4),0 END(+1/2)    0
+22b)	16" Flight,x8 Non-Combat,0 END(+1/2)   0
+
+80	MP (140),"Size control.",OIF(-1/2),Concentrate(-1/4)
+ 7-u    12 LVLS Growth (stats already included),0 END Persistent(+1)  0
+ 8-u    7 LVLS Shrinking(16mm,50mg,+14 DCV,+21 KB),0 END Persistent (+1)    0
+
+ 3	Radio XMIT/REC,OIF(-1/2)	
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Breakfall 12-	
+ 5	Computer Programming 13-	
+ 4	Fast Strike	
+ 4	2 Levels: with Stingers	
+ 3	Paramedic 12-	
+ 5	Security Systems 13-	
+ 3	Stealth 12-	
+
+100+	Disadvantages
+ 5	Distinctive,"Good looking woman in yellow battlesuit.",
+	   easily concealable,minor
+15	Hunted,"By various villains and enemies.",as powerful,
+	   non-combat influence,harsh,appear 8-
+20	Normal Stats
+15	Psych Lim,"Reluctant to grow because of health.",common,
+	   strong
+10	Psych Lim,"Code vs. killing.",uncommon,strong
+10	Public ID,"Rita Demara"
+ 5	Rep,"Former criminal",occur 8-
+15	Susc,"Growing over 30 feet tall.",uncommon,per turn,2D6
+10	Unluck,2D6
+10	Watched,"by the Avengers.",more powerful,non-combat
+	   influence,mild,appear 11-
+
+OCV: 5; DCV: 5/0/19; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/5; ED/rED: 12/5
+
+Costs:	Char.:	50	Disad.:115
+	Powers:	+ 200	Base:	+ 100
+			Exp.:	+ 35
+	Total:	= 250	Total:	= 250
+
+Real name: Rita Demara
+Other known aliases: Lovely Rita Meter Maid
+Occupation: Freelance hero, former thief.
+Current group affiliation: None at time of death.
+Past group affiliations: Masters of Evil V, Guardians of the Galaxy,
+Avengers, Masters of Evil IV.
+Major enemies: Rancor and her lieutenants, formerly the Avengers.
+First appearance: Avengers #264
+Origin:
+Description: Rita is an attractive woman who, when not employing her size
+shifting powers, stands 5'5'' tall and weighs 115 lbs. She has
+reddish-blonde hair and blue eyes.
+
+[Yellowjacket II] Explanation of the conversion: The characteristics for
+Yellowjacket II were arrived at by creating stats for her in the MSH RPG
+and and using the Champions Plus rules from Adventurers Club magazine to
+convert them. Originally her powers were based on the suit she stole from
+the original Yellowjacket, Henry Pym. She now wears a suit based on those
+earlier designs that she recieved from the Guardians of the Galaxy during
+her time with them in their alternate future. She has demonstrated the
+ability to grow in height as well as shrink, but growing to much causes
+tremondious strain that could kill her.
+
+History: Yellowjacket II started out in the super villain world when she
+stole the Yellowjacket suit from it's previous owner, Henry Pym (Avengers
+#264). She was recruited by Baron Helmut Zemo as an analyst for the
+Masters of Evil IV, and she worked with the Fixer II on assuring that all
+of the Avengers were where they wanted them when they wanted them
+(Avengers #273-276). The Fixer II had a bit of a crush on her, but she
+loathed him, and most of her fellow Masters. After her stint in the
+Masters, she tried to go straight, but the Fixer II was always trying to
+get her to join him in his plots. She eventually succeeded in becoming a
+hero, and even joined the Avengers against the High Evolutionary (Avengers
+Annual #17). She joined Dr. Octopus's Masters, but turned against them in
+battle. She then stowed away on the Guardians of the Galaxy's ship when
+they visited the 20th century and traveled to their future. She became a
+valued member of their team and fought a number of villains. She started
+to miss the 20th century and sought help from aliens who she hired to
+transport her back in time.
+
+Links to other Yellowjacket II pages:
+
+   o http://www.angelfire.com/tn2/avengers/yellowjacket2.html
+
+---------------------------------------------------------------------------
+
+		Character created by Marvel Comics.
+   Conversion to Champions rules by Mathew R. Ignash - mignash@rust.net.
+		   Last Updated - February, 2001

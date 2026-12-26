@@ -1,0 +1,109 @@
+Name:  Astroboy
+
+Val	Char	Cost
+70  	STR	60
+18  	DEX	24
+40  	CON	60
+15  	BODY	10
+15  	INT	5
+13  	EGO	6
+15  	PRE	5
+10  	COM	0
+30  	PD	16
+30  	ED	22
+ 3 	SPD	6
+22  	REC	0
+80  	END	0
+70  	STUN	0
+
+Characteristic Rolls: STR:   23-, DEX:   13-, CON:   17-, INT:   12-, EGO:   12-, PER:   22-
+Run:  6", Swim:  2", Jump:   14", Lift: 400 tons
+
+Cost	Powers	END/Roll
+
+15	Elemental Control:  Robot Body
+25	"Laser Fingers," 2d6-1 RKA, +1/2 adv No Range Modifier, +1/2 adv Piercing, -1/4 limit No Knockback, 5 END
+15	"Tailgunner Machine-Guns," 1d6 RKA, +1/2 adv Autofire 5 shots, +1/2 adv 64 Charges, 0 END
+15	"Rocket Limbs," Flight 12", +1/4 adv Usuable Underwater, 1 END
+15	"Robotic Strength," Tunneling 6" through DEF 6 material, 3 END
+
+	"Robotic Body"
+60	Life Support: Self-Contained Breathing; No Need to Eat or Sleep; All Environments; Doesn't Age; Immune to All Diseases and Poisons, 0 END
+30	Damage Resistance, 30 PD, 30 ED, 0 END
+20	"Precision Targeting," Find Weakness with Laser Fingers 13-, 0 END
+20	"Searchlight Eyes," Telescopic Vision, +10 to PER Rolls, plus Night Vision
+15	"1000x Hearing," Telescopic Hearing, +10 to PER Rolls
+12	High Range Radio Perception
+10	"Positronic Brain," Mental DEF 13
+
+Cost	Skills, Talents, Perks	Roll
+
+3	Analyze 12-
+5	Accurate Sprayfire (Full Phase, 1/2 DCV)
+3	Breakfall 12-
+3	Bugging 12-
+3	Computer Programming 12-
+3	Conversation 12-
+3	Electronics 12-
+3	Linguist
+0	Language:  Japanese, native
+2	Language:  English, fluent with accent
+3	Lipreading 12-
+3	Mechanics 12-
+3	Oratory 12-
+3	Persuasion 12-
+3	Science:  Robotics 12-
+3	Systems Operation 12-
+2	Transport Familiarity:  Science Fiction Vehicles
+16	+2 Levels with All Combat
+20	Talent:  Universal Translator 12-
+
+200+	Disadvantages
+
+20	Psychological Limitation, Code of Conduct: Asimov's Laws of RObotics, total, common
+10	Psychological Limitation: Childlike, common, moderate
+15	Physical Limitation:  Must Be Repaired, Can't Heal BODY Damage, frequent, greatly
+15	Physical Limitation:  4x Mass (400 kg), all the time, slight
+20	Social Limitation:  Robot, very frequently, major
+10	Distinctive Features:  Robot, concealable with effort
+20	Vulnerable to Magnetic and Electrical Attacks, 2x STUN
+15	DNPC 11-:  Professor Ochanomizu, normal, useful skills; sister Uran
+15	Hunted 11-:  Rival Inventor of the Week, as powerful
+10	Reputation 11-:  Do-Gooder
+
+OCV:   6 (8 in Combat); DCV:   6; ECV:  4; Mental Def.:  13; Phases: 4, 8, 12
+PD/rPD:   30/30  ; ED/rED:   30/30  
+
+Costs:	Char.:	  214  	Disad.:	  150
+	Powers:	+ 326   Base:	+ 200
+			Exp.:	+ 190
+	Total:	= 540   	Total:	= 540
+
+Background: 
+
+
+Height:    cm (4' 2"), Weight:  400 kg (    lbs), Sex:  Male?  , Race: Robot
+
+Source:  Osamu Tezuka, "Atom Taishi," manga, 1951; "Astroboy," television series, 1963
+
+Background:
+
+Like many other superheroes, Astroboy (Tetsuwan-Atom) was born of tragedy. In a future Japan where robots of all description are as common as fast-food restaurants, a wealthy industrialist lost his son in an accident.  The businessman attempted to replace his child with a robotic duplicate, then changed his mind and rejected his mechanical offspring.  The distraught robot was taken in by kindly, scatter-brained Professor Ochanomizu (himself an internationally acclaimed inventor), who provided Astroboy with surrogate parents and a robot "sister," Uran.  In return, Astroboy uses his robotic abilities (considerably souped-up by the Professor) to defend mankind against rogue robots, giant monsters, mad scientists, and alien invaders.
+
+Despite being rejected by his creator, Astroboy retains a child-like good naturedness, a mischevious sense of humor, and an eagerness to please his mentor, Professor Ochanomizu.  Although he can be grim and determined when confronting powerful foes, Astroboy is a diplomat at heart and attempts to reason with his opponents before attacking them.  He has occasionally persuaded an enemy to become a friend.  When diplomacy fails, Astroboy attempts to defeat his opponent as expediently as possible, the better to protect human lives.  While he routinely uses his lethal weaponry at full force against fellow robots, he has never killed a human being.
+
+Powers and Abilities:
+
+In addition to beefing up Tetsuawan-Atom's robotic strength and durability, Professor Ochanomizu equipped him with seven special powers.  Astroboy can fly, even through water and the earth.  His atomic power plant gives him "100,000 horse-power." He has "searchlight eyes" and "1000x hearing."  He can speak 100 languages.  He can emit laser beams from his index fingers with deadly accuracy.  And he has twin machine-guns built into his buttocks and upper thighs for literal "tailgunner" action.  Astroboy's robotic body doesn't require air, food, or rest.  He can withstand the rigors of outer space and the ocean depths, and is immune to aging, biological poisons and diseases.  Presumably, he could be vulnerable to computer viruses, something not yet conceived of when Astroboy was introduced in 1951.
+
+Disadvantages:
+
+Although they aren't specifically mentioned, Astroboy follows Isaac Asmimov's three laws of robotics:  He obeys lawful instructions from humans, won't allow humans to be harmed even through his inaction, and protects himself as long as it doesn't interfere with the first two laws.  As a robot, he is effectively a second-class citizen expected to serve mankind, although he doesn't seem to mind.  His metal and plastic body is much denser and heavier than it looks and is vulnerable to electrical and magnetic attacks.  He can't heal BODY damage but must be repaired in a robotics lab.  He's frequently hunted by unscrupulous inventors who resent his interference or Professor Ochanomizu's success.  The most persistent of these is Dr. Foola, a rival robotics expert whose schemes often backfire before Astroboy can defeat them.
+
+Appearance: 
+
+
+Tetsuwan-Atom appears to be a green-eyed, 9-year-old Japanese boy clad in black briefs, silver belt, and red knee-high boots.  His glossy black hair has a spiky cowlick on either side of his head.  The edges of a rectangular access panel are barely visible on his chest.  When he flies, his feet (or hands, or both) retract into his body to allow his limbs to emit jets of flame.
+
+==========
+Hero-System write-up by Kevin Scrivner

@@ -1,0 +1,375 @@
+Name: Buffy Anne Summers
+
+Val	Char	Cost
+30	STR	20
+26	DEX	48
+20	CON	20
+18	BODY	16
+13	INT	3
+10	EGO	0
+18	PRE	8
+18	COM	4
+15	PD	9
+11	ED	7
+5	SPD	14
+10	REC	0
+40	END	0
+43	STUN	0
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+8	Damage Reduction (Physical, 25%); Limited Power: Only from attacks she 
+	sees coming.: -¼
+!3	Damage Resistance (3 PD/3 ED)
+5	Detect (+0 to PER); Time Required: Instant, +2; Range: Touch, +0; 
+	Substance
+5	Lack of Weakness (-5 to Roll)
+5	Mental Defense (7 pts); Add to Total
+5	Range (Detect)
+6	Regeneration (1 BODY/hour); Regenerate: Standard, +0
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	14-
+3	Breakfall	14-
+3	Deduction	12-
+3	Combat Sense	12-
+5	Defense Maneuver
+4	Fast Strike (OCV +2, DCV +0, 8d6)
+3	Interrogation	13-
+3	Knowledge Skill: Demons & Vampires	12-
+2	Knowledge Skill: Slayer Lore	11-
+1	French (Basic Conv.); Literacy: Standard, 0
+4	+2 level w/Martial strike, fast strike and haymaker.; Limited Power: 
+	Only works the second time she fights someone.: -½
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+3	Martial Grab (OCV -1, DCV -1, STR 40)
+3	Martial Throw (OCV +0, DCV +1, 6d6+v/5)
+1	Science: Psychology	8-
+1	Streetwise	8-
+1	Tactics	8-
+3	Tracking	12-
+6	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Common Missile Weapons
+(2)	Small Arms
+
+100+	Disadvantages
+10	DNPC: Dawn Summers (Normal, 8-); Skills: Normal, +0
+10	DNPC: Various people of Sunnydale. (Normal, 11-); Skills: Useful, -5
+5	Distinctive Features: Blonde valley girl.; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+25	Hunted: By the forces of darkness (14-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Occasionally overuses STR in normal use. (Infrequently, 
+	Slightly)
+10	Psych. Lim.: Code vs. killing (humans). (Uncommon, Strong)
+15	Psych. Lim.: Obligation to stop the forces of darkness. (Common, Strong)
+15	Psych. Lim.: In love with Angel/Riley/Spike. (Common, Strong)
+20	Psych. Lim.: Protector of the innocent. (Very Common, Strong)
+1	Other: Quirk - Bad driver.
+1	Other: Quirk - Gets horny and hungy after slaying.
+1	Other: Quirk - Intimidated by authority.
+1	Other: Quirk - Jokes during combat.
+1	Other: Quirk - Wants to have a normal life AND fight evil.
+15	Reputation: Bad ass. (11-, Extreme)
+15	Secret Identity: Buffy Anne Summers
+
+OCV: 9; DCV: 9; ECV: 3; Mental Def.: 7; Phases: 3, 5, 8, 10, 12
+PD/rPD: 15/3; ED/rED: 11/3
+
+Costs:	Char.:	149	Disad.:	150
+	Powers:	+ 101	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Buffy the Vampire Slayer #1 - Buffy: ''Who died?''
+Rupert: ''How did you know there had been a murder?''
+Buffy: ''D'uh! We're the school on top of the Hellmouth. We have more
+deaths then fire drills!''
+
+Real name: Buffy Anne Summers
+Other known aliases: See the list.
+Occupation: Vampire Slayer and student, former waitress.
+Current group affiliation: Scooby Gang.
+Past group affiliations: Former member of the Sunnydale and Hemery High
+School cheerleading squads.
+Major enemies: First Evil, Lyle Gorch, Drusilla and the Trio. Formerly The
+Master, Adam, Spike, Angel and Glory.
+First appearance: Buffy the Vampire Slayer
+Origin: Buffy the Vampire Slayer & Buffy the Vampire Slayer: The Origin
+#1-3
+Description: Buffy is a slight but well built 20 year old woman with brown
+hair dyed blonde.
+
+
+Explanation of the conversion: In Champions terms Buffy is a martial artist
+with slightly enhanced strength and speed. The Damage Reduction is based
+on her ability to roll with punches as to not take full damage, she
+doesn't get it is she is taken by surprise. The Mental Defense is based on
+her ability to resist the Master's Mind Control. The Levels that kick in
+only the second time she fights someone are based on her ability to learn
+from a foe. When she faces a powerful foe a second time they don't seem to
+give her as much of a problem.
+
+History: Buffy Anne Summers was born in January 1981 to
+the now divorced Joyce and Hank Summers. As a child, she would pretend to
+be Power Girl, which would turn out to be a prophetic choice of alter ego.
+She came to idolize the Olympic ice skater Dorothy Hammil, and learned to
+ice skate. She was close friends with her cousin Celia until she died. In
+fifth grade Buffy had a crush on sixth grader named Billy Fordham, but he
+didn't notice her. Buffy started attending Hemery High School, in Los
+Angeles, in the fall of 1995. As a freshman she was elected both Prom
+Princess and Fiesta Queen. It was then that she learned from a Watcher
+named Merrick that she was the Chosen One, the Slayer of vampires. During
+her initial foray into Slayerhood, Merrick was killed and she burned down
+the school gymnasium. Her parents, who had been having marital
+difficulties for some time, finalized their divorce that same year.
+
+Her mother gained custody of Buffy in the divorce, and the pair moved to a
+house at 1630 Revello Drive in Sunnydale, California. Buffy enrolled as a
+sophomore at Sunnydale High School. She met several students she became
+friends with, including Cordelia Chase, a popular and snobby socialite,
+Willow Rosenberg, a shy girl who Buffy asked to help her catch up with her
+studies, Xander Harris, Willow's friend who immediately fell for Buffy,
+and Jesse, a friend of Willow's and Xander's. She was shocked to discover
+that the school liberian, Rupert Giles, was a Watcher like Merrick, and he
+knew she was the Slayer. On her first day at school a body was discovered
+in a girls locker, when Buffy investigated it she discovered it was the
+work of a vampire. When she confronted Giles about it, he told her that
+the city of Sunnydale seemed to be a mystical convergence, which attracted
+the supernatural. That night Buffy went to meet Willow at the Bronze, a
+club, to study together. On the way she ran into a mysterious man who
+warned her she was standing on the mouth of Hell, and gave her a necklace
+with a cross. She met Willow at the club and Willow confessed that she
+secretly had a crush on Xander. Buffy advised her to move on if he wasn't
+interested. Buffy then spotted Giles in the crowd, and went to talk to
+him. He explained that the club was a perfect hunting ground for vampires,
+and that she should be able to tell one from the crowd focusing on them.
+She did spot one, and he was leaving the club with Willow! Buffy tried to
+follow but lost them. She did run into Xander, who asked if she was
+looking for a vampire. It seems he was in the library earlier and
+overheard Buffy and Giles. She convinced him that Willow was in trouble
+and the two of them were able to track Willow to a cemetery where they
+found Willow and Jesse being attacked. Buffy was able to fight the
+vampires off and get out with Willow and Xander, but Jesse was taken by
+the vampires (Welcome To The Hellmouth 1.01).
+
+The next day Buffy, Willow and Xander met with Giles in the library
+and he let them know what was going on with vampires and the Slayer. Buffy
+then skipped out of school to try and find Jesse, who she realized must
+have been taken into a sewer entrance under the cemetery. When she arrived
+there she was met by the stranger again, who said his name was Angel. He
+warned her it was a trap, but she went in anyway, followed secretly by
+Xander. When they arrived they discovered Jesse was already a vampire and
+they barely escaped alive. Later that night Buffy, Willow, Xander and
+Giles stopped a massacre at the Bronze that would have lead to the release
+of the Master, an ancient vampire living under the city (The Harvest
+1.02).
+
+Buffy started to hang out with Willow and Xander, who showed
+up to support her for cheerleader tryouts. During tryouts one of the
+cheerleaders burst into flame. After several more odd occurences involving
+cheerleaders, they came to the conclusion that a witch was cursing the
+cheerleading team. They had the theory that it was Willow's friend Amy
+trying to eliminate the competition. In time they discovered that Amy's
+mother Catherine, a former cheerleader, was trying to relive her youth by
+living through daughter's body. Since Buffy was ahead of her on the list
+of alternates, and because Catherine suspected Buffy knew she was a witch,
+Catherine cast a Bloodstone Vengeance spell on Buffy and she nearly died.
+While Willow and Xander distracted Catherine, Rupert and Amy undid the
+spells Catherine had cast. Catherine was caught in a reflected spell meant
+for Buffy and was never seen again (The Witch 1.03).
+
+Xander was then targeted by a She-Mantis demon pretending to be a
+hot substitute teacher for a romp in the sack and a snack afterward.
+Buffy, Willow and Rupert were able to track the demon down and kill her
+before Xander was hurt (Teacher's Pet 1.04).
+
+Rupert then learned of a prophecy of the coming of the
+Anointed One about the time Buffy came into the interest of hunky upper
+classman Owen Thurman. She dated him, much to Xander's dismay, but when
+Owen tagged along when she was flighting the supposed Anointed One, Andrew
+Vorba, Buffy decided to break up with Owen for his own safety. Although
+Buffy thought she killed the Anointed One, the vampire she slayed was not
+him, and the real Anointed One, Colin, joined the Master (Never Kill A Boy
+On The First Date 1.05).
+
+On a trip to the zoo he was possessed by the spirit of a hyena and became
+very animalistic, eating the school mascot, and attacking Buffy. He was
+freed of it's influence (The Pack 1.06).
+
+After discovering Angel was a vampire who was cursed by a clan of gypsies
+to feel the guilt of his evil actions, buy returning his soul, they
+decided they couldn't be together (Angel 1.07).
+
+Strange things then started to happen at Sunnydale High, stranger
+then usual. A fellow student was suddenly attacked by a large numbers of
+spiders and another was attacked by a deformed man in the basement. Xander
+had his clothes suddenly disappear in class and Rupert lost the ability to
+read. Buffy, Xander, Willow and Rupert figured out that nightmares were
+coming true. They also learned a young boy named Billy at the local
+hospital was in a coma after being beaten. Buffy was visited by the dream
+self of the boy and they tried to help him to wake up. Buffy then suffered
+from the nightmare that she was defeated by the Master, burried alive and
+turned into a vampire herself. Despite this she was able to defeat the
+deformed man, who was the manifestation of the boy's fears and help Billy
+to wake up. Sunnydale returned to what passes for normal (Nighmares 1.10).
+
+
+Rupert learned from an ancient book of prophecies about the Slayer that
+Buffy was destined to face the Master in combat and die. Although she
+tried to quit being the Slayer, Buffy realized she had to fight him after
+a number of students in the school were slaughtered by the Master's
+minions. She faced the Master and was overpowered and drained of blood,
+then thrown into a pool of water. This freed the Master and opened the
+hellmouth. Xander and Angel showed up after the Master left and Xander
+gave Buffy C.P.R. He was able to revive her. Buffy returned to life more
+powerful then before and was able to defeat the Master. As he died the
+hellmouth closed (Prophecy Girl 1.12).
+
+After the fall of the Master, a pair of vampires named Spike and Drusilla
+came to Sunnydale. Spike lead a cadre of vampires to attack Sunnydale High
+School, but was defeated thanks to the efforts of Buffy and Joyce (School
+Hard 2.03).
+
+Hormones eventually won out over reason in Buffy and Angel's relationship.
+Buffy made a tragic mistake in sleeping with him on her 17th birthday
+(Surprise 2.13).
+
+Angel's curse was set to return to him to his evil soulless self if he ever
+experienced a moment of true happiness. Buffy gave him a whole night of it
+and the next morning their was a new soulless bloodsucker with a talent
+for destruction in town (Innocence 2.14).
+
+After breaking up with Angel she suffered from a misguided love spell,
+which made her fall madly in love with Xander Harris (Bewitched, Bothered
+and Bewildered 2.16).
+
+Buffy settled her differences with Angel by sending him to hell,
+but she did it right as her friend Willow Rosenberg was successful in
+duplicating the curse that gave Angel his human soul. Spike and Drusilla
+left Sunnydale. (Becoming Part 2 2.22).
+
+After a summer of aimless wondering Buffy returned to Sunnydale and
+started to date Scott Hope (Faith, Hope and Trick 3.03).
+
+After a few weeks he dumped her because she seemed to distant and
+distracted, she never told him of her duties as the Slayer (Homecoming
+3.05).
+
+Meanwhile Angel had returned to Earth under mysterious circumstances, and
+Buffy nursed him back to health from his ordeal in hell. Although they
+tried to make it work as a couple again, the fact that they could not make
+love, combined with the fact that he had killed and terrorized her friends
+while evil began to take their tole on their ability to stay together.
+Angel finally broke it off between them right before Buffy's senior Prom
+(The Prom 3.20).
+
+Angel tried to make it work with Buffy again, but the two
+seemed doomed. The rogue Vampire Slayer Faith shot Angel with a poison
+arrow that would kill him slowly. The only cure for the poison was to
+drain the blood of a Vampire Slayer. Although Buffy attempted to capture
+and feed Faith to Angel to cure him, Faith got away. Buffy then forced
+Angel to drink her own blood. Angel stopped himself from draining her
+completely and took her to the hospital. After Buffy recovered Angel
+assisted her in combating the mayor of Sunnydale in his bid to become a
+true demon. After the fight Angel left for Los Angeles (Graduation Day
+Part 1 3.21 & Graduation Day Part 2 3.22).
+
+After Buffy graduated high school, she started to attend U.C. Sunnydale.
+She moved into a campus dorm with a new roommate, Kathy Newman and met
+several nice men including a fellow Freshman named Eddie and a teacher's
+assistant named Riley Finn. She started taking psychilogy classes under
+Professor Maggie Walsh. Buffy rid the campus of a band of vampires who
+were preying on the students, but Eddie was sired by them and she had to
+slay him (The Freshman 4.01).
+
+Buffy had a hard time getting along with her dormmate, Kathy and met a
+seemingly nice collage student named Parker Abrhams. Kathy ended up being
+a demon on the run from her family in another dimension, who planned on
+stealing Buffy's soul to complete her disguise as a human while having the
+demons sent to bring her back think Buffy was her. Buffy defeated her and
+Kathy was returned to her dimension (Living Conditions 4.02).
+
+Spike then returned to Sunnydale with his new vampire
+girlfriend Harmony Kendall, a former classmate of Buffy's. The pair tried
+to dig up the Gem of Amara, a magic artifact that made any vampire who
+wore it unkillable. Buffy and Parker slept together, but afterward, he
+blew her off. Buffy defeated Spike and took the ring. She sent Oz with the
+ring to give it to Angel (Harsh Light of Day 4.03).
+
+Buffy was then in a bit of a slump. Willow, Oz and Xander then
+went with her to a Halloween party on campus. The party was interrupted
+when a pint sized fear demon named Gachnar was accidentially summoned and
+possessed the house. Buffy and friends were able to defeat the demon with
+the help of Anya and Rupert (Fear, Itself 4.04)
+
+After getting over Parker Buffy started to attract the
+attention of a teaching assistant named Riley Finn. Things started to
+develop slowly with him until an accident with a spell cast by Willow
+caused Buffy and the vampire Spike to fall madly in love with each other,
+something they both found disgusting after the spell was lifted (Something
+Blue 4.09).
+
+Eventually Buffy and Riley made it work together, although
+they almost broke up when Buffy learned Riley was secretly a demon hunter
+(Doomed 4.10).
+
+Buffy spurned the romantic advances of the vampire Spike, who had learned
+that college student Warren Beatty had built a robot lover named April. So
+Spike got Warren to build him Buffybot (I Was Made To Love You).
+
+Warren was able to build Buffybot, and gave her to Spike about the time the
+real Buffy left Sunnydale to undertake a quest to learn her place in life.
+Although initially Spike and Buffybot spent time in their crypt enjoying
+each other's company, that night Buffybot snuck out to patrol for
+vampires, which was in her programming. She came across Xander Harris and
+Anya , who thought she was the real Buffy. Spike then joined them trying
+to cover for Buffybot's strange actions, but they were interrupted by a
+small group of vampires. Buffybot and the others were able to slay the
+vampires, and Xander and Anya left. When Xander realized Buffy hadn't
+asked how her sister Dawn was (who was staying with others while Buffy was
+on her quest) Xander went back to find Buffy, only to discover Buffy and
+Spike on the ground of the graveyard... enjoying each other's company
+again. Xander rushed back to talk to his friends Willow and Tara. They all
+agreed that Buffy was obviously delusional and had to help her. Xander
+then confronted Spike at his crypt, but they were interrupted by the
+minions of Glorificus, who thought Spike might be the key because of the
+way Buffy had protected him. They knocked out Xander and took Spike.
+Buffybot was then alone and decided to find her programmed best friend
+Willow for help. Willow and the others teamed up with Buffybot, thinking
+she was Buffy, in planning an attack on Glorificus. When collecting
+weapons at Buffy's house they ran into the real Buffy who had just
+returned and realized the Buffy they had been with was a robot. The group,
+together with Rupert, then tracked down Glorificus' lair and was able to
+free Spike, who they let live so they could learn what he had told
+Glorificus. Buffybot was knocked out of commission by a minion of
+Glorificus. The body was taken by Willow and examined. Buffy then went to
+Spike pretending to be Buffybot to learn what he had said, but when she
+learned he had protected Buffy and Dawn she kissed him and left instead of
+staking him. Spike wouldn't get Buffybot back (Intervention 5.18).
+
+Although Glorigicus was defeated, Buffy died saving the world from a
+dimensional rift (The Gift 5.22).
+
+Several months later Willow, Anya, Xander and Tara cast a spell to
+bring back Buffy from the dead. This spell was interrupted by a band of
+demon bikers looking to set up shop in Sunnydale. Although they didn't
+think the spell worked, Buffy did return from the dead (Bargaining Part 1
+6.01 & Bargaining Part 2 6.02).
+
+After returning from the dead, Buffy found herself becoming
+attracted to Spike, and the relationship between them took a physical
+turn.
+
+Powers: Buffy is the Slayer, and has the usual powers of one. She has
+enhanced strength, toughness and speed and a natural fighting ability
+augmented by her years of training in combat. Years of practice have
+granted her an almost mystical ability to sense when someone is a vampire.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)
+

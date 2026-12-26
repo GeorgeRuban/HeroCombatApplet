@@ -1,0 +1,187 @@
+Name: Piper Halliwell
+
+Val	Char	Cost
+8	STR	-2
+14	DEX	12
+13	CON	6
+10	BODY	0
+13	INT	3
+14	EGO	8
+20	PRE	10
+20	COM	5
+6	PD	4
+6	ED	3
+4	SPD	16
+5	REC	0
+28	END	1
+21	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+25	Elemental Control: Time Control (56-pt reserve); Concentrate: ½ DCV, 
+	-¼; No Range: -½; Limited Power: Doesn't affect good witches.: -¼; 
+	Limited Power: Stopped by any barrier.: -¼
+a-15	5d6 Entangle (DEF 5); Range: 0; Entangle Damage: Entangle Takes Damage,
+	+0; Entangle with 1 BODY: -½; Linked (to Transform.): -½; Limited Power:
+	Dispels when Transform ends.: -½; Area Effect (Line): 24" long, +1; 
+	Reduced END: Half, +¼; Concentrate: ½ DCV, -¼; No Range: -½; Limited 
+	Power: Doesn't affect good witches.: -¼; Limited Power: Stopped by any 
+	barrier.: -¼	5
+b-38	5d6 Transform: From object to object stopped in time. (Minor, Single 
+	Object); Range: 0; Cumulative: +½; Description: Ends if recast or D6 
+	minutes pass.; Gestures: Instant Power, -¼; Area Effect (Line): 20" 
+	long, +1; Reduced END: Zero, +½; Concentrate: ½ DCV, -¼; No Range: -½; 
+	Limited Power: Doesn't affect good witches.: -¼; Limited Power: Stopped
+	by any barrier.: -¼	0
+c-17	6d6 RKA; Range: 0; Versus: PD; Activation: 12-, -¾; Gestures: Instant 
+	Power, -¼; Reduced END: Half, +¼; Concentrate: ½ DCV, -¼; No Range: -½;
+	Limited Power: Doesn't affect good witches.: -¼; Limited Power: Stopped
+	by any barrier.: -¼	4
+
+3	Mental Awareness; Special Effect: Magic
+5	Mental Defense (8 pts); Add to Total
+5	Power Defense (5 pts)
+53	Variable Power Pool (40-pt Pool); Control Cost: 20; Incantation: 
+	Instant Power, -¼; Concentrate: ½ DCV, -¼
+
+Cost	Skills, Talents, Perks	Roll
+1	Acting	8-
+3	Deduction	12-
+3	Knowledge Skill: Demons & Warlocks.	12-
+4	Knowledge Skill: Magic	13-
+3	+1 level w/RKA, strike and dodge.
+3	Professional Skill: Cook	12-
+3	Seduction	13-
+3	Tactics	12-
+
+100+	Disadvantages
+15	DNPC: Innocents in danger. (Normal, 11-); Skills: Normal, +0
+5	Distinctive Features: Adept; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+10	Distinctive Features: Hot babe!; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+20	Hunted: by demons and warlocks. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Phys. Lim.: Can't use a powers for selfish personal gain. (Infrequently,
+	Greatly)
+5	Psych. Lim.: Romantic (Uncommon, Moderate)
+5	Psych. Lim.: Nervious (Uncommon, Moderate)
+15	Psych. Lim.: In love with Leo. (Common, Strong)
+15	Psych. Lim.: Loves her sisters. (Common, Strong)
+5	Reputation: Charmed one. (8-)
+15	Secret Identity: Witch
+5	1d6 Unluck
+5	Watched: by Leo and the elders. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 6/0; ED/rED: 6/0
+
+Costs:	Char.:	66	Disad.:	150
+	Powers:	+ 184	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Piper: ''Don't act blonde.''
+
+Real name: Piper Halliwell
+Other known aliases: None
+Occupation: Club manager and protector of the innocent, former cook.
+Current group affiliation: Charmed Ones.
+Past group affiliations: None
+Major enemies: The Source, various warlocks and demons.
+First appearance: Something Wicca This Way Comes 1.01
+Origin: Something Wicca This Way Comes 1.01
+Description: Piper is an attractive woman standing 5'2'' tall and weighing
+90 lbs. with dark hair and brown eyes.
+
+Explanation of the conversion: This was one hell of a power to try to write
+in Champions rules. I settled on an Area Effect Transform and Entangle.
+The Transform changes any object to an object stopped in time and the
+Entangle holds the object in place. The limitation of "stopped by any
+barrier" means that she can't effect an object when there is anything
+between them, even simple glass. If she attempts to freeze or blow
+something through a closed window, it will only freeze or blow up the
+window.
+
+History: Piper Halliwell was born on August 7, 1973 to
+Patty Halliwell and Victor Jones, their second child.
+
+As a witch she developed the power to freeze time. March 24th, 1975 she was
+visited by a future version of herself. It was also on that day that Patty
+signed a pact with the warlock Nicholas to make him a ring that made him
+immune to her daughter's powers (That 70's Episode 1.17).
+
+After Piper's little sister Phoebe was born in November 1975, Penny bound
+their powers to keep Nicholas from killing them and taking their powers.
+
+Phoebe had a bad falling out over a boy her oldest sister Prue was dating.
+When she got old enough to move out, Phoebe moved to New York, but things
+didn't go well for her.
+
+After Penny died, Phoebe returned home to live with her
+sisters. Piper learnd she was one of three sisters called the Charmed
+Ones, powerful good witches who protect the innocent. Some time after
+learning she was one of the Charmed ones she started dating her
+Whitelighter, Leo Wyatt.
+
+When the sisters were attacked by the warlock Nicholas,
+who had a ring that made him immune to their powers, they cast a spell to
+travel back in time, where they were able to warn Patty and got her to
+unbless the ring. When they returned they able to vanquish Nicholas (That
+70's Episode 1.17).
+
+Piper gave up her job as a restaurant manager to open her own club, called
+P3.
+
+Piper started a romance with their new neighbor Dan Gordon.
+
+Piper was infected with a rare fatal blood disease and Leo was forbidden
+from helping her. When she died in the hospital, Leo met her as her spirit
+left her body and healed her. As punishment the elder Whitelighters
+clipped his wings and made him human. Being mortal, Leo decided to focus
+on winning Piper's heart (Awakened 2.12).
+
+Leo eventually won her heart, but when a Darklighter targeted Piper's
+sister Prue, Leo begged to have his powers returned so he could save her.
+He got them back, but didn't break off his relationship with Piper
+(Murphey's Luck 2.16).
+
+Leo and Piper were married by the ghost of her grandmother Penny in a
+special ceremony.
+
+Her power grew so that she could not only freeze objects, but speed up
+their molecules, causing them to blow apart, something that took a lot of
+getting used to for Piper.
+
+Prue was killed by the demon Shax, an assassin of The Source (All Hell
+Breaks Loose 3.22).
+
+Piper then tried to work out her anger over loosing Prue
+by hunting down random demons. Piper was exposed to the breath of a Fury
+and became one of those creatures, but she was able to overcome the
+transformation (Hell Hath No Fury 4.03).
+
+When a evil zen student named Yenlo tired to kill his
+former master, Piper tried to save him by swapping souls with him so he
+could lead the other sisters to where he was being kept in limbo (Enter
+The Demon 4.04).
+
+Trivia: On the Charmed television show, the part of Piper Halliwell is
+played by actress Holly Marie Combs.
+
+Powers: Piper is a powerful witch with the gift to freeze time. Basically
+any object which is effected stops for a few minutes or until attacked
+again with her power. She has recently learned to reverse her power,
+speeding up the molecules of an object until it explodes. She can cast a
+variety of spells. She can see ghosts and spirits.
+
+For a short time Piper once possessed the power of a
+Whitelighter to heal when she swapped powers with Leo Wyatt. Piper has
+become a Wendigo and a Fury in the past, but each time was cured.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

@@ -9,6 +9,7 @@ import { HeroPanel } from './components/HeroPanel'
 const DATASETS = [
   { file: 'characters.txt', label: 'Classic roster (46 heroes)' },
   { file: 'characters2.txt', label: 'Big roster (321 heroes)' },
+  { file: 'netbook.txt', label: 'Net Book (826 heroes)' },
 ]
 
 async function fetchText(file: string): Promise<string> {
@@ -37,9 +38,9 @@ export default function App() {
     }
   }, [arena, dataset])
 
-  const addFile = async (file: File) => {
-    const text = new TextDecoder('iso-8859-1').decode(await file.arrayBuffer())
-    arena.appendRoster(text)
+  const addFiles = async (files: File[]) => {
+    const decoder = new TextDecoder('iso-8859-1')
+    arena.appendFiles(await Promise.all(files.map(async (f) => ({ name: f.name, text: decoder.decode(await f.arrayBuffer()) }))))
   }
 
   const combat = arena.fightInView
@@ -64,8 +65,11 @@ export default function App() {
             {DATASETS.map((d) => <option key={d.file} value={d.file}>{d.label}</option>)}
           </select>
           <label className="file-button">
-            Add writeups from file…
-            <input type="file" accept=".txt,text/plain" onChange={(e) => e.target.files?.[0] && addFile(e.target.files[0])} />
+            Add writeups from files…
+            <input type="file" accept=".txt,text/plain" multiple onChange={(e) => {
+              addFiles([...(e.target.files ?? [])])
+              e.target.value = '' // so the same file can be picked again
+            }} />
           </label>
         </div>
         {(fetchError || arena.loadError) && <p className="error">{fetchError ?? arena.loadError}</p>}
@@ -138,7 +142,9 @@ export default function App() {
       <footer className="credits">
         <p>
           Character writeups by the late Sam Bell, used with his permission: “Permission granted to duplicate and
-          transmit, as long as this note is not removed.” HERO System and Champions belong to Hero Games; most characters
+          transmit, as long as this note is not removed.” The Net Book roster is from the{' '}
+          <a href="http://www.sysabend.org/champions/gnborh/">Great Net Book of Real HEROs</a>, by the contributors
+          named there. HERO System and Champions belong to Hero Games; most characters
           belong to Marvel or DC. A non-commercial fan tribute.
         </p>
         <p>Original Java applet by George Ruban, 1997–2000.</p>

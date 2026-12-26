@@ -1,0 +1,71 @@
+Name: Goliath (Erik Josten)
+
+Val	Char	Cost
+50 	STR 	40 
+29 	DEX 	57 
+48 	CON 	76 
+18 	BODY	16 
+10 	INT	 - 
+10 	EGO	 - 
+20 	PRE 	10 
+12 	COM	 1 
+50 	PD 	40 
+50 	ED 	40 
+ 6 	SPD 	21 
+30 	REC 	20 
+96 	END	 - 
+67 	STUN	 - 
+
+Characteristic Rolls: STR: 19-, DEX: 15-, CON: 19-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6", Swim: 2", Jump: 10", Lift: 25ton
+
+Cost	Powers	END/Roll
+ 80 	10 levels growth, 0 End, Persistant.  Can Only turn on/off 1 
+	level/phase (-1/4) 
+ 27 	+20" Running, 2"/level growth (-1/2) 
+ 13	+10/10 pd/ed 1 /level growth (-1/2) 
+ 13 	+20 Pre 2 /level growth (-1/2)  
+ 60 	1/2 Physical & Energy Damage Reduction 
+ 40 	3/4 Physical & Energy DR, Based on 6 levels of growth (-1/2) 
+ 17 	+5 OCV levels 1 /2 levels growth (-1/2)   
+ 25 	0 End on 50 Str 
+ 30 	30/30 Resistant 
+ 30 	Full Life Support 
+
+Cost	Skills, Talents, Perks	Roll
+  2 	PS: Sumggling 11- 
+  3 	Concealment 11- 
+  3 	Bribery 13-   
+ 16 	2 Combat levels 
+ 10 	2 HTH levels 
+
+100+	Disadvantages
+ 15 	Physical Lim: Loses 1 Dex/level of growth (frequent, greatly) 
+ 20 	Psych: Overconfident (VC, str) 
+ 10 	Psych: Hates Wonderman (com, str) 
+ 13 	Enraged: When Taunted about being a loser (VC, 11-/11-) 
+532 	Ion Bonus   
+
+OCV: 10; DCV: 10; ECV: 3; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 50/30; ED/rED: 50/30  
+
+Costs:	Char.:	321   	Disad.:	590
+	Powers:	+ 369  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 690  	Total:	= 690
+
+Background: 
+
+Goliath gets better as he gets bigger. For example, after 1 round of growing 
+(5 levels) he get +10" running, +5pd/ed, +10 Pre and +2 OCV levels.
+
+This guy was originally called Powerman and he had all the powers of Wonderman.
+His powers faded over the years and eventually he gave up the name after 
+losing a fight against Luke Cage. He got a further power boost and got the 
+ability to grow and re-named himself Goliath.
+
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

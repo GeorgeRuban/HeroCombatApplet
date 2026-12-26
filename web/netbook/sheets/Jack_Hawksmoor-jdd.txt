@@ -1,0 +1,202 @@
+Name: Jack Hawksmoor
+
+Val	Char	Cost
+30	STR	20
+23	DEX	39
+20	CON	20
+16	BODY	12
+15	INT	5
+15	EGO	10
+15	PRE	5
+12	COM	1
+12	PD	6
+8	ED	4
+5	SPD	17
+10	REC	0
+40	END	0
+41	STUN	0
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/12", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+16	Multiform - Battle-City from Jenny Sparks #3; Form: Second, ×2; Extra 
+	Time: 5 min., -2
+5	Doesn't Eat, Excrete or Sleep
+30	Armor (10 PD/10 ED)
+3	Immune to Disease
+5	Breathe in Environments polluted enough to kill normal people
+13	Clinging (Clinging STR +30); Feet only (not for grabbing): 
+	Seriously, -½
+3	5" Gliding (NC: 10"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	19; Only in a city: Frequently, -½
+12	Running (+6", 12", NC: 24"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 22	2
+100	Multipower (100-pt reserve)
+u-7	Clairsentience (Normal Sight); See: Future and Past, +40; Dimensions: 
+	Current, +0; Range: 75,000"; Only to see that the city he's him 
+	"sees": Seriously, -½	10
+u-5	10" Teleportation (Long Range 5,000,000"); Increased Range: ×500000, 
+	+95; Long Range: 5,000,000"; Long Range (miles): 6,213.50; Mass 
+	Multiplier: ×1, +0; Fixed Locations: 0; Floating Locations: 0; Only 
+	from one city to another: Half, -1; Extra Time: 1 hour, -2½	2
+
+Cost	Skills, Talents, Perks	Roll
+13	Danger Sense (Against All Attacks, Self); Works: Against All Attacks, 
+	+10; Range: Self, +0; Only in cities: Seriously, -½	11-
+3	Acrobatics	14-
+3	Climbing	14-
+20	+4 level w/HTH Combat
+3	Concealment	12-
+3	Shadowing	11-
+3	Stealth	14-
+3	Systems Operation	12-
+3	Combat Driving	14-
+3	Tracking	12-
+
+100+	Disadvantages
+5	Dependence: Being in a city (3d6/1 Hour); Substance: Very Common, +5
+20	Susc: Feels the city's pain (3d6 STUN/Turn); Condition: Uncommon, +5
+5	DF: Ridged feet; Concealability: Easily, 5; Reaction: Noticed and 
+	Recognizable, +0
+15	Psych: Ruthless (Common, Strong)
+20	Psych: Protective of cities (Common, Total)
+15	Psych: Really doesn't like doing the "Batle-City" trick (it hurts the 
+	city) (Common, Strong)
+5	Reputation (8-)
+20	Hunted by enemies of The Authority and Stormwatch (11-); Capabilities: 
+	As Powerful, 10; Non-combat Influence: Extensive, +5; Geographical 
+	Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Watched by United Nations (11-); Capabilities: As Powerful, 10; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Only Watching: ×½; Punishment: Harsh, 0
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 22/10; ED/rED: 18/10
+
+Costs:	Char.:	139	Disad.:	115
+	Powers:	+ 256	Base:	+ 100
+			Exp.:	+ 180
+	Total:	= 395	Total:	= 395
+
+Height: 190cm (6'3"), Weight: 95kg (209 lbs), Sex: Male, Age: 40
+
+==============================================================================
+
+Name: Jack Hawksmoor (Battle-City)
+
+Val	Char	Cost
+30/90	STR	20
+23	DEX	39
+20	CON	20
+16/28	BODY	12
+15	INT	5
+15	EGO	10
+15	PRE	5
+12	COM	1
+12	PD	6
+8	ED	4
+5	SPD	17
+10	REC	0
+40	END	0
+41/53	STUN	0
+
+Characteristic Rolls: STR: 15/27-, DEX: 14-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/26", Swim: 2", Jump: 18", Lift: 1600kg/6400 ton
+
+Cost	Powers	END/Roll
+5	Doesn't Eat, Excrete or Sleep
+75	Armor (25 PD/25 ED)
+3	Immune to Disease
+60	Growth-12 (×4000 mass, ×16 height); Mass: 380,000 kg/836,000 lbs; 
+	Height: 3,040 cm/99'9"; Extra STR: 60; Knockback Reduction: -12; Extra 
+	BODY: 12; Extra STUN: 12; DCV Penalty: -8; PER Penalty: +8; Reduced 
+	END: Zero, +½; OIF (City): -½	0
+5	Breathe in Environments polluted enough to kill normal people
+40	Running (+20", 26", NC: 52"); Non-Combat Multiplier: ×2, +0; Non-
+	Combat (MPH): 74	5
+
+Cost	Skills, Talents, Perks	Roll
+13	Danger Sense (Against All Attacks, Self); Works: Against All Attacks, 
+	+10; Range: Self, +0; Only in cities: Seriously, -½	11-
+
+245+	Disadvantages
+25	DF: Huge walking city; Concealability: Not Concealable, 15; Reaction: 
+	Extreme, +10
+15	Psych: Ruthless (Common, Strong)
+20	Protective of cities (Common, Total)
+5	Reputation (8-)
+20	Hunted by enemies of The Authority and Stormwatch (11-); Capabilities: 
+	As Powerful, 10; Non-combat Influence: Extensive, +5; Geographical 
+	Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Watched by United Nations (11-); Capabilities: As Powerful, 10; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Only Watching: ×½; Punishment: Harsh, 0
+
+OCV: 8; DCV: 8 / 0; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 37/25; ED/rED: 33/25
+
+Costs:	Char.:	139	Disad.:	95
+	Powers:	+ 201	Base:	+ 245 (from Multiform)
+	Total:	= 340	Total:	= 340
+
+Height: 190/3040cm (6'3"/99'9"), Weight: 95/380000kg (209 lbs/836,000 lbs), 
+Sex: Male, Age: 40
+
+==============================================================================
+
+Background: From early childhood, Jack Hawksmoor was the victim of repeated 
+alien abductions and underwent implantation of alien organs designed to make 
+him the ultimate city dwelling organism. An organism that literally lived in 
+sync with the city. Hawksmoor required no sleep, no food. He draws his 
+nutrition from the pollution in the air. He fought crime to rid the city of 
+'parasites' but did not consider himself a super hero. Until the day Henry 
+Bendix recruited him for his 'new' hard-line Stormwatch along with Jenny 
+Sparks and Rose Tattoo, with the promise of striking the corporations and 
+governments that were the cause of such 'infestations'. 
+
+Jack's powers stem from his relationship with the city. He cannot survive long 
+outside large urban areas, but can travel between such areas by cocooning 
+himself in a 'transit womb' which the cities create and burrowing beneath 
+ground to his destination.
+
+He has the strength of three men (although recent issues suggest that this 
+number is increasing) has enhanced senses and certain ... distinguishing 
+physical characteristics. His feet are ridged for optimum traction, thus shoes 
+only encumber him. He 'talks' to the city, 'sees' through its eyes (windows) 
+and 'listens' to what it has to say. Past feats include limited precognition 
+and the ability to sense residual transporter radiation.
+
+During the recent confrontation with the Gamorran super-army, Jack displayed 
+the ability to 'merge' with the City and reappear in different locations. And 
+on Sliding Albion, Jack was able to draw on the power of the 'violated cities' 
+of an entire world which enabled him to defeat his opponent, Regis.
+
+Jack Hawksmoor is an enigma - perhaps because he is no longer completely 
+human. His bond with the city propels him to hunt its vermin, yet he takes no 
+joy in the killing. He can be savage, brutal and efficient to the extent of 
+utter ruthlessness - yet he feels remorse at the lives he is forced to take in 
+his quest.
+
+While early Stormwatch issues had Jack reluctant to kill, he seems to have 
+acquired a penchant for violence. Lines like "I've been waiting to punch 
+someone in the brains all goddamn day." And "Welcome to Los Angeles. We're 
+here to hit you." (Yes, I know The Midnighter said the 2nd line, but it was a 
+joint opinion) would seem to bear this out. Personally I just think Jack needs 
+to act out his aggression on people who deserve it.
+
+Note : The Authority's current headquarters, The Carrier, is of such a size 
+that it functions effectively as a city for Jack's bio-system. It is not known 
+as of yet whether he can 'communicate' with it as well as earth-borne cities.
+
+==============================================================================
+Disclaimer : All characters mentioned within are copyright Wildstorm-DC-Comics,
+and are used without their permission. 
+
+Character write-up by John Desmarais <john.desmarais@attglobal.net> for The
+Great Net Book of Real Heroes <http://www.sysabend.org/champions/gnborh>
+
+Much background information on characters found at:
+          The Carrier - Headquarters for The Authority
+          <http://silverspires.com/authority/>
+

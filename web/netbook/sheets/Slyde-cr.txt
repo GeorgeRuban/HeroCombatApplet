@@ -1,0 +1,70 @@
+Name: Slyde
+
+Val	Char	Cost
+15	STR	5
+15/23	DEX	15
+15	CON	10
+10	BODY	0
+15	INT	5
+11	EGO	2
+13	PRE	3
+10	COM	0
+6	PD	3
+6	ED	3
+4/6	SPD	7
+6	REC	0
+30	END	0
+30	STUN	4
+
+Characteristic Rolls: STR: 12-, DEX: 12/14-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6/10", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+63	Battlesuit: Slyde Mark 1; OIF: -½
+(12)	+8 DEX; OIF: -½
+(13)	+2 SPD; OIF: -½
+(16)	Armor (8 PD/8 ED); OIF: -½
+(12)	Running (+4", 10", NC: 80"); Non-Combat Multiplier: ×8, +10; 
+	Non-Combat (MPH): 71; OIF: -½	2
+(10)	(+5 DC) Frictionless Surface; Only vs Grabs/Entangles: -1; OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+15	+3 level w/Battlesuit
+5	+1 level w/HTH Combat
+3	Breakfall	14-
+3	Lockpicking	14-
+3	Sleight of Hand	14-
+3	Stealth	14-
+3	Inventor	12-
+3	Security Systems	12-
+2	Knowledge Skill: Business	11-
+2	Knowledge Skill: Theivery	11-
+3	Chemistry	12-
+
+100+	Disadvantages
+10	Reputation: Thief (11-)
+15	Greedy (Common, Strong)
+15	Hunted: Police (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+15	Secret Identity
+10	Villain Bonus
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 14/8; ED/rED: 14/8
+
+Costs:	Char.:	57	Disad.:	65
+	Powers:	+ 108	Base:	+ 100
+	Total:	= 165	Total:	= 165
+
+Background: Developed the Slyde suit to rob a business partner if I recall 
+correctly. Fought Spiderman
+
+Height: 177cm (5'10"), Weight: 75kg (165 lbs), Sex: Male, Age: 30, Race: Human
+
+Appearance: Silver body suit with no seams, green goggles bracers, and 
+shoulder pouch.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

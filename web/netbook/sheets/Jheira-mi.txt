@@ -1,0 +1,130 @@
+Name: Jheira
+
+Val	Char	Cost
+20	STR	10
+29	DEX	57
+20	CON	20
+15	BODY	10
+13	INT	3
+14	EGO	8
+18	PRE	8
+18	COM	4
+12	PD	8
+11	ED	7
+5	SPD	11
+10	REC	4
+40	END	0
+35	STUN	0
+
+Characteristic Rolls: STR: 13-, DEX: 15-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+!3	Damage Resistance (3 PD/3 ED)
+12	Hand-To-Hand Attack (4d6, Total 8d6); Range: 0; Special Effect: 
+	Fire	1
+5	Lack of Weakness (-5 to Roll)
+9	Life Support
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+(3)	Immune to Aging
+5	Mental Defense (8 pts); Add to Total
+6	Regeneration (1 BODY/hour); Regenerate: Standard, +0
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	15-
+3	Breakfall	15-
+2	Contact: Mars; Usefulness: Normal, +0	11-
+3	Deduction	12-
+3	Combat Sense	12-
+5	Defense Maneuver
+4	Fast Strike (OCV +2, DCV +0, 6d6)
+3	Interrogation	13-
+3	Knowledge Skill: Demons & Vampires	12-
+2	English (Fluent Conv.); Literacy: Standard, 0
+0	Vigorie (Native Accent); Literacy: Standard, 0
+4	+2 level w/Martial strike, fast strike and haymaker.; Limited Power: 
+	Only works the second time she fights someone.: -½
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+3	Martial Grab (OCV -1, DCV -1, STR 30)
+3	Martial Throw (OCV +0, DCV +1, 4d6+v/5)
+3	Stealth	15-
+1	Streetwise	8-
+3	Tactics	12-
+
+100+	Disadvantages
+15	DNPC: Various escaped female Vigories. (Slightly Less Powerful, 14-);
+	Skills: Normal, +0
+5	Distinctive Features: Accent; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+10	Distinctive Features: Beautiful woman with purple eyes and odd 
+	features.; Concealability: Easily, 5; Reaction: Always noticed & major 
+	reaction, +5
+25	Hunted: By the male Vigories. (14-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Somewhat unfamiliar with Earth. (Infrequently, Slightly)
+10	Phys. Lim.: Some men become aroused by her ko. (Infrequently, Greatly)
+10	Phys. Lim.: Gets hot and bothered around certain men. (Infrequently, 
+	Greatly)
+15	Psych. Lim.: Finds it difficult to trust people. (Common, Strong)
+20	Psych. Lim.: Obligation to free the female Vigories. (Common, Total)
+15	Reputation: Total badass. (11-, Extreme)
+5	Rivalry: with Angel; Situation: Professional, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+15	Secret Identity: Extradimensional demon princess.
+
+OCV: 10; DCV: 10; ECV: 5; Mental Def.: 8; Phases: 3, 5, 8, 10, 12
+PD/rPD: 12/3; ED/rED: 11/3
+
+Costs:	Char.:	150	Disad.:	150
+	Powers:	+ 100	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Jheira
+Other known aliases: None
+Occupation: Freedom fighter, former princess.
+Current group affiliation: Head of a band of female Vigorie runaways.
+Past group affiliations: None
+Major enemies: Male Vigories.
+First appearance: She 1.13
+Origin: She 1.13
+Description: Jheira is an attractive female demon. She appears nearly
+human, but has purple eyes, a set of ridges on each cheek, and a bony
+crest on her back. She has vaguely oriental features, and short dark hair.
+She has a tattoo over her left eye.
+
+
+Explanation of the conversion: I made Jheira only have high end human
+strength, but her Hand To Hand Attack with the Fire special effect adds to
+her damage in combat.
+
+History: Jheira the Vigorie demon was born a princess in a dimension called
+Odin Tal. Among her people females are enslaved by the males of their
+race, who remove the ko after a female reaches puberty, which reduces
+their sense of self as well as their potential to create heat and fire.
+Jheira was able to use her station to escape Odin Tal to Earth when she
+came of age. When she arrived on Earth she was unable to control her
+inflamed ko, and had to be cooled by ice constantly. Eventually she
+learned to control and channel this power. She learned about Earth and was
+able to set up a network where she could smuggle other young women from
+her world, where they could live free after maturing. She was aided by a
+human man named Mars who ran the Palm Ridge spa.
+
+Jheira was hunted by the males of her world, who followed
+her to Earth and tried to capture her. She came into conflict with the
+team at Angel Investigations when Cordelia Chase had a vision of a man
+being burned by one of her fugitive female Vigories. She met the vampire
+Angel, and although she didn't trust him, she was attracted to him. The
+two came to an uneasy alliance in helping her girls evade the male Vigorie
+Tae and his troops (She 1.13).
+
+Trivia: The part of Jheira is played by actress Ling Bai.
+
+Powers: As a mature female Vigorie demon, Jheira has the ability to
+generate intense heat and force from her hands in combat. As a demon she
+is also very healthy and strong. She is superhumanly fast and agile.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

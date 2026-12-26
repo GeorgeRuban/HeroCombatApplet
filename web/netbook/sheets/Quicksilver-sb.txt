@@ -1,0 +1,55 @@
+Name: Quicksilver (Pietro Maximoff)
+
+Val	Char	Cost
+28 	STR 	 18
+50 	DEX 	120
+23 	CON 	 26
+13 	BODY	  6
+23 	INT 	 13
+14 	EGO 	  8
+20 	PRE 	 10
+14 	COM 	  2
+10 	PD  	  4
+10 	ED  	  5
+10 	SPD 	 40
+11 	REC 	  -
+46 	END 	  -
+39 	STUN	  -
+
+Characteristic Rolls: STR: 15-, DEX: 19-, CON: 14-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6/53", Swim: 2/53", Jump: 6", Lift: 1212.5 kg
+
+Cost	Powers	END/Roll
+127 	53" Flight, Only along surfaces (-1/4) 0 End
+  5 	+10 pd, Only vs Move-Through/Move-By side effects (-1)
+ 54 	10d6 Energy Blast, AOE line, x2 Knock-back, 0 End,Knock Back Only (-1), 
+	No Rng, Full Phase
+  7 	1/2 End Str [1]
+
+  4 	Radio Listen/Transmit IIF (Avenger's Comm Card)
+
+Cost	Skills, Talents, Perks	Roll
+
+ 20 	10 Turn Mode levels (turn mode =1")
+ 20 	10 levels vs Multiple Move-by Penalties
+ 24 	3 Combat levels
+  5 	Avenger's Clearance
+
+100+	Disadvantages
+ 15 	Hunted: Mutant Haters (As Powerful, NCI, 8-)
+  5 	Hunted: Magneto worshipping Acolytes (As Powerful, 8-, Watch Only)
+ 10 	Psyche: Code vs Killing (Common, Moderate)
+ 20 	Psyche: Arrogant/Rude (Very Common, Strong)
+ 20 	Psyche: Impatient (Very Common, Strong)
+  5 	Love: Crystal
+ 10 	Public ID
+
+OCV: 17; DCV: 17; ECV: 5; Mental Def.: 0; Phases: 2,3,4,5,6,8,9,10,11,12
+PD/rPD: 10(20)/0; ED/rED: 10/0  
+
+Costs:	Char.:	  252	Disad.:	   85
+	Powers:	+ 266  	Base:	+ 100
+			Exp.:	+ 333
+	Total:	= 518  	Total:	= 518
+
+Background: 

@@ -1,0 +1,71 @@
+Name: Smart Alec
+
+Val	Char	Cost
+8	STR	-2
+10	DEX	0
+15	CON	10
+8	BODY	-4
+30/35	INT	20
+13	EGO	6
+10	PRE	0
+10	COM	0
+5	PD	3
+5	ED	2
+5	SPD	30
+5	REC	0
+30	END	0
+20	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 11-, CON: 12-, INT: 15/16-, EGO: 12-, PER: 15/16-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+48	Battlesuit: Smart Alec Suit; OIF: -½
+(16)	Armor (8 PD/8 ED); OIF: -½
+32	Encephalo Helmet; OIF: -½
+(5)	+5 INT
+38	Sensors
+(9)	Microscopic Vision (×1000)
+(5)	Infrared Vision
+(10)	High Range Radio Hearing
+(9)	Telescopic Sense (Sight, +6 to PER)
+(5)	Ultraviolet Vision
+(5)	Flash Defense (Sight, 5 pts)
+24	+1 level w/Tactical  Leadership:  (All Combat); Usable By Others: Power Lost, +¼; Usable by Others Number: 32, +1¼; Ranged: +½
+48	Gadget Pool (40-pt Pool); Control Cost: 20; Change Only Between Adventures: -½; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Knowledge Skill: Chess	16-
+3	Tactics	16-
+14	Weaponsmith; Weapon Category: Muscle-powered Weapons; Additional Weapon Category: Slugthrowers, +1; Additional Weapon Category: Energy Weapons, +1; Additional Weapon Category: Muscle-powered Weapons, +1	15-
+3	Systems Operation	16-
+3	Deduction	16-
+5	Electronics	12-
+5	Mechanics	12-
+40	+5 level w/All Combat
+3	Combat Sense	16-
+5	Defense Maneuver
+10	Eidetic Memory
+3	Lightning Calculator
+
+100+	Disadvantages
+15	Secret Identity: Alexander "Alex" Thorne
+15	Watched: Roxxon Oil (14-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+	Watching: ×½; Punishment: Harsh, 0
+15	Overconfidence (Very Common, Moderate)
+15	Intellectual Snob (Very Common, Moderate)
+20	Hunted: Alpha Flight (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+102	Villain Bonus
+
+OCV: 3; DCV: 3; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 13/8; ED/rED: 13/8
+
+Costs:	Char.:	65	Disad.:	182
+	Powers:	+ 217	Base:	+ 100
+	Total:	= 282	Total:	= 282
+
+===============================================================================
+Chad Riley <chadriley01@sprynet.com>

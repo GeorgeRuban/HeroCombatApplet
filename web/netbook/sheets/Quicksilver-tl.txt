@@ -1,0 +1,89 @@
+Name: Quicksilver (Pietro Maximoff Lehnsherr)
+
+Val	Char	Cost
+13 	STR	 3 
+38 	DEX 	42 
+21 	CON 	22 
+12 	BODY	 4 
+15 	INT	 5 
+11 	EGO	 2 
+15 	PRE	 5 
+14 	COM	 2 
+ 8 	PD	 5 
+ 8 	ED	 4 
+ 9 	SPD	 0 
+11 	REC	 8 
+62 	END 	10 
+37 	STUN	 8 
+
+Characteristic Rolls: STR: 12-, DEX: 17-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 9", Swim: 2", Jump: 3", Lift: 151.5 kg
+
+Cost	Powers	END/Roll
+12 	EC-mutant speed 
+30-a 	(17) +14 DEX; not for CV or DEX rolls, -3/4 
+30-b 	+4.2 SPD 
+13-c 	+5"x4 NC running; 0 END, +1/2 
+33-d 	(24) STR autofire, +1/2; 0 END (only when autofiring, -1), +1 
+30-e 	(20) +4 HA; autofire, +1/2; 0 END, +1; linked to autofire STR, -1/2 
+19-f 	STR AoE radius, +1; x2 radius, +1/4; selective target, +1/4 
+  
+Cost	Skills, Talents, Perks	Roll
+25 	+5 DCV 
+ 4 	+1 DC with kinematics (not added) 
+ 1 	TF: small spaceships 
+ 1 	TF: planes 
+ 5 	Avengers clearance 
+20 	Various unknown skills 
+	L: Latverian (native) 
+ 4 	L: English 
+ 3 	KS: X-Men tactics 
+ 3 	KS: Avengers tactics 
+
+100+	Disadvantages
+10 	Hunted: anti-mutant lobbies (LP, NCI, 8-) 
+ 5 	DF: foreign appearance and slight accent (ec) 
+	Real ID: Pietro Maximoff Lehnsherr 
+
+OCV: 13; DCV: 13; ECV: 4; Mental Def.: 0; Phases: 2, 3, 4, 6, 7, 8, 10, 11, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	120   	Disad.:	15
+	Powers:	+ 233	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 353	Total:	= 
+
+Background: 
+
+Background/Personality:
+Pietro, sometimes called by the Anglicized version of his name, Peter, is the 
+son of the gypsy mutant Erik Magnus Lehnsherr, known to the world as Magneto. 
+He also has a sister, Wanda, who is called the Scarlet Witch. During his life 
+he has worked with various superhuman teams, including the Avengers and the 
+first Brotherhood of Evil Mutants led by his father, and has associated with 
+the Xavier's "X" teams as well.
+
+Powers/Tactics:
+Originally Quicksilver had a Turn Mode on his Running, as the Angel could 
+turn tighter than he. The Autofire STR refers to hitting an opponent multiple 
+times at super speed, of course, and the Area of Effect STR simulates being 
+able to run through a group hitting everyone you want to (an improved 
+Moveby - do not use it to bypass barriers Quicksilver could not normally 
+cross). Note that these are bought as separate powers, and aren't used 
+together at the same time (as a -0 disad).
+
+The Autofire is 0 END only when autofiring, representing that it still takes 
+END to lift and carry, but not to slap someone around at superspeed. His 
+velocity works out to about 300 mph (which, the authorities on the 'Net say, 
+is actually too fast).
+
+Appearance:
+Pietro has very blond hair and peaked eyebrows. His costume is light blue with
+white boots and white lightning streaks down the arms and sides. He does not 
+wear a mask.
+
+------------------------------------------------------------------------------
+Write-up copyright © 1996 by Tim Larson (spock@courtave.net). Permission 
+granted to duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------
+

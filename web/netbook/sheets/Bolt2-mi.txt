@@ -1,0 +1,104 @@
+Name: Bolt II
+
+Val	Char	Cost
+10	STR	0
+14	DEX	12
+14	CON	8
+13	BODY	6
+10	INT	0
+13	EGO	6
+10	PRE	0
+10	COM	0
+6	PD	4
+6	ED	3
+4	SPD	16
+8	REC	6
+28	END	0
+25	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+80	8d6 Energy Blast; Range: 400; Versus: ED; Reduced END: Zero, +½; 
+	Damage Shield: +½	0
+50	8d6 Energy Blast; Range: 250; Versus: ED; Reduced END: Half, +¼	2
+8	Armor (4 PD/4 ED); OIF: -½
+2	Radio Listen and Transmit: Warriors comm badge.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+4	+2 level w/With Energy Blast
+
+100+	Disadvantages
+5	DNPC: Girlfriend. (Normal, 8-); Skills: Useful, -5
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: Always noticed & major reaction, +5
+15	Hunted: Various mutant hunters. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+15	Psych. Lim.: Wants to be a hero. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+5	Reputation: Minor hero. (8-)
+15	Secret Identity
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 10/4; ED/rED: 10/4
+
+Costs:	Char.:	61	Disad.:	105
+	Powers:	+ 144	Base:	+ 100
+	Total:	= 205	Total:	= 205
+
+Real name: Christopher Bradley
+Other known aliases: Brian Johnson
+Occupation: Hero
+Current group affiliation: New Warriors
+Past group affiliations: None
+Major enemies:
+First appearance: X-Men Unlimited #8
+Origin: X-Men Unlimited #8
+Description: Chris is a teenage boy standing 5'9'' and weighing 160 lbs. He
+has blue eyes and dark hair.   
+
+Explanation of the conversion: Although through all his appearances Chris
+had the Legacy Virus, this had been cured, so I wrote him without it and
+without it's effects on his powers.
+
+History: Chris Bradley is a mutant whose powers
+emerged while he was teenager. He was shortly contacted by the mutant
+heroes X-Men, who offered to take Bradley to their School for Gifted
+Youngsters so that he could learn how to control his powers. (Presumably
+around this time he encountered the mutant mercenary Maverick.) During his
+training, the X-Men discovered that Bradley had also contracted the Legacy
+Virus, a debilitating disease contracted by mutants. With this discovery,
+Bradley returned home in order that he might live the rest of his
+remaining life with his parents and girlfriend Donna Funaro.
+
+When his house was attacked by anti-mutant fanatics, Bradley sought out
+Maverick, as the X-Men were preoccupied at the time with the psychic
+menace of Onslaught. Maverick, who himself had the Legacy Virus, helped
+Bradley and his family relocate to Florida under assumed names. Bradley
+would also occasionally help Maverick on his adventures, but when
+Maverick's virus went into remission, the two fell out of contact.
+
+Bradley later took it upon himself to become a
+costumed hero in order to make a difference while he was alive. He left
+Florida for New York (New Warriors II #0).
+
+With the help of Donna, Bradley took up residence in New York City. He was
+on hand when the New Warriors fought the monster Blastaar, and accepted
+the group's offer of membership. Bradley has continued to remain with the
+New Warriors.
+
+Trivia: Bolt II is in no way conntected to the original Bolt, who appeared
+in Spider-Man #74.
+
+Powers: Bradley has the mutant ability to generate large amounts of
+electricity which he primarily uses to project as blasts of energy. He can
+surround himself with an electrical field, and often does so in combat.
+
+Formerly Chris has difficulty controlling his powers because of the Legacy
+Virus, but he has since been cured.
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - February, 2002

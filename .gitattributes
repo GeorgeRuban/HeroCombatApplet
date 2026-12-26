@@ -5,3 +5,5 @@
 *.gif binary
 *.jpg binary
 *.png binary
+# The Net Book sheets, exactly as downloaded
+web/netbook/sheets/* -text

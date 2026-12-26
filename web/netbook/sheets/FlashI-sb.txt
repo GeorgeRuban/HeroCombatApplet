@@ -1,0 +1,65 @@
+Name Golden Age Flash (Jay Garrick)
+
+Val	Char	Cost
+20 	STR 	10
+23 	DEX 	39
+20 	CON 	20
+13 	BODY 	 6
+18 	INT 	 8
+14 	EGO 	 8
+18 	PRE 	 8
+12 	COM 	 1
+ 8 	PD  	 4
+ 8 	ED  	 4
+ 9 	SPD 	57
+ 8 	REC 	 -
+40 	END 	 -
+33 	STUN 	 -
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+216 	65" Flight, 0 End, x2^16 non-combat, Only Along Surfaces (-1/4)
+ 34 	+17 Lightning Reflexes (acts at 40 Dex)
+
+ 60 	Multipower: Superspeed tricks
+ u-51 	4d6 Energy Blast vs PD, Autofire, 20 shots, 0 End, AOE hexes,
+    	 Selective, x64 Are (128 hexes), Takes Damage Shields (-1/4),
+    	 Must be able to run to Targets (-1/4)
+ u-6 	Desolid, 0 End "Vibrate"
+ u-6 	7 Combat levels
+ u-4 	Extra Dimensional Transport, Related Group, 0 End
+    	  "Match the vibrational rate of other universes"
+ u-4 	Missile Deflection, All Physical, +12 to Roll, Affects Adjacent Attacks
+ u-5 	+40" Superleap, 0 End, Only with running jumps (-1/4)
+ u-6 	4 Def Tunneling, 6"/phase, 0 End
+ u-54 	10d6 Energy Blast, AOE line, x2 KB, 0 End, KB Only (-1)
+ u-3 	+6d6 Hand Attack, 0 End
+
+Cost	Skills, Talents, Perks	Roll
+ 20 	+10 levels w/Dive for Cover manuver
+ 30 	+15 levels w/Autofire EB
+  8 	Science: Chemistry 14-
+  3 	Speed Reading
+ 20 	2 Overall levels
+
+100+	Disadvantages
+ 15 	Secret ID
+ 15 	DNPC: Wife - Joan Garrick, Incompetent, 8-
+ 20 	Psyche Lim: Code vs Killing (Common, Total)
+ 20 	Psyche Lim: Superpatriot (Common, Total)
+525 	Funny Looking Helmet Bonus
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 2, 3, 4, 6, 7, 8, 10, 11, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	   165	Disad.:	  595
+	Powers:	+  530 	Base:	+ 100
+	Total:	=  695 	Total:	= 695
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit,
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
+

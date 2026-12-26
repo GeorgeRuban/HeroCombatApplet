@@ -1,0 +1,58 @@
+Name: Dr. Light II (Dr. Kimiyo Hoshi)
+
+Val	Char	Cost
+13	STR	3
+20	DEX	30
+20	CON	20
+12	BODY	4
+23	INT	13
+14	EGO	8
+20	PRE	10
+24	COM	7
+8	PD	5
+8	ED	4
+5	SPD	20
+7	REC	-
+40	END	-
+29	STUN	-
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 3", Lift: 151kg
+
+Cost	Powers	END/Roll
+50	Elemental Control: Light, 100 active points
+50	30" Flight, 0 End, x8 non-combat
+25	20d6 Energy Absorb - Energy Blast, Only vs Light Attacks (-1)
+100	10d6 Flash, 0 End
+	
+60	14d6 Energy Blast, 0 End, No KB, Linked to Flash
+	
+20	Flash Defense
+45	60 ed Armor, Only vs Light Attacks (-1)
+17	Images, 16" Radius, 0 End, Simple Glowing Shapes Only (-1/2)
+	
+Cost	Skills, Talents, Perks	Roll
+3	Paramedics 14-
+7	Scientist
+1	Physics 11-
+1	Astrophysics 11-
+1	Optics 11-
+1	Cosmology 11-
+6	3pts English, 3pts French
+	
+6	+3 OCV w/Flash
+
+100+	Disadvantages
+
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/  ; ED/rED: 8(68)/(60)
+
+Costs:	Char.:	124  	Disad.:	
+	Powers:	+ 389  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 513  	Total:	= 513
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

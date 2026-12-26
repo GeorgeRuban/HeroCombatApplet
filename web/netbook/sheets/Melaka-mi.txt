@@ -1,0 +1,124 @@
+Name: Melaka Fray the Vampire Slayer
+
+Val	Char	Cost
+30	STR	20
+26	DEX	48
+20	CON	20
+18	BODY    16
+13	INT	 3
+10	EGO	 0
+18	PRE	 8
+14	COM	 2
+15	PD	 9
+11	ED	 7
+ 5	SPD	14
+10	REC	 0
+40	END	 0
+43	STUN	 0
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 13-, INT: 12-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600kg
+
+Cost	Powers	END/Roll
+ 8	25% Damage Reduction (PD),Only from attacks she sees	
+	   coming.(-1/4)	
+ 3	3/3 Damage Resistance	
+ 5	+0 Detect,make into sense,Desc: Lurks
+ 5	5 Lack Of Weakness	    
+ 5	7 Mental Defense	 
+ 5	Range,Detect	
+ 6	1 BODY Regen,recovery rate: per hour	
+13	8D6 EB,stun only,beam attack,OAF(-1),5-6 Charges(-3/4)	 0
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Acrobatics 14-	
+ 3	Breakfall 14-	
+ 3	12- Combat Sense	
+ 5	Defense Maneuver	
+ 4	Fast Strike	
+ 4	2 Levels: Martial strike, fast strike and haymaker.,tight	
+	   group,Only works the second time she fights someone.(-1/2)	
+ 4	Martial Block	
+ 4	Martial Disarm	
+ 4	Martial Dodge	
+ 3	Martial Grab	
+ 3	Martial Throw	
+ 5	Security Systems 13-	
+ 5	Streetwise 14-	
+ 1	Tracking 8-	
+ 2	WF,Small Arms	
+
+100+	Disadvantages
+10	DNPC,"Various innocents.",normal,useful skills,appear 11-
+ 5	Distinctive,"Multi-colored hair street girl.",easily
+	   concealable,minor
+25	Hunted,"By the forces of darkness",as powerful,non-combat
+	   influence,harsh,appear 14-
+ 5	Physical Lim,"Occasionally overuses STR in normal use.",
+	   infrequently,slightly
+10	Psych Lim,"Code vs. killing (humans).",uncommon,strong
+10	Psych Lim,"Thief, takes what she wants.",common,moderate
+15	Psych Lim,"Hates lurks.",common,strong
+15	Psych Lim,"Doubts everything.",very common,moderate
+ 1	Quirk - Bad taste in clothes.
+ 1	Quirk - Gets horny and hungy after slaying.
+ 1	Quirk - Has odd tattoo on left shoulder.
+ 1	Quirk - Ignores authority.
+ 1	Quirk - Thinks her sister is a sellout.
+15	Rep,"Expert thief.",occur 11-,extreme reputation
+10	Rivalry,"with her sister.",professional,in superior position
+ 5	Watched,"By The Council of Watchers.",less
+	   powerful,non-combat influence,mild,appear 11-
+10	Watched,"by Urkonn",as powerful,non-combat influence,mild,
+	   appear 14-
+10	Watched,"by Gunther",more powerful,non-combat influence,
+	   mild,appear 11-
+
+OCV: 9; DCV: 9; ECV: 3; Mental Def.: 7; Phases: 3, 5, 8, 10, 12
+PD/rPD: 15/3; ED/rED: 11/3  
+
+Costs:	Char.:	147   	Disad.:	150
+	Powers:	+ 103  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 250  	Total:	= 250
+
+''Yeah, right when the two guys were trying to kill me, I kinda got worried
+too.'' - Melaka in Fray #1.
+
+Real name: Melaka Fray
+Other known aliases: None
+Occupation: Thief and Vampire Slayer.
+Current group affiliation: Works as a thief for Gunther, ally to the demon
+Urkonn.
+Past group affiliations: None
+Major enemies: Police and lurks.
+First appearance: Fray #1
+Origin: Fray #2
+Description: Melaka is an athletic 19 year old woman multicolored hair. She
+has a biohazard symbol tattooed on her left shoulder.
+
+Explanation of the conversion: In Champions terms Melaka is a martial
+artist with slightly enhanced strength and speed. The Damage Reduction is
+based on her ability to roll with punches as to not take full damage, she
+doesn't get it is she is taken by surprise. The combat levels that kick in
+only the second time she fights someone are based on her ability to learn
+from a foe. When she faces a powerful foe a second time they don't seem to
+give her as much of a problem.
+
+History: Melaka Fray was born in the 23rd century. She grew up on the
+streets of Manhatten with her older sister Erin and a twin brother. Ever
+since she was a teenager she knew she was stronger and faster then normal,
+but she accepted it without question. She learned thievry and eventually
+became a break in artist who would become employed by the mutant Gunther.
+Erin joined law enforcement, and the two sisters grew apart. At the age of
+19 Melaka was approached by the demon Urkonn about her destiny as the
+Chosen One, the Vampire Slayer. Although she didn't accept the existance
+as demons or vampires at first, she learned the freaks known as lurks were
+vampires. Although she refused to give up her job as a thief, she agreed
+to train as the Slayer.
+
+Powers: Melaka is the Slayer, and has the usual powers of one. She has
+enhanced strength, toughness and speed and a natural fighting ability
+augmented by her years of training in combat.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

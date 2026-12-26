@@ -1,0 +1,48 @@
+Name: Shimmer (unknown)
+
+Val	Char	Cost	
+10	STR	0
+14	DEX	12
+13	CON	6
+11	BODY	2
+23	INT	13
+13	EGO	6
+24	PRE	7
+10	COM	0
+8	PD	6
+8	ED	5
+5	SPD	26
+5	REC	0
+26	END	0
+23	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 2", Lift: 100 kg
+
+Cost	Powers	END/Roll
+200	Multipower, 200 active points 0end, Indirect
+u-16	10d6 Entangle, not in vacuum -1/4
+u-16	Darkness, 9" Radius vs Normal, IR and UV, Not in Vac -1/4
+u-20	10d6 NND Does Body defense=Not ordinary matter
+u-20	4 1/2d6 Major Transform to any element, cumulative
+u-20	2" Tunneling, 30 Def
+u-20	11d6 NND AOE Hex defense=Self Contained Breathing
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD:   /  ; ED/rED:   /  
+
+Costs:	Char.:	 83	Disad.:	
+	Powers:	+ 312	Base:	+ 100
+	Total:	= 395	Total:	= 
+
+Notes:
+She's really powerful, but she never seems to do anything. 
+
+
+
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

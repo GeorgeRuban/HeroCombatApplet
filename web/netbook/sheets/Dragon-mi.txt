@@ -1,0 +1,197 @@
+Name: Dragon
+
+Val	Char	Cost
+47/52	STR	37
+18	DEX	24
+23	CON	26
+13	BODY	6
+13	INT	3
+10	EGO	0
+18	PRE	8
+12	COM	1
+9/10	PD	0
+8/9	ED	3
+4	SPD	12
+14	REC	0
+46	END	0
+49	STUN	0
+
+Characteristic Rolls: STR: 18/19-, DEX: 13-, CON: 14-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6/13", Swim: 2", Jump: 10/15", Lift: 16½ ton/33 ton
+
+Cost	Powers	END/Roll
+9	Armor (0 PD/12 ED); Limited Power: Only vs. fire.: -1
+!6	Armor (4 PD/0 ED)
+!7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Always On: -½; Reduced END: Zero & Persistent, +1	0
+6	Life Support
+ (3)	Life Support: Intense Heat/Cold
+ (3)	Immune to Disease
+15	Mental Defense (32 pts); Add to Total; Limited Power: Gradual effect 
+	over one minute.: -1
+
+15	Multipower (15-pt reserve)
+ u-1	Running (+7", 13", NC: 26"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 21; Multipower: Fixed Slot	3
+ u-1	Superleap (+5", 15", NC: 240"); Non-Combat Multiplier: ×16, +15; Non-
+	Combat (MPH): 119; Multipower: Fixed Slot	1
+5	Power Defense (5 pts)
+20	Regeneration (2 BODY/Turn); Regenerate: Standard, +0
+
+Cost	Skills, Talents, Perks	Roll
+1	Bureaucratics	8-
+3	Criminology	12-
+3	Deduction	12-
+8	+1 level w/All Combat
+4	Martial Dodge (OCV --, DCV +5)
+3	Martial Throw (OCV +0, DCV +1, 10d6+v/5)
+2	Professional Skill: Policeman	11-
+1	Small Spaceships
+18	Universal Translator; Limited Power: Only known Earth languages.:
+	-¼	13-
+2	Small Arms
+
+100+	Disadvantages
+15	DNPC: Various support characters. (Normal, 11-); Skills: Normal, +0
+20	Distinctive Features: Big, green and has a fin.; Concealability: Not 
+	Concealable, 15; Reaction: Always noticed & major reaction, +5
+25	Hunted: By various enemies. (14-); Capabilities: As Powerful, 10; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Oddly shaped body. (Infrequently, Slightly)
+5	Phys. Lim.: Has no memory before being found. (Infrequently, Slightly)
+15	Psych. Lim.: In love with Rapture/Smasher. (Common, Strong)
+15	Psych. Lim.: Unflapable. (Very Common, Moderate)
+20	Psych. Lim.: Does the right thing. (Very Common, Strong)
+10	Public Identity: Dragon
+15	Reputation: Famous super cop from Chicago. (11-, Extreme)
+5	1d6 Unluck
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 32; Phases: 3, 6, 9, 12
+PD/rPD: 14/4; ED/rED: 21/12
+
+Costs:	Char.:	120	Disad.:	150
+	Powers:	+ 130	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Unknown
+Other known aliases: None.
+Occupation: Hero and adventurer, former police officer, federal agent,
+bounty hunter and actor.
+Current group affiliation: None
+Past group affiliations: Chicago Police, Special Operations Strikeforce
+(leader).
+Major enemies: Horde, Cyberface, Overlord, Jimbo da Mighty Lobster.
+First appearance: The Savage Dragon #1
+Origin: Unrevealed
+Description: Dragon is an abnormally muscular and somewhat attractive man
+standing 5'10'' tall and weighing 450 lbs. He has an overdeveloped upper
+body and green eyes and skin. He only has two toes and has a fin on his
+head instead of hair, although he does have some body hair and can grow a
+beard.
+
+Explanation of the conversion: Dragon's immunity to mental powers only
+comes into effect after his first exposure to one. Once he is exposed he
+gains 6 points of Mental Defense after each turn to that particular
+attacker, until after a minute he has the full Mental Defense. He needs to
+adapt to each attacker (immunity to one mentalist doesn't make him immune
+to a different mentalist) but once adapted to one particular attacker he
+always gets the full immunity to that one attacker.
+
+History: Found naked in a burning vacant lot, the man
+later known as Dragon was taken to Hillman Hospital where he was
+questioned by Lieutenant Frank Darling. Upon learning that the man had no
+memory of his past and knowing of the mounting super-freak threat, Darling
+was determined that this freak, this blank slate, not become a new menace.
+Nurse Ann Stevens dubbed the man Dragon because of his green skin and
+unusual features, and the name stuck. Darling saw to it that Dragon got a
+job working for his cousin, Fred, at his warehouse. When several
+super-heroes were incapacitated and it appeared that the criminal
+organization known as the Vicious Circle would take over the city,
+Lieutenant Frank Darling asked Dragon if he would join the Chicago Police
+department. He refused. When super-freaks, SkullFace and Hardware tried to
+rob Fred, Dragon intervened and had the two arrested. In retaliation, the
+Vicious Circle had Fred's warehouse blown sky high, killing Fred. After
+witnessing the menace of the Vicious Circle firsthand and with no place
+else to turn, Dragon sought out Frank Darling and joined the Chicago
+Police. Dragon's first heroic act as a police officer was to free some
+hostages from a group of bank robbers. During the fight he received
+assistance from the vigalante called Star (Savage Dragon #1).
+
+Dragon's next major arrest was when he tracked the
+mutant killer known as Arachnid to his sewer home and defeated him. Later
+that day three superfreaks working for the Vicious Circle gang, Basher,
+Mako and Hellrazor, took hostages in a mall demanding that they send in
+Dragon. The Dragon went in and he was attacked, but then the fight was
+joined by the recently created cyborg SuperPatriot. SuperPatriot started
+firing at freaks without mercy, killing Basher and wounding Mako and
+Hellrazor. When he was about to kill Dragon police officers stopped
+SuperPatriot, as he was unaware that Dragon was an officer and not a freak
+gang member. SuperPatriot ran off confused and the Dragon collapsed from
+the loss of blood (Savage Dragon #2).
+
+Dragon spent nine days in the hospital, until he was
+attacked by Inferno, but he easily overpowered him being immune to
+Inferno's fire. When leaving the hospital Dragon was mobbed by reporters
+and then attacked by the Youngblood member Bedrock, who wanted to see if
+Dragon was tough enough to join them. Dragon defended himself, but was
+disgusted to learn they were flighting for such a stupid reason. He
+arrested Bedrock for the property damage he had caused (Savage Dragon #3).
+
+Dragon was such a success for the Chicago Police they decided to recruit a
+whole superhuman devision with Dragon as the leader. The members included
+Dart, Rapture, SuperPatriot and Barbaric. Because the other members did
+not enjoy the restriction of police work all the members except Dragon
+left to form a group of superhuman bounty hunters called Freak Force
+alongside Ricochet and Mighty Man II.
+
+Eventually he started dating Rapture and fathered a son with her, however
+the child was kidnapped and a dead body left in his place so everyone
+thought the son had died.
+
+Dragon and a number of other superhumans started a government super group
+called the Special Operations Strikeforce. Rapture was killed on a
+mission.
+
+Dragon then started dating Smasher and married her. After she was thought
+to be killed too, and Dragon retired from superheroics to raise Smasher's
+daughter.
+
+When Powerhouse realized Dragon hadn't sent Mighty Man III to attack the
+Vicious Circle he apologized for sending his men after him. He also agreed
+to ally with Dragon in finding out information on the Covenant of the
+Sword, who had captured the Vicious Circle member Baby Boom and was
+suspected of kidnapping Dragon's friend SuperPatriot and others (Savage
+Dragon #73).
+
+After Darklord and the Covenant used the combined powers of Negate and Baby
+Boom to create a nega-bomb and rob most of the superhumans on Earth of
+their super powers, Powerhouse volunteered to aid the Special Operations
+Strikeforce in taking Darklord down. He was part of the raiding party lead
+by Dragon against the Covenant.
+
+Dragon killed the infant supervillain named Damien DarkLord. This
+timestream altering event, killing Damien before he could grow older and
+travel back through time, somehow caused the Dragon's mind to transfer
+into his counterpart of a savage new world.
+
+With no memories of his alternate self's past life, Dragon set out to
+uncover the details behind the events that shaped this parallel world, and
+to discover the background of the man whose body he now resides within.
+
+Powers: Dragon has vast super human strength. His legs are strong enough to
+enable him to leap a maximum height of 460 feet straight up in the air,
+and a maximum distance of 945 feet. He is capable of lifting (pressing)
+approximately 34 tons. He is very nearly impervious to flame. His skin
+acts like a bullet proof vest; a bullet isn't capable of penetrating it
+but a sharp knife thrust by a super human arm can. His body can heal at an
+amazing rate, and even regrow lost body parts. Dragon's body has an
+uncanny ability to adapt to any mental attack. After about a minute of
+exposure to such a power he builds up an immunity to it, but he needs to
+build up a seperate immunity to each new source of mental attack. Once
+adapted to it he remains immune to that particular attack.
+
+                     Character created by Eric Larsen.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - December, 2001

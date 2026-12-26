@@ -1,0 +1,65 @@
+Name: Sparkler (Alison Ranzz)
+
+Val	Char	Cost	
+15	STR	 5
+26	DEX	48
+18	CON	16
+11	BODY	 2
+20	INT	10
+14	EGO	 8
+18	PRE	 8
+22	COM	 6
+13	PD	 9
+13	ED	 9
+ 5	SPD	14
+ 7	REC	 0
+36	END	 0
+28	STUN	 0
+
+Characteristic Rolls: STR: 12-, DEX: 14-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+59	118.75 pt Electric Elemental Control
+47-a	19d6 Energy Blast 1/2 End [4] No KB
+30-b	+79 Ed Armor, Only vs Electricity (+1)
+30-c	8d6 Energy Absorbtion, 1/2 - Energy Blast, 1/2 - End +157 to Max 
+	(Max= +205pts), Only vs Electric Attacks (+1)
+59-d	9.5d6 Flash, 1/2 End [4]
+
+83	Flight Ring
+ 4	Telepathic Earplugs
+11	Transsuit
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Paramedics 13-
+ 3	Electronics 11-
+ 3	Bump of Direction (senses magnetic field)
+ 6	+2 w/Energy Blast
+ 0	Martial Arts (generic)
+ 4	Punch - +2 +2d6
+ 4	Block +2 +2 abort
+ 4	Dodge - +5 abort
+ 3	Throw 0 +1 str+v/5
+ 4	Disarm -1 +1 str+10 disarm
+
+100+	Disadvantages	
+20	CVK
+ 5	Love Interest (Salu van Dyne)
+
+OCV: 9; DCV: 9; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 13/0; ED/rED: 13/0  
+
+Costs:	Char.:	135	Disad.:	25
+	Powers:	+ 357	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 492	Total:	= 
+
+Background: An amalgamation of Lightning Lass and the Dazzler. I'm assuming 
+she has the basic electric powers of Lightning Lass but has also learned to 
+create intense light (like an arc-lamp). 
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

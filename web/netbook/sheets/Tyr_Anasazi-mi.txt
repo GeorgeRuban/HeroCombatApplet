@@ -1,0 +1,141 @@
+Name: Tyr Anasazi
+
+Val	Char	Cost
+20	STR	10
+18	DEX	24
+20	CON	20
+13	BODY	6
+20	INT	10
+20	EGO	20
+20	PRE	10
+18	COM	4
+8	PD	4
+8	ED	4
+4	SPD	12
+10	REC	4
+50	END	5
+43	STUN	10
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6/10", Swim: 2/6", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+9	1d6 HKA (Total 2d6); Range: 0; Versus: PD; No Knockback: -¼; OIF: -½; 
+	Focus Applicability: Personal	1
+5	Lack of Weakness (-5 to Roll)
+3	Immune to Disease
+2	Immune to Aging; Limited Power: Ages slowly.: -½
+5	Power Defense (5 pts)
+5	Regeneration (1 BODY/5 hours); Regenerate: Standard, +0
+8	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 12	2
+4	Swimming (+4", 6", NC: 12"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 12	1
+
+Cost	Skills, Talents, Perks	Roll
+3	Breakfall	13-
+3	Combat Piloting	13-
+3	Demolitions	11-
+3	Knowledge Skill: Neitzschean history.	13-
+3	Knowledge Skill: Phylosophy	13-
+8	+1 level w/All Combat
+4	Martial Block (OCV +2, DCV +2)
+3	Martial Throw (OCV +0, DCV +1, 4d6+v/5)
+2	Professional Skill: Cook	11-
+3	Security Systems	13-
+3	Stealth	13-
+3	Streetwise	13-
+3	Survival	11-
+3	Systems Operation	13-
+3	Tactics	13-
+3	Takedown (OCV +1, DCV +1, 4d6)
+3	Tracking	13-
+2	Space Vehicles
+8	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Common Missile Weapons
+(2)	Small Arms
+(2)	Heavy Weapons
+
+100+	Disadvantages
+5	Distinctive Features: Muscle man.; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+25	Hunted: By various enemies. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Fond of Becca Valentine. (Common, Moderate)
+10	Psych. Lim.: Distant and cold. (Common, Moderate)
+10	Psych. Lim.: Looking to make little Tyrs. (Uncommon, Strong)
+20	Psych. Lim.: Wants revenge on the prides who betrayed his. (Common, 
+	Total)
+15	Reputation: High cost merc. (11-, Extreme)
+5	Reputation: Last member of a fallen pride. (8-)
+5	Rivalry: with Dylan.; Situation: Professional, 5; Position: Equal, +0; 
+	Rival: NPC, +0
+5	Rivalry: with other males of his race.; Situation: Romantic, 5; 
+	Position: Equal, +0; Rival: NPC, +0
+10	2d6 Unluck
+10	Watched: By Dylan Hunt and his crew. (14-); Capabilities: As Powerful, 
+	10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6; ECV: 7; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+Costs:	Char.:	143	Disad.:	150
+	Powers:	+ 107	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Tyr: ''In the critical hour, the angel of death appeared summoning forth
+the fires of hell. The Nietzschean fleet was struck down, crippled, their
+glorious victory turned to ashes.''
+
+Real name: Tyr Anasazi out of Victoria by Barbarossa
+Other known aliases: Nemo
+Occupation: Adventurer and assassin.
+Current group affiliation: Crew of the Andromeda Ascendant.
+Past group affiliations: Worked for Gerentex.
+Major enemies: The Magog, Drago Katzoff Pride.
+First appearance: Under The Night
+Origin:
+Description: Tyr is an attractive and muscular Neitzschean male with long
+dark curled hair.
+
+Explanation of the conversion: Yes, I know I wrote Tyr without any weapons.
+He seems to just use whatever he can get his hands on, and is skilled in
+almost anything you can imagine. He uses most often uses conventional (for
+his day) rifles and knives. I made his bone spurs as an Obvious
+Inaccessible Focus, because they can be broken or removed, but they will
+regrow in a few days.
+
+History: Tyr Anasazi out of Victoria by Barbarossa is
+the last of the Kodiak pride of Neitzscheans. His pride was betrayed and
+killed by the Drago Katzoff pride when he was just a child. He was
+enslaved and worked in mines until the day the mines collapsed on him. He
+dug himself out and eventually killed his former enslaver. He then went to
+work as a mercenary, where he was eventually employed by Gerentex to help
+recover and take the Andromeda Ascendant which had be frozen in time on
+the event horizon of a black hole. The operation was partly successful,
+but the after Gerentex betrayed them all, Tyr joined up with the ragtag
+crew of the Andromeda. At first he only saw the Andromeda as a means to
+power, but he has become fond of the odd crew and respects the captain
+Dylan Hunt.
+
+Once Tyr learned of the coming of the Magog worldship, he devoted himself
+to helping Dylan restore the Systems Commonwealth as it would be the only
+way to defeat the Magog.
+
+Trivia: On the Andromeda television show, the part of Tyr Anasazi is played
+by actor Keith Hamilton Cobb.
+
+Powers: Tyr is a member of a race of genetically engineered and selectively
+breed humans called Neitzscheans. Like all members of his race he has
+superior physical and mental abilities, heals quickly, and has very sharp
+senses. They have natural nanotech robots in their bodies which repair
+them and protect them from diseases. They also have a small row of bone
+spurs on each forearm. Tyr is a skilled combatant and has a number of
+unusual skills, including being an accomplished chef.
+
+   Conversion by Mathew R. Ignash - March, 2002 (mathewignash@yahoo.com)
+

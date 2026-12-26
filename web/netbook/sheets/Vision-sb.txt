@@ -1,0 +1,73 @@
+Name: Vision
+
+Val	Char	Cost
+38 	STR 	23 
+17 	DEX 	21 
+43 	CON 	66 
+25 	BODY 	30 
+18 	INT	 8 
+20 	EGO 	20 
+20 	PRE 	10 
+10 	COM	 - 
+30 	PD 	22 
+30 	ED 	20 
+ 4 	SPD 	13 
+16 	REC	 - 
+86 	END	 - 
+64 	STUN	 - 
+
+Characteristic Rolls: STR: 17/27-, DEX: 12-, CON: 18-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 7", Lift: 4850.5kg / 4850.5ton
+
+Cost	Powers	END/Roll
+  7 	1 level Density Increase (300#) Always on 
+ 20 	20pt resistant Pd & Ed 
+ 50 	50pts Physical armor, linked to DI (5pts/level) 
+ 50 	50pts Energy armor, linked to DI (5pts/level) 
+126 	8d6 NND, does body, affects solid, No range, 0 End Usable only when 
+	desolid (+1/4); Defense = Energy Being/Super Dense 
+
+ 75 	Multipower (density control) 
+  7-u 	10 levels DI, 0 End (+50 Str, +10pd/ed) 
+  6-u 	Desolid, 0 End vulnerable to sonic attacks   
+
+ 60 	Multipower (Solar Jewel) Uses End from End Battery 
+  5-u 	4d6 RKA, No KB 
+  6-u 	6d6 Flash 
+  
+ 12 	120pt End Reserve 
+  8 	12pt End Reserve recovery, Not in darkness (+1/2)  
+  6 	10pts Mental Defense  
+ 10 	10pts Power Defense 
+ 30 	Full Life Support 
+ 22 	13" Flight, Only when desolid (+1/2) 1/2 End 3 -> 1 
+
+  4 	Radio Listen/Transmit, IIF (Avengers Commincation Card) 
+
+Cost	Skills, Talents, Perks	Roll 
+ 10 	Eidetic Memory 
+  3 	Lightning Calculator 
+  5 	International Police Powers (Avengers Clearance) 
+ 16 	2 Combat levels 
+  8 	+4 OCV w/NND 
+
+100+	Disadvantages
+15 	Distinctive Feature (concealable, major reaction) Android Voice 
+ 8 	Watched: World Goverments (AP, NCI, 8-) 
+10 	Physical Limitation: Loses 1 Dex for every level of DI (Infreq, Greatly) 
+15 	Psych: Can't understand emotion (unc, tot) 
+
+OCV: 6; DCV: 6; ECV: 7; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 30(90)/20(70); ED/rED: 30(90)/20(70)
+
+Costs:	Char.:	  233 	Disad.:	   48
+	Powers:	+ 546  	Base:	+ 100
+			Exp.:	+ 629
+	Total:	= 779  	Total:	= 777
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.

@@ -1,0 +1,128 @@
+Name: Supergirl
+
+Val	Char	Cost
+45	STR	35
+18	DEX	24
+20	CON	20
+9	BODY	-2
+13	INT	3
+13	EGO	6
+18	PRE	8
+18	COM	4
+15	PD	6
+9	ED	5
+4/12	SPD	12
+13	REC	0
+40	END	0
+42	STUN	0
+
+Characteristic Rolls: STR: 18-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 9", Lift: 12½ ton
+
+Cost	Powers	END/Roll
+9	Damage Resistance (9 PD/9 ED)
+90	Multipower (90-pt reserve)
+u-2	6d6 Energy Blast: Super breath; Range: 260; Versus: ED; Special Effect: Air; Multipower: Fixed Slot; Concentrate: 0 DCV, -½; Incantation: Instant Power, -¼; Limited Power: Not under water or in vacuum.: -¼; Double Knockback: +¾	5
+u-1	Enhanced Perception (Hearing, +7 to PER); Multipower: Fixed Slot
+m-7	5" Flight (NC: 320"); Non-Combat Multiplier: ×64, +25; Non-Combat (MPH): 1,428; Multipower: Variable Slot	1
+u-1	Instant Change; Clothes: Any Set, 10; Multipower: Fixed Slot; Concentrate: ½ DCV, -¼
+u-2	N-Ray Vision; Substance: Lead; Multipower: Fixed Slot
+u-2	2d6 RKA: Heat vision; Range: 150; Special Effect: Fire; Multipower: Fixed Slot; No Knockback: -¼	3
+u-8	+8 SPD; Multipower: Fixed Slot
+
+Cost	Skills, Talents, Perks	Roll
+3	Lightning Calculator
+1	Science: Sixth dimensional geometry.	8-
+3	Science: Mathematics	12-
+
+100+	Disadvantages
+20	DNPC: Jimmy Olsen and Lucy Lane. (Incompetent, 11-); Skills: Normal, +0
+20	Hunted: By various world concorring villains. (11-); Capabilities: As Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Unfamiliar with Earth ways. (Common, Moderate)
+15	Psych. Lim.: In love with Ethan. (Common, Strong)
+20	Psych. Lim.: Code vs killing. (Common, Total)
+15	Reputation: Superman's super-cousin. (11-, Extreme)
+15	Secret Identity: Linda Lee
+20	Susceptibility: Kryptonite (2d6 STUN/Phase); Condition: Uncommon, +5
+5	1d6 Unluck
+10	Watched: By Superman (11-); Capabilities: More Powerful, 15; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12
+PD/rPD: 15/9; ED/rED: 9/9
+
+Costs:	Char.:	121	Disad.:	150
+	Powers:	+ 129	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Kara-El
+Other known aliases: Linda Lee
+Occupation: Hero and student.
+Current group affiliation: Ally to Superman.
+Past group affiliations:
+Major enemies: Madame Selena
+First appearance: Supergirl
+Origin: Supergirl
+Description: Kara is an attractive blonde girl standing 5'8'' tall. She
+wears a brunette wig in the identity of Linda Lee.
+
+Explanation of the conversion: I did this conversion based on the events of
+the 1984 film Supergirl. This writeup is based on the idea that after the
+movie Kara could return to Earth and become a super-heroine.
+
+Watching the film carefully, I made this write up able to do everything
+Kara did. The Multipower represents the various powers she displayed in
+the film. I decided to give her Instant Change because she seemed to be
+able to change her clothes at will, and even generate a wig and backpack
+in the blink of an eye. Except for her strength and resistance to harm she
+didn't tend to use different powers at the same time. The two exceptions
+to this is when he used her super hearing, x-ray vision and heat vision at
+the same time in the shower scene and when she was super-fast and could
+fly in the big battle with Selena at the end. The reserve has enough
+points to do these tricks. It should be noted that the inability to see
+through lead and the Susceptibility to Kryptonite were not in the film,
+but I added them anyway.
+
+It should be noted that her Multipower contains a couple Special powers,
+and requires the permission of the game master to be allowed in play.
+
+History: Kara was a teenage girl who grew up in Argo City, the last
+surviving city of the dead planet Krypton, which existed in inner space.
+Argo City was powered by a device called the Omega Hedron, which Kara
+accidentally lost while playing with it. She used the Binary Chute to
+follow the Hedron to the planet Earth, where he cousin Kal-El lived in the
+guises of Clark Kent and Superman.
+
+Once on Earth she had difficulty tracking the Hedron, so she joined a
+school for girls in Midvale as Linda Lee. As Linda she met her soon-to-be
+friends Lucy Lane and Jimmy Olsen. She also searched for the Hedron as
+Supergirl, wearing a costume modeled after her cousin's Superman suit.
+
+Kara confronted the villainous Madame Selena, who was using the Hedron to
+cast black magic in order to take over the world. During her battles she
+met and fell in love with a landscaper named Ethan, who Selena lusted
+after.
+
+After defeating Selena she said goodbye to Ethan, who had guessed that
+Linda and Supergirl were the same person, and returned the Hedron to Argo
+City.
+
+Trivia: In the 1984 Supergirl film, the part of Kara is played by actress
+Helen Slater.
+
+Powers: Kara is a Kryptonian, and as such has advanced knowledge of
+mathematics and geometry, as well as the ability to compute equations in
+her head as fast as any computer.
+
+Kara gains superhuman powers when exposed to Earth's sun. This
+gives her enhanced strength enabling her to lift a dozen tons at least, as
+well as making her invulnerable to conventional damage. While powered up
+Kara can also manifest a number of unusual powers. She can fly at great
+speeds or increase her speed of movement to incredible levels. She can
+exhale damaging blasts of cold. She can fire heat beams from her eyes and
+see through all things except lead. She can greatly enhance her hearing if
+she wants to. Kara is susceptible to the radiation of the rare space
+element called kryptonite.
+
+                      Character created by DC Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                        Last Updated - March, 2002

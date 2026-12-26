@@ -1,0 +1,67 @@
+Name: Shadowcat (Katherine "Kitty" Pryde)
+
+Val	Char	Cost
+13 	STR	 3 
+26 	DEX	48 
+13 	CON	 6 
+10 	BODY	 - 
+23 	INT 	13 
+14 	EGO	 8
+15 	PRE	 5 
+22 	COM	 6 
+ 6 	PD	 3 
+ 6 	ED	 3 
+ 6 	SPD 	24 
+ 6 	REC	 - 
+26 	END	 - 
+24 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 14-, CON: 12-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump: 3", Lift:  151.5 kg
+
+Cost	Powers	END/Roll
+100 	Desolid, 0 End, Invisible vs Sight, Usable by Others (+1/2) 
+ 10 	5" Flight, 0 End, based on Desolid 
+ 37 	2d6 NND Does Body Affects Solid 0 End, based on Desolid (The defense is not being an electronic device) Martial Arts: Ninjitsu 
+
+Cost	Skills, Talents, Perks	Roll  
+  4 	Strike +0 +2 Strike+2d6=8 1/2d6 
+  5 	Back Kick -2 +1 Strike+4d6=10 1/2d6 
+  4 	Nerve Pinch -1 +1 3d6 NND 
+  4 	Dodge - +5 Abort 
+ 16 	4 Damage Classes 
+
+  3 	Breakfall 14- 
+  3	Climbing 14- 
+  3	Stealth 14- 
+  3 	Computer Programming 14- 
+  3	Concealment 14- 
+  3	Cryptography 14- 
+  3	Deduction Paramedic 14- 
+  3 	Security Systems 14- 
+  6 	Sciences: Computer Design, Software Design, Computer Security 11-   
+ 30 	3 Overall levels 
+
+100+	Disadvantages
+ 20 	Psych: Code vs Killing (com, tot) 
+ 15 	Psych: Uncomfortable around Douglock (VC, mod) 
+  5 	Psych: Uncomfortable around Colossus (unc, mod) 
+ 10 	Psych: Wants to prove she is not a kid (com, mod) 
+ 15 	Hunted: Misc Mutant Haters (AP, 11-) 
+ 10 	Public ID 
+173 	Kitty Bonus 
+
+OCV: 9; DCV: 9; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 6/0; ED/rED: 6/0
+
+Costs:	Char.:	119   	Disad.:	251
+	Powers:	+ 240	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 351	Total:	= 351
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

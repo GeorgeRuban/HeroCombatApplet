@@ -1,0 +1,48 @@
+Name: Rock Python
+
+Val	Char	Cost
+15 	STR	 5 
+17 	DEX 	21 
+18 	CON 	16 
+15 	BODY 	10 
+13 	INT	 3 
+11 	EGO	 2 
+18 	PRE	 8 
+14 	COM	 2 
+35 	PD 	32 
+35 	ED 	31 
+ 4 	SPD 	13 
+ 7 	REC	 - 
+36 	END	 - 
+32 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 7", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+20 	20/20 resistant pd/ed 
+ 3 	Life Support: Pressure 
+ 5 	Lack of Weakness 
+ 2 	+1" running   
+67 	8d6 Entangle, 20ch OIF "Metal Eggs" 
+
+Cost	Skills, Talents, Perks	Roll
+ 6 	+3 OCV w/Eggs 
+
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 35/20; ED/rED: 35/20  
+
+Costs:	Char.:	143   	Disad.:	0
+	Powers:	+ 103  	Base:	+ 100
+			Exp.:	+ 146
+	Total:	= 246  	Total:	= 246
+
+Background: 
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to 
+duplicate and transmit, as long as this note is not removed.
+

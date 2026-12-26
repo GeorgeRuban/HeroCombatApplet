@@ -1,0 +1,99 @@
+Name: Professor X (Charles Xavier)
+
+Val	Char	Cost
+10 	STR	 - 
+11 	DEX	 3 
+15 	CON	10 
+12 	BODY	 4 
+23 	INT 	13 
+29 	EGO 	38 
+20 	PRE 	10 
+14 	COM	 2 
+ 6 	PD	 4 
+ 6 	ED	 3 
+ 5 	SPD 	29 
+ 5 	REC	 - 
+30 	END	 - 
+25 	STUN	 - 
+
+Characteristic Rolls: STR: 11-, DEX: 11-, CON: 12-, INT: 14-, EGO: 15-, PER: 14-
+Run: 0", Swim: 2", Jump: 0", Lift: 100 kg
+
+Cost	Powers	END/Roll 
+ 27 	Desolid, 0 End, Leaves Body Behind (-1), 1 mile max range (-1/4) 
+        "Astral Projection" 
+ 30 	Mind Link: Any 16 Minds 
+ 18 	Detect Mutants @ Range, 360 degrees 
+ 20 	Danger Sense All Attacks in Vicinity, In or Out of Combat, (Only vs 
+        Hostile Intent -1/4) 11- 
+ 19 	25pts Mental Defense 
+  
+262 	Multipower: Telepathic Powers 
+u-26 	15d6 Telepathy, 0 End, Affects Solid 
+u-26 	10d6 Mind Scan, +12 to Roll, 0 End, Affects Solid 
+u-15	20d6 Telepathy, 0 End 
+u-16	5d6 Entangle, BOECV (+1), Transparent vs Attacks (+1/4), vs Ego not 
+        Str (+1/2) 0 End (+1/2) "Mental Paralysis" 
+u-15	6d6 Cosmetic Transform vs Ego not Body (+0), BOECV (+1), Variable 
+        Effects (+1/4), 0 End (+1/2), AOE Radius (+1), x16 Radius = 48" (+1), 
+        Selective Target (+1/4) "Clouding Memories" 
+u-6 	4d6 Ego Blast 
+u-3 	2d6 Stun Aid, 0 End, Usable @ Range, Affects Solid, Heal Only (-1/2) 
+
+Cost	Skills, Talents, Perks	Roll  
+  3 	Scientist
+  1	Psionic Surgery 11-
+  1	Biophysics 11-
+  1	Genetics 11-
+  1	Mutation 11-
+  1	Psionic Amplification Machines 11-
+  1	Physical Training 11- 
+  2 	Prof Skill: Teaching 11- 
+  3 	Bureacratics 13- 
+  3	Conversation 13- 
+  3	High Society 13- 
+  3	Oratory 13- 
+  3 	Deduction, 
+  3	Forensic Medicine 14- 
+  3	Inventor 14- 
+  3	Paramedic 14- 
+  3	Tactics 14- 
+  3 	Linguist
+  3	4pt Shiar
+  3	4pt Hebrew
+  3	4pt French
+  3	4pt German 
+  8 	Psionic Familiarity: (Telepathy/Bureacratics), (TP, Conversation), 
+       (TP, High Society), (TP, Oratory)   
+ 10 	Wealthy 
+ 40 	4 Overall levels 
+
+100+	Disadvantages
+ 15 	Secret ID (Connection to X-Men is not known to public) 
+ 10 	Distinctive Features: Bald, Lower Body Paralysis (Concealable, Causes 
+        Prejudice) 
+ 20 	Hunted: Misc Mutant Haters (AP, NCI, 11-) 
+ 10 	Hunted: Magneto (AP, 8-) 
+ 10 	Hunted: Shadow King (AP, 8-) 
+ 20 	Physical Limitation: Lower Body Paralysis (All the Time, Greatly 
+        Impairing) 
+ 15 	Psych: Wants to Help/Train Mutants (com, str) 
+ 10 	Psych: Code vs Killing (com, mod) 
+ 15 	Psych: Will Protect Students (com, str) 
+485 	Rogaine Bonus 
+
+OCV: 4; DCV: 4; ECV: 10; Mental Def.: 25; Phases: 3, 5, 8, 10, 12
+PD/rPD: 6/0; ED/rED: 6/0
+
+Costs:	Char.:	116   	Disad.:	610
+	Powers:	+ 594	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 710	Total:	= 710
+
+Background: This write-up is heavily influenced by The Ultimate Mentalist. 
+Go buy it.
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

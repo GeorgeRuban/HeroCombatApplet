@@ -1,0 +1,106 @@
+Name: Amora The Enchantress
+
+Val	Char	Cost
+50	STR	40
+21	DEX	33
+35	CON	50
+14	BODY	8
+18	INT	8
+33	EGO	46
+20	PRE	10
+22	COM	6
+15	PD	5
+15	ED	8
+5	SPD	19
+17	REC	0
+70	END	0
+60	STUN	3
+
+Characteristic Rolls: STR: 19-, DEX: 13-, CON: 16-, INT: 13-, EGO: 16-, PER: 13-
+Run: 6", Swim: 2", Jump: 10", Lift: 25 ton
+
+Cost	Powers	END/Roll
+17	Magic Skill	20-
+120	Variable Power Pool (80-pt Pool); Control Cost: 40
+45	6d6 Transform: Makes victim fall in love with her (Major, Single 
+	Object); Range: 450; Only on Men: -1	9
+35	Extra-Dimensional Movement; Dimensions: One, +0; Time Travel: None, +0;
+	Mass Multiplier: ×8, +15; Carrying Mass: 400	3
+	Earth to Asgard
+2	Knockback Resistance (-1")
+3	Immune to Aging
+3	Immune to Disease
+10	Regeneration (1 BODY/Turn); Regenerate: Standard, +0
+10	Power Defense (10 pts)
+10	Mental Defense (17 pts)
+
+Cost	Skills, Talents, Perks	Roll
+3	Sleight of Hand	13-
+3	Stealth	13-
+3	Disguise	11-
+1	Knowledge Skill: Artifacts and Relics	11-
+1	Knowledge Skill: Dimensional Geography	11-
+2	Knowledge Skill: Lore (Asgardian)	13-
+1	Knowledge Skill: Magic	11-
+0	Ancient Norse (Imitate Dialects); Literacy: Standard, 0
+1	Danish (Fluent Conv.); Literacy: Standard, 0
+1	Dutch (Fluent Conv.); Literacy: Standard, 0
+1	Dwarvish (Fluent Conv.); Literacy: Standard, 0
+2	Elvish (Completely Fluent w/accent); Literacy: Standard, 0
+2	English (Completely Fluent w/accent); Literacy: Standard, 0
+1	Finnish (Fluent Conv.); Literacy: Standard, 0
+1	Gaelic (Fluent Conv.); Literacy: Standard, 0
+1	German (Fluent Conv.); Literacy: Standard, 0
+1	Giant (Fluent Conv.); Literacy: Standard, 0
+1	Norwegian (Fluent Conv.); Literacy: Standard, 0
+1	Swedish (Fluent Conv.); Literacy: Standard, 0
+1	Troll (Fluent Conv.); Literacy: Standard, 0
+3	Acting	13-
+3	Bureaucratics	13-
+3	Conversation	13-
+3	High Society	13-
+3	Oratory	13-
+3	Persuasion	13-
+11	Seduction	17-
+3	Streetwise	13-
+3	Trading	13-
+1	Alchemy	11-
+1	History (Asgardian)	11-
+2	Occultism	13-
+3	Linguist
+3	Scholar
+3	Scientist
+
+100+	Disadvantages
+20	Distinctive Features: Beautiful Asgardian Goddess; Concealability: 
+	Concealable, 10; Reaction: Extreme, +10
+10	Hunted: Thor (8-); Capabilities: As Powerful, 10; Non-combat Influence:
+	None, +0; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Secret Identity: Not generally known as an Asgardian
+15	In Love with Herself (Common, Strong)
+15	Overconfidence (Very Common, Moderate)
+15	Sees men as Playthings (Very Common, Moderate)
+10	Reputation: Powerful Witch (11-)
+10	Rivalry: Any Beautiful Woman; Situation: Professional and Romantic, 
+	10; Position: Equal, +0; Rival: NPC, +0
+357	Villain Bonus
+
+OCV: 7; DCV: 7; ECV: 11; Mental Def.: 17; Phases: 3, 5, 8, 10, 12
+PD/rPD: 15/0; ED/rED: 15/0
+
+Costs:	Char.:	236	Disad.:	467
+	Powers:	+ 331	Base:	+ 100
+	Total:	= 567	Total:	= 567
+
+Background: Uberbimbo. Actually, Amora is just a self absorbed sorceress who 
+is fairly content to have powerful men fight over her.
+
+Height: 180cm (5'11"), Weight: 150kg (330 lbs), Sex: Female, Age: 2500, 
+Race: Asgardian
+
+Appearance: Drop dead Gorgeous. Blonde haired, blue eyes, perfect body, 
+reveailing green clothing. Seductress to end all seductresses. 
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

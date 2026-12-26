@@ -1,0 +1,96 @@
+Name: Rapport
+
+Val	Char	Cost
+6	STR	-4
+12	DEX	6
+13	CON	6
+10	BODY	0
+10	INT	0
+14	EGO	8
+13	PRE	3
+18	COM	4
+5	PD	4
+5	ED	2
+4	SPD	18
+4	REC	0
+26	END	0
+20	STUN	0
+
+Characteristic Rolls: STR: 10-, DEX: 11-, CON: 12-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 1", Lift: 57½kg
+
+Cost	Powers	END/Roll
+21	Elemental Control (26-pt reserve); Concentrate: ½ DCV, -¼
+a-21	7d6 Mind Scan; Attack Roll Bonus: 0; Number of Minds: 1,000,000; 
+	Reduced END: Zero, +½; Concentrate: ½ DCV, -¼	0
+b-21	7d6 Mental Illusions; Reduced END: Zero, +½; Concentrate: ½ DCV, -¼	0
+c-21	7d6 Telepathy; Reduced END: Zero, +½; Concentrate: ½ DCV, -¼	0
+
+4	Radio Listen and Transmit; IIF: -¼; Focus Applicability: Personal
+
+Cost	Skills, Talents, Perks	Roll
+5	Luck (1d6)
+3	Acting	12-
+3	Basic Strike (OCV +1, DCV +0, 3d6)
+3	Conversation	12-
+3	Interrogation	12-
+3	Finnish (Completely Fluent w/accent); Literacy: Standard, 0
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Escape (OCV +0, DCV +0, STR 21)
+5	Persuasion	13-
+2	Professional Skill: Salesgirl	11-
+
+100+	Disadvantages
+5	DNPC: Mutants on the run. (Slightly Less Powerful, 11-); Skills: 
+	Useful,	-5
+5	Distinctive Features: Hot redhead.; Concealability: Easily, 5; Reaction:
+	Noticed and Recognizable, +0
+30	Hunted: by Genomex. (14-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Party girl. (Common, Moderate)
+
+OCV: 4; DCV: 4; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 5/0; ED/rED: 5/0
+
+Costs:	Char.:	47	Disad.:	70
+	Powers:	+ 123	Base:	+ 100
+	Total:	= 170	Total:	= 170
+
+Real name: Emma deLauro
+Other known aliases:
+Occupation: Hero, former salesgirl.
+Current group affiliation: Mutant X
+Past group affiliations:
+Major enemies: Genomex
+First appearance: The Shock of the New 1.01
+Origin: The Shock of the New 1.01
+Description: Emma is an attractive woman standing 5'9'' tall and weighing
+125 lbs. She has blue eyes and reddish hair.
+
+History: Emma deLauro was one of the children of Genomex, whose
+genetic code was altered by an experimental procedure to cure some
+disease. Later in life these alterations would manifest unusual abilities.
+In Emma's case she manifested an telempathic ability. Although all records
+of who was altered by Genomes was lost, Emma was discovered later and
+hunted down for medical experiments. She was saved and eventually joined
+Mutant X, who protects new mutants. With them she has learned to control
+her power and has trained in hand to hand combat.
+
+Trivia: On the Mutant X television show, the part of Rapport is played by
+actor Lauren Lee Smith. She has an official web site at
+http://www.laurenleesmith.com/main.html.
+
+Powers: Emma deLauro is a telempath who can communicate her own feelings
+and receive the feelings of others around her. She has been able to help
+people control their mutant powers and help them recall lost memories. She
+can scan for people she knows at long distances and has become adept at
+making people believe illusions that she projects into their minds.
+
+Emma is a skilled saleswoman, who augments her persuasion with her ability
+to read other's emotions. She has taken basic self defense courses and
+speaks Finnish.
+
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - February, 2002

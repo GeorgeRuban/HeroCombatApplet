@@ -1,0 +1,120 @@
+Name: Robin I
+
+Val	Char	Cost
+0/15	STR	-10
+26	DEX	48
+18	CON	16
+11	BODY	2
+23	INT	13
+10	EGO	0
+15	PRE	5
+20	COM	5
+10/15	PD	7
+10	ED	6
+6	SPD	24
+7	REC	0
+36	END	0
+28	STUN	0
+
+Characteristic Rolls: STR: 9/12-, DEX: 14-, CON: 13-, INT: 14-, EGO: 11-, PER: 14-
+Run: 6/9", Swim: 2", Jump: 3", Lift: 25kg/200kg
+
+Cost	Powers	END/Roll
+7	Elemental Control (7-pt reserve)
+a-5	Need Not Breathe; Usable By Others: Simultaneous Use, +½; OIF: -½
+b-18	8d6 Energy Blast; Range: 400; Versus: ED; No Normal Defense (Gas Mask, 
+	Life Support, doesn't breathe): +1; OAF: -1; Charges: 1, -2	0
+c-10	Armor (9 PD/9 ED); Activation: 14-, -½; OIF: -½
+d-16	4d6 Entangle (DEF 4); Range: 200; OAF: -1	4
+e-11	6d6 Energy Blast; Range: 150; Versus: PD; OAF: -1	3
+f-7	Darkness (Normal Sight, 3" radius); Range: 150; Charges: 1, -1¼; 
+	Continuing Charges: 1 Turn, -2 lev; OAF: -1	0
+g-8	2d6 Flash (Normal Sight); Range: 200; Area Effect (Radius): 2" 
+	radius, +1; OAF: -1; Charges: 1, -2	0
+h-5	Clinging (Clinging STR +15); OIF: -½
+i-18	Stretching (12", NC: 24); Non-Combat Multiplier: ×2, +0; OAF: -1; 
+	Only to reach: -1	6
+j-4	16" Gliding (NC: 32"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 71; OAF: -1
+7	Swinging (+15", NC: 30"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 67; OAF: -1	3
+19	+15 STR; Reduced END: Half, +¼	1
+6	Running (+3", 9", NC: 18"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 13	2
+3	+5 PD; Requires Skill Roll (Acrobatics): -½
+7	High Range Radio Hearing; OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	14-
+3	Climbing	14-
+9	Disguise	14-
+3	Security Systems	14-
+3	Stealth	14-
+3	Professional Skill: Detective	14-
+20	Comic Book Martial Arts
+(4)	Punch (OCV +0, DCV +2, 5d6)
+(5)	Kick (OCV -2, DCV +1, 7d6)
+(4)	Block (OCV +2, DCV +2)
+(3)	Throw (OCV +0, DCV +1, 3d6+v/5)
+(4)	Dodge (OCV --, DCV +5)
+30	+3 level w/Overall Level
+5	Luck (1d6)
+20	Find Weakness with Martial Punch; Attack Type: One, +0	13-
+
+100+	Disadvantages
+15	Secret Identity - Dick Grayson
+25	Hunted: H.I.V.E (11-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Hunted: Terminator (11-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Hunted: Fearson Five (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Vulnerability to Killing Attacks (2× STUN); Attack: Common, +10
+10	Vulnerability to Gas Attacks (2× STUN); Attack: Uncommon, +5
+20	Code Against Killing (Common, Total)
+20	Fair Play (Very Common, Strong)
+10	Bat Inferiority Complex (Common, Moderate)
+
+OCV: 9; DCV: 9; ECV: 3; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 24/9; ED/rED: 19/9
+
+Costs:	Char.:	116	Disad.:	160
+	Powers:	+ 250	Base:	+ 100
+			Exp:    + 106
+	Total:	= 366	Total:	= 366
+
+Background: 
+Editor's Notes:  The character as I originally received it from Mike Orsoe 
+(94fa095@viking.dvc.edu) was from a 1983 issue of Chaosium's _Different 
+Worlds_ magazine.  I assume the characters in the article were written to be 
+current for that time.  Unfortunately, they were also written for an older 
+edition of the Champions game, and none of the powers had points listed, only 
+a point total for the character.  So what I've done is take the character and 
+buy everything as closely as was possible to the original. This was complicated
+somewhat by the fact that I've never played Champions prior to 4th edition.  
+I've retained the original values for the character disads in certain cases 
+(which should be obvious) because not enough info is given to determine how 
+much they are worth.
+
+Bat Breather:  Robin has 2 of these units.
+Bat Gas:  I assume the defense is self-contained or holding breath.
+Bat Shield
+Bat Lasso
+Batarang
+Bat Radio:  I took this out of the EC.  The breather shouldn't go in there,
+either, but oh well.
+Bat Grenade
+Bat Flash
+Bat Suction Cups
+Bat Grapple:  I guessed on the -1 "only to reach."
+Bat Chute
+
+Martial arts Punch and Kick were mentioned along with the point total.
+
+==============================================================
+Hero System writeup by Mike Orsoe (94fa095@viking.dvc.edu)
+
+

@@ -1,0 +1,85 @@
+Name: Birdman
+
+Val	Char	Cost
+10/70	STR	0
+18	DEX	24
+18	CON	16
+14	BODY	8
+15	INT	5
+15	EGO	10
+25	PRE	15
+10	COM	0
+10/20	PD	8
+10/20	ED	6
+4	SPD	12
+6	REC	0
+36	END	0
+28	STUN	0
+
+Characteristic Rolls: STR: 11/23-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 14", Lift: 100kg/400 ton
+
+Cost	Powers	END/Roll
+10	END Reserve (100 END, 0 REC/turn)
+8	END Reserve REC (10/turn); Works only in Daylight: -¼
+60	Multipower - Sunlight powered abilities (all use END Reserve) 
+	(60-pt reserve)
+u-4	+60 STR; Doesn't Affect Figured: -½	6
+u-6	12d6 Energy Blast; Range: 300; Versus: ED	6
+u-5	25" Flight (NC: 200"); Non-Combat Multiplier: ×8, +10; Non-Combat 
+	(MPH): 298; Foulable (wings): -¼	5
+u-6	Force Wall (12 PD/12 ED); Range: 300; Width: 12", +0	6
+7	Mind Link; Minds: Related Group, +10; Number of Minds: 1, +0; 
+	Distance: Single Planet, +0; Dimension: Current, +0; Link with: 
+	Anyone, +0; OIF - Communicator: -½
+10	Damage Resistance (10 PD/10 ED)
+8	+10 ED; Works only in Daylight: -¼
+8	+10 PD; Works only in Daylight: -¼
+5	Extra Limbs -Wings (2); Number: 2
+
+Cost	Skills, Talents, Perks	Roll
+10	Volcano base: 50
+5	Avenger (Birdman's eagle sidekick) (1, 25 pts, 0 Disad.); 
+	Number: 1, +0
+3	Archaeology	12-
+
+100+	Disadvantages
+15	Secret Identity - Ray Randall 
+10	Watched by Falcon-7 (11-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+	Watching: ×½; Punishment: Harsh, 0
+5	Dependent NPC - Birdboy, the boy hostage (Slightly Less Powerful, 8-);
+	Skills: Normal, +0
+25	Hunted by F.E.A.R (11-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Hunted by The Barracuda (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Hunted by The Circus of Crime (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Becomes physically debilitated when removed from sunlight for 
+	extended periods. (Infrequently, Fully)
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 20/10; ED/rED: 20/10
+
+Costs:	Char.:	104	Disad.:	90
+	Powers:	+ 155	Base:	+ 100
+			Exp.:	+ 69
+	Total:	= 259	Total:	= 259
+
+Height: 190cm (6'3"), Weight: 90kg (198 lbs), Sex: Male
+Appearance: Golden bodysuit; black trunks; blue cowl with black mask; yellow 
+helmet, collar; red and black wristbands, anklebands, belt. 
+
+Background: Birdman is a superhero created for a Hanna-Barbera cartoon by 
+Alex Toth. Stationed in a mountain base, Birdman's powers come directly from 
+his ability to absorb sunlight. 
+
+===================================================================
+Champions write-up by John Desmarais (john.desmarais@atglobal.net).
+Use as you please, but leave this note.
+
+

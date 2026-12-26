@@ -1,0 +1,123 @@
+Name: Klaw
+
+Val	Char	Cost
+43	STR	33
+14	DEX	12
+20	CON	20
+12	BODY	4
+13	INT	3
+13	EGO	6
+18	PRE	8
+4	COM	-3
+14	PD	5
+9	ED	5
+4	SPD	16
+13	REC	0
+40	END	0
+44	STUN	0
+
+Characteristic Rolls: STR: 18-, DEX: 12-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 9", Lift: 9½ ton
+
+Cost	Powers	END/Roll
+27	Armor (9 PD/9 ED)
+30	Life Support
+42	Multipower: Sonic blaster. (84-pt reserve); OAF: -1
+m-6	Telekinesis (STR 43); Range: 320; Manipulation: Coarse, +0; Multipower: 
+	Variable Slot; OAF: -1	6
+m-4	Force Wall (8 PD/8 ED); Range: 200; Width: 8", +0; Multipower: Variable 
+	Slot; OAF: -1	4
+m-4	15" Flight (NC: 120"); Non-Combat Multiplier: ×8, +10; Non-Combat 
+	(MPH): 179; Multipower: Variable Slot; OAF: -1	3
+u-1	Images (Normal Sight, Hearing, 1" radius); Range: 100; Observer PER 
+	Penalty: 0, +0; Multipower: Fixed Slot; OAF: -1	2
+8	Regeneration (1 BODY/Turn); Regenerate: Standard, +0; Limited Power: 
+	Not in total silence.: -¼
+
+Cost	Skills, Talents, Perks	Roll
+10	+2 level w/Telekinesis.
+3	Science: Metallurgy	12-
+3	Science: Physics	12-
+3	Science: Sonics	12-
+
+100+	Disadvantages
+20	Distinctive Features: Red skin, no nose, silly hand.; Concealability: 
+	Not Concealable, 15; Reaction: Always noticed & major reaction, +5
+15	Phys. Lim.: Goes dormant in a vacuum. (Infrequently, Fully)
+15	Psych. Lim.: Vengeful (Common, Strong)
+10	Psych. Lim.: Hates the Black Panther and Songbird. (Uncommon, Strong)
+10	Public Identity: Ulysses Klaw
+15	Susceptibility: to Vibranium. (3d6 STUN/Instant); Condition: 
+	Uncommon, +5
+25	Susceptibility: to Darkness vs. sound. (3d6 STUN/Phase); Condition: 
+	Uncommon, +5
+15	Reputation: Insane criminal. (11-, Extreme)
+10	Rivalry: with the Crimson Cowl III.; Situation: Professional, 5; 
+	Position: Superior, +5; Rival: NPC, +0
+15	3d6 Unluck
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 23/9; ED/rED: 18/9
+
+Costs:	Char.:	109	Disad.:	150
+	Powers:	+ 141	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+Real name: Ulysses Klaw
+Other known aliases: Master of Sound
+Occupation: Professional criminal, former vice president of Demonica,
+former physicist.
+Current group affiliation: None
+Past group affiliations: Masters of Evil VI, Masters of Evil II, Frightful
+Four, Secret Wars Villains. Former henchman of Doctor Doom and Doctor
+Demonicus.
+Major enemies: Black Panther, Fantastic Four, Avengers, Ka-Zar and
+Thunderbolts.
+First appearance: Fantastic Four #53
+Origin: Fantastic Four #53
+Description: Klaw appears to be a red humanoid with no nose and a sound
+amplifier for a right hand. He has red eyes. He has no hair and is 5'11''
+tall.
+
+
+History: Physicist Ulysses Klaw developed a sound
+transducer that converted sound waves into physical mass, but he needed
+the rare metal vibranium to power it. Leading a mercenary team to the
+vibranium-rich jungle nation of Wakanda to loot the precious metal, Klaw
+killed the Wakandan ruler T'Chaka but was driven off when his victim's
+young son, T'Challa, used Klaw's own sound blaster to blow off the
+scientist's right hand and rout his troops. The wounded Klaw fled, vowing
+vengeance, and returned years later wearing a new sonic blaster prosthetic
+in place of his lost hand. Defeated again by T'Challa and the superhuman
+Fantastic Four, Klaw jumped into his activated sound converter in a
+desperate attempt to become superhumanly powerful. His gamble worked, and
+he emerged as a being of sentient sound. Since then, he has dedicated his
+powers to the pursuit of illicit wealth and revenge against his enemies.
+
+Klaw was among the villains transported to Battleworld by the Beyonder and
+later was a member of the Frightful Four under the Wizard who attacked the
+Fantastic Four. He was captured and taken to the Vault. He was among the
+prisoners who tried to break out of the Vault but were stopped by Freedom
+Force and the Avengers (The Vault Graphic Novel).
+
+He did eventually escape the vault along with a number of other criminals
+(Avengers Spotlight #26).
+
+Klaw provided the music at the wedding of the Absorbing Man and Titania II.
+He was recruited by the Crimson Cowl III to become a member of the Masters
+of Evil VI (Thunderbolts #3), and has faced the Thunderbolts a number of
+times. He has an ongoing grudge against Songbird for using his sound
+technology in her equipment.
+
+Powers: Klaw is a being composed of pure sound, with a
+right hand that has been replaced by a sound amplifier. He is able to
+generate sound as well as create solid sound constructs of great detail.
+These constructs are opaque red and usually take the shape of large
+animals that do his bidding. Although Klaw cannot be killed by a perfect
+vacuum, his sound body goes dormant without a medium that conducts sound
+for it to exist in. He does not need to eat or breath, and no longer ages.
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                      Last Updated - September, 2001

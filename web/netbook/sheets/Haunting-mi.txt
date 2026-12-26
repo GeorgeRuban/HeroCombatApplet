@@ -1,0 +1,123 @@
+Name: Haunting
+
+Val	Char	Cost
+8	STR	-2
+14	DEX	12
+18	CON	16
+9	BODY	-2
+13	INT	3
+13	EGO	6
+18/33	PRE	8
+18	COM	4
+5	PD	3
+6	ED	2
+4	SPD	16
+6	REC	0
+36	END	0
+22	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+7	Armor: Protective costume. (3 PD/3 ED); Only in Hero ID: -¼
+
+30	Elemental Control: Ghost powers. (30-pt reserve)
+ a-30	Desolidification; Vulnerability: Magic; Reduced END: Zero, +½	0
+ b-30	20" Flight (NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	60; Reduced END: Zero, +½	0
+ c-30	Invisibility (Normal Sight, Sight, No Fringe); Reduced END: Zero, +½   0
+
+5	Instant Change; Clothes: One Set, 5
+6	Life Support
+ (3)	Immune to Disease
+ (3)	Immune to Aging
+7	+15 PRE; Linked (to Shapeshift.): -½; Limited Power: Negative uses 
+	only!: -½
+10	Regeneration (1 BODY/Turn); Regenerate: Standard, +0
+15	Shape Shift: Horrible corpse. (Single Form); Reduced END: Zero, +½    0
+
+Cost	Skills, Talents, Perks	Roll
+3	High Society	16-
+3	Navigation	11-
+3	Persuasion	16-
+2	Professional Skill: Librarian	11-
+3	Seduction	16-
+
+100+	Disadvantages
+15	Accidental Change: Shapeshift activates when frightened. (14-)
+5	Distinctive Features: Beautiful woman.; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+15	Distinctive Features: Aura of death.; Concealability: Not Concealable, 
+	15; Reaction: Noticed and Recognizable, +0
+15	Hunted: by evil supernatural forces. (11-); Capabilities: As Powerful, 
+	10; Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Duty to the U.S. government. (Very Common, Moderate)
+15	Psych. Lim.: Old fashioned. (Common, Strong)
+15	Psych. Lim.: In love with Jeff Murphy. (Common, Strong)
+10	Public Identity: Janet Murphy
+10	Reputation: Ghostly super woman. (8-, Extreme)
+10	2d6 Unluck
+10	Vulnerability: Magic (2× Effect); Attack: Uncommon, +5
+15	Watched: by the U.S. government. (14-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 8/3; ED/rED: 9/3
+
+Costs:	Char.:	66	Disad.:	150
+	Powers:	+ 184	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+''Ghost Girl -- That's a stupid name given to me by that stupid rat person.
+I don't like it. If you must call me something, call me... the Haunting!''
+- Janet meets Vortex in Elementals II #16, May 1991
+
+Real name: Janet Murphy, formerly Janet Brown
+Other known aliases: Ghost Girl, G.G.
+Occupation: Government agent, former librarian.
+Current group affiliation: Strikeforce America, ally to the Elementals.
+Past group affiliations: Congress of the Supernature.
+Major enemies: Oblivion, the Shadowspear.
+First appearance: Elementals II #16
+Origin: Elementals II #26
+Description: Janet is a beautiful woman who appears to be in her late 20's.
+She has brown hair and eyes. She wears a red body suit with a brown cloak.
+
+Explanation of the conversion: The Haunting's powers are based on my
+general knowledge of supernatural beings in the Elementals series and what
+I recall of her. As I go back and reread the comics I may have to make
+changes.
+
+History: Janet Brown was born January 31st, 1898. She
+lived an uneventful life and became a librarian Wichita, Kansas. In 1929
+she came to the notice of the sorcerer Saker, who realized she possessed a
+great amount of darkforce. He killed her and performed rituals on her body
+because he was curious about what powers should would manifest, but was
+disappointed by her abilities. He placed her in storage in his
+headquarters on Naucht Island where she stayed until the U.S. government
+took the island in 1984. She was recruited into Strikeforce America
+alongside Commander Chaos, Kid Chaos, Jumpstart, Skyscraper, Doctor
+Thunder and Microman. She met Jeff Murphy, the air elemental called
+Vortex, when he came to Naucht island (Elementals II #16).
+
+She was among the superhumans who were gathered by Monolith on Asgard to
+discuss the attack on Earth by the Oblivion planet. While there she became
+engaged to Jeff. After the war with Oblivion Janet was assigned to aid
+Freemason III in stopping Bloody Mary from stealing magic artifacts from
+the Masons. She proved to be immune to Bloody Mary's powers over blood
+because of her ghost-like form. She and the Freemason III had a one night
+stand, but then she made it back time for her wedding to Jeff (Elementals:
+Ghost of a Chance).
+
+Powers: Janet is a supernatural creature with ghost-like powers. She
+doesn't age and has amazing healing powers. She can fly, become invisible,
+become immaterial and change her form to that of a horrible corpse. She
+uses this last ability to frighten her opponents. Janet has a uniform made
+of ectoplasm, which she can call up at will and repairs itself.
+
+                       Character created by Comico.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - November, 2001

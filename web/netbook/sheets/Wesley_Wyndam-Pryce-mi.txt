@@ -1,0 +1,96 @@
+Name: Wesley Wyndam-Pryce
+
+Val	Char	Cost
+10	STR	0
+14	DEX	12
+14	CON	8
+13	BODY	6
+18	INT	8
+18	EGO	16
+13	PRE	3
+12	COM	1
+7	PD	5
+7	ED	4
+4	SPD	16
+8	REC	6
+28	END	0
+25	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+5	Mental Defense (9 pts); Add to Total
+
+Cost	Skills, Talents, Perks	Roll
+5	Luck (1d6)
+3	Bureaucratics	12-
+3	Contact: L.A. demon scene.; Usefulness: Normal, +0	12-
+2	Contact: Tabloid reporter.; Usefulness: Normal, +0	11-
+4	Fast Strike (OCV +2, DCV +0, 4d6)
+3	High Society	12-
+3	Knowledge Skill: Demons & Vampires	14-
+3	Knowledge Skill: Magic Lore	14-
+3	Knowledge Skill: Slayer Lore	14-
+1	Latin (Basic Conv.); Literacy: Standard, 0
+4	Martial Disarm (OCV -1, DCV +1)
+4	Martial Dodge (OCV --, DCV +5)
+3	Martial Grab (OCV -1, DCV -1, STR 20)
+3	Scholar
+1	Science: Biology	11-
+2	Science: Chemistry	13-
+1	Science: Mathematics	11-
+1	Science: Physics	11-
+3	Scientist
+4	Shove (OCV +0, DCV +0, STR 25)
+3	Stealth	12-
+3	Streetwise	12-
+3	Survival	11-
+3	Tactics	13-
+3	Takedown (OCV +1, DCV +1, 2d6)
+13	Universal Translator; Extra Time: full phase, -½	13-
+5	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Small Arms
+(1)	Crossbows
+1	Martial Arts Weapons; Pole Arms: +1; Swords: +1
+20	Follower: Charles Gunn and Winifred Burkle. (2, 75 pts, 0 Disad.); 
+	Number: 2, +5
+
+100+	Disadvantages
+10	DNPC: Various clients. (Normal, 11-); Skills: Useful, -5
+15	Hunted: The forces of darkness. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+15	Psych. Lim.: Code vs. killing (humans). (Common, Strong)
+15	Psych. Lim.: In love with Fred. (Common, Strong)
+15	Psych. Lim.: Helps the helpless. (Common, Strong)
+1	Other: Quirk - Has no sales resistance.
+1	Other: Quirk - Likes motorcycles.
+1	Other: Quirk - Plays darts in pubs for fun.
+1	Other: Quirk - Says "actually" a lot.
+1	Other: Quirk - Watches game shows.
+5	Reputation: Watcher (8-)
+
+OCV: 5; DCV: 5; ECV: 6; Mental Def.: 9; Phases: 3, 6, 9, 12
+PD/rPD: 7/0; ED/rED: 7/0
+
+Costs:	Char.:	85	Disad.:	100
+	Powers:	+ 115	Base:	+ 100
+	Total:	= 200	Total:	= 200
+
+Consequences 3.15 - Wesley: ''She's cheeky... isn't she?''
+Faith: ''First word jail, second word bait.''
+
+Real name: Wesley Wyndam-Pryce
+Other known aliases: See the list.
+Occupation: Private Investigator, former Watcher and rogue demon hunter.
+Current group affiliation: Angel Investigations
+Past group affiliations: Council of Watchers, Ally of the Scooby Gang.
+Major enemies: Wolfram & Hart. Formerly mayor Richard Wilkins III and
+Faith.
+First appearance: Bad Girls 3.14
+Origin:
+Description: Wesley is an attractive man standing 6'1'' tall man with dark
+hair and blue-grey eyes.

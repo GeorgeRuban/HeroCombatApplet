@@ -1,0 +1,192 @@
+Name: Songbird
+
+Val	Char	Cost
+12	STR	2
+18	DEX	24
+19	CON	18
+11	BODY	2
+10	INT	0
+10	EGO	0
+18	PRE	8
+18	COM	4
+8	PD	6
+8	ED	4
+4	SPD	12
+9	REC	6
+38	END	0
+27	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 13-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6/8", Swim: 2", Jump: 2", Lift: 132kg
+
+Cost	Powers	END/Roll
+4	Running (+2", 8", NC: 16"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 6	2
+10	Active Sonar; OIF: -½
+8	Armor: Paded costume. (4 PD/4 ED); OIF: -½
+9	Images (Normal Sight, 4" radius); Range: 100; Observer PER Penalty: 0, 
+	+0; Linked (To Force Wall.): -½; Limited Power: Images must be pink.: 
+	-½; Limited Power: Does not work in a vacuum or if gaged.: -¼; Reduced 
+	END: Zero, +½	0
+
+57	Multipower (100-pt reserve); Special Effect: Sonics; OIF: -½; Limited 
+	Power: Does not work in a vacuum or if gaged.: -¼
+u-4	12d6 Energy Blast: Sonic Blast; Range: 375; Versus: PD; Special 
+	Effect: Sonics; Multipower: Fixed Slot; Reduced END: Half, +¼; Special 
+	Effect: Sonics; OIF: -½; Limited Power: Does not work in a vacuum or 
+	if gaged.: -¼	3
+u-4	8d6 Energy Blast: Sonic Ram; Range: 350; Versus: PD; Multipower: Fixed 
+	Slot; Double Knockback: +¾; Special Effect: Sonics; OIF: -½; Limited 
+	Power: Does not work in a vacuum or if gaged.: -¼	7
+u-5	10d6 Entangle (DEF 10); Range: 500; Entangle Damage: Entangle Takes 
+	Damage, +0; Multipower: Fixed Slot; Concentrate: ½ DCV, -¼; Special 
+	Effect: Sonics; OIF: -½; Limited Power: Does not work in a vacuum or 
+	if gaged.: -¼	10
+u-3	2d6 Flash (Normal Sight, Hearing); Range: 0; Multipower: Fixed Slot; 
+	No Range: -½; Area Effect (Any Area): 4 hexes, +1; Reduced END: Half, 
+	+¼; Special Effect: Sonics; OIF: -½; Limited Power: Does not work in a 
+	vacuum or if gaged.: -¼	3
+m-7	18" Flight (NC: 288"); Non-Combat Multiplier: ×16, +15; Non-Combat 
+	(MPH): 429; Special Effect: Sonics; Multipower: Variable Slot; Reduced 
+	END: Half, +¼; Special Effect: Sonics; OIF: -½; Limited Power: Does 
+	not work in a vacuum or if gaged.: -¼	2
+u-3	Force Wall (10 PD/10 ED); Range: 450; Width: 15", +0; Force Wall 
+	Feedback: -1; Stops Sense Group: Sight, 10; Special Effect: Sonics; 
+	Multipower: Fixed Slot; Reduced END: Zero, +½; Special Effect: Sonics;
+	OIF: -½; Limited Power: Does not work in a vacuum or if gaged.: -¼	0
+u-4	12d6 Suppress: Anti-sound; Range: 375; Affect: Single Power of Special 
+	Effect, +¼; Special Effect: Sonics; Multipower: Fixed Slot; Special 
+	Effect: Sonics; OIF: -½; Limited Power: Does not work in a vacuum or 
+	if gaged.: -¼	7
+u-5	Telekinesis (STR 50); Range: 470; Manipulation: Coarse, +0; Special 
+	Effect: Sonics; Multipower: Fixed Slot; Reduced END: Half, +¼; Special 
+	Effect: Sonics; OIF: -½; Limited Power: Does not work in a vacuum or 
+	if gaged.: -¼	3
+
+4	Radio Listen and Transmit: Costume radio.; IIF: -¼
+
+Cost	Skills, Talents, Perks	Roll
+3	Acting	13-
+3	Breakfall	13-
+5	Choke Hold (OCV -2, DCV +0, Grab, 2d6 NND)
+3	Disguise	11-
+3	Flying Tackle (OCV +0, DCV -1, 2+v/5)
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Escape (OCV +0, DCV +0, STR 27)
+3	Martial Grab (OCV -1, DCV -1, STR 22)
+5	Offensive Strike (OCV -2, DCV +1, 6d6)
+4	Reversal (OCV -1, DCV -2, STR 27)
+
+100+	Disadvantages
+10	Distinctive Features: Attractive woman with odd hair and neck.; 
+	Concealability: Concealable, 10; Reaction: Noticed and Recognizable, +0
+10	Berserk: When trapped or abused. (11-, 8-, Enraged Only); 
+	Circumstances: Uncommon, +5
+20	Hunted: By authorities and various enemies. (11-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Protective of teammates. (Common, Moderate)
+10	Psych. Lim.: In love with Abner Jenkins. (Uncommon, Strong)
+10	Psych. Lim.: Dependent personality. (Common, Moderate)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+10	Reputation: Former super criminal. (11-)
+5	Rivalry: with Moonstone II.; Situation: Professional, 5; Position: 
+	Equal, +0; Rival: NPC, +0
+15	Secret Identity: Melissa Joan Gold
+10	2d6 Unluck
+5	Watched: By the Avengers. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 12/4; ED/rED: 12/4
+
+Costs:	Char.:	86	Disad.:	150
+	Powers:	+ 164	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Melissa Joan Gold
+Other known aliases: Screaming Mimi Swartz, Margie Green. She has
+impersonated Mockingbird, Dinah Soar and Lodestone.
+Occupation: Full time hero, former criminal and professional wrestler.
+Current group affiliation: Thunderbolts
+Past group affiliations: Grapplers
+Major enemies: Baron Zemo II, Lightning Rods, Scourge IX.
+First appearance: Marvel Two-In-One #54
+Origin:
+Description: Melissa is an attractive woman in her mid 20's with red hair
+that has white streaks. She is 5'5'' tall and weighs 145 lbs.
+
+
+History: Melissa Gold grew up in a trailer park in
+Shoshoni, Wyoming. She ran away from home at an early age because of her
+abusive father and friends, and her mother being in jail. She took on the
+tough persona of Mimi to protect herself from the hard life on the streets
+(Thunderbolts Distant Rumblings #1). Mimi became one of the Grapplers,
+female pro wrestlers who turned to costumed crime. She received bionically
+enhanced vocal powers from Roxxon Oil, while most of the other members of
+the Grapplers received stregnth augmention treatments. After unsuccessful
+bouts with heroes such as the Thing, Quasar III, Giant-Man II and Dazzler,
+the Grapplers went back to the wrestling circuit full-time. She joined the
+female devision of the Unlimited Class Wrestling Federation (Thing #33).
+Mimi continued her criminal career, though, briefly joining the dreaded
+Masters of Evil before embarking on an equally brief partnership with
+similarly empowered super-crook Angar the Screamer. Mimi was among the
+super-powered women who attacked Captain America and Paladin abord the
+S.S. Superia (Captain America #390).
+
+Mimi joined several other former Masters of Evil under Baron Zemo II in
+assuming new identities as the supposedly super-heroic Thunderbolts team.
+Thus disguised, Mimi is now known as Songbird. As Songbird she was
+instrumental in helping the Thunderbolts defeat the Elements of Doom II
+(Thunderbolts #8). Crimson Cowl III then offered the team the option to
+join her Masters of Evil VI, and gave them time to think about it.
+
+With the Thunderbolts, Songbird helped stop a bank robbery in Boulder,
+Colorado and were approached from some kids who escaped from Burton
+Canyon. They reported that an army called the Imperial Forces had taken
+over the town and no one would help. The Thunderbolts infultrated the town
+and were confronted with Charcoal the Burning Man. After allowing
+themselves to be captured in civilian identities, Moonstone II snuck in
+with their costumes and they broke out the other captives and fought
+Charcoal. During the fight the Masters arrived told them they had to make
+up their minds soon about joining them, and Charcoal escaped (Thunderbolts
+#19).
+
+Melissa was able to fineally gain a pardon thanks to a deal cut by Hawkeye,
+but under the agreement that he gave up his armor and agreed to avoid
+heroic activities. She and MACH-2 left the Thunderbolts together
+(Thunderbolts #50).
+
+Note: In the Avengers Forever limited series, a Songbird from a possible
+future joins in a quest to protect Rick Jones from Immortus. In the future
+she is from she is a member of the Avengers. She appears similar to the
+Songbird of the Thunderbolts, but her belt buckle has an A instead of a
+lightning bolt on it.
+
+Powers: The Grapplers' first major criminal employer, Roxxon Oil, had its'
+scientists surgically alter Mimi to give her superhuman vocal powers. Her
+screams could produce deafening sound, stun listeners into unconsciousness
+with hypersonic vibrations, or cause her victims to experience terrifying
+hallucinations. When she combined her powers with those of Angar, the duo
+were able to produce realistic illusions by harmonizing their screams.
+After Angar's death, she screamed until her voice box was destroyed. As
+Songbird, Melissa has a bionic throat that, when combined with a special
+harness designed by Techno that immitate the powers of Klaw, master of
+sound, creating of solidified sound constructs. These constructs last only
+so long as Songbird concentrates her scream upon them, and are usually
+rather simple forms such as spheres, shields, nets and pincers. Her skill
+with these constructs continues to increase and she can maintain several
+at one time. Her most common sound construct is a set of wings that
+enables her to fly. Mimi is also an experienced wrestler, though she
+relies more on her mouth than her muscles since obtaining her vocal
+powers. Now that the Thunderbolts no longer use the V Jet for
+transportation of it's non-flying members, Songbird often carries her
+teammates Jolt II and Atlas on a disk of sound while flying under her own
+power.
+
+                   Character created by Marvel Comics.
+         Page setup by Mathew R. Ignash - mathewignash@yahoo.com.
+                         Last Updated - July, 2001
+

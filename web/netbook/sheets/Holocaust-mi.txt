@@ -1,0 +1,114 @@
+Name: Holocaust
+
+Val	Char	Cost
+65	STR	55
+20	DEX	30
+23	CON	26
+20	BODY	20
+18	INT	8
+14	EGO	8
+20	PRE	10
+20	COM	5
+14	PD	1
+14	ED	9
+4	SPD	10
+20	REC	4
+46	END	0
+65	STUN	0
+
+Characteristic Rolls: STR: 22-, DEX: 13-, CON: 14-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 13", Lift: 200 ton
+
+Cost	Powers	END/Roll
+30	Armor (10 PD/10 ED)
+3	Immune to Aging
+6	Regeneration (1 BODY/hour); Regenerate: Standard, +0
+
+Cost	Skills, Talents, Perks	Roll
+3	High Society	13-
+6	+2 level w/Strike, disarm and haymaker.
+3	Persuasion	13-
+3	Seduction	13-
+3	Streetwise	13-
+3	Survival	11-
+3	Tactics	13-
+1	Other Air Vehicles: Oblivion transport pods.
+
+100+	Disadvantages
+15	Distinctive Features: Aura of death.; Concealability: Not Concealable, 
+	15; Reaction: Noticed and Recognizable, +0
+10	Distinctive Features: Knockout; Concealability: Concealable, 10; 
+	Reaction: Noticed and Recognizable, +0
+10	DNPC: Various forces under her command. (Slightly Less Powerful, 11-); 
+	Skills: Normal, +0
+10	Hunted: by good supernatural forces. (8-); Capabilities: As Powerful, 
+	10; Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Sadist (Common, Moderate)
+15	Psych. Lim.: Overconfident (Common, Strong)
+15	Psych. Lim.: Psychotic killer, likes carnage and death. (Common, Strong)
+20	Psych. Lim.: Totally loyal to Oblivion. (Common, Total)
+10	Reputation: Demon of Oblivion. (8-, Extreme)
+5	Rivalry: with other captains in Oblivion's army.; Situation: 
+	Professional, 5; Position: Equal, +0; Rival: NPC, +0
+5	Rivalry: with other hellbabes for Oblivion's affections.; Situation: 
+	Romantic, 5; Position: Equal, +0; Rival: NPC, +0
+10	2d6 Unluck
+15	Watched: by Oblivion. (14-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 24/10; ED/rED: 24/10
+
+Costs:	Char.:	186	Disad.:	150
+	Powers:	+ 64	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+''He's called the Floater. My name is Holocaust... or Holly if you prefer
+the diminutive.'' - Holocaust introduces herself to the Elementals in
+Elementals II #10.
+
+Real name: Captain Holocaust
+Other known aliases: Holly
+Occupation: Military commander.
+Current group affiliation: Second Shadow Legion of Oblivion (leader).
+Past group affiliations: None.
+Major enemies: Elementals, Thor, Congress of the Supernature.
+First appearance: Elementals II #10
+Origin:
+Description: Holly is a muscular and beautiful woman with dark hair and
+brown eyes.
+
+Explanation of the conversion: Holocaust is a pretty straight forward
+brick. She can be used as a template for other Captains in Oblivion's
+forces.
+
+History: Where Captain Holocaust comes from and how she
+gained her powers is a mystery. She has implied she is very old and been
+to earth before her latest mission from Lord Oblivion. She and her
+subordinate the Floater were sent to Philadelphia in a transport pod to
+kill the Elementals. She found them coming home from a bar and the Floater
+subdued them, but then Holocaust and the Floater were attacked by Thor, an
+ally of the Elementals (Elementals II #10).
+
+Thor was able to knock out the Floater with his hammer,
+freeing the wounded Elementals from his grasp, and then he fought
+Holocaust in hand to hand combat. Both Holocaust and Thor took severe
+beatings, but eventually Holocaust beat him, but only as the Elementals
+recovered and attacked her in unison, defeating her. Before the Elementals
+and Thor could discover who they were or what they wanted the transport
+pod took their battered bodies and returned them to the Oblivion planet
+(Elementals II #11).
+
+Captain Holocaust commanded the Second Shadow Legion when Oblivion was
+invaded by the Congress of the Supernature during the Oblivion War.
+
+Powers: Holocaust is extremely strong and tough, able to lift 200 tons, and
+take most conventional weapons fire without harm to herself. Holocaust can
+heal quicker then a human. She is also immortal, in that she does not age.
+
+
+                       Character created by Comico.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                       Last Updated - November, 2001

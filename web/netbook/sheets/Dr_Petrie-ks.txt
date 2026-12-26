@@ -1,0 +1,126 @@
+Name:  Dr. Petrie
+
+Val	Char    Cost
+13	STR	 3
+15	DEX	15
+16	CON	12
+10	BODY    
+15	INT	 5
+11	EGO	 2
+13	PRE	 3
+14	COM	 2
+ 5	PD	 2
+ 3	ED	 
+ 3	SPD	 5
+ 8	 REC	 4
+32	END	
+25	STUN    
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 12-, INT: 12-, EGO: 11-, PER: 12-
+Run:  8", Swim:  2", Jump:   2-1/2", Lift: 150 kg
+
+Cost    Powers  END/Roll
+4	Running +2" (Total 8")
+
+Cost    Skills, Talents, Perks  Roll
+3	Acting 12-
+3	Conversation 12-
+3	Eavesdropping 12-
+3	Forensic Medicine 12-
+3	Scholar
+1	KS:  Archeology 11-
+1	KS:  Egyptology 11-
+2	KS:  Human Anatomy and Physiology 12-
+2	KS:  Medicine 12-
+2	KS:  Pharmacology 12-
+2	KS:  The Si Fan 12-
+0	Language:  English, native
+1	Language:  Arabic, basic
+2	Language:  Mandarin, fluent
+3	Paramedic 12-
+2	PS:  Physician 11-
+2	PS:  Surgeon 11-
+3	Riding 12-
+3	Shadowing 12-
+3	Stealth 12-
+4	Transport Familiarity:  Common Motorized Ground Vehicles, Riding 
+	Animals
+2	Familiar with Small Arms
+3	+1 with Pistols
+3	Talent:  Lightsleep
+1	Perk:  Medical License
+
+75+    Disadvantages
+15	Psychological Limitation:  In Love With Karameneh, common, strong
+10	DNPC 11-:  Karameneh, normal girlfriend, useful knowledge
+20	Hunted 11-:  Dr. Fu Manchu, more powerful, NCI
+
+OCV: 5 (6 with Pistols); DCV: 5; ECV: 4; Mental Def.:  0; Phases: 4, 8, 12
+PD/rPD: 5/0; ED/rED: 3/0  
+
+Costs:  Char.:  53	Disad.: 45
+	Powers: + 66	Base:   + 75
+			Exp.:   + 
+	Total:  = 120	Total:  = 120
+
+Source:  Sax Rohmer, "The Insidious Doctor Fu Manchu," 1913
+
+Background: 
+
+Son of noted Egyptologist Dr. Flinders Petrie, the younger Petrie flirted with 
+a career in archeology but eventually settled into the medical profession.  His
+early training suddenly came in handy, however, when an old friend -- Burmese 
+policeman Nayland Smith -- came banging at his door one midnight warning that 
+England was endangered by a foreign terrorist organization known as the Si Fan.
+Dr. Petrie agreed to help Smith apprehend the group's leader, the enigmatic Dr.
+Fu Manchu, and became further committed to the mission after several encounters
+with Karameneh, Fu Manchu's lovely Egyptian spy.
+
+Smith and Petrie attempted to prevent the murders and/or kidnappings of 
+prominent diplomats, scholars and scientists but were ultimately betrayed by 
+Karameneh despite her obvious attraction to Petrie.  Petrie learned that Fu 
+Manchu held Karameneh's brother, Ali, in suspended animation.  He earned her 
+love and Fu Manchu's respect by finding a means to revive the boy.  The quartet
+endured deathtraps, hypnosis, and torture before escaping.  Karameneh was 
+briefly recaptured and entranced by Fu Manchu but she eventually regained her 
+freedom and her memory and married Petrie.  Hoping to evade her former master,
+Petrie moved his medical practice to Cairo.
+
+He enjoyed quiet domesticity until the early 1930s, when  Fu Manchu renewed his
+campaign against the West.  Petrie and his wife discovered they had a new enemy:
+Fah Lo Suee, Fu Manchu's daughter, who resented her ex-slave's status as a 
+fashionable society lady.  They also had a new vulnerability, their daughter, 
+Fleurette.  Fu Manchu hypnotized the girl so that she didn't recognize her own
+parents but offered to restore her to normalcy if Petrie would deliver to him 
+rare pharaceuticals necessary for the Chinese doctor's immortality serum.  To 
+get his daughter back, Petrie had to save the life of the man he hated most in 
+the world.
+
+After Fleurette's marriage, Petrie participated less and less in Nayland Smith's
+adventures.  He lacked Smith's boundless vigor (or perhaps his fanaticism) and 
+wanted to spend more time with his extended family.  Since Smith had no trouble
+recruiting energetic young assistants, Dr. Fu Manchu finally left Dr. Petrie and
+his relations alone.
+
+Dr. Petrie is a respectable Edwardian gentleman with a good sense of humor and 
+(though he wouldn't admit it) nerves of steel.  He's devoted to his wife and 
+daughter, loyal to his friends, and courteous to the player-characters.  Not 
+merely a sidekick, he has gained Fu Manchu's admiration with his medical 
+expertise and ability to solve problems while under pressure.  Fu Manchu even 
+sent congratulations and a gift to Fleurette's wedding.  Petrie's medical 
+knowledge is above average in good part because of his encounters with the 
+Chinese doctor's arcane science.  He's also probably the first and most helpful
+ally PC heroes will meet if they have a run-in with the Si Fan.  Nayland Smith 
+is too busy, too mobile, and too irritable to make a good liaison.
+
+Height:    cm ( ' "), Weight:   kg (    lbs), Sex:    Male, Race:  Caucasian
+
+Appearance: 
+
+Dr. Petrie, chronicler of Nayland Smith's war against Dr. Fu Manchu, never 
+describes himself.  However, he must be relatively young and healthy to endure 
+his many harrowing encounters with Fu Manchu's minions.  And he is apparently 
+reasonably handsome since Karameneh found him attractive enough to cause her 
+to switch sides.
+=========
+Hero System write-up by Kevin Scrivner

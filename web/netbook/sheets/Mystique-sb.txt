@@ -1,0 +1,72 @@
+Name:  Mystique (Raven Darkholme)
+
+Val	Char	Cost
+18 	STR	 8 
+26 	DEX 	48 
+20 	CON 	20 
+12 	BODY	 4 
+23 	INT 	13 
+14 	EGO	 8 
+20 	PRE 	10 
+24 	COM	 7 
+10 	PD	 6 
+10 	ED	 6 
+ 7 	SPD 	34 
+ 8 	REC	 0 
+40 	END	 0 
+31 	STUN	 0 
+ 
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 14-, EGO: 12-, PER: 14-
+Run: 7", Swim: 2", Jump: 4", Lift: 303kg
+
+Cost	Powers	END/Roll
+16 	Shapeshift: Any Humanoid, limited max duration (-1/4) 
+10 	Instant Change: Any clothes 
+ 2 	+1" Running 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Contact: NSA 14- 
+ 5 	Jab +1 / +3 Strike 7 1/2 d6 
+ 4 	Punch +0 / +2 Strike +2d6 = 9 1/2 d6 
+ 5 	Kick -2 / +1 Strike +4d6 = 11 1/2 d6 
+ 4 	Block +2 / +2 Block, Abort 
+ 4 	Dodge - / +5 Abort 
+ 3 	Throw +0 / +1 Strike +v/5 
+ 4 	Escape +0 / +0 +15 Str vs Grab 
+16 	4 Martial Damage Classes 
+ 3 	Acting 13- 
+ 3 	Bureacratics 13- 
+ 3 	Conversation 13- 
+ 3 	High Society 13- 
+ 3 	Persuation 13- 
+ 3 	Streetwise 13- 
+ 3 	Concealment 14-
+ 3 	Criminology 14- 
+ 3 	Paramedics 14- 
+ 3 	Security Systems 14- 
+ 3 	Breakfall 14- 
+ 3 	Lockpicking 14- 
+ 3 	Stealth 14- 
+ 3 	Disguise 11- 
+ 3 	Mimicry 11- 
+ 3 	Shadowing 11- 
+18 	+6 w/Acting, Disguise, Mimicry 
+30 	3 Overall levels 
+16 	2 Combat levels 
+
+OCV: 9; DCV: 9; ECV: 3; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 10/0; ED/rED: 10/0  
+
+Costs:	Char.:	  164 	Disad.:	
+	Powers:	+ 188  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 352  	Total:	= 
+
+Background: 
+I haven't been able to stomach post-Peter David X-Factor, so if this write-up 
+is out of date, I apologize. 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1998 by Sam Bell(sam@shonen.Eng.Sun.COM). Permission 
+granted to duplicate and transmit, as long as this note is not removed.
+

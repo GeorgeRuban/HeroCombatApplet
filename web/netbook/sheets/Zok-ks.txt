@@ -1,0 +1,122 @@
+Name:  Zok
+
+Val	Char    Cost
+35*	STR	
+20	DEX	30
+23	CON	26
+15*	BODY    
+10	INT	
+14	EGO	8
+35	PRE	25
+14	COM	2
+10	PD	 8
+10	ED	 5
+ 4	SPD	10
+10	REC	6
+46	END	
+32*	STUN    
+
+*Bonuses for Growth added in
+
+Characteristic Rolls: STR: 16-, DEX: 13-, CON: 14-, INT: 11-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 7", Lift:  3200 kg
+
+Cost	Powers  END/Roll
+33	Growth (25 points), +1/2 adv 0 END, +1/2 adv Persistent, -1/2 limit 
+	Always On; 10x Mass, -3 DCV, +3 vs. PER Rolls, +1-1/2" Reach, -5" KB
+30	Full Life Support
+50	Flight 25"
+10	Faster-Than-Light Travel, 1 Light Year per Year
+48	8D6 EB, +1/2 adv No Range Penalty, -1/4 limit No Knockback, Eye Beams
+24	8 PD, 8ED Armor
+24	2x1D6 HKA Claws, -1/4 limit Reduced Penetration (2x2D6 with STR)
+10	Flash Defense (Nictitating Membrane)
+ 6	+2 PER, All Senses
+ 5	UV Vision
+
+Cost	Skills, Talents, Perks  Roll
+2	AK:  Amzot 11-
+2	KS:  Herculoid Battle Tactics 11-
+0	LS:  Amzotian, native
+3	Navigation 11-
+7	Shadowing 13- (from the air)
+2	Stealth 13-
+5	Survival 12-
+9	+3 Levels with Flight
+4	+2 Levels with Eye Beams
+3	Talent:  Bump of Direction
+5	Talent:  Defense Maneuver
+
+100+    Disadvantages
+20	Space Dragon, not concealable, causes fear
+20	Protects Zandor and Family, total
+15	Protects Other Herculoids, common, strong
+15	Curiosity, common, strong
+25	Hunted 14-:  Weird Invader of the Week
+10	Watched 11-:  Zandor, other Herculoids
+15	DNPC  11-:  Tara, normal
+10	Reputation 11-:  Guardian of Amzot
+10	No Fine Manipulation, infrequent, great
+  5	Rivalry:  Gleep (both vying for Dorno's affection)
+  5	Unluck 1D6
+152	Space Dragon Bonus
+
+OCV: 7 (9 with Eye Beams); DCV: 4; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 10/8; ED/rED: 10/8  
+
+Costs:  Char.:  120	Disad.: 150
+	Powers: + 282	Base:   + 100
+			Exp.:   + 152
+	Total:  = 402	Total:  = 402
+
+Background: 
+
+Zok the space dragon is one of the more intelligent Herculoids and is 
+definitely the most agile.  In combat, Zok circles overhead, attempting to 
+wear foes down with its laser blasts while keeping its distance from the 
+fray.  Despite its strength and claws it rarely tackles opponents hand to hand 
+(paw to paw?).  The dragon's maneuverability while in flight offsets the normal
+DCV penalties for its size.  On land, it waddles along clumsily on its hind 
+legs.  When it zaps an opponent, Zok emits a delighted screech.
+
+Powers and Abilities:
+
+Zok can fly, even in outer space, and is able to endure the harsh conditions 
+found outside an atmosphere.  When Zandor has to commandeer an enemy 
+spacecraft, Zok is able to keep up under its own power.  The dragon does need 
+to eat; its Life Support represents its ability to go without food during the 
+long journey between worlds.  Instead of breathing fire, the space dragon 
+fires laser beams from its eyes and tail.  It can carry up to three people on 
+its shoulders and routinely gives Zandor and his family rides.
+
+The dragon has keen senses.  Its huge eyes can see in near darkness and are 
+protected from debris (and Flash attacks) by a nictitating membrane.  Its 
+skill KS:  Herculoid Battle Tactics represents its ability to cooperate with 
+the other monsters during combat.  Zok understands Amzotian (or whatever 
+language it is that Zandor speaks) but can't talk itself.
+
+Disadvantages:
+
+Zok spends much of its time near Zandor's home and frequently attends Zandor's 
+wife, Tara, on household errands.  The dragon is somewhat possessive around her
+and son Dorno and may react negatively if one of the other monsters attempts to
+get some attention.  This is especially true of the shapeshifter Gleep, whom 
+Dorno treats as a pet.  Zok is incurably curious and tends to wander off to 
+examine some new phenomenon when the group is on an expedition.
+
+Height: cm (18' 1"), Weight: 3200 kg (    lbs), Sex: Unknown, Race: Space Dragon
+
+Appearance: 
+
+In general form, Zok is pretty much your standard quadraped, bat-winged 
+dragon.  It has a single horn projecting from the top of its head, floppy 
+kangaroo-like ears, and huge, limpid red eyes.  Its tan skin is leathery 
+rather than scaly.  The overall effect is equine rather than reptilian, and 
+Zok is rather cute despite its sharp claws.  Zok measures about 30 feet from 
+snout to tail tip but stands 18 feet tall when crouching on its rear haunches.
+It favors a bipedal stance, although it can walk on all fours.  Its forepaws 
+are just flexible enough to enable Zok to pick up and throw an object, such as 
+a rock.
+
+=========
+Hero System write-up by Kevin Scrivner

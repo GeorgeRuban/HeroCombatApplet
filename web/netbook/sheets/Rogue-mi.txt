@@ -1,0 +1,151 @@
+Name: Rogue
+
+Val	Char	Cost
+55	STR	45
+20	DEX	30
+23	CON	26
+10	BODY	0
+10	INT	0
+13	EGO	6
+18	PRE	8
+18	COM	4
+12	PD	1
+10	ED	5
+4	SPD	10
+16	REC	0
+46	END	0
+50	STUN	0
+
+Characteristic Rolls: STR: 20-, DEX: 13-, CON: 14-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6", Swim: 2", Jump: 11", Lift: 50 ton
+
+Cost	Powers	END/Roll
+13	Elemental Control: Human rocket. (13-pt reserve)
+a-14	Armor (9 PD/9 ED)
+b-42	20" Flight (NC: 320"); Non-Combat Multiplier: ×16, +15; Non-Combat 
+	(MPH): 476	4
+
+28	Elemental Control: Mutant power drainer. (62-pt reserve); Always On: 
+	-½; Limited Power: Stopped by any non-living barrier, like clothes.: 
+	-½; Limited Power: Only vs. living targets, no robots, elementals, 
+	undead, etc.: -¼
+a-25	5d6 Energy Blast; Range: 625; Versus: ED; No Knockback: -¼; 
+	Continuous: +1; Reduced END: Zero & Persistent, +1; Damage Shield: 
+	+½; Attack vs. Limited Defense: Power Defense: +1½; Always On: -½; 
+	Limited Power: Stopped by any non-living barrier, like clothes.: -½; 
+	Limited Power: Only vs. living targets, no robots, elementals, undead,
+	etc.: -¼	0
+b-95	5d6 Drain (Return/turn); Range: 0; Affects: All Powers of Special 
+	Effect, +2; Continuous: +1; Reduced END: Zero & Persistent, +1; Damage
+	Shield: +½; Always On: -½; Limited Power: Stopped by any non-living 
+	barrier, like clothes.: -½; Limited Power: Only vs. living targets, 
+	no robots, elementals, undead, etc.: -¼	0
+
+27	Mental Defense (43 pts); Add to Total; Always On: -½
+24	9d6 Telepathy; Limited Power: Only to read.: -½; Limited Power: Only 
+	against people who are currently drained.: -1; Reduced Penetration: 
+	-¼; Reduced END: Zero, +½	0
+175	Copying stats, skills and powers of those drained. (100-pt Pool); 
+	Control Cost: 50; Change Only in Certain Circumstance: -½; Restricted 
+	Type of Powers Available: -½; Change Powers as 0 Phase Action: +1; No 
+	Skill Required for Change: +1
+
+Cost	Skills, Talents, Perks	Roll
+1	Acting	8-
+8	+1 level w/All Combat
+3	Navigation	11-
+3	Seduction	13-
+3	Streetwise	13-
+3	Tactics	11-
+1	Other Air Vehicles
+
+100+	Disadvantages
+5	Distinctive Features: Southern accent.; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+5	Distinctive Features: Skunk hair.; Concealability: Easily, 5; 
+	Reaction: Noticed and Recognizable, +0
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+20	Hunted: by various enemies and mutant haters. (11-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Body sometimes changes when she drains. (Infrequently, 
+	Slightly)
+10	Psych. Lim.: Runs away from problems. (Uncommon, Strong)
+10	Psych. Lim.: Wants to be normal. (Uncommon, Strong)
+15	Psych. Lim.: Gets psychological quirks from those she drains. (Common, 
+	Strong)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+15	Psych. Lim.: In love with Gambit, Iceman or Joseph. (Common, Strong)
+10	Reputation: Mutant power thief. (8-, Extreme)
+15	Secret Identity
+10	2d6 Unluck
+5	Watched: by Professor X. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0;
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 43; Phases: 3, 6, 9, 12
+PD/rPD: 21/9; ED/rED: 19/9
+
+Costs:	Char.:	135	Disad.:	150
+	Powers:	+ 465	Base:	+ 100
+			Exp.:	+ 350
+	Total:	= 600	Total:	= 600
+
+
+Real name: Unrevealed
+Other known aliases: Dr. Kellogg
+Occupation: Hero and adventurer, former mutant terrorist.
+Current group affiliation: X-Men (team leader)
+Past group affiliations: Secret Wars Heroes, Brotherhood of Evil Mutants
+II.
+Major enemies: Magneto, Sentinels, Shadow King, formerly Ms. Marvel.
+First appearance: Avengers Annual #10
+Origin: Uncanny X-Men #185
+Description: Rogue is an attractive woman who is 5'8'' tall and weighs 120
+lbs. She has dark hair with a white streak and green eyes.
+
+
+History: Very little is known of Rogue's life before she discovered her
+mutation, not even her real name. She grew up in Caldecott County, near
+the banks of the Mississippi River. One day, she kissed a boy named Cody
+Robbins, and he lost consciousness. Unable to shut out Robbins' memories
+in her mind, Rogue fled. The boy's thoughts faded in time, but the
+incident led Rogue to discover that she had developed the mutant power to
+absorb another's memories and abilities by touch. Moreover, she learned
+she could not control her newfound power. Rogue joined the second
+Brotherhood of Evil Mutants, whose leader, Mystique, came to regard her as
+a daughter.
+
+Mystique assigned Rogue to ambush the original Ms. Marvel and steal her
+powers so she could use them to free the other members of the Brotherhood
+from prison. But something went horribly wrong, and the transfer became
+permanent. Hence, Rogue now possesses the superhuman powers of Ms. Marvel.
+In anguish, she begged Professor Charles Xavier for help and was admitted
+to the X-Men on a provisional basis. Rogue quickly proved herself to be
+loyal and brave, and is now a full-fledged member of the team. Although
+she still has not learned to control her absorption power, the emotional
+support Rogue has found among the X-Men has greatly improved her state of
+mind. Later, when the team was living in the Australian outback, Ms.
+Marvel's memories were somehow removed from Rogue after she entered and
+re-emerged from the mystical Siege Perilous.
+
+Note: Also check out the other version of Rogue I wrote.
+
+Note: The character of Rogue appeared in the X-Men television
+series.
+
+Trivia: In the alternate future depicted in What If II #114 Rogue married
+and had a daughter with the Avenger Captain America and named her Sarah
+Rogers. This daughter became the hero known as Crusader III, having
+inherited her mother's strength, invulnerability and flight as well as her
+father's shield and the hammer of Thor.
+
+Powers: Rogue is a mutant who can absorb others' memories and physical
+abilities through physical contact. In a battle with the original Ms.
+Marvel, Rogue absorbed some of the heroine's powers permanently, gaining
+invulnerability, super strength and the ability to fly.
+
+                    Character created by Marvel Comics.
+        Page layout by Mathew R. Ignash - mathewignash@comcast.net.
+                       Last Updated - November, 2001

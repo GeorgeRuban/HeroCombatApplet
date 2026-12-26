@@ -1,0 +1,131 @@
+Name: Floater
+
+Val	Char	Cost
+0/10	STR	-10
+8	DEX	-6
+18	CON	16
+11/12	BODY	2
+4	INT	-6
+8	EGO	-4
+8/13	PRE	-2
+6	COM	-2
+7/8	PD	7
+7/8	ED	3
+4	SPD	22
+8	REC	8
+38	END	1
+20/21	STUN	0
+
+Characteristic Rolls: STR: 9/11-, DEX: 11-, CON: 13-, INT: 10-, EGO: 11-, PER: 10-
+Run: 6/1", Swim: 2/1", Jump: 2", Lift: 25kg/100kg
+
+Cost	Powers	END/Roll
+!4	Damage Resistance (4 PD/4 ED)
+!7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Always On: -½; Reduced END: Zero & Persistent, +1	0
+42	Elemental Control (52-pt reserve); Special Effect: Telekinesis; 
+	Concentrate: ½ DCV, -¼
+ a-42	Force Wall (14 PD/14 ED); Range: 525; Width: 21", +0; Special Effect: 
+	Telekinesis; Reduced END: Zero, +½; Special Effect: Telekinesis; 
+	Concentrate: ½ DCV, -¼	0
+ b-63	Telekinesis (STR 70); Range: 655; Manipulation: Coarse, +0; Special 
+	Effect: Telekinesis; Reduced END: Half, +¼; Special Effect: Telekinesis; 
+	Concentrate: ½ DCV, -¼	5
+
+5	Extra Limbs: Telekinetic arms (0); Number: 0
+24	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	30; Special Effect: Telekinesis; Concentrate: ½ DCV, -¼; Reduced END: 
+	Zero, +½	0
+7	Growth-1 (×2 mass, ×1.2 height); Mass: 0 kg/0.00 lbs; Height: 0 cm/0"; 
+	Extra STR: 5; Knockback Reduction: -1; Extra BODY: 1; Extra STUN: 1; DCV 
+	Penalty: -1; PER Penalty: +1; Add to Characteristics: Yes; Always On: -
+	½; Reduced END: Zero & Persistent, +1	0
+3	Immune to Aging
+3	+5 PRE; Limited Power: For negative uses only.: -½
+6	Regeneration (1 BODY/hour); Regenerate: Standard, +0
+-10	Running (-5", 1", NC: 2"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): -15	1
+-1	Swimming (-1", 1", NC: 2"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): -3	1
+
+Cost	Skills, Talents, Perks	Roll
+25	+5 level w/Any hand to hand using TK.
+1	Other Air Vehicles: Oblivion transport pods.
+
+100+	Disadvantages
+15	Distinctive Features: Aura of death.; Concealability: Not Concealable, 
+	15; Reaction: Noticed and Recognizable, +0
+20	Distinctive Features: Floating yellow fat-man.; Concealability: Not 
+	Concealable, 15; Reaction: Always noticed & major reaction, +5
+10	Hunted: by good supernatural forces. (8-); Capabilities: As Powerful, 
+	10; Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Phys. Lim.: Obese and useless without telekinesis. (Infrequently, 
+	Greatly)
+10	Psych. Lim.: Giggling idiot, can barely speak. (Common, Moderate)
+15	Psych. Lim.: Psychotic killer, likes carnage and death. (Common, Strong)
+20	Psych. Lim.: Totally loyal to Holocaust and Oblivion. (Common, Total)
+10	Reputation: Demon of Oblivion. (8-, Extreme)
+5	1d6 Unluck
+15	Watched: by Oblivion. (14-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 3; DCV: 3 / 2; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 8/4; ED/rED: 8/4
+
+Costs:	Char.:	29	Disad.:	150
+	Powers:	+ 221	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+''hee hee hee hee hee th-th-th-th-th-th-th pretty girls pretty boys hek hek
+hek hek hek.'' - The Floater describes the Elementals in Elementals II
+#10.
+
+Real name: The Floater
+Other known aliases: None
+Occupation: Warrior
+Current group affiliation: Second Shadow Legion of Oblivion.
+Past group affiliations: None.
+Major enemies: Elementals, Thor.
+First appearance: Elementals II #10
+Origin: Unrevealed
+Description: The Floater is a enormous fat man with yellow skin.
+
+Explanation of the conversion: The Floater is a flying telekinetic, very
+much the one trick pony. His usual tactic is to imprison his opponents in
+a Force Wall, then beat them one by one with his Telekinesis. Floater is a
+moron but is capable of some strategy, for instance grabbing a large
+opponent and using them to beat or pin another opponent to the ground.
+
+History: Where the Floater comes from and how he gained
+her powers is a mystery. His commander Holocaust has implied he is very
+old and been to Earth before his latest mission from Lord Oblivion.
+Holocaust and the Floater were sent to Philadelphia in a transport pod to
+kill the Elementals. She found them coming home from a bar and the Floater
+subdued them, but then Holocaust and the Floater were attacked by Thor, an
+ally of the Elementals (Elementals II #10).
+
+Thor was able to knock out the Floater with his hammer,
+freeing the wounded Elementals from his grasp, and then he fought
+Holocaust in hand to hand combat. Both Holocaust and Thor took severe
+beatings, but eventually Holocaust beat him, but only as the Elementals
+recovered and attacked her in unison, defeating her. Before the Elementals
+and Thor could discover who they were or what they wanted the transport
+pod took their battered bodies and returned to the Oblivion planet
+(Elementals II #11).
+
+Powers: The Floater his immense but physically weak, his body relying on
+his telekinesis for much of it's movement. He can barely move without
+telekinetic aid. What is exceptional is his mastery of his telekinesis. He
+is able to create force walls and can move objects around with ease, and
+his a skilled combatant with his telekinesis. He usually moves by flying
+with his telekinesis. His immense body does heal quicker then a normal
+human and he is slightly resistant to harm. He apparently does not age.
+
+                       Character created by Comico.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - November, 2001

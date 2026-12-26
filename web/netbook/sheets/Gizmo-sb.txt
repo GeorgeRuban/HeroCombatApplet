@@ -1,0 +1,48 @@
+Gizmo (Mikron O'Jeneus)
+10 	STR 	 -
+20 	DEX 	30
+13 	CON 	 6
+11 	BODY	 2
+28 	INT 	18
+15 	EGO 	10
+15 	PRE 	 5
+12 	COM 	 1
+ 8 	PD  	 6
+ 8 	ED  	 5
+ 5 	SPD 	20
+ 5 	REC 	 -
+26 	END 	 -
+23 	STUN	 -
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 12-, INT: 15-, EGO: 12-, PER: 15-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+13 	1 level Shrinking 0 End Persistant Always On
+16 	8/8 Armor, OIF
+86 	65pt Gadget Pool (Must be OIF/OAF)
+
+Cost	Skills, Talents, Perks	Roll
+ 9 	Weaponsmith, Mechanics, Electronics 11-
+ 3 	Inventor 15-
+ 6 	Science Skills: Metallurgy, Physics, Chemistry 11-
+13 	Gadgeteering 21-
+30 	3 Overall levels
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 16/8; ED/rED: 16/8
+
+Costs:	Char.:	103	Disad.:	
+	Powers:	+ 187  	Base:	+ 100
+	Total:	= 290	Total:	= 
+
+Typical Gadgets:
+32 13d6 Energy Blast, OAF 16ch "Blaster-gun"
+32 16" Flight, 0 End, OIF "Jet Pack"
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
+
+

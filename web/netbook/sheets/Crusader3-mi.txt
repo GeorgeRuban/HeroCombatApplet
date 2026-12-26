@@ -1,0 +1,103 @@
+Name: Crusader III
+
+Val	Char	Cost
+38	STR	28
+18	DEX	24
+20	CON	20
+15	BODY    10
+13	INT	 3
+18	EGO	16
+18	PRE	 8
+20	COM	 5
+ 9	PD	 1
+ 9	ED	 5
+ 3	SPD	 2
+13	REC	 2
+40	END	 0
+44	STUN	 0
+
+Characteristic Rolls: STR: 16-, DEX: 13-, CON: 13-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 8", Lift: 1212kg
+
+Cost	Powers	END/Roll
+ 7	EC (7),"Missle powers."	
+ 8a)	5/5 Armor	
+15b)	11" Flight    2
+
+ 2	Life Support,immune to aging,Ages slowly.(-1/2)	
+ 3	Life Support,immune to disease	
+
+21	MP (48),OAF(-1),Gestures(-1/4),"Shield"	
+ 2-u    12 OCV Missile Deflection,deflect all attacks,deflect adjacent	
+ 2-u    15/15 Armor	
+ 2-u    8D6 EB,"Shield strike.",vs physical defense	 4
+
+30	MP (60),"Magic Hammer",OAF(-1)
+ 3-u    12D6 EB,"Hammer throw.",vs physical defense	 6
+ 3-u    12D6 EB,"Lightning"	6
+ 2-u    X-D Move,any dimension,x8 Increased Mass	    4
+
+
+Cost	Skills, Talents, Perks	Roll
+ 6	10 Mental Defense	
+ 5	5 Power Defense	
+ 3	Acrobatics 13-	
+ 8	1 Levels,all combat	
+ 3	Oratory 13-	
+ 1	Tactics 8-	
+
+100+	Disadvantages
+ 5	Distinctive,"Hot blonde in Rogue/Captain outfit.",easily concealable,
+	minor
+10	Distinctive,"Mutant",easily concealable,major
+25	Hunted,"Various enemies.",as powerful,non-combat influence, harsh,
+	appear 14-
+10	Psych Lim,"Feels responsable for her teammates.",common, moderate
+20	Psych Lim,"Code vs. killing.",common,total
+20	Psych Lim,"Protector of freedom.",common,total
+20	Psych Lim,"Honorable",common,total
+10	Public ID,"Sarah Rogers"
+10	Rep,"Sentinel of liberty's daughter.",occur 11-
+ 5	Rivalry,"With Bravado.",professional
+10	Unluck,2D6
+
+OCV: 6; DCV: 6; ECV: 6; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 29/20; ED/rED:  29/20
+
+Costs:	Char.:	124   	Disad.:	145
+	Powers:	+ 126  	Base:	+ 100
+			Exp.:	+ 5
+	Total:	= 250  	Total:	= 250
+
+Real name: Sarah Rogers
+Other known aliases: None
+Occupation: Hero and adventurer.
+Current group affiliation: Avengers.
+Past group affiliations: None.
+Major enemies:
+First appearance: What If II #114
+Origin: What If II #114.
+Description: Sarah is a thin but athletic teenager with blonde hair. She
+wears a green outfit and cloak.
+
+History: After the Beyonder died the heroes and villains he had brought to
+Battleworld were stranded there. A few years later Captain America and
+Rogue (who'se mind had been taken over by her Carol Danvers personality)
+had a daughter, and named her Sarah. When Sarah learned Vincent Von Doom
+was going to try to take over the world, Sarah joined up with her friends
+in leading a new Avengers group to defeat him. This group included
+Bravado, Firefly, Torrent and Mustang.
+
+Nore: Sarah has no connection to either the first Crusader, who was Robert
+Grayson or the second one who was Arthur Blackwood.
+
+Powers: Crusader III inherited some of the powers her mother drained from
+Ms. Marvel. She can lift about 5 tons and can fly. She carries her
+father's shield into battle and recently acquired the hammer of Thor. She
+has learned to throw the hammer reasonably well, summon lightning and open
+dimensional doors with it, but hasn't displayed any other abilities common
+with wielding the hammer.
+
+		Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+		    Last Updated - March, 2001

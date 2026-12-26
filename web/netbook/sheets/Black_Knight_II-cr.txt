@@ -1,0 +1,86 @@
+Name: Black Knight II
+
+Val	Char	Cost
+10	STR	0
+13	DEX	9
+18	CON	16
+12	BODY	4
+20	INT	10
+13	EGO	6
+15	PRE	5
+12	COM	1
+4	PD	2
+4	ED	0
+4	SPD	17
+6	REC	0
+36	END	0
+26	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+20	High Tech Chain Mail (Armor) (10 PD/10 ED); OIF: -½
+20	Helmet
+(5)	Infrared Vision
+(5)	Radio Listen and Transmit
+(10)	Need Not Breathe
+37	Power Lance (Multipower) (75-pt reserve); OAF: -1
+u-3	12d6 Energy Blast; Range: 375; Versus: ED; Variable Special Effects: 
+	Certain Group, +¼; OAF: -1	7
+	Heat Beams, Electrom Magnetic Concussion Beams, Electrical Charges, 
+	Red hot spinning metal discs.
+u-3	5d6 Bolos (Entangle) (DEF 5); Range: 375; Entangle Damage: Entangle 
+	Takes no Damage From Attack, +½; OAF: -1	7
+u-3	2d6 Drain (Return/turn); Range: 350; Affects: All Powers of Special 
+	Effect, +2; Ranged: +½; OAF: -1	7
+	All electrical powers
+
+15	Paralysis Gun (Multipower) (30-pt reserve); OAF: -1
+u-4	3d6 Paralysis Beam (Energy Blast); Range: 185; Versus: ED; Attack vs. 
+	Limited Defense: +1½; OAF: -1	4
+u-1	2d6 Neural Overload Beam(RKA); Range: 150; OAF: -1	3
+
+Cost	Skills, Talents, Perks	Roll
+3	Riding	12-
+3	Stealth	12-
+2	Transport Familiarity (Riding Animals)
+3	Animal Handler	11-
+7	Electronics	13-
+3	Mechanics	11-
+3	Cryptography	13-
+40	Follower: Aaragorn (Flying Horse) (1, 100 pts, 100 Disad.); 
+	Number: 1, +0
+3	High Society	12-
+4	Biochemistry	15-
+1	Biology	11-
+1	Chemistry	11-
+1	Genetics	11-
+1	Organic Chemistry	11-
+3	Scientist
+
+100+	Disadvantages
+15	Secret Identity: Nathaniel Garrett
+15	Reputation: Supervillain (11-, Extreme)
+15	Greedy (Common, Strong)
+15	Always Obeys Orders of Superiors (Very Common, Moderate)
+15	Hunted: Avengers (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+10	Hunted: Iron Man (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+49	Villain Bonus
+
+OCV: 4; DCV: 4; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 14/10; ED/rED: 14/10
+
+Costs:	Char.:	70	Disad.:	154
+	Powers:	+ 184	Base:	+ 100
+	Total:	= 254	Total:	= 254
+
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

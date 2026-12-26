@@ -1,0 +1,84 @@
+Name: Adam Strange
+
+Val	Char	Cost
+15	STR	5
+18	DEX	24
+18	CON	16
+15	BODY	10
+20	INT	10
+18	EGO	16
+20	PRE	10
+18	COM	4
+6	PD	3
+8	ED	4
+4	SPD	12
+7	REC	0
+36	END	0
+32	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 13-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+24	Armor (10 PD/10 ED); IIF - Protective Body Suit: -¼
+50	20" Flight (NC: 160"); Non-Combat Multiplier: ×8, +10; Non-Combat 
+	(MPH): 238; OIF - Jet Pack: -½; Reduced END: Zero, +½	0
+40	4d6 Killing Attack (RKA); Range: 450; OAF - Laser Pistol: -1; Beam 
+	Attack: -¼; Charges: 64, +½	0
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Survival	11-
+3	Tactics	13-
+2	Space Vehicles
+2	Air Vehicles
+3	Combat Piloting	13-
+3	Scientist
+2	Archaeology	13-
+2	History	13-
+1	Anthropology	11-
+20	Comic Book Martial Arts
+(4)	Punch (OCV +0, DCV +2, 5d6)
+(5)	Kick (OCV -2, DCV +1, 7d6)
+(4)	Block (OCV +2, DCV +2)
+(3)	Throw (OCV +0, DCV +1, 3d6+v/5)
+(4)	Dodge (OCV --, DCV +5)
+2	Contact: JLA; Usefulness: Normal, +0	11-
+2	Contact: Ranagar Ruling Council; Usefulness: Normal, +0	11-
+2	Knowledge Skill: Zeta Beam technology	11-
+
+100+	Disadvantages
+15	Accidental Change - Changes physical location (Rann or Earth) (14-)
+10	Dependent NPC - Alanna Strange (Wife) (Normal, 11-); Skills: 
+	Useful, -5
+15	Dependent NPC - Aleea (Daughter) (Incompetent, 8-); Skills: Normal, +0
+25	Protective of Rann (Very Common, Total)
+15	Adventurer (Common, Strong)
+10	Public Identity (On Rann)
+10	Hunted by Kanjar-Ro (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+	Hunting, ×1; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6; ECV: 6; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 16/10; ED/rED: 18/10
+
+Costs:	Char.:	114	Disad.:	100
+	Powers:	+ 167	Base:	+ 100
+			Exp.:	+ 81
+	Total:	= 281	Total:	= 281
+
+Height: 183cm (6'0"), Weight: 80kg (176 lbs), Sex: Male
+Appearance: Eyes: Blue
+Hair: Blond
+
+Background: Adam Strange is an Earthman who was teleported by a Zeta-beam to 
+the planet Rann. He become their chief champion and fell in love with Alanna, 
+the daughter of Ranagar's chief scientist. They eventually married and had a 
+child.
+
+===============================================================
+Champions Write-Up by John Desmarais (john.desmarais@attglobal.net).
+Use as you please, but leave this note.
+
+

@@ -1,0 +1,101 @@
+Name: Captain America (Steve Rogers)
+
+Val	Char	Cost
+25 	STR 	15
+29 	DEX 	57
+23 	CON 	26
+15 	BODY	10
+23 	INT 	13
+23 	EGO 	26
+30 	PRE 	20
+18 	COM 	 4
+12 	PD  	 7
+12 	ED  	 7
+ 7 	SPD 	31
+10 	REC 	 -
+46 	END 	 -
+40 	STUN	 -
+
+Characteristic Rolls: STR: 14-, DEX: 15-, CON: 14-, INT: 14-, EGO: 14-, PER: 14-
+Run: 9", Swim: 2", Jump: 5", Lift: 800kg
+
+Cost	Powers	END/Roll
+10 	5/5 Armor, OIF (micro-chainmail)
+ 6 	1/2 End Cost on Str
+ 6 	+3" running
+
+ 4 	Radio Listen/Transmit, IIF (Avengers Commincation Card)
+
+	The Shield
+44 	Multipower: 100 active, OIF, Can be blocked (+1/4), All Shield powers 
+        lost if blocked/deflected (+1/4), All Other Shield powers inoperative 
+        while using multipower (+1/4)
+u-4 	8d6 EB vs Pd, Autofire 0 End, Must Attack Multiple Targets (+1/4)
+u-3 	12d6 EB vs Pd, 1/2 End Cost [3]
+u-2 	14d6 EB vs Pd, 1 recoverable charge
+
+30 	EC: Protective Shield 90 active, OIF
+18-a 	1/2 Physical & Energy Damage reduction, Usable by Others (+1/2),
+	only vs Area of effect/Explosion attacks (+1)
+30-b 	Missile Deflection, all ranged, +20 to roll, Can deflect adjacent 
+	hexes (+1/2)
+
+21 	Armor Piercing on Offensive Strike (12d6), 1/2 End [1], OIF, All Other
+	Shield powers inoperative while using (+1/4)
+
+ 9 	3 DCV levels, OIF, only vs attacks stopable with shield (+1/4)
+ 9 	3 Ranged DCV levels, OIF, only vs attacks stopable with shield (+1/4)
+13 	10 Block OCV levels, OIF
+ 8 	20" superleap, Only vs falling Damage (+1), OIF
+
+Cost	Skills, Talents, Perks	Roll
+	Martial Arts (generic)
+ 5 	Defensive Strike +1 OCV +3 DCV  Strike, 8d6
+ 4 	Martial Strike   +0     +2      Strike, 10d6
+ 5 	Offensive Strike -2     +1      Strike, 12d6
+ 4 	Block            +2     +2      Block, Abort
+ 4 	Dodge             -     +5      Abort
+ 5 	Choke Hold       -2     +0      Grab, 2d6 NND
+ 4 	Martial Escape   +0     +0      +15 Str vs Grab
+ 3 	Martial Grab     -1     -1      +10 Str to Hold
+12 	3 Martial Damage Classes
+
+30 	3 Overall levels
+40 	5 Combat levels
+	  
+15 	Acrobatics, Breakfall, Combat Driving (Motorcycle), Climbing, 
+	Stealth 15-
+12 	Criminology, Paramedics, Security Systems, Tactics 14-
+ 3 	Oratory 15-
+ 3 	Shadowing 11-
+		
+20 	2 75pt followers (pilot & technician)
+ 5 	Avengers Clearance
+
+		  
+100+	Disadvantages
+ 15 	Hunted: Red Skull, As Powerful, NCI, 8-
+ 20 	Code vs Killing
+ 20 	Always does what is right (Total, common)
+
+OCV: 10; DCV: 10; ECV: 8; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 17/5; ED/rED: 17/5
+
+Costs:	Char.:	216   	Disad.:	55
+	Powers:	+ 391	Base:	+ 100
+			Exp:	+ 462
+	Total:	= 607	Total:	= 607
+
+Background: 
+
+Notes:  I think that making the Shield give DCV and pluses to block simulates 
+the way it works in comics much better than just giving him +90/+90 armor, OIF
+14-.  Any attack that would have hit except for the extra DCV from the shield 
+is assumed to have hit the shield and harmlessly bounced off.
+
+This is 'Classic' Cap, not Lifesupport Armor Cap.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

@@ -1,0 +1,128 @@
+Name: Spider-Man
+
+Val	Char	Cost
+45	STR	35
+36	DEX	78
+28	CON	36
+11	BODY	2
+18	INT	8
+12	EGO	4
+15	PRE	5
+14	COM	2
+20	PD	11
+18	ED	12
+8	SPD	34
+15	REC	0
+56	END	0
+50	STUN	2
+
+Characteristic Rolls: STR: 18-, DEX: 16-, CON: 15-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6/8", Swim: 2", Jump: 9/15", Lift: 12½ ton
+
+Cost	Powers	END/Roll
+10	Clinging (Clinging STR +0)
+38	Danger Sense (Against All Attacks, General Area); Works: Against All 
+        Attacks, +10; Range: General Area, +10	15-
+14	Detect Spider Tracer (+2 to PER); Time Required: Instant, +2; Range: 
+        Ranged, +5
+4	Running (+2", 8", NC: 16"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 12	2
+6	Superleap (+6", 15", NC: 30"); Non-Combat Multiplier: ×2, +0; Non-
+        Combat (MPH): 36	1
+ 	
+108	Multipower (90-pt reserve); IIF: Webshooters: -¼; Charges: 32, +½; 
+        Clips: 4
+u-10	8d6 Entangle (DEF 8); Range: 675; Stops Sense Group: Sight, 10; IIF: 
+        Webshooters: -¼; Charges: 32, +½; Clips: 4	0
+u-10	5d6 Entangle (DEF 5); Range: 600; Stops Sense Group: Sight, 10; 
+        Explosion (Extended Area +0"/DC): +½; IIF: Webshooters: -¼; Charges: 
+        32, +½; Clips: 4	0
+u-10	Force Wall (12 PD/12 ED); Range: 675; Width: 27", +0; Continuing 
+        Charges: 1 Minute, -3 lev; IIF: Webshooters: -¼; Charges: 32, +1¼; 
+        Clips: 4	0
+u-8	Telekinesis (STR 35); Range: 695; Manipulation: Fine, +10; Continuing 
+        Charges: 1 Minute, -3 lev; Pulling Only: -1; IIF: Webshooters: -¼; 
+        Charges: 32, +1¼; Clips: 4	0
+u-6	9d6 Energy Blast; Range: 335; Versus: ED; IIF: Webshooters: -¼; 
+        Charges: 32, +½; Clips: 4	0
+16	Swinging (+20", NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat
+        (MPH): 119; IIF: Webshooters: -¼	4
+7	Radio Transmitter; IAF: Spider Tracer: -½; Charges: 4, +1; Continuing 
+        Charges: 1 week, -8 lev
+10	CE: Spider Light (2" rad.); Effect: Fixed, +0; Reduced END: Zero & 
+        Persistent, +1; OAF: Buckle Light: -1	0
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	16-
+2	AK: New York	11-
+3	Breakfall	16-
+3	Computer Programming	13-
+3	Contortionist	16-
+3	Double-Jointed
+3	Inventor	13-
+2	KS: Daily Bugle	11-
+2	KS: Jokes & Wisecracks	11-
+1	KS: Science	8-
+1	KS: New York Hotspots	8-
+1	PERK: Press Pass
+4	PS: Photo Journalist	13-
+3	SC: Biophysics	13-
+2	SC: Chemistry	11-
+2	SC: Physics	11-
+3	Shadowing	11-
+14	Spider Combat
+(5)	Defensive Strike (OCV +1, DCV +3, 9d6)
+(4)	Martial Dodge (OCV --, DCV +5
+(5)	Passing Strike (OCV +1, DCV +0, 9d6+v/5)
+3	Stealth	16-
+1	Streetwise	8-
+1	Systems Operation	8-
+1	TF: Cars
+2	WF: Web-shooters
+3	Weaponsmith; Weapon Category: Other	11-
+10	+2 level w/HTH Combat
+10	+1 level w/Overall Level
+
+100+	Disadvantages
+15	DNPC: Aunt May Parker (Incompetent, 8-); Skills: Normal, +0
+10	DNPC: Mary Jane Watson (Normal, 8-); Skills: Normal, +0
+10	DNPC: Flash Thompson (Normal, 8-); Skills: Normal, +0
+20	HUN: Sinister Six (11-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	HUN: Kingpin (8-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	Green Goblin (11-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+5	Poor
+20	PSY: Sense of Responsibility (Common, Total)
+10	PSY: Seeks Normalcy (Common, Moderate)
+10	PSY: Wise-cracker (Common, Moderate)
+10	PSY: Under Confident (Common, Moderate)
+10	REP: City Vigilante (11-)
+15	S-ID: Peter Parker
+10	2d6 Unluck
+10	WAT: J Jonah Jameson (14-); Capabilities: Less Powerful, 5; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+250	Hero Bonus
+
+OCV: 12; DCV: 12; ECV: 4; Mental Def.: 0; Phases: 2, 3, 5, 6, 8, 9, 11, 12
+PD/rPD: 20/0; ED/rED: 18/0
+
+Costs:	Char.:	229	Disad.:	435
+	Powers:	+ 343	Base:	+ 100
+			Exp.:	+ 37
+	Total:	= 572	Total:	= 572
+
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

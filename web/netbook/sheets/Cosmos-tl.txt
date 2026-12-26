@@ -1,0 +1,74 @@
+Name: Cosmos
+
+Val	Char	Cost
+28 	STR	 3 
+23 	DEX 	39 
+24 	CON 	28 
+17 	BOD 	10 
+24 	INT 	14
+14 	EGO	 8 
+15 	PRE	 5 
+10 	COM	 0 
+20 	PD 	13 
+19 	ED 	13 
+ 7 	SPD 	37 
+ 7 	REC 	 0 
+48 	END 	 0 
+36 	STN 	 0 
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 14-, INT: 14-, EGO: 12-, PER: 14-
+Run: 9", Swim: 2", Jump: 3", Lift: 1212.5kg
+
+Cost	Powers	END/Roll
+13 	Growth (x4 mass, +10 STR, -2" KB; +2 BODY/STUN, -1 DCV, +1 PER 
+	against); 0 END pers., +1; always on 
+72 	+36 sight PER 
+14 	17 PD/ED Damage Resistance; 15- act. 
+60 	12d6 EB {particle beam} 6 END 
+10 	+5 OCV w/ EB 
+82 	25"x32 NC flight; 1/2 END, +1/4 2 END {3360 km/h noncombat} 
+ 6 	+3" running 
+27 	Transformers package 
+
+Cost	Skills, Talents, Perks	Roll
+17 	Navigation 18- 
+
+100+	Disadvantages
+15 	Psych: Bored with lonely job (com, str) 
+ 5 	Phys lim: Clumsy in robot form (infrequent, slightly) 
+
+
+OCV: 8; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 37/17; ED/rED: 36/17  
+
+Costs:	Char.:	  170	Disad.:	   20
+	Powers:	+ 301  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 471	Total:	= 120
+
+Background: Lonely in outer space... relieves boredom by scaring humans by 
+hovering over their backyards at night or zig-zagging through meteor showers. 
+
+Identifying Quote:
+"Reach for the stars, but never leave your friends." 
+
+Powers/Tactics:
+Can achieve Earth orbit, even go to Moon and back with enough fuel. Acts as 
+communications satellite... optical sensors can see bicycle at 600 miles. Has 
+pinpoint accuracy, high-powered particle beam. Not well-suited to function on 
+ground as robot. 
+
+Appearance:
+Cosmos looks like a green flying saucer, which makes his robot form rather 
+clunky. 
+
+Writer's Notes:
+The "clumsy" limitation should be used in various ways by GMs. Sometimes it 
+may lower his DEX roll, at other times it may lower his CV, or perhaps cause 
+him to blunder a skill check where manual dexterity is involved. 
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1996 by Tim Larson (spock@courtave.net);
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.

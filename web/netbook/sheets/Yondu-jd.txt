@@ -1,0 +1,132 @@
+Name: Yondo
+
+Val	Char	Cost
+23	STR	13
+18	DEX	24
+18	CON	16
+13	BODY	6
+10	INT	0
+20	EGO	20
+10	PRE	0
+10	COM	0
+10	PD	5
+9	ED	5
+4	SPD	12
+9	REC	0
+36	END	0
+34	STUN	0
+
+Characteristic Rolls: STR: 14-, DEX: 13-, CON: 13-, INT: 11-, EGO: 13-, PER: 11-
+Run: 6/8", Swim: 2/6", Jump: 5", Lift: 606½kg
+
+Cost	Powers	END/Roll
+3	Detect Spiritual or Psychic forces (+0 to PER); Time Required: Half 
+        Phase, +0; Range: Touch, +0
+3	Detect unnatural feateus in the wilderness (+0 to PER); Time Required:
+        Half Phase, +0; Range: Touch, +0
+16	8d6 Telepathy; Empathy only: Half, -1; Only vs. Things which are part 
+        of nature: Seriously, -½	4
+4	Running (+2", 8", NC: 16"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 6	2
+4	Swimming (+4", 6", NC: 12"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 12	1
+75	Equipment
+(36)	Multipower - Bow and Yaka arrows (90-pt reserve); OAF: -1; Requires 
+        Skill Roll: -½
+u-4	4d6 Killing Attack (RKA); Range: 450; Indirect: Any Location & Fires 
+        Away, +½; OAF: -1; Requires Skill Roll: -½	9
+u-4	3d6 Killing Attack (RKA); Range: 450; Indirect: Any Location & Fires 
+        Away, +½; Affects Desolidified: +½; OAF: -1; Requires Skill 
+        Roll: -½	9
+u-4	6d6 Drain vs INT (Return/turn); Range: 0; Affects: Single Power, +0; 
+        Indirect: Any Location & Fires Away, +½; OAF: -1; Requires Skill 
+        Roll: -½	9
+(15)	2d6 Killing Attack (HTH) (Yaka Dagger) (Total 3d6+1); Range: 0; 
+        OAF: -1	3
+(6)	Armor (Uniform) (3 PD/3 ED); OIF: -½
+(6)	Armor (Extra heavy metal bits on uniform) (5 PD/5 ED); 
+        Activation: 9-, -1½
+
+Cost	Skills, Talents, Perks	Roll
+2	Biology	11-
+2	Botany	11-
+5	Tracking	12-
+3	Survival	11-
+1	Swords
+1	Bows
+10	Danger Sense (Out of Combat, Self); Works: Out of Combat, +5; 
+        Only in "natural" environments: Seriously, -½; Range: Self, +0	11-
+13	Yaka Control	18-
+15	+5 level w/Arrows
+40	+5 level w/All Combat
+2	English (Fluent Conv.); Literacy: Standard, 0
+2	Professional Skill - Tribal Priest	11-
+
+100+	Disadvantages
+20	Psych: Honorable (Common, Total)
+15	Hatred of Badoon (Common, Strong)
+15	Hunted by the Badoon (11-); Capabilities: As Powerful, 10; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+5	Distinctive Features - Zatoan (blue skin with red fin); 
+        Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+
+OCV: 6; DCV: 6; ECV: 7; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 18/8; ED/rED: 17/8
+
+Costs:	Char.:	101	Disad.:	55
+	Powers:	+ 201	Base:	+ 100
+			Exp.:	+ 147
+	Total:	= 302	Total:	= 302
+
+Background: History: After Vance's landing on his planet, he and Vance fled 
+from the planet as the Badoon attacked.  They were captured but got away to 
+form the Guardians of the Galaxy.
+
+Fighting Skills: Yondu is a highly skilled hand-to-hand combatant. He is also 
+proficient in archery and knife fighting.  
+
+Special Skills and Abilities: Apprentice hunter, trained tribal priest  
+
+Superhuman Physical Powers: None  
+
+Superhuman Mental Powers: Yondu possesses an intuitive "sixth sense" that 
+permits him limited empathic relationship with other life forms. The higher 
+the life form the more limited in his emphatic potential. Yondu possesses an 
+intuitive almost mystical rapport with nature, particularly that of his own 
+world, but also any world that still possesses natural wildlife. With this 
+rapport, he can sense incongruous elements (foreign bodies or substances) or
+focus on specific elements within the whole (such as the location of a given 
+planet). He is also sensitive to mystical beings and forces and is able to 
+detect their presence and activities without effort. By going into a trance, 
+Yondu is able to replenish his own inner strength by communing with natural 
+forces. 
+
+Special Limitations: The native Centaurian language is a system of grunts, 
+clicks and whistles, but Yondu has managed to master the English language, 
+although it is painful for him to speak for too long without resting his 
+throat. 
+
+Paraphernalia 
+Costume Specifications: Synthetic Materials of the 31st Century 
+Personal Weaponry: 5-foot single curve bow and quiver of Yaka arrows. The
+Yaka arrows is sound sensitive and will change its direction mid-flight.
+It can also disrupt intangibility if spun around an intangible opponent. 
+Special Weaponry: Yaka dagger 
+
+Height: 200cm (6'7"), Weight: 95kg (209 lbs), Sex: Male, 
+Race: Zatoan (Centaurian)
+
+Appearance: Bald, blue eyes.  All Centaurians have bluish skin and brightly 
+colored dorsal fins.  Yondu's fin, like that of all the males of his tribe, 
+is bright red.
+
+Bibliography 
+First Appearance: Marvel Super Heroes #18 
+Origin Issue: Marvel Super Heroes #18 
+
+=======================================
+Character write-up by John Desmarais <john.desmarais@attglobal.net>, 
+character copyright and trademark Marvel Comics.
+
+
+

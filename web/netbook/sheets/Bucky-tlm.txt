@@ -1,0 +1,86 @@
+Name: Bucky
+
+Val	Char	Cost
+13	STR	3
+18	DEX	24
+20	CON	20
+15	BODY	10
+10	INT	0
+15	EGO	10
+10	PRE	0
+12	COM	1
+8	PD	5
+8	ED	4
+4	SPD	12
+10	REC	6
+40	END	0
+50	STUN	18
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 13-, INT: 11-, EGO: 12-, PER: 11-
+Run: 6/8", Swim: 2", Jump: 3", Lift: 151½kg
+
+Cost	Powers	END/Roll
+4	Running (+2", 8", NC: 16"); Non-Combat Multiplier: ×2, +0; Has Turn 
+		Mode: No, +0	1
+
+Cost	Skills, Talents, Perks	Roll
+20	Comic Book Martial Arts
+(4)	Punch (OCV 0, DCV +2, 4½d6)
+(5)	Kick (OCV -2, DCV +1, 6½d6)
+(4)	Block (OCV +2, DCV +2)
+(3)	Throw (OCV +0, DCV +1, 2½d6+v/5)
+(4)	Dodge (OCV --, DCV +5)
+3	Acrobatics	13-
+6	Resistance (+6 to EGO Rolls)
+2	Small Arms
+3	Acting	11-
+3	Breakfall	13-
+3	Climbing	13-
+10	+2 level w/HTH Combat
+3	Concealment	11-
+3	Stealth	13-
+3	Streetwise	11-
+3	Survival	11-
+4	Contact; Usefulness: Normal, +0	13-
+	The Sentinals of Liberty
+
+1	Camp Mascot
+
+75+	Disadvantages
+5	Distinctive Features; Concealability: Easily, 5; Reaction: Noticed and 
+		Recognizable, +0 Kid
+20	Hero Code (Common, Total)
+15	Hero worships Captain America (Common, Strong)
+15	Overconfidence (Very Common, Moderate)
+15	Secret Identity
+5	1d6 Unluck
+34	Sidekick Bonus
+
+Note:
+It occured to me one day that despite the fact that so many Captain America 
+write-ups have been done no one has ever done Bucky.  So I went ahead and did 
+it.  Note that Bucky is written up as a hero-level character, not a superhero.
+He was really just a non-powered human with good combat training. 
+
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 8/0; ED/rED: 8/0
+
+COSTS:	Char.:	113	Disad.:	109
+	Powers:	+ 71	Base:	+ 75
+	Total:	= 184	Total:	= 184
+
+
+Background: Yes this is Bucky, Captian America's original sidekick.  Bucky was 
+believed to have been an orphan who was adopted by some Army camp as a mascot.  
+He found out about Captian America's Secret ID when he saw him changing into 
+uniform in his tent.  Cap decided to go ahead and make him his partner.  
+He served bravely with CA for most of WWII untill he was supposedly killed by 
+Baron Zemo. 
+
+Height: 138cm (4'6"), Weight: 50kg (110 lbs), Sex: Male, Age: 12, Race: Human
+
+Appearance: Brown Hair, blue eyes, wears a red and blue uniform with a 
+black domino mask.
+===============================================================================
+Hero System write-up by Timothy LeMaster [starblaze1900@yahoo.com]

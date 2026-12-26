@@ -1,0 +1,95 @@
+Name: Sabretooth
+
+Val	Char	Cost
+28 	STR 	13 
+25 	DEX 	33 
+28 	CON 	26 
+21 	BOD 	12 
+11 	INT	 1 
+14 	EGO	 8 
+23 	PRE 	13 
+10 	COM	 0 
+14 	PD	 7 
+14 	ED	 7 
+ 6 	SPD 	25 
+13 	REC	 4 
+56 	END	 0 
+49 	STN	 0 
+
+Characteristic Rolls: STR: 15-, DEX: 14-, CON: 15-, INT: 11-, EGO: 12-, PER: 11-
+Run: 9", Swim: 2", Jump: 5", Lift: 1212.5 kg
+
+Cost	Powers	END/Roll
+5 	EC-mutant 
+a-15 	25% P/E Damage Reduction 
+b-7 	+4 DEX 
+c-5 	+5 CON 
+d-5 	+5 BODY 
+e-3 	Density Increase; persistent, +1; always on, -1/2 
+  
+32 	1d6+1 d6 HKA (2 1/2 d6 w/ STR); +1 STUN mult., +1/2 
+ 6 	+3" running 
+ 3 	LS: toxins, poisons 
+ 3 	LS: disease 
+ 2 	LS: retarded aging 
+20 	regeneration-2/Turn 
+ 5 	8-pt mental defense 
+  
+15 	Discriminatory, tracking smell 
+ 5 	+4 sight PER; only to offset darkness, -1/2 
+
+Cost	Skills, Talents, Perks	Roll
+24 	Unknown skills 
+ 3 	Breakfall 14-
+ 3	Lightsleep 
+ 3 	Combat sense 
+ 3 	Stealth 14-
+ 3 	Survival 11-
+ 3 	Tracking 11-
+ 3 	+1 to Stealth/Survival/Tracking 
+ 3 	+1 PER 
+15 	+3 H-t-H 
+17 	Commando training 
+ 3 	KS: intelligence agencies 
+
+100+	Disadvantages
+	Real ID: Victor Creed 
+20 	Psych lim: must have psionic calming or be a "wild man" (VC, str) 
+10 	Psych lim: hunting Wolverine (UC, str) 
+20 	Psych lim: casual killer (VC, str) 
+10 	Hunted: Wolverine (As, 8-) 
+ 7 	Watched: anti-mutant lobby (As, NCI, 8-) 
+10 	Watched: Canadian government (More, NCI, 8-) 
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 11; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 14/0; ED/rED: 14/0
+
+Costs:	Char.:	  149	Disad.:	   77
+	Powers:	+ 214  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 363	Total:	= 177
+
+Background: Victor Creed is evidently another mutant enhanced through the 
+Weapon X program, like Wolverine. For a time it seemed as if Creed was 
+Wolverine's father, but this is not the case. While working for the government
+he was given the codename Sabretooth.
+
+He has developed a special antipathy for Wolverine, hunting him down, trying 
+to provoke him into losing the humanity that Wolverine has sought so hard to 
+regain. In Wolverine #90 he succeeded, when Wolverine popped a claw right into
+ Creed's brain even though Sabretooth was at his mercy. This has seemingly 
+caused a behavioral change in Sabretooth, but only time will tell.
+
+Powers/Tactics:
+Sabretooth is your typical Marvel feral fighter. Sometimes he's portrayed as 
+something of a bonehead, and at other times he's extremely cunning.
+
+Appearance:
+Sabretooth is tall, burly, and blond. His canine teeth are long and pointed. 
+His fingernails are actually semi-retractable claws.
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Tim Larson (spock@courtave.net);
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.

@@ -1,0 +1,154 @@
+Name: Jolt II
+    
+Val	Char	Cost
+    5	STR	-5
+14/24	DEX	12
+14/18	CON	 8
+   10	BODY	 0
+   13	INT	 3
+   14	EGO	 8
+   13	PRE	 3
+   12	COM	 1
+    6	PD	 5
+ 7/ 8	ED	 4
+ 3/ 6	SPD	 6 
+ 4/ 5	REC	 0
+28/36	END	 0
+20/22	STUN	 0
+
+Characteristic Rolls: STR: 10-, DEX: 12/14-, CON: 12/13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 1", Lift: 50kg
+
+Cost	Powers	END/Roll
+10	2/8 Armor,Linked(-1/2),"to EB Damage Shield."
+ 5	+4 CON (Electricity),Linked(-1/2),"to EB Damage Shield."
+20	+10 DEX,Linked(-1/2),"to EB Damage Shield."
+
+30	EC (30),"Energy body"	
+a-20	4D6 EB (Electricity),Concentrate(-1/4),No Knockback(-1/4),Damage 
+	Shield(+1/2),0 END(+1/2),Continuous(+1)		    0
+b-24	20" Flight (Electricity),x32 Non-Combat,Only In Hero ID(-1/4)    4
+
+15	Life Support (Electricity),doesn't breathe,safe in vacuum/pressure,
+	safe in radiation,safe in heat/cold,immune to disease,Linked(-1/2),"to 
+	EB Damage Shield."	
+
+36	MP (45),Only In Hero ID(-1/4)	
+ 1-u    PKG (Electricity),+0 Detect (Electricity),make into sense,Desc: 
+	Electronic gear.,Discriminatory (Electricity),Detect,Range 
+	(Electricity),Detect
+ 3-u    9D6 EB (Electricity)	 4
+ 1-u    2D6 RKA (Electricity),"EMP",Only vs. electronic gear.(-1),No Range
+	(-1/2),Explosion(+1/2)	   4
+
+ 3	5 Power Defense,Linked(-1/2),"to EB Damage Shield."
+13	+2.0 SPD,Linked(-1/2),"to EB Damage Shield."
+
+ 8	4/4 Armor,"Protective costume.",OIF(-1/2)	
+ 4	Radio XMIT/REC,"Costume radio.",IIF(-1/4)	
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Acrobatics 14-	
+ 4	Fast Strike	
+ 5	KS: Super heroes 14-,(INT based)	
+
+100+	Disadvantages
+10	Distinctive,"Covered with electricty when using powers",easily 
+	concealable,major
+ 5	Distinctive,"Pretty teenage girl in brightly colored costume.",easily 
+	concealable,minor
+ 5	Distinctive,"Speech impediment.",easily concealable,minor
+25	Hunted,"by various enemies.",more powerful,non-combat influence,harsh,
+	appear 11-
+20	Normal Stats
+10	Psych Lim,"Insecure about friends motivations.",common, moderate
+20	Psych Lim,"Code vs. killing.",common,total
+15	Psych Lim,"Must always do the right thing.",common,strong
+ 5	Rep,"Hangs with former criminals.",occur 8-
+ 5	Rivalry,"with Moonstone II.",professional
+10	Unluck,2D6
+10	Watched,"By C.S.A., Avengers, etc.",more powerful,non-combat influence,
+	mild,appear 11-
+
+OCV: 5/8; DCV: 5/8; ECV: 5; Mental Def.: 0; Phases: 4,8,12 / 2,4,6,8,10,12
+PD/rPD: 10(12)/4(6); ED/rED: 7(20)/4(12)
+
+Costs:	Char.:	45   	Disad.:	140
+	Powers:	+ 205  	Base:	+ 100
+			Exp.:	+ 10
+	Total:	= 250  	Total:	= 250
+
+''Cheer up, Atlas. Things aren't as bad as they seem. We'll get out of this
+you'll see...'' - Kidnapped by aliens and sentenced to die, Jolt II never
+gives up hope in Thunderbolts #13 - April 1998.
+
+Real name: Helen Takahama
+Other known aliases: Hallie, Holly Tsuruta. She has impersonated Flatman
+and Joystick.
+Occupation: Full time hero, former student.
+Current group affiliation: Redeemers
+Past group affiliations: Thunderbolts
+Major enemies: Arnim Zola, Masters of Evil VI.
+First appearance: Thunderbolts #1
+Origin:
+Description: Helen is an athletic young asian woman. She wears a black body
+stocking with a yellow and red thunderbolt on the chest.
+
+Explanation of the conversion: The two sets of characteristics represent
+Hallie in human and energy form. The Only In Hero ID limitation are all
+dependent on her Energy Blast Damage Shield being activated.
+
+History: Hallie moved with her parents from Ojal,
+California to New York when she was very young. Her parents were killed
+during the Onslaught incident which claimed the lives of the Avengers,
+whom she idolized. She was captured by the Rat Pack and experimented on by
+Arnim Zola, which is where she developed her powers. After escaping Zola
+Hallie showed up at the Thunderbolts doorstep looking for the Fantastic
+Four, and informed them that she and dozens of children were the subjects
+of Arnim Zola's cruel experiments. Thinking it'd be great public
+relations, the Thunderbolts took her along as they went to one of Doctor
+Doom's castles to take Zola down, and when the press got wind of it,
+Meteorite II decided it would serve her purposes to have Jolt II on the
+team. Jolt II didn't know her new teammates were really former Masters of
+Evil in disguise until the rest of the world (in Thunderbolts #10). While
+on the run from the authorities she and the Thunderbolts faced the
+Lightning Rods, formerly the Great Lakes Avengers, and defeated them
+(Thunderbolts #16). Crimson Cowl III then offered the team the option to
+join her Masters of Evil VI, and gave them time to think about it.
+
+With the Thunderbolts, Jolt II helped stop a bank robbery in Boulder,
+Colorado and were approached from some kids who escaped from Burton
+Canyon. They reported that an army called the Imperial Forces had taken
+over the town and no one would help. The Thunderbolts infultrated the town
+and were confronted with Charcoal the Burning Man. After allowing
+themselves to be captured in civilian identities, Moonstone II snuck in
+with their costumes and they broke out the other captives and fought
+Charcoal. During the fight the Masters arrived told them they had to make
+up their minds soon about joining them, and Charcoal escaped (Thunderbolts
+#19).
+
+Hawkeye became leader of the Thunderbolts. Charcoal joined the Thunderbolts
+after he escaped the Imperial Forces of America and he became good friends
+with Hallie. The Thunderbolts moved into a new base and Hawkeye insisted
+on Hallie and Charcoal attending the local school under false names, since
+they were both still minors.
+
+While out with her friends from school Hallie was shot and killed
+by the assassin called Scourge IX. Her body was then retrieved by Techno,
+who was able to return her to life as an energy being.
+
+Note: In the alternate future depicted in A Next #1, Jolt II is retired
+from superheroing and has become a full time mother. She is also depicted
+as a former member of the Avengers. She was among the heroes who came to
+the aid of Kevin Masterson when he was attacked by Asgardian Trolls trying
+to gain the enchanted mace Thunderstrike on behalf of Loki.
+
+Powers: Since her death and rebirth Jolt II's powers have changed greatly.
+She has the ability to assume a form made of pure electricty which can
+fly. She can fire bolts of electricty, sense electronic items in use, and
+fry any electronics around her. As an energy being she has no need for air
+and is resistant to harm.
+
+				Character created by Marvel Comics. 
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+					Last Updated - June, 2001

@@ -1,0 +1,115 @@
+Name: Ferret
+
+Val	Char	Cost
+30 	STR 	20 
+29 	DEX 	57 
+23 	CON 	26 
+18 	BODY 	16 
+13 	INT 	 3 
+18 	EGO 	16 
+23 	PRE 	13 
+18 	COM	 4 
+15 	PD	 9 
+10 	ED	 5 
+ 6 	SPD 	21 
+11 	REC	 - 
+46 	END	 - 
+45 	STUN	 - 
+
+Characteristic Rolls: STR: 15-, DEX: 15-, CON: 14-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 6", Lift: 1600 kg
+
+Cost	Powers	END/Roll
+ 6 	1 BOD Regeneration, 1/hour 
+ 5 	5 PD/ED resistant, simulates fast healing of superficial stuff, will 
+	not stop most NNDs which have resistant DEF as a defense. 
+  
+20 	1d6+1 HKA claws 
+10 	Tracking Scent 
+ 3 	Ultrasonic Hearing 
+ 9 	+3 to all PER rolls 
+ 5 	Discriminatory Smell 
+
+Cost	Skills, Talents, Perks	Roll
+20 	Martial Arts
+	Martial Strike: 8d6 or 3d6KA with claws
+	Offensive Strike: 10d6 or 3d6+1KA with claws
+	Martial Dodge
+	Martial Escape: 45 STR to escape grabs
+	Legsweep: 7d6, target falls 
+ 5 	Acrobatics 16- 
+ 7 	+2 DCV requires skill roll (Acrobatics, 15-) 
+10 	+2 HTH 
+ 3 	Breakfall 15-
+ 3	Climbing 15- 
+ 3 	Contortionist 15-
+ 3	Interrogation 14- 
+ 3 	Persuasion 14-
+ 3	Shadowing 11- 
+ 3 	Stealth 15-
+ 3	Streetwise 14- 
+ 3 	AK: Washington DC's Criminal Areas 13-
+ 4	PS: Rock Musician (PRE based) 14- 
+ 7 	Tracking 14- 
+10 	Various heretofore unrevealed contacts and skills 
+24	Protectors Package
+	(8)  HRRH IIF collar (if playing early adventures, add a 15- Burnout)
+	     (High Range Radio Hearing? Presumably Radio Listen and Transmit?)
+	(3)  Federal Police Powers
+	(1)  Passport
+	(2)  Contact: Phillip Reinhardt, government liason/leader 11-
+	(2)  Contact: President Brian O'Brien 11-
+	(5)  Contribution to the USS Jefferson, the Protectors' base
+	(2)  AK: Washington DC 11-
+	(1)  Familiarity: Team tactics and maneuvers
+
+100+	Disadvantages
+15 	Secret ID: Cal Denton 
+15 	Hunted: Toxin (MP, 8-) 
+15 	Hunted: Purple Dragon Tong (AP, NCI, 8-) 
+15 	Hunted: Kill Corps (AP, NCI, 8-) 
+ 5 	Rivalry with Man Of War (strictly speaking his superior but Cal doesn't
+	sweat that part). 
+10 	Reputation: Ruthless, extreme 8- (used to be higher, rebuilding it) 
+ 5 	Reputation: Locally famous rock performer 8- (as Cal) 
+15 	Psych: No reluctance to kill 
+15 	Psych: Lone Wolf Syndrome 
+10 	Psych: Animalistic personality 
+10 	Psych: Very Cynical 
+55	Protectors Package
+        (25)  Hunted: Minions of the Great Question (11-); Capabilities: More
+              Powerful, 15; Non-combat Influence: Extensive, +5; Geographical
+              Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+        (15)  Watched: U. S. Government (14-); Capabilities: More Powerful, 
+              15; Non-combat Influence: Extensive, +5; Geographical Area: 
+              Unlimited, -0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+        (15)  Reputation: Public fully aware or no-kill clause (14-)
+
+OCV: 10; DCV: 10; ECV: 6; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 20/5; ED/rED: 15/5
+
+Costs:	Char.:	190   	Disad.:	185
+	Powers:	+ 172	Base:	+ 100
+			Exp.:	+ 77
+	Total:	= 362	Total:	= 362
+
+Background: "When young Cal Denton reached the age of 18, he suddenly found 
+himself possessed of Supranormal abilities. He assumed the occurence was the 
+result of nothing more than some freak anomaly in his genetic makeup. He is 
+mistaken in that belief. He actually achieved his powers from an [CENSORED: 
+This information has been classified TOP SECRET under the provisions of the 
+Comstock Act. Divulsion of this data is punishable by fine and/or 
+imprisonment.]
+
+"Ferret has gained a much deserved reputation as one of the more violent 
+costumed supranormal heroes, feeling that in matters of justice, the ends 
+justify the means. His volatile personality makes it difficult to maintain 
+either professional or personal relationships. This is exemplified in his 
+struggle as a rock singer." - Protectors Handbook
+
+
+Writer's Notes:  No package deal bonus was taken, since I feel those should 
+only be for Heroic level characters.
+
+===============================================================================
+Character write-up by by Dave Van Domelen (dvandom@magnus.acs.ohio-state.edu)

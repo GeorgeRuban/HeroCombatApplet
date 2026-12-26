@@ -1,0 +1,103 @@
+Name: Wolverine (Logan)
+
+Val	Char	Cost
+20 	STR 	10 
+33 	DEX 	69 
+28 	CON 	36 
+28 	BODY 	36 
+18 	INT	 8 
+17 	EGO 	14 
+25 	PRE 	15 
+16 	COM 	 3 
+12 	PD	 8 
+12 	ED	 6 
+ 7 	SPD 	27 
+25 	REC 	30 
+56 	END	 - 
+52 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 16-, CON: 15-, INT: 13-, EGO: 12-, PER: 13-
+Run: 9", Swim: 5", Jump: 7", Lift: 400 kg
+
+Cost	Powers	END/Roll
+  8 	Regeneration: 1 body/minute 
+  3 	Life Support vs Disease 
+  2 	Life support vs Aging (+1/2 Ages very slowly) 
+120 	3/4 Physical & Energy Damage reduction 
+ 74 	62pt HKA, Armor Piercing, 0 End, (5d6 w/Str) No KB
+  6 	10pts power defense, only vs attacks with chemical SFX 
+  6 	10pts mental defense 
+  5 	Discriminatory Smell 
+ 10 	Tracking Scent 
+ 12 	+4 w/Per Rolls 
+  8 	+4 w/Hearing Per Rolls 
+  6 	+3" running 
+  2 	+2" leap 
+  3 	+3" swimming 
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Combat Sense 13- 
+  5 	Defensive Maneuver 
+  3 	Fast Draw 16- 
+  3 	Light Sleep 
+  3 	Resistance 
+  3 	Breakfall 16-
+  3	Climbing 16-
+  3 	Lockpicking 16-
+  3	Stealth 16- 
+  3 	Interrogation 14-
+  3	Streetwise 14- 
+  3 	Concealment 13- 
+  3 	Paramedic 13- 
+  3 	Security Systems 13- 
+  3 	Tracking 13- 
+  3 	Demolitions 11-
+  3	Shadowing 11- 
+  3	Stealth 16-
+  3	Tracking 13-
+  3 	Traveler 
+  4 	Area Knowlege: Canada, Japan, Germany, Madripoor 11- 
+  3 	Linguist 
+  9 	4pts German, Russian, Japanese 
+
+	Martial Arts (Commando, Dirty Infighting, Kenjutsu, Ninjutsu): 
+  3 	Aikido Throw +0 / +1 Strike, target falls 
+  4 	Boxing Cross +0 / +2 Strike+2d6 
+  4 	Choke -2 / +0 Grab, 2d6 NND 
+  4 	Block +2 / +2 abort, block 
+  4 	Kidney Blow -2 / +0 1/2d6 HKA 
+  5 	Roundhouse -2 / +1 Strike+4d6 
+  4 	Martial Dodge - / +5 abort 
+  4 	Escape +0 / +0 +15 Str vs grabs 
+  5 	Takeaway +0 / +0 Grab Weapon; +10 Str 
+  2 	Weapon Groups: Swords, Pole Arms 
+  8 	Martial Damage Classes 
+
+  2 	Weapon Famil: Small Arms 
+  2 	Weapon Famil: Japanese martial arts weapons 
+ 30	Overall skill levels 
+ 24 	3 Combat skill levels 
+
+100+	Disadvantages
+ 20 	Enraged: When takes/does body in combat 8-/8- 
+  5 	Distinctive Features: Easily concealable (short, unusually dense, claw housings) 
+ 10 	Psych: Fears going berserk (unc, str) 
+  5 	Watched: International intelligence agencies 
+  5 	Rival: Scott Summers (Cyclops) 
+  5 	Love: Jean Grey (Marvel Girl) 
+
+OCV: 11; DCV: 11; ECV: 6; Mental Def.: 10; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 12/0; ED/rED: 12/0
+
+Costs:	Char.:	262   	Disad.:	50
+	Powers:	+ 451  	Base:	+ 100
+			Exp.:	+ 563
+	Total:	= 713	Total:	= 713
+
+Background:  This is the classic Wolverine (skeleton intact).
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------
+

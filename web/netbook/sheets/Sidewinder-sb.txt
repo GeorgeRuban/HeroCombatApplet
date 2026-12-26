@@ -1,0 +1,58 @@
+Name: Sidewinder (Seth Vocker)
+
+Val	Char	Cost
+15 	STR	 5 
+20 	DEX 	30 
+15 	CON 	10 
+12 	BODY	 4 
+18 	INT	 8 
+14 	EGO	 8 
+18 	PRE	 8 
+10 	COM	 - 
+ 8 	PD	 5 
+ 8 	ED	 5 
+ 5 	SPD 	20 
+ 6 	REC	 - 
+30 	END	 - 
+28 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+12 	6/6 Armor, OIF 
+ 7 	Life Support: Self Contained Breathing, OIF Cloak: 
+25 	Extra-Dimensional Movement, x2 Mass, 0 End OIF 
+27 	Clairvoyance, Other Dimension, OIF 
+30 	15" Teleport, 0 End, OIF 
+
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Bureacratics 13- 
+ 3	Oratory 13- 
+ 2 	Knowledge Skill: Investments 11- 
+ 2 	Knowledge Skill: Law Enforcement Orgs 11- 
+ 3 	Concealment Tactics 13- 
+ 3 	Security Systems 13- 
+ 3 	Tactics 13- 
+  
+30	3 Overall levels 
+
+100+	Disadvantages
+
+  
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 14/6; ED/rED: 14/6  
+
+Costs:	Char.:	103   	Disad.:	0
+	Powers:	+ 150  	Base:	+ 100
+			Exp.:	+ 153
+	Total:	= 253  	Total:	= 253
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to 
+duplicate and transmit, as long as this note is not removed.

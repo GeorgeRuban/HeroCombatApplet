@@ -1,0 +1,93 @@
+Name: Witch
+
+Val	Char	Cost
+30 	STR 	20 
+20 	DEX 	30 
+20 	CON 	20 
+15 	BODY 	10 
+14 	INT	 4 
+18 	EGO 	16 
+20 	PRE 	10 
+20 	COM	 5 
+20 	PD 	14 
+20 	ED 	16 
+ 4 	SPD 	10 
+10 	REC	 - 
+40 	END	 - 
+40 	STUN	 - 
+
+Characteristic Rolls: STR: 15-, DEX: 13-, CON: 13-, INT: 12-, EGO: 13-, PER: 13-
+Run: 6", Swim: 2", Jump: 6", Lift:  1600 kg
+
+Cost	Powers	END/Roll
+13 	+30 PRE only for beguiling (-1/2) only versus men (-1/2) only if 
+	subject can smell her (not in vacuum or thru glass, etc, -1/4) 
+37 	15" Flight 1/2 END 
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Seduction 13-/19- 
+ 3 	Persuasion 13-/19- 
+ 3 	Interrogation 13- (if Interrogation done in proper way, 19-) 
+ 6 	PS: Artist 15- (Painter) 
+17 	Martial Arts: Dirty Fighting
+	Martial Throw: 6d6 +v/5 + victim falls (8d6 w/DC)
+	Martial Strike: 8d6 (10d6)
+	Low Blow: 2d6 NND (defense: protective cup - or inhuman anatomy) (3d6)
+	Kidney Punch: 1/2d6 KA (1d6KA) 
+ 4 	+2 DC, same limitations as extra PRE 
+ 2 	+1 in HTH, same limitations as extra PRE 
+
+24	Protectors Package
+	(8)  HRRH IIF collar (if playing early adventures, add a 15- Burnout)
+	     (High Range Radio Hearing? Presumably Radio Listen and Transmit?)
+	(3)  Federal Police Powers
+	(1)  Passport
+	(2)  Contact: Phillip Reinhardt, government liason/leader 11-
+	(2)  Contact: President Brian O'Brien 11-
+	(5)  Contribution to the USS Jefferson, the Protectors' base
+	(2)  AK: Washington DC 11-
+	(1)  Familiarity: Team tactics and maneuvers
+
+100+	Disadvantages
+15 	Secret ID: Andrea Nastrova 
+20 	Distinctive Features: Pheromone aura is difficult to conceal and causes lust in men, hostility in women 
+ 5 	Distinctive Features: Pentagram tattoo on left breast 
+ 5 	Rivalry: Mighty Man 
+ 5 	Reputation: Eccentric Artist (as Andrea) 8- 
+10 	Reputation: Tarnished hero (for profit) 11- 
+15 	Psych: Loves to sow dissent and watch sparks fly 
+15 	Psych: Manipulative 
+10 	Psych: Slightly mercenary 
+55	Protectors Package
+        (25)  Hunted: Minions of the Great Question (11-); Capabilities: More
+              Powerful, 15; Non-combat Influence: Extensive, +5; Geographical
+              Area: Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+        (15)  Watched: U. S. Government (14-); Capabilities: More Powerful, 
+              15; Non-combat Influence: Extensive, +5; Geographical Area: 
+              Unlimited, -0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+        (15)  Reputation: Public fully aware or no-kill clause (14-)
+
+OCV: 7; DCV: 7; ECV: 6; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 20/0; ED/rED: 20/0
+
+Costs:	Char.:	155   	Disad.:	155
+	Powers:	+ 112	Base:	+ 100
+			Exp.:	+ 12
+	Total:	= 267	Total:	= 267
+
+Background: "Andrea Nastrova was a struggling young artist trying to make 
+ends meet. As part of her Bohemian life-style she affected [sic], she gained 
+a reputation for eccentricity and secretiveness regarding her background. 
+When she gained supranormal powers, she decided to use them for financial 
+gain. Thus, she became in essence a "hero for hire." Some of the assignments 
+she chose to accept skirted on the very edge of legality. This brought 
+her -- on more than one occasion -- into actual conflict with the costumed 
+supranormal known as Mighty Man. To this day a degree of animosity exists 
+between them." - Protectors Handbook
+
+
+Writer's Notes:  No package deal bonus was taken, since I feel those should 
+only be for Heroic level characters.
+
+===============================================================================
+Character write-up by by Dave Van Domelen (dvandom@magnus.acs.ohio-state.edu)

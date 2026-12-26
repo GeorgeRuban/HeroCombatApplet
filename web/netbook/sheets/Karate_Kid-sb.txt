@@ -1,0 +1,81 @@
+Name: Karate Kid (Val Armorr)
+
+Val	Char	Cost
+25 	STR 	15 
+32 	DEX 	66 
+20 	CON 	20 
+15 	BODY 	10 
+18 	INT	 8 
+18 	EGO 	16 
+20 	PRE 	10 
+18 	COM	 4 
+15 	PD 	10 
+15 	ED 	11 
+ 9 	SPD 	48 
+ 9 	REC	 - 
+40 	END	 - 
+38 	STUN	 - 
+
+Characteristic Rolls: STR: 14-, DEX: 15-, CON: 13-, INT: 13-, EGO: 13-, PER: 13-
+Run: 9", Swim: 2", Jump: 8", Lift: 800 kg
+
+Cost	Powers	END/Roll
+10 	14pts Mental Defense 
+ 6 	+3" Running 
+ 3 	+3" Superleap 
+
+Cost	Skills, Talents, Perks	Roll
+	Martial Arts (all Styles) 
+ 5 	Defensive Strike +1 / +3 Strike = 17d6 
+ 4 	Martial Strike +0 / +2 Strike+2d6 = 19d6 
+ 5 	Offensive Strike -2 / +1 Strike+4d6 = 21d6 
+ 4 	Block +2 / +2 block, abort 
+ 4 	Dodge - / +5 abort 
+ 4 	Nerve Strike -1 / +1 2d6 NND = 8d6 NND 
+ 5 	Choke Hold -2 / +0 Grab, 2d6 NND = 8d6 NND 
+ 4 	Killing Strike -2 / +0 Killing Strike 4DC = 3d6+1 
+ 3 	Throw +0 / +1 Strike+v/5 
+ 4 	Disarm -1 / +1 Disarm, +10 Str = 85 Str 
+ 4 	Escape +0 / +0 +15 Str vs Grab = 90 Str 
+ 3 	Grab -1 / -1 +10 Str to Hold = 85 Str 
+48 	12 Martial Damage Classes 
+ 2 	Weapon Element: Martial Weapons   
+ 2 	Weapon Famil: Martial Arts Weapons   
+20 	2 Overall levels 
+40 	5 Combat levels 
+25 	5 HTH levels 
+ 3 	Breakfall 15- 
+ 3 	Contortionist 15- 
+ 3 	Stealth 15- 
+ 3 	Paramedics 13- 
+ 3 	High Society 13-   
+ 2 	PS: Japanese Sculpture 11- 
+ 2 	PS: Painting 11- 
+ 4 	Lang: Japanese 
+ 2 	KS: Martial Arts Weapons 11- 
+  
+83 	Flight Ring 
+ 4 	Telepathic Earplugs 
+11 	Transsuit 
+
+100+	Disadvantages
+15 	CVK 
+15 	Psyche: Overconfident 
+ 5 	Love (Projectra) 
+
+OCV: 11; DCV: 11; ECV: 6; Mental Def.: 14; Phases: 2, 3, 4, 6, 7, 8, 10, 11, 12
+PD/rPD: 15/  ; ED/rED: 15/  
+
+Costs:	Char.:	218   	Disad.:	35
+	Powers:	+ 325  	Base:	+ 100
+			Exp.:	+ 408
+	Total:	= 543  	Total:	= 543
+
+Background: 
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

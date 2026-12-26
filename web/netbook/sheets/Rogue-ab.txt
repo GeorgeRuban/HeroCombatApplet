@@ -1,0 +1,125 @@
+Name: Rogue
+
+Val	Char	Cost
+45 	STR 	35 
+24 	DEX 	42 
+30 	CON 	40 
+20 	BODY 	20 
+13 	INT 	 3 
+20 	EGO 	20 
+15 	PRE	 5 
+18 	COM	 4 
+30 	PD 	21 
+30 	ED 	24 
+ 5 	SPD 	16 
+15 	REC	 - 
+60 	END	 - 
+58 	STUN	 - 
+
+Characteristic Rolls: STR: 18-, DEX: 14-, CON: 15-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 9", Lift: 12.4 ton
+
+Cost	Powers	END/Roll
+ 36 	Elemental Control (15),"Personality/Power Absorption", only with skin 
+	to skin contact (-1/4), Damage Shield, !0 END Persistent, 
+	**Cumulative** 
+ 30-a 	6D6 Telepathy, Memory absorption only (-1/4), All information 
+	forgotten when transform wears out (-0) 
+ 66-b 	4D6 major Transform, "Person to powerless, blank, and unconscious", 
+	vs. EGO (+1/2), Recovers 2.5 EGO per minute (-3/4), Only neutralizes 
+	inherent powers (-1/2) 
+  
+140 	Variable Power Pool (100), can change powers as 0 phase, no skill roll required, "Mimic Pool", Only mimics victims of complete transform (-1), Mimic highest AC to lowest (-1/2), To max of Target's AC (-1/2), Multiple target mimics are not additive; highest AC only (-1/4), Remains committed as long as victim is unconscious (-1/2) 
+  
+ 30 	30/30 Damage Resistance 
+  7 	Hardened on PD & ED 
+ 11 	20 mental defense, Always On 
+ 30 	10" Flight, x8 Non-Combat -- 240 kph noncombat 
+
+Cost	Skills, Talents, Perks	Roll
+ 16 	2 overall combat levels 
+ 10 	2 levels: HTH, related group Commando Training and Dirty Infighting (Wolverine Style) 
+  4 	Martial Strike, Boxing Cross, 11d6 
+  5 	Offensive Strike, Roundhouse, 13d6 
+  4 	Martial Disarm, Aikido Disarm 
+  3 	Martial Throw, Judo Throw, 9d6 
+  4 	Martial Block, Boxing Block 
+   
+  1 	Combat Driving, 8- 
+  3 	Combat Piloting, 14- 
+  1 	Computer Programming, 8- 
+  3 	PS: Superhero (INT-based), 12- 
+  3 	Breakfall, 14- 
+  1 	Paramedic, 8- 
+  1 	Tactics, 8- 
+  3 	KS: X-men tactics (INT-based), 12-
+  3	KS: Supervillains and villain group tactics (INT-based), 12- 
+
+100+	Disadvantages
+ 10 	Public ID: X-man 
+ 15	Reputation: Psyche-stealer (11-, extreme) 
+  5 	Accidental Change: to Polaris (Carol Danvers) after extreme stress or 
+	damage (unc, 8-) 
+ 15 	Accidental Change: to absorbed personality if EGO contest is failed 
+	(unc, 14-) 
+  5 	Distinctive Features: White stripe in hair, southern accent (easily 
+	concealable, minor) 
+ 20 	Hunted: Evil mutants (MP, harsh, 11-) 
+ 10 	Hunted: Bella Donna (as powerful, harsh, 8-) 
+ 15 	Hunted: Government (less powerful, NCI, harsh, 11-) 
+ 15 	Physical Limitation: Must make EGO contest with absorbed personality 
+	(frequently, greatly) 
+  5 	Physical Limitation: Always resists all mental powers (infrequently, 
+	slightly) 
+ 15 	Susceptibility: Absorbing more AC than she can mimic (unc, 3d6) Effect
+	is instant. 
+ 20 	Psych: Hates using her mimic and transformation powers (VC, str) 
+ 25 	Psych: Believes she has no control over her absorption power (VC, 
+	total) 
+
+OCV: 8; DCV: 8; ECV: 7; Mental Def.: 20; Phases: 3, 5, 8, 10, 12
+PD/rPD: 30/30; ED/rED: 30/30
+
+Costs:	Char.:	230   	Disad.:	175
+	Powers:	+ 415	Base:	+ 100
+			Exp.:	+ 370
+	Total:	= 645	Total:	= 645
+
+After reading the discussions which followed my first writeup, here's a 
+rewrite of Rogue. I added telepathy for absorbing memories. I also decided on 
+a 45 STR because, while she doesn't routinely throw cars around, she can crush
+guns fairly casually. A pistol is listed as 4DEF & 4 Body, so 9d6 for STR will
+produce this effect. Also, she can Push to 55 in order to press the 50 tons 
+mentioned by someone.
+
+Background: For those who have never read the X-men, Rogue is a mutant whose p
+rimary power is absorbing other people's powers and memories. Back in the 70's
+when she was a teenager her power manifested and flared during her first 
+serious love affair, reducing her then boyfriend to a vegetable. She has never
+been able to touch another person without at least temporarily sucking out 
+their personalities.
+
+Wracked with guilt she fled and was recruited by the Evil Mutants, whose 
+leader became a mother figure to her. As a junior member of the Evil Mutants, 
+she fought Carol Danvers, a mutant friend of the X-men. In the battle, they 
+were locked together for too long and Rogue absorbed Carol's personality and 
+powers perminently. (This is where Rogue got her Strength, Flight, and 
+Invulnerability.)
+
+Confused by the struggle between Carol's more mature personality and her own, 
+Rogue had a falling out with the Evil Mutants and sought the Dr. Xavier for 
+help. Her first real friend in the X-men was Wolverine, partly because they 
+shared a certain cynical, anti-social attitude, partly because Carol Danvers 
+knew him.
+
+Through the 80's Rogue became a core member of the X-men, and has the training
+to lead the group in a pinch. Though, like Wolvie, she's still a bit of a 
+loner.
+
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1995 by Alan R. Barclay (alanb@zul.wimsey.com). 
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.
+--------------------------------------------------------------------------------
+

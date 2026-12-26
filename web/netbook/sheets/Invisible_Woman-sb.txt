@@ -1,0 +1,85 @@
+Name: Invisible Woman (Sue Richards)
+
+Val	Char	Cost
+13 	STR 	 3
+14 	DEX 	12
+13 	CON 	 6
+10 	BODY	 -
+13 	INT 	 3
+17 	EGO 	14
+15 	PRE 	 5
+20 	COM 	 5
+ 5 	PD  	 2
+ 5 	ED  	 2
+ 4 	SPD 	16
+ 6 	REC 	 -
+26 	END 	 -
+24 	STUN	 -
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift:  151.5 kg
+
+Cost	Powers	END/Roll
+340  	Multipower: Invisible Force All Powers 0 End, Invis vs Normal
+m-45 	30/30 Forcewall, Personal Immunity, "Feedback" (-1/2)
+m-45 	17/17 Forcewall, Personal Immunity, x128 Radius (+1 3/4) .86 mile 
+        diameter
+u-20 	10d6 NND Does Body (defense: energy being, strechy body, super dense)
+u-19 	14d6 Energy Blast, x2 Knock Back
+u-18 	18d6 Energy Blast
+u-12u	60 Str Telekinesis, No Fine Control (-1/4)
+u-12u 	Invisibility, Usable Against Others, @ Range, x2^13 mass
+u-3u 	8" Flight, Concentrate (1/2 DCV)
+u-2u 	15" Gliding
+u-20u	20d6 Suppress vs Invisibility
+u-4u 	Invisibility to Normal Sight, No fringe
+
+ 6 	3/3 Armor OIF      
+
+Cost	Skills, Talents, Perks	Roll
+ 3 	Paramedics 12-
+25 	5 multipower levels
+
+100+	Disadvantages
+ 15 	Hunted, As Powerful, 11- (Dr Doom)
+ 20 	Psyche Lim: CVK (wouldn't even kill Galactus)
+ 10 	Public ID
+  5 	Love: Mr Fantastic/Reed
+
+OCV: 5; DCV: 5; ECV: 6; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 5/0; ED/rED: 5/0  
+
+Costs:	Char.:	68   	Disad.:	50
+	Powers:	+ 577	Base:	+ 100
+			Exp.:	+ 495
+	Total:	= 645	Total:	= 645
+
+According to OHOTMU, Sue can now do multiple things at the same time, so I
+made the big forcefields multi-slots so she can keep them partly up.  Here's
+some examples of what she can do simultaneously:
+
+14/14 forcewall and 10d6 NND
+16/16 forcewall and 18d6 energy blast
+11/11 forcewall and 18d6 energy blast and Invisibilty vs norm
+
+I put Personal Immunity on Sue's Forcewalls so she could shoot her EB through
+them.
+
+I am making up a x2 length advantage for forcewalls for +1/4.  The +1"/5pts 
+mechanic in the book doesn`t work for giant forcewalls.
+
+Sue's "Feedback" is different from the one in the BBB, and only worth half
+as much.  For every 3 body done to her forcewalls over half their defense,
+she has to expend 1 end to keep the wall up.  Thus if Thor started pounding
+on her wall (with 24 body/attack), it would cost Sue (24-15)/3=3 end per 
+hit, or 15 per round.  In less than a minute she is burning stun.  This 
+reflects how her walls are almost never brought down, she just can't handle
+the strain of keeping them up.
+
+I wracked my brains trying to come up with useful skills Sue but came up 
+pretty dry.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit,
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

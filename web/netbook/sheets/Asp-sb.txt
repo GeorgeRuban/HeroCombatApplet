@@ -1,0 +1,48 @@
+Name: Asp
+
+Val	Char	Cost
+18 	STR	 8 
+26 	DEX 	48 
+15 	CON 	10 
+12 	BODY	 4 
+13 	INT	 3 
+14 	EGO	 8 
+15 	PRE	 5 
+26 	COM	 8 
+ 8 	PD	 4 
+ 8 	ED	 5 
+ 6 	SPD 	24 
+ 7 	REC	 - 
+30 	END	 - 
+29 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 15-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 7", Swim: 2", Jump: 4", Lift: 303kg
+
+Cost	Powers	END/Roll
+120 	8d6 NND Does Body, [12, from battery] (Defense = not having a normal 
+	chemical metabolism) 
+ 32 	300pt End Battery, 2 Recovery 
+  3 	+4 Recovery for Battery, Only when Dancing (-1/2) 
+  2 	+1" Running 
+
+Cost	Skills, Talents, Perks	Roll
+  6 	+3 OCV w/NND 
+  2 	Prof Skill: Dancer 11- 
+
+100+	Disadvantages
+
+OCV: 9; DCV: 9; ECV: 5; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 8/0; ED/rED: 8/0  
+
+Costs:	Char.:	127   	Disad.:	0
+	Powers:	+ 165  	Base:	+ 100
+			Exp.:	+ 192
+	Total:	= 292  	Total:	= 292
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to 
+duplicate and transmit, as long as this note is not removed.

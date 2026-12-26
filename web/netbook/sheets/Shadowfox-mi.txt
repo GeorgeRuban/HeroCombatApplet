@@ -1,0 +1,90 @@
+                          Shadowfox for Champions
+
+Real name: Shalimar Fox
+Other known aliases:
+Occupation: Hero.
+Current group affiliation: Mutant X
+Past group affiliations:
+Major enemies: Genomex
+First appearance: The Shock of the New 1.01
+Origin: The Shock of the New 1.01
+Description: Shalimar is an attractive blonde woman.
+
+Characteristics
+
+15     STR      5
+23     DEX     39
+18     CON     16
+13     BODY     6
+10     INT      0
+10     EGO      0
+18     PRE      8
+18     COM      4
+ 8     PD       5
+ 8     ED       4
+ 5     SPD     17
+10     REC      6
+36     END      0
+30     STUN     0
+Characteristics Cost: 110
+
+Powers, Skills and Equipment
+
+10     360 Degree Sensing,Unusual Sense Group     
+25     Spatial Awareness     
+ 4     +4" Superleap                          2
+ 6     +4 Telescopic Sense,Sight Group     
+ 3     Acrobatics 14-     
+ 3     Animal Handler 11-     
+ 3     Breakfall 14-     
+ 3     Climbing 14-     
+19     13- Danger Sense,able to sense     
+ 4     Fast Strike     
+ 4     Martial Disarm     
+ 4     Martial Dodge     
+ 4     Killing Strike     
+ 3     Legsweep     
+ 3     Shadowing 11-     
+ 3     Stealth 14-     
+ 4     Radio XMIT/REC,IIF(-1/4),personal focus     
+Powers Cost: 105
+
+Disadvantages
+
+Base Points: 100
+ 5     DNPC,"Mutants in need.",less powerful,useful skills,appear
+        11-
+ 5     Distinctive,"Hot and fit.",easily concealable,minor
+ 5     Distinctive,"Cat eyes show when angry.",easily concealable,
+        minor
+30     Hunted,"by Genomex.",more powerful,non-combat influence,
+        harsh,appear 14-
+10     Psych Lim,"Fears fire.",uncommon,strong
+15     Psych Lim,"In love with Fuse.",common,strong
+15     Psych Lim,"Territorial",very common,moderate
+10     Rep,"Feral",occur 8-,extreme reputation
+ 5     Unluck,1D6
+ 5     Rep,"Mutant Revolutionary",occur 8-
+10     Vuln,"Fire",common,x1 1/2 stun
+Disadvantages Total: 115
+
+Experience Spent: 0
+Total Points: 215
+
+Trivia: On the Mutant X television show, the part of Shadowfox is played by
+actress Vicky Pratt.
+
+Powers: Shalimar Fox is in her mid 20s, fiery, feral and stunning, a
+sensual beauty utterly in touch with her primal self. Blessed with both
+human and animal DNA, Shalimar has the strength, speed, and cunning of the
+animal kingdom... with a tempestuous nature to match. She is uncannily
+fast, inhumanly agile and sensually feline. Walking the line between human
+and feral, Shalimar is a little wild and completely unpredictable. She
+recently developed a almost supernatural gift allowing her to see around
+her, even if her eyes and ears are covered.
+
+Shalimar has a instinctive fear of fire, which is so traumatizing it causes
+her increased shock when she is hit from flame attacks.
+
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                         Last Updated - June, 2002

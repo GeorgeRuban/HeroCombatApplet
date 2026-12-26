@@ -1,0 +1,78 @@
+Name: Flash II (Barry Allen)
+
+Val	Char	Cost
+20	STR	10
+30	DEX	60
+20	CON	20
+13	BODY	6
+18	INT	8
+17	EGO	14
+23	PRE	13
+14	COM	2
+8	PD	4
+8	ED	4
+12	SPD	80
+8	REC	-
+40	END	-
+33	STUN	-
+
+Characteristic Rolls: STR: 13-, DEX: 15-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6(71)", Swim: 2(71)", Jump: 44", Lift: 400kg
+
+Cost	Powers	END/Roll
+254	71" Flight, 0 End, x2^21 non-combat, Only Along Surfaces (-1/4)
+40	+20 Lightning Reflexes (acts at 50 Dex)
+51	4d6 Energy Blast vs PD, Autofire, 20 shots, 0 End, AOE hexes, 
+	Selective, x64 Area (128 hexes), Takes Damage Shields (-1/4), Must be 
+	able to run to Targets (-1/4) "Run around hitting people"
+
+60	Multipower: Superspeed tricks
+ 6-u	Desolid, 0 End "Vibrate"
+ 6-m	7 Combat levels
+ 4-u	Extra Dimensional Transport, Related Group, 0 End "Match the 
+	vibrational rate of other universes"
+ 4-u	Missile Deflection, All Physical, +12 to Roll, Affects Adjacent 
+	Attacks
+ 5-u	+40" Superleap, 0 End, Only with running jumps (-1/4)
+ 6-u	4 Def Tunneling, 6"/phase, 0 End
+ 3-u	+6d6 Hand Attack, 0 End
+	
+54	10d6 Energy Blast, AOE line, x2 Knock-Back, 0 End, Knock-Back Only (-1)
+
+8	Instant Change IIF
+
+Cost	Skills, Talents, Perks	Roll	
+20	+10 levels w/Dive for Cover manuver
+30	+15 levels w/Autofire EB	
+ 2	Science: Chemistry 11-
+ 9	Criminology, Deduction, Forensic Science 13-
+ 9	+3 w/Chemistry, Criminology, Forensic Science
+ 3	Speed Reading
+ 2	Prof Skill: Policeman 11-	
+30	3 Overall levels
+
+100+	Disdavantages
+
+
+OCV: 10; DCV: 10; ECV: 6; Mental Def.:  ; Phases: 1,2,3,4,5,6,7,8,9,10,11,12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	221   	Disad.:	
+	Powers:	+ 606  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 827  	Total:	= 827
+
+This is a pretty reasonable version of Barry (a rarity for me). I think 
+speedsters come second only to magicians in inconsistently portrayed powers. 
+Sometimes they are like gods and sometimes they get hit on the back of the head 
+by some thug.
+
+To save you the math, 71" Flight with a 12 speed and x2^21 non-combat comes out 
+to 185,081 miles per second (yes, he has to push to go faster than the speed of 
+light).
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

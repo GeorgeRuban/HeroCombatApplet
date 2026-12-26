@@ -1,0 +1,198 @@
+Name: Sasquatch
+
+Val	Char	Cost
+16/59	STR	6
+18	DEX	24
+18/26	CON	16
+11/13	BODY	2
+18	INT	8
+14	EGO	8
+13/23	PRE	3
+14	COM	2
+14/15	PD	5
+8/9	ED	3
+4	SPD	12
+14	REC	0
+52	END	0
+46/48	STUN	0
+
+Characteristic Rolls: STR: 12/21-, DEX: 13-, CON: 13/14-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6/12", Swim: 2", Jump: 12/32", Lift: 229½kg/87 ton
+
+Cost	Powers	END/Roll
+13	+8 CON; Only in Hero ID: -¼
+7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Linked (to Constitution): -½; Reduced END: Zero & Persistent, +1	0
+
+10	Elemental Control: Beastman. (10-pt reserve)
+a-7	Armor (7 PD/7 ED); Linked (to Constitution): -½
+b-10	Growth-2 (×4 mass, ×1½ height); Mass: 0 kg/0.00 lbs; Height: 0 cm/0"; 
+	Extra STR: 10; Knockback Reduction: -2; Extra BODY: 2; Extra STUN: 2; 
+	DCV Penalty: -1; PER Penalty: +1; Add to Characteristics: Yes; Reduced 
+	END: Zero & Persistent, +1	0
+c-8	Superleap (+20", 32", NC: 64"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 60; Only in Hero ID: -¼	4
+
+5	Life Support; Only in Hero ID: -¼
+  	Life Support: Intense Heat/Cold; Only in Hero ID: -¼
+   	Immune to Disease; Only in Hero ID: -¼
+5	Mental Defense (8 pts); Add to Total
+5	+10 PRE; Linked (to Constitution): -½; Limited Power: Negative uses 
+	only.: -½
+10	Running (+6", 12", NC: 24"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 18; Only in Hero ID: -¼	2
+13	Shape Shift (Single Form); Linked (to Constitution): -½; Reduced END: 
+	Zero & Persistent, +1	0
+22	+28 STR; Only in Hero ID: -¼	3
+7	Armor (4 PD/4 ED); OIF: -½; Limited Power: Only in normal ID.: -¼
+
+Cost	Skills, Talents, Perks	Roll
+3	Climbing	13-
+3	Federal/National Police Powers
+3	Interrogation	14-
+2	Knowledge Skill: Football	11-
+3	Martial Grab (OCV -1, DCV -1, STR 69)
+3	Martial Throw (OCV +0, DCV +1, 11½d6+v/5)
+5	Money (Well Off)
+2	Science: Biology	13-
+2	Science: Biophysics	13-
+2	Science: Genetics	13-
+2	Science: Molecular Biology	13-
+2	Science: Nuclear Physics	13-
+2	Science: Physics	13-
+2	Science: Subatomic Physics	13-
+3	Scientist
+
+100+	Disadvantages
+15	Distinctive Features: Giant orange monster in hero ID.; Concealability:
+	Easily, 5; Reaction: Extreme, +10
+15	Hunted: By various enemies. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Phys. Lim.: Big and heavy in hero ID. (Infrequently, Greatly)
+10	Psych. Lim.: Fun loving. (Common, Moderate)
+15	Psych. Lim.: Scientific curiosity. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Reputation: Heroic Canadian beastman. (11-)
+5	Rivalry: with other bricks.; Situation: Professional, 5; Position: 
+	Equal, +0; Rival: NPC, +0
+10	Public Identity: Dr. Walter Langkowski
+10	2d6 Unluck
+10	Watched: by Dept. H (11-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Only Watching, ×½; Punishment: Mild, -5
+10	Watched: by the Northern Gods and Great Beasts. (8-); Capabilities: 
+	More Powerful, 15; Non-combat Influence: Extensive, +5; Geographical 
+	Area: Unlimited, -0; Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6 / 5; ECV: 5; Mental Def.: 8; Phases: 3, 6, 9, 12
+PD/rPD: 26/11; ED/rED: 20/11
+
+Costs:	Char.:	89	Disad.:	140
+	Powers:	+ 161	Base:	+ 100
+			Exp.:	+ 10
+	Total:	= 250	Total:	= 250
+
+Real name: Doctor Walter Lankowski
+Other known aliases: Box III, Wanda.
+Occupation: Canadian government super agent.
+Current group affiliation: Alpha Flight.
+Past group affiliations: Army of the Goddess.
+Major enemies: Great Beasts, Master of the World.
+First appearance: X-Men #120
+Origin: Alpha Flight #11
+Description: Walter is an attractive and athletic man standing 6'4'' tall
+and weighing 245 lbs. He has blonde hair and blue eyes. In Sasquatch form
+he is an imposing orange fur covered monster standing 10' tall and
+weighing 2000 lbs.
+
+
+Explanation of the conversion: The two sets of characteristics represent
+Walter in human and Sasquatch form. The Armor with the Only In Normal ID
+limitation represent his unstable molecule uniform which disappears when
+he assumes his sasquatch form.
+
+History: Walter Langkowski started life in a well off family living on the
+coast of British Columbia. Having a genious for the biological sciences
+and also being a skilled football player the young Walt had no problem
+getting into an excellent American university. While studying there he met
+the future Hulk, Bruce Banner. After a career as a football player and a
+marriage and divorce to a woman named Veronica, Walter Langkowski was
+recruited by Department H to serve in a research position. He acted as a
+scientific adviser to James Hudson during their first attempt at creating
+a Canadia super team (Alpha Flight Special #1). While carrying out
+experiments up in the North he tried to duplicate the experiment involving
+gamma radiation that created the Hulk. He succeeded beyond his wildest
+dreams being transformed into the being known as Sasquatch. A creature of
+great strength that retains the intelligence of Walt. He could also
+transform between his human form and Sasquatch at will. He was orange
+supposedly due to the interference of cosmic rays from the aurora
+borealis.
+
+Sasquatch being one of the founding members of Alpha Flight has been
+through a lot in his super hero career, conceivably more than anyone else
+on the team as a matter of fact. He confronted the Great Beasts who were
+the ancient enemies of Snowbird's mother and grandfather, the Northern
+gods. It seems that Sasquatch himself was one of these ancient terrors and
+so was the victim of a feral assualt by Snowbird in Sasquatch form
+herself. Now this only killed his physical body. His mind was put inside
+the BOX robot and so he still served a role on the team (Alpha Flight
+#24). With prodding from Aurora however he wanted a physical body again
+and so came up with a device that would find one for him through the
+dimensions. Finding one he thought would be suitable, both strong and
+mindless, he tried to take it over. Unfortunately this was the Hulk and
+not wanting to harm his friend Walter just let his essence dissipate
+(Alpha Flight #28-29).
+
+In theory he should be dead with both his spiritual essence and body
+destroyed but guess what? He wasn't. After the death of Snowbird the
+villain known as Pestilence attacked Alpha at their Headquaters using the
+body of Snowbird in Sasquatch form. While this was happening the shrunken
+body of Smart Alec climbed out of Shaman's medicine pouch only to be
+crushed by the BOX armor. Then without anyone in it the armor started
+fighting Pestilence. This was of course our beloved Walt back from
+oblivion. He then took over the body of Snowbird and took over control.
+Being back in a physical body Walt thought he was all set but it was not
+to be. Transforming back to human form Walt found out he was now Wanda
+(Alpha Flight #45). Being Wanda he could not reclaim his estate from his
+bitter ex-wife Veronica.
+
+The Dreamqueen was able to manipulate him into stealing the Talisman. To
+prevent the Dreamqueen from gaining this powerful mystic tool, the spirit
+of Snowbird returned from the realm of the Eskimo gods and turned
+Langkowski's human form into a duplicate of his original one as well as
+turning his Sasquatch form orange again (Alpha Flight #68).
+
+Walter was among a number of superhumans put under mind
+control by the Goddess during the Infinity Crusade (Infinity Crusade #1).
+MBR> He helped Alpha Flight confront the Wrecking Crew (Alpha Flight
+#118-119). He served with Alpha Flight from that point until the team's
+disbanding.
+
+Walter confronted Deadpool when the mercenary was hired to destroy a gamma
+research facility where Walter was working. While the two knew each other
+previously, and Deadpool apparently knew Aurora as well, they weren't able
+to co-operated until Deadpool caused a near-catastrophic radiation
+explosion. Together, the two were able to stop the explosion and Sasquatch
+let Deadpool go on his way after having helped nurse him back to health.
+
+When the new Alpha Flight formed, it seemed as though Walter had mutated
+into a mindless beast. However, this "Sasquatch" turned out to be a real
+Sasquatch. The real Walter Langkowski, however, while still at his Arctic
+research station, discovered James Hudson, half-frozen. He and Shaman
+worked together to rally the original Alphans to battle the now corrupt
+Department H. This lead them into conflict with the acting Alpha Flight.
+The two teams battled but were able to work together to avert a disaster
+and the original team re-joined Department H and took up the official
+mantle of Alpha Flight again.
+
+Powers: Walter has the ability to assume the form of Taranaq, a mystical
+Great Beast. He calls this form Sasquatch, after the giant snowman of
+Indian mythology. In this form he is very large and strong and covered
+with orange fur. As Sasquatch he can lift 90 tons.
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                        Last Updated - April, 2001
+

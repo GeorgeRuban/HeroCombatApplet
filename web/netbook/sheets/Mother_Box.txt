@@ -1,0 +1,37 @@
+Name: Mother Box -or a poor facsimile
+
+Val	Char	Cost
+20	INT	10
+10	DEX	0
+12	EGO	4
+2	SPD	0
+
+Characteristic Rolls: STR: 9-, DEX: 11-, CON: 9-, INT: 13-, EGO: 11-, PER: 13-
+Run: 6", Swim: 2", Jump: 0", Lift: 25kg
+
+Cost	Powers	END/Roll
+17	Detect (+6 to PER); Time Required: Instant, +2; Range: Touch, +0; 
+        Substance
+10	360-Degree Sensing (Unusual Senses)
+180	Variable Power Pool (90-pt Pool); Control Cost: 45; Change Powers as 0 
+        Phase Action: +1
+0	Variable Power Pool Powers
+11	END Reserve (100 END, 1 REC/turn); Recovery Rate: turn
+
+Cost	Skills, Talents, Perks	Roll
+35	Danger Sense (Against All Attacks, Immediate Vicinity); Works: Against 
+        All Attacks, +10; Range: Immediate Vicinity, +5	16-
+33	VPP Manipulation	28-
+
+100+	Disadvantages
+25	Psych. Lim.: Enigmatic Motivations (Very Common, Total)
+175	Other: Kirby Bonus
+
+OCV: 3; DCV: 3; ECV: 4; Mental Def.: 0; Phases: 6, 12
+PD/rPD: 0/0; ED/rED: 0/0
+
+Costs:	Char.:	14	Disad.:	200
+	Powers:	+ 286	Base:	+ 100
+	Total:	= 300	Total:	= 300
+
+

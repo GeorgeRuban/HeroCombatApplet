@@ -1,0 +1,128 @@
+Name: Spider-Woman II
+
+Val	Char	Cost
+43	STR	33
+18	DEX	24
+21	CON	22
+12	BODY	4
+13	INT	3
+14	EGO	8
+18	PRE	8
+18	COM	4
+14	PD	5
+9	ED	5
+5	SPD	22
+13	REC	0
+42	END	0
+45	STUN	0
+
+Characteristic Rolls: STR: 18-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 9/16", Lift: 9½ ton
+
+Cost	Powers	END/Roll
+5	Elemental Control: Spider powers. (5-pt reserve)
+a-5	Clinging (Clinging STR +0)
+b-49	9d6 Entangle (DEF 9); Range: 450; Entangle Damage: Entangle Takes 
+	Damage, +0; Entangle with 1 BODY: -½; Concentrate: ½ DCV, -¼	9
+c-11	Swinging (+16", NC: 32"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 60	3
+
+7	Superleap (+7", 16", NC: 32"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 26	1
+8	Armor (4 PD/4 ED); OIF: -½
+2	Radio Listen and Transmit: Avengers ID card.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Federal/National Police Powers
+8	+1 level w/All Combat
+3	Persuasion	13-
+2	Professional Skill: Pro tennis player.	11-
+3	Stealth	13-
+
+100+	Disadvantages
+5	DNPC: Family and friends. (Normal, 8-); Skills: Useful, -5
+5	Distinctive Features: Redhead woman in sexy spider outfit.; 
+	Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+20	Hunted: by various foes. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Protective of normals. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+5	Reputation: Spider-femme Avenger. (8-)
+15	Secret Identity: Julia Carpenter
+15	Susceptibility: If her webs are broken. (3d6 STUN/Instant); Condition: 
+	Uncommon, +5
+10	2d6 Unluck
+10	Watched: by the U.S. government. (11-); Capabilities: More Powerful, 
+	15; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited,
+	-0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 18/4; ED/rED: 13/4
+
+Costs:	Char.:	138	Disad.:	120
+	Powers:	+ 112	Base:	+ 100
+			Exp.:	+ 30
+	Total:	= 250	Total:	= 250
+
+Real name: Julia Carpenter
+Other known aliases: None
+Occupation: Former government agent and professional tennis player.
+Current group affiliation: Reserve member of the Avengers.
+Past group affiliations: Secret Wars Heroes, Freedom Force, Force Works,
+Queen's Vengeance.
+Major enemies: Mystique, Seekers
+First appearance: Marvel Super Heroes Secret Wars #6 (in the shadows)
+Origin:
+Description: Julia is a good looking woman standing 5'9'' tall and weighing
+140 lbs. She has reddish blond hair and blue eyes.
+
+History: Julia Carpenter was a normal tennis player, mother,
+and homemaker before a mysterious group known as the Commission decided to
+use her in its super powers experiments. The Commission secretly injected
+her with spider venom in ever increasing dosages, eventually transforming
+her into Spider-Woman II.
+
+Julia was among the people who were transported to Battleworld by the
+Beyonder. She revealed herself to the heroes there as Spider-Woman II and
+joined them. She battled the Absorbing Man, Doctor Doom and the Hulk. She
+was killed and brought back to life by Doom when he was wielding the power
+of the Beyonder (Marvel Super Heroes Secret Wars #6-12).
+
+She became a member of the government super team Freedom Force, who were
+assigned to bring in the Avengers. When Freedom Force tried to take the
+Avengers to the Vault she rebelled and aided the Avengers (Avengers Annual
+#15).
+
+Alongside Iron Man she battled the Seekers, who sought to capture her for a
+reward. She went back to work as a government agent for Valorie Cooper
+(Iron Man #214).
+
+Alongside Spider-Man she battled the Wrecking Crew (Spectacular Spider-Man
+#125-126).
+
+When Julia came to California she happened across the Pacific Overlords,
+and went to the Avengers west coast branch to help look into them. After
+that adventure she joined the west coast branch of the Avengers (Avengers
+West Coast II #75).
+
+When the west coast branch of the Avengers was dissolved she joined Force
+Works until it was dissolved.
+
+Spider-Woman II was among the people invited to the wedding of Rick Jones
+and Marlo Chandler (Incredible Hulk #418).
+
+Julia was among the heroes who were captured by Morgan Le Fay and mind
+controlled into becoming her personal guard, the Queen's Vengeance. Julia
+was eventually freed and helped defeat Morgan (Avengers III #2-3).
+
+Powers: Spider-Woman II possesses superhuman strength enabling her to lift
+(press) 10 tons. She can create a sticky psi-web that can hold things in
+place and if released through her hands and feet allows her to cling to
+walls or swing from a web-line. She has faster then human reflexes.
+
+                    Character created by Marvel Comics.
+        Page setup by Mathew R. Ignash - mathewignash@comcast.net.
+                         Last Updated - July, 2002

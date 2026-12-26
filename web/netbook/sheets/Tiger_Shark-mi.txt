@@ -1,0 +1,197 @@
+Name: Tiger Shark
+
+Val	Char	Cost
+53/58	STR	43
+20	DEX	30
+24	CON	28
+13	BODY	6
+10	INT	0
+14	EGO	8
+8/18	PRE	-2
+6	COM	-2
+13/14	PD	2
+11/12	ED	6
+4	SPD	10
+16	REC	0
+48	END	0
+52	STUN	0
+
+Characteristic Rolls: STR: 20/21-, DEX: 13-, CON: 14-, INT: 11-, EGO: 12-, PER: 17-
+Run: 6/20", Swim: 2/20", Jump: 12", Lift: 38 ton/76 ton
+
+Cost	Powers	END/Roll
+!7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Always On: -½; Reduced END: Zero & Persistent, +1	0
+
+7	Elemental Control: Shark Powers (7-pt reserve)
+a-8	Armor (6 PD/4 ED)
+b-11	Enhanced Perception (all) (+6 to PER)
+c-6	1d6 HKA: Bite (Total 2d6); Range: 0; Versus: PD; No Knockback: -¼	1
+d-7	Life Support
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+(5)	Breathe in Unusual Environment
+
+28	Multipower (28-pt reserve)
+u-3	Running (+14", 20", NC: 40"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 42; Multipower: Fixed Slot	4
+u-2	Swimming (+18", 20", NC: 40"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 54; Multipower: Fixed Slot; Reduced END: Half, +¼	2
+
+7	+10 PRE; Limited Power: Negative uses only.: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Contortionist	13-
+4	Fast Strike (OCV +2, DCV +0, 13½d6)
+16	+2 level w/All Combat
+3	Navigation	11-
+3	Professional Skill: Olympic swimmer	14-
+3	Streetwise	13-
+3	Survival	11-
+
+100+	Disadvantages
+25	Distinctive Features: Grey skin and shark features.; Concealability: 
+	Not Concealable, 15; Reaction: Extreme, +10
+20	Hunted: By Thunderbolts and authorities. (11-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Requires special suit or water to stay healthy. 
+	(Infrequently, Slightly)
+5	Phys. Lim.: Big heavy guy with fin. (Infrequently, Slightly)
+15	Psych. Lim.: Violent (Common, Strong)
+10	Public Identity: Todd Arliss
+10	Reputation: Aquatic super-villain. (8-, Extreme)
+15	Rivalry: with Namor.; Situation: Professional, 5; Position: Superior, 
+	+5; Rival: PC, +5
+10	2d6 Unluck
+10	Vulnerability: Heat and fire attacks. (1½× STUN); Attack: Common, +10
+10	Vulnerability: Heat and fire attacks. (1½× BODY); Attack: Common, +10
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 20/6; ED/rED: 16/4
+
+Costs:	Char.:	129	Disad.:	135
+	Powers:	+ 121	Base:	+ 100
+			Exp.:	+ 15
+	Total:	= 250	Total:	= 250
+
+
+Real name: Todd Arliss
+Other known aliases: None
+Occupation: Professional criminal, former Olympic swimmer.
+Current group affiliation: None
+Past group affiliations: Masters of Evil VI, IV and III.
+Major enemies: Sub-Mariner, Stingray, Avengers, Thunderbolts.
+First appearance: Sub-Mariner #5
+Origin: Sub-Mariner #5
+Description: Todd is a humanoid shark with grey skin, no hair, pointed
+teeth and a long fin on his back that rises over his head. He is 6'1''
+tall not counting the fin.
+
+Explanation of the conversion: Having Enhanced Senses in a Power Framework
+requires special permission from the Game Master.
+
+History: Todd Arliss was a champion Olympic swimmer. Following the
+Olympics, he planned to become a professional swimmer, having earned an
+estimated half million dollars in advances for public exhibitions. Before
+his professional career could get underway, however, he severely injured
+his back and legs while rescuing a man who had fallen overboard from a
+private craft. Although able to walk, he was told that he would never be
+able to swim again. Arliss spent a large part of the advance money he had
+received seeking medical help. He eventually discovered Dr. Lemuel Dorcas,
+a criminally motivated marine biologist who promised Arliss that he would
+be able to make him swim again. Under protests from his sister Diane,
+Arliss accompanied Dorcas to an undersea laboratory located off the North
+Atlantic coast.
+
+Dorcas subjected Arliss to a great variety of experimental procedures,
+involving high-frequency radiation therapy that restored the damaged nerve
+tissue and ligaments. Dorcas placed Arliss within the "morphotron," an
+experimental device capable of imprinting upon a human being the genetic
+pattern of another creature, in this case a tiger shark. Dorcas had
+constructed a robot to search out and capture sharks for experimentation,
+and coincidentally it captured Prince Namor, the Sub-Mariner. Namor and
+several sharks were used to provide a compound genetic pattern of great
+superhuman potential. Arliss was transformed into a superhumanly powerful
+amphibious creature. Dorcas provided Arliss with a specially prepared suit
+and mask, and dubbed him Tiger Shark.
+
+Although Dorcas wished to use Tiger Shark to further his own criminal
+ambitions, Tiger Shark had other ideas. After physically besting the
+Sub-Mariner, still weak from the morphotron transfer, the Shark left
+Dorcas's lab for the open sea. Happening upon the Sub-Mariner's betrothed,
+the Lady Dorma, the Shark accompanied her to Atlantis, where he held the
+throne until Namor arrived and recaptured it.
+
+Tiger Shark escaped and swam to the Sargasso Sea where he encountered the
+Peoples of the Mist, a band of sailors and seamen from various cultures
+and time periods who were immortal prisoners of the area. Tiger Shark
+offered to lead them out of the area if they would serve him once they
+were free. The Sub-Mariner, however, entered the mist-locked area and
+opposed the Shark once more. Tiger Shark escaped in the wake of the
+explosion of an experimental Nazi torpedo. Not long after, Tiger Shark
+again crossed paths with the Lady Dorma, who agreed to marry him if he
+would help save Atlantis from Orka, another of Dr. Dorcas's creations, and
+the Atlantean traitor Krang. The Shark fought valiantly against Orka and
+his battalion of killer whales. Locked in battle, both Tiger Shark and
+Orka were sucked under when a huge crevice opened in the ocean floor.
+
+Eventually escaping, Tiger Shark discovered that his amphibious powers were
+diminishing. Unable to locate Dr. Dorcas, he allied himself with the
+Lemurian empress Llyra and the scientist Lymondo. Llyra wished vengeance
+upon Namor for thwarting her ascent to the Atlantean throne. Tiger Shark
+wanted to use Lymondo's replica of the morphotron to siphon more of
+Namor's power into himself. The three learned of and kidnapped the
+Sub-Mariner's human father, Leonard MacKenzie. Subdued by treachery, Namor
+was placed into the morphotron and used to restore the Shark's prowess. In
+an ensuing struggle, Tiger Shark threw a lead pipe at Namor's father,
+killing him.
+
+Tiger Shark fled and hid out until he learned that Namor had experienced
+amnesia concerning the incident. Tiger Shark came out of hiding and was
+reunited with Dr. Dorcas. After Dorcas was eventually killed by a war
+machine of his own design, the Sub-Mariner found Tiger Shark and turned
+him over to the local authorities.
+
+Todd once kidnapped Namorita but she was rescued by Ms. Marvel (Ms. Marvel
+#16).
+
+Tiger Shark inevitably escaped and made his way to Atlantis
+for another try at Namor. Again he failed, but this time he was rescued by
+the criminal Egghead who wished the Shark to be a member of his Masters of
+Evil to assist Egghead in his plan to totally destroy Henry Pym. Pym
+managed to turn the tables on all of the Masters, however, and they were
+taken into police custody. Some time later, Tiger Shark was freed from
+prison again, this time by Baron Zemo, who wished the Shark to join his
+own Masters of Evil coalition. Tiger Shark helped the Masters occupy
+Avengers mansion headquarters, but left the group before the Masters'
+final showdown with the Avengers. Tiger Shark was last seen in San
+Francisco, allied with Whirlwind, another Master of Evil at large, where
+he battled Tigra and Hellcat and remanded to police custody.
+
+Tiger Shark continued various criminal activities, and on one such
+endeavor, fought the hero Wolverine, who savagely defeated the villain,
+leaving him to die by being eaten alive by sharks. Barely escaping with
+his life, Arliss wandered the seas for a while but eventually settled in a
+community of other underwater nomads. In this capacity, Tiger Shark acted
+again as a rival to the Sub-Mariner, and even acted as a partner with him
+on occasion.
+
+Somehow, at some point Tiger Shark mutated into a more
+monstrous form of a hybrid shark-man, and appeared to have limited ability
+for speech and inhibition. In this form he was invited to join the latest
+incarnation of the Masters of Evil VI, led by the current Crimson Cowl
+III. Tiger Shark continued to be a part of nearly all major activities by
+the new Masters, running into conflict with the hero team Thunderbolts,
+who eventually managed to bring the Masters to justice.
+
+Powers: Tiger Shark is an amphibian humanoid that combines traits of a
+human, and atlantean and a tiger shark. He is superhumanly strong, able to
+lift 80 tons. He is incredibly durable, can swim at 60 miles per hour,
+breathe under water and has a nasty bite.
+
+                    Character created by Marvel Comics.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                       Last Updated - February, 2002

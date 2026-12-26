@@ -1,0 +1,145 @@
+Name: White Queen
+
+Val	Char	Cost
+11	STR	1
+20	DEX	30
+24	CON	28
+14	BODY	8
+20	INT	10
+40	EGO	60
+23	PRE	13
+20	COM	5
+9	PD	7
+15	ED	10
+4	SPD	10
+7	REC	0
+48	END	0
+32	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 13-, CON: 14-, INT: 13-, EGO: 17-, PER: 15-
+Run: 6/11", Swim: 2", Jump: 2", Lift: 115kg
+
+Cost	Powers	END/Roll
+37	Elemental Control: Mental Powers (37-pt reserve)
+a-113	12d6 Ego Attack; Reduced END: Half, +¼	6
+b-83	12d6 Mind Control; Communication: Telepathic, +¼; Reduced END: Half, 
+        +¼; Invisible: One Sense Group, +½	5
+c-45	12d6 Mind Scan; Attack Roll Bonus: 12, 24; Number of Minds: 
+        99,999,997,952; Concentrate: Throughout & ½ DCV, -½; Reduced END: 
+        Half, +¼	4
+d-38	12d6 Mental Illusions; Reduced END: Half, +¼	3
+e-79	12d6 Suppress; Range: 0; Affect: All Powers of Special Effect, +2; No 
+        Range: -½; Concentrate: Throughout & ½ DCV, -½; Reduced END: Half, +¼	9
+f-38	12d6 Telepathy; Reduced END: Half, +¼	3
+6	Enhanced Perception (all) (+2 to PER)
+25	Mental Defense (33 pts); Add to Total
+10	Running (+5", 11", NC: 22"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 15	2
+8	Armor (4 PD/4 ED); OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Bribery	14-
+3	Bureaucratics	14-
+3	Computer Programming	13-
+3	Conversation	14-
+3	Electronics	11-
+3	High Society	14-
+3	Inventor	13-
+4	Martial Disarm (OCV -1, DCV +1
+4	Martial Strike (OCV +0, DCV +2, 4d6)
+3	Martial Throw (OCV +0, DCV +1, 2d6+v/5)
+10	Money (Wealthy)
+3	Oratory	14-
+3	Persuasion	14-
+3	Seduction	14-
+2	Small Arms
+
+100+	Disadvantages
+5	Distinctive Features: Hot looking blonde.; Concealability: Easily, 5; 
+        Reaction: Noticed and Recognizable, +0
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+        Always noticed & major reaction, +5
+25	Hunted: By mutant haters and various enemies. (11-); Capabilities: More 
+        Powerful, 15; Non-combat Influence: Extensive, +5; Geographical Area: 
+        Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Manipulative (Common, Strong)
+15	Psych. Lim.: Over protective of Gen X kids. (Common, Strong)
+10	Reputation: Former villian. (11-)
+5	Rivalry: Banshee; Situation: Professional, 5; Position: Equal, +0; 
+        Rival: NPC, +0
+15	Secret Identity: Emma Frost
+15	Watched: Professor X (14-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7; ECV: 13; Mental Def.: 33; Phases: 3, 6, 9, 12
+PD/rPD: 13/4; ED/rED: 19/4
+
+Costs:	Char.:	182	Disad.:	115
+	Powers:	+ 535	Base:	+ 100
+			Exp.:	+ 487
+	Total:	= 717	Total:	= 702
+
+''I am the White Queen. I am the headmaster of of the Massachusetts
+Academy. The Hellions are my exceptionally gifted students. As for what I
+want... well, a telepath need never ask.'' - After attacking Night
+Thrasher in New Warriors #10, April 1991
+
+Real name:  Emma Frost
+Other known aliases:  None
+Occupation:  Super hero and teacher, former criminal.
+Current group affiliation:  Generation X.
+Past group affiliations:  Hellions, Hellfire Club Inner
+ Circle.
+Major enemies: 
+First appearance:  X-Men #129  
+Description:  Emma is an attractive woman with blonde
+ hair and blue eyes who stands 5'10'' and weighs 125
+ lbs.  Although as White Queen of the Hellfire Club
+ she wore scanty white corsets and furs, in recent 
+ times she has prefered to dress in something a little
+ (and only a little) more respectable.  
+
+Explanation of the conversion: The characteristics for the White Queen were
+arrived at by taking her latest stats in the MSH RPG and MU and using the
+Champions Plus rules from Adventurers Club magazine to convert them. Emma
+is not a very balanced character, she is among the top mentalists in the
+Marvel Universe, but physically she is only a slightly above average
+person. She has numerous mental powers, including an unusual ability to
+surpress mental powers of others who she is in contact with.
+
+History: Emma Frost is a first class telepath who didn't
+worry much about using her powers to make a great business career. She
+built a financial empire even bigger than the one she had inherited. Her
+greed took her to the Hellfire Club, where she became the White Queen of
+the Inner Circle, using her Massachussetts Academy to instruct young
+mutants in order for them to join The Hellions, a super-powered group
+under the Hellfire Club control. The first time she met the X-Men was when
+Kitty Pryde was chosen to enter Professor Xavier's school. Emma also had
+an interest in her, and decided to touch her parents' minds to make them
+see her as the perfect choice for Kitty. Fortunately, Charles Xavier
+arrived in time and changed their minds again, so Emma couldn't take her.
+
+Emma also took a hand in trying to recruit Firestar into the Hellions, but
+Firestar escaped. This lead to a confrontation with the New Warriors over
+who would get her.
+
+Emma was headmistress of the Hellions, a group of super powered mutant
+teens until most of them were killed. She now leads another team called
+Generation X alongside former the X-Man Banshee. Of more interesting note
+is the fact that over her criminal career she has had her mind swapped on
+seperate occasions with Storm, Marvel Girl and Iceman of the X-Men.
+
+Note: In the 1996 Generation X movie the part of the White
+Queen was played by Finola Hughes.
+
+Note: In the alternate time line depicted in New Warriors #11 to #13 Emma
+was a member of the mutant underground lead by Magneto and was his
+consort.
+
+
+---------------------------------------------------------------------------
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                         Last Updated - August, 2000

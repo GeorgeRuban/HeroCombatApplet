@@ -1,0 +1,134 @@
+Name: Groosalugg
+
+Val	Char	Cost
+20	STR	10
+20	DEX	30
+20	CON	20
+20	BODY	20
+10	INT	0
+20	EGO	20
+20	PRE	10
+20	COM	5
+8	PD	4
+8	ED	4
+4	SPD	10
+10	REC	4
+40	END	0
+40	STUN	0
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 11-, EGO: 13-, PER: 11-
+Run: 6/10", Swim: 2", Jump: 4", Lift: 400kg
+
+Cost	Powers	END/Roll
+!3	Damage Resistance (3 PD/3 ED)
+5	Lack of Weakness (-5 to Roll)
+6	Regeneration (1 BODY/hour); Regenerate: Standard, +0
+8	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 12	2
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Animal Handler	11-
+3	Breakfall	13-
+3	Climbing	13-
+10	Head of State
+1	High Society	8-
+16	+2 level w/All Combat
+4	Martial Block (OCV +2, DCV +2)
+4	Martial Disarm (OCV -1, DCV +1)
+5	Offensive Strike (OCV -2, DCV +1, 8d6)
+3	Survival	11-
+7	Tracking	13-
+4	Weapon Familiarities
+(2)	Common Melee Weapons
+(2)	Common Missile Weapons
+25	Follower: Imperial Guardsmen (4, 75 pts, 0 Disad.); Number: 4, +10
+
+100+	Disadvantages
+10	DNPC: His subjects. (Normal, 8-); Skills: Normal, +0
+5	Distinctive Features: Muscular human male with deep blue eyes.; 
+	Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+5	Berserk: If someone he cares for is threatened. (11-, 14-, Enraged Only)
+	Circumstances: Uncommon, +5
+20	Hunted: Various demons and monsters. (11-); Capabilities: As Powerful, 
+	10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+15	Psych. Lim.: Gullible (Common, Strong)
+20	Psych. Lim.: Honorable (Common, Total)
+15	Psych. Lim.: In love with Cordelia. (Uncommon, Total)
+10	Public Identity: Groosalugg
+20	Reputation: The brave and undefeated one. (14-, Extreme)
+10	Watched: Nobility of Pylea. (14-); Capabilities: Less Powerful, 5; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7; ECV: 7; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 8/3; ED/rED: 8/3
+
+Costs:	Char.:	137	Disad.:	150
+	Powers:	+ 113	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Unknown
+Other known aliases: Groo
+Occupation: Monarch of Pylea, former hero and adventurer.
+Current group affiliation: Ally to Angel Investigations.
+Past group affiliations: Minion of Covenant of Trombli.
+Major enemies: Formerly Angel
+First appearance: Through The Looking Glass 2.21
+Origin: Through The Looking Glass 2.21
+Description: The Groosalugg appears to be an attractive and muscular human
+male with unnaturally blue eyes. He has long brown hair.
+
+Explanation of the conversion: I wrote the Groosalugg as he probably exists
+today. Monarch of Pylea. I granted him four Followers, members of the
+Imperial Guard, who are loyal to him.
+
+History: The man known today as the Groosalugg was born in the dimension of
+Pylea to a demon mother. He was not like the other demon spawn of his
+world. His heart beat in his chest not his rump, and his skin had an odd
+tone to it. As he matured these defects became more apparent. The Covenant
+Trombli soon determined there could be no mistake. There was human blood
+in his veins. Among his people to be part human was to be less than whole.
+There was nothing he could do to prove his worth. He was even incapable
+even of performing husbandly duties with any of the females of his tribe,
+being anatomically equipped to mate only with a human. He was cast from
+his village. Cut off from his life givers. He sought to end his suffering.
+He entered every contest of skill and daring that he could in an attempt
+to snuff out his life, but even at that he failed. He won every match,
+vanquished every flame beast, defeated every drokken. It seemed nothing
+could stop him. The Covenant had no choice but to bestow upon him the name
+Groosalugg, meaning the brave and undefeated.
+
+The Groosalugg was the champion of the Covenant, and they sent
+him on many deadly missions. When he was vanquishing the Mogfan beast that
+bedevils the scum pits of Ur word was sent to him that the Cursed One, a
+princess who the Groosalugg was prophecised to marry, had been found. He
+returned to the castle to meet the Cursed One, Cordelia Chase. Cordelia
+was a visitor from a world called Earth, who was accidentially sucked into
+a portal and stranded on Pylea. Cordelia has cursed by the gift of visions
+by the Powers That Be. According to he Covenant, the Groosalugg was
+supposed to comm-shuk (mate) with the Cursed One, and relieve her of the
+burden of her curse. They planned on killing Cordelia and using the
+Groosalugg and his visions for their own evil ends (Through The Looking
+Glass 2.21).
+
+This plan was overturned when thr Groosalugg fell in love with
+Cordelia. The two, aided by Cordelia's friends Angel, Wesley Wyndam-Price,
+Charles Gunn, Krevlornswath of the Deathwok clan, and a group of escaped
+slaves attacked the castle. During the fight the Covenant priest Silas
+tricked the Groosalugg into fighting Angel in single combat. As Angel
+nearly defeated the Groosalugg, Cordelia stopped them from fighting.
+Cordelia left Pylea with the Covenant overturned, freed all the human
+slaves in the land, and with the Groosalugg the monarch of Pylea (There's
+No Place Like Pltrz Glrb 2.22).
+
+Trivia: The part of Groosalugg is played by actor Mark Lutz.
+
+Powers: The Groosalugg is essentially human, but his demon blood and
+intense training makes him one of the most powerful and skilled human
+fighters ever. He heals quickly, and his slightly more resistant to harm
+then a normal human could be.
+
+ Conversion by Mathew R. Ignash - November, 2001 (mathewignash@yahoo.com)

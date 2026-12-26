@@ -1,0 +1,49 @@
+Name: Captain Britain (Brian Braddock
+
+Val	Char	Cost
+0/90	STR	-10
+26	DEX	48
+43	CON	66
+15	BODY	10
+13	INT	3
+14	EGO	8
+23	PRE	13
+18	COM	4
+40	PD	22
+40	ED	31
+5	SPD	14
+27	REC	0
+86	END	0
+82	STUN	0
+
+Characteristic Rolls: STR: 9/27-, DEX: 14-, CON: 18-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 18", Lift: 25kg/6400 ton
+
+Cost	Powers	END/Roll
+112	+90 STR; Reduced END: Half, +¼	4
+20	Damage Resistance (20 PD/20 ED)
+97	25" Flight (NC: 400"); Non-Combat Multiplier: ×16, +15; Non-Combat 
+        (MPH): 744; Reduced END: Zero, +½	0
+
+Cost	Skills, Talents, Perks	Roll
+1	Small Ground Vehicles
+2	Science: Physics	11-
+15	+3 level w/Hand to Hand
+
+OCV: 9; DCV: 9; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 40/20; ED/rED: 40/20
+
+Costs:	Char.:	209	Disad.:	0
+	Powers:	+ 247	Base:	+ 100
+	Total:	= 456	Total:	= 100
+
+
+Notes
+Note:  I bailed out of Excaliber around the time he became 'Brittanic'.
+I don't know what has happened to the character since then, and I'm not
+sure I want to.  I sure miss Alan Davis.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

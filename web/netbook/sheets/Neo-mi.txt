@@ -1,0 +1,118 @@
+                             Neo for Champions
+
+''I know you're out there. I can feel you now. I know that you're afraid...
+afraid of us. You're afraid of change. I don't know the future. I didn't
+come here to tell you how this is going to end. I came here to tell how
+it's going to begin. I'm going to hang up this phone, and then show these
+people what you don't want them to see. I'm going to show them a world
+without you. A world without rules or controls, borders or boundaries. A
+world where anything is possible. Where we go from there is a choice I
+leave to you.'' - Neo
+
+Real name: Thomas A. Anderson
+Other known aliases: The One.
+Occupation: Revolutionary, former computer programmer.
+Current group affiliation:
+Past group affiliations:
+Major enemies: Mutant hunters and agents.
+First appearance: The Matrix
+Origin: The Matrix
+Description: Neo is a good looking man in his late 20's with short dark
+hair. He likes to wear dark long coats and dark sun glasses.
+
+Characteristics
+
+30     STR     20
+29     DEX     57
+20     CON     20
+10     BODY     0
+18     INT      8
+13     EGO      6
+13     PRE      3
+14     COM      2
+12     PD       6
+10     ED       6
+ 5     SPD     11
+10     REC      0  
+40     END      0
+35     STUN     0
+Characteristics Cost: 139
+
+Powers, Skills and Equipment
+
+ 4     4/4 Damage Resistance     
+20     MP (20)     
+ 2u    11" Superleap,x16 Non-Combat                                 4
+ 1u    2D6 Transform,"Change the shape of small objects.",minor,     
+        Concentrate(-1/2),0 DCV                                     2
+ 1u    X-D Move,Dimension: The real.,Only at predefined portals.     
+        (-3/4)                                                      2
+11     VPP (9),only change in given circ,restricted type of powers,     
+        "Can create any skill needed by making a cell phone call."     
+ 3     Acrobatics 15-     
+ 3     Breakfall 15-     
+ 3     Computer Programming 13-     
+52     Martial Arts - ALL!     
+ 3     PS: Computer Programmer 13-,(INT based)     
+ 8     WF,Common Melee,Common Missile,Small Arms,Heavy Weapons     
+Powers Cost: 111
+
+Disadvantages
+
+Base Points: 100
+10     Distinctive,"Mutant",easily concealable,major
+10     Enraged,"When his friends are endangered.",uncommon,occur
+        14-,recover 11-
+15     Hunted,"by various mutant haters.",as powerful,non-combat
+        influence,harsh,appear 8-
+20     Hunted,"by agents.",more powerful,non-combat influence,
+        harsh,appear 8-
+10     Physical Lim,"Has to travel to the "real world" regularly.",
+        infrequently,greatly
+15     Psych Lim,"Heroic",common,strong
+15     Psych Lim,"Tries to convert people to his cause.",common,
+        strong
+20     Psych Lim,"Insists the world is a computer simulation.",
+        common,total
+15     Rep,"Insane super mutant revolutionary.",occur 11-,extreme
+        reputation
+10     Unluck,2D6
+10     Watched,"by Morphous and the Oracle.",more powerful,
+        non-combat influence,mild,appear 11-
+Disadvantages Total: 150
+
+Experience Spent: 0
+Total Points: 250
+
+Explanation of the conversion: The Variable Power Pool is changed when he
+picks up his cell phone and asks for a skill. The Extradimensional
+Movement can only be activated by answering a phone at a few selected land
+lines. It should be noted that using a Power Framework to create special
+powers requires permission from the game master.
+
+History: Thomas A. Anderson was a computer programmer with a respectable
+company, but he had a side life as a computer hacker called Neo. He fell
+in with a bad crowd of high tech outlaws, who somehow learned he was
+untapped mutant of vast power. The gave him a drug which they thought
+would bring out his powers, as well as put him under their control. Sadly
+the drug drove Neo insane. He now suffers from paranoid delusions that
+this world isn't real, but a computer simulation called the Matrix. His
+powers even create psionic entities called agents who hunt him because he
+knows the "truth", which only reinforces his belief about the nature of
+the world. Neo is basically a good and powerful mutant that happens to be
+totally mad. He continues his crusade to wake people up to the truth while
+being hunted by the agents of his own creation.
+
+Powers: Neo is a mutant with vast powers to psionically alter reality, but
+they are limited by his insanity. He can scan minds of the people of the
+world to pick up any skill he needs, but he needs the psychological crutch
+of his cell phone to change the skill. He can travel from this world to a
+pocket dimension he refers to as the "real world", but only at a number of
+predefined "portals" placed at old land line telephones. He can alter
+small objects by simply concentrating on how he wants them to look. He is
+faster and stronger then a normal human, and has vast combat skills. He
+can make incredible leaps. He carries an automatic pistol.
+
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                       Last Updated - November, 2001
+

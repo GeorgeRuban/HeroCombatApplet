@@ -1,0 +1,113 @@
+Name: Zx-Tole
+
+Val	Char	Cost
+18/44	STR	8
+20	DEX	30
+19	CON	18
+12/13	BODY	4
+13	INT	3
+13	EGO	6
+18	PRE	8
+10	COM	0
+10	PD	2
+8	ED	4
+4	SPD	10
+12	REC	0
+38	END	0
+42/43	STUN	0
+
+Characteristic Rolls: STR: 13/18-, DEX: 13-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6/19", Swim: 2", Jump: 9", Lift: 303kg/11 ton
+
+Cost	Powers	END/Roll
+11	Elemental Control: Fire beetle powers (14-pt reserve); Only in Hero 
+	ID: -¼
+ a-11	Armor (10 PD/9 ED); Only in Hero ID: -¼
+ b-40	Package; Only in Hero ID: -¼
+	(43)	13d6 Energy Blast; Range: 325; Versus: ED; Concentrate: ½ DCV, 
+	-¼; Only in Hero ID: -¼	6
+	(6)	2d6 Energy Blast; Range: 50; Versus: ED; Concentrate: ½ DCV, -¼; 
+	Limited Power: Only if he taps a large power source.: -¼; Only in Hero 
+	ID: -¼	1
+ c-13	20" Flight (NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	60; Limited Power: Winged flight.: -¼; Extra Time: full phase, -½; Only 
+	in Hero ID: -¼	4
+
+7	Growth-1 (×2 mass, ×1.2 height); Mass: 0 kg/0.00 lbs; Height: 0 cm/0"; 
+	Extra STR: 5; Knockback Reduction: -1; Extra BODY: 1; Extra STUN: 1; DCV 
+	Penalty: -1; PER Penalty: +1; Add to Characteristics: Yes; Linked (to 
+	Shapeshift): -½; Reduced END: Zero & Persistent, +1	0
+21	Running (+13", 19", NC: 38"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 39; Only in Hero ID: -¼	4
+11	Shape Shift (Single Form); Concentrate: ½ DCV, -¼; Extra Time: full 
+	phase, -½; Reduced END: Zero & Persistent, +1	0
+17	+21 STR; Only in Hero ID: -¼	2
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Breakfall	13-
+3	Knowledge Skill: Chronos and Zoaforms.	12-
+8	+4 level w/energy blast.
+3	Stealth	13-
+3	Streetwise	13-
+3	Tactics	12-
+
+100+	Disadvantages
+15	Distinctive Features: Horrifying monster in combat form.; 
+	Concealability: Easily, 5; Reaction: Extreme, +10
+15	Hunted: by anti-Chronos forces. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+15	Psych. Lim.: Vengeful (Common, Strong)
+15	Psych. Lim.: Overconfident (Common, Strong)
+15	Psych. Lim.: Enjoys his powers. (Common, Strong)
+20	Psych. Lim.: Loyal to Chronos. (Common, Total)
+5	Rivalry: with the Lost Unit and other Hyperzoanoids.; Situation: 
+	Professional, 5; Position: Equal, +0; Rival: NPC, +0
+15	Secret Identity: Corperate bodyguard.
+20	Vulnerability: All mental powers. (2× Effect); Attack: Common, +10
+15	Watched: by the Zoalords. (14-); Capabilities: More Powerful, 15; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Harsh, 0
+
+OCV: 7; DCV: 7 / 6; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 20/10; ED/rED: 17/9
+
+Costs:	Char.:	93	Disad.:	150
+	Powers:	+ 157	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Unrevealed
+Other known aliases: None
+Occupation: Bodyguard
+Current group affiliation: Hyperzoanoid Team 5
+Past group affiliations: None
+Major enemies: Guyver I, Guyver III
+First appearance:
+Origin:
+Description: In combat form Zx-Tole appears to be a large humanoid insect
+with large horns. He stands 10' tall (much of which is horn) and weighs
+573 lbs.
+
+Explanation of the conversion: The two sets of Characteristics represent
+him in human and combat form. The Limitation on Extra Time on his Flight
+represent him unfolding his large wings. He only gets a -1/4 Limitation on
+his enhanced Energy Blast because he usually can tap in nearby city power
+source or his ally Elegen.
+
+History: The Zx-Tole class hyperzoanoid was designed by Doctor Hamilcal
+Valkus himself, as part of the Hyperzoanoid Team 5. Zx-Tole, a beetle
+based design, was the most powerful of the team five members and also
+served as team leader.
+
+Powers: Like most zoanoids Zx-Tole can change from a human form into that
+of a powerful monster. In his combat form Zx-Tole is able to lift about 11
+tons. He can run at about 60 mph. In combat form Zx-Tole has access to 13
+bio-lasers and has folded wings. His hardened armor is one of the most
+resistant to damage of any zoanoid. When he draws on an external
+electrical source such as a large power grid or fellow hyperzoanoid
+Elegen, he can fire an enhanced beam.
+
+                   Character created by Yoshiki Takaya.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - October, 2001

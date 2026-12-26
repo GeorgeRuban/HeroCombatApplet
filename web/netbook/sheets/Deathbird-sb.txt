@@ -1,0 +1,65 @@
+Name:  Deathbird
+
+Val	Char	Cost
+40	STR 	30 
+29	DEX 	57 
+28	CON 	36 
+10	BODY	 0 
+23 	INT 	13 
+18 	EGO 	16 
+23 	PRE 	13 
+20 	COM	 5 
+25 	PD 	17 
+25 	ED 	19 
+ 7 	SPD 	31 
+14 	REC	 0 
+56 	END	 0 
+44 	STUN	 0 
+ 
+Characteristic Rolls: STR: 17-, DEX: 15-, CON: 15-, INT: 14-, EGO: 13-, PER: 14-
+Run: 6", Swim: 2", Jump: 8", Lift: 6400kg
+
+Cost	Powers	END/Roll
+56 	28" Flight, 1/2 End, No non-combat (-1/4) 
+30 	2d6 HKA, 1/2 End, Reduced Pen [1], 4d6 w/Str 
+10 	1/2 End Str [2] 
+ 5 	9pts Mental Def 
+
+33 	Multipower: 75 active, OIF, 8ch, No KB "Wrist Javelins" 
+ 3-u 	5d6 RKA vs PD "Javelins" 
+ 3-u 	15d6 Energy Blast "Electric Javelins" 
+
+Cost	Skills, Talents, Perks	Roll
+ 4 	English (Shi'ar native) 
+ 6 	Combat Pilot 15- 
+ 3	Breakfall 15- 
+ 2 	Transport Famil: Spacecraft 
+ 3 	Bureacratics 14- 
+ 3	Persuation 14- 
+ 3	Oratory 14- 
+
+ 5 	Jab +1 / +3 Strike 10d6 
+ 4 	Punch +0 / +2 Strike +2d6 = 12d6 
+ 5 	Kick -2 / +1 Strike +4d6 = 14d6 
+ 4 	Block +2 / +2 Block, Abort 
+ 4 	Dodge - / +5 Abort 
+ 8 	2 Martial Damage Classes 
+30 	3 Overall levels 
+16 	2 Combat levels 
+
+OCV: 10; DCV: 10; ECV: 6; Mental Def.: 9; Phases: 2, 4, 6, 7, 9, 11, 12
+PD/rPD: 25/0; ED/rED: 25/0
+
+Costs:	Char.:	  237	Disad.:	
+	Powers:	+ 237  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 474  	Total:	= 
+
+Background: 
+Who would have guessed that this Ms Marvel villain would turn out to be an 
+heir to an awesome intergalactic empire? Not me, that's for sure. 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1998 by Sam Bell(sam@shonen.Eng.Sun.COM). Permission 
+granted to duplicate and transmit, as long as this note is not removed.
+

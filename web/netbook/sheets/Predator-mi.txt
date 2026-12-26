@@ -1,0 +1,110 @@
+Name: The Predator
+
+Val	Char	Cost
+   23	STR	 8
+   14	DEX	12
+   21	CON	22
+   20	BODY	20
+   13	INT	 3
+   14	EGO	 8
+13/23	PRE	 3
+    2	COM	-4
+    9	PD	 4
+    9	ED	 4
+    4	SPD	 16
+ 2/ 8	REC	-12
+   42	END	  0
+   40	STUN	  0
+
+Characteristic Rolls: STR: 14-, DEX: 12-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 8", Swim: 2", Jump: 7", Lift: 606½kg
+
+Powers, Skills and Equipment
+ 4	4/4 Damage Resistance	
+ 7	1 LVLS Density Increase (stats already included),Always On	
+	   (-1/2),0 END Persistent(+1)						    0
+ 5	IR Vision	
+ 7	23 PRE,Only for negative uses.(-1/2)	
+ 4	8" Running										  2
+ 2	7" Superleap										3
+30	Invisibility,Sight Group,IIF(-1/4),Does not work when wet.	
+	   (-1/4),0 END(+1/2)								   0
+ 5	3 Levels: Laser targeter for the blaster.,IIF(-1/4)	
+64	MP (112),"Suit weapons",OIF(-1/2),Concentrate(-1/4)	
+ 2-u	6D6 Entangle,"Capture net.",1 Charges(-2)	 0
+ 2-u	2D6 HKA,"Claws",vs physical defense	3
+ 5-u	5D6 RKA,"Blaster",No Knockback(-1/4),33-64 Charges(+1/2)	 0
+ 2-u	4D6 RKA,"Spear",vs physical defense,1 Charges(-1 1/4),	
+	   recoverable,Accessable focus.(-1/2),Gestures(-1/4)	 0
+ 2-u	5D6 RKA,"Bomb",No Range(-1/2),1 Charges(-1 1/4),continuing,	
+	   duration: 1 turn,Extra Time(-1),time: 1 turn,Gestures(-1/4),	
+	   Explosion(+1/2)									 0
+ 3	UV Vision,"Helmet sensors.",OIF(-1/2)	
+ 8	8 REC,"Breathing equipment.",OIF(-1/2)    
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Breakfall 12-	
+ 3	Climbing 12-	
+ 3	Shadowing 11-	
+ 5	Tracking 13-	
+
+100+	Disadvantages
+25	Distinctive,"Ugly MF.",not concealable,extreme
+15	Hunted,"U.S. government.",as powerful,non-combat influence,
+	   harsh,appear 8-
+ 5	Physical Lim,"Can only eat raw meat.",infrequently,slightly
+ 5	Physical Lim,"Can't see the visible spectrum.",infrequently,
+	   slightly
+10	Physical Lim,"Limited understanding of Earth.",frequently,
+	   slightly
+25	Psych Lim,"Must hunt.",very common,total
+15	Psych Lim,"Overconfident",common,strong
+10	Psych Lim,"Vengeful",uncommon,strong
+20	Rep,"Bad-ass MF!",occur 14-,extreme reputation
+ 5	Rivalry,"with other hunters.",professional
+10	Unluck,2D6
+ 5	Watched,"By fellow hunters.",more powerful,mild,appear 8-
+
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 9/4; ED/rED: 9/4  
+
+Costs:	Char.:	84   	Disad.:	150
+	Powers:	+ 166  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 250  	Total:	= 250
+
+Real name: Unrevealed
+Other known aliases: One ugly MF.
+Occupation: Hunter.
+Current group affiliation: Ally to other hunters.
+Past group affiliations: None known
+Major enemies: Action heroes.
+First appearance:
+Origin:
+Description: The hunter known simply as the Predator is a tall muscular
+alien with an inhuman face.
+
+Explanation of the conversion: This 250 point version of the Predator is
+based on a mix of the films and comic books. He lacks the hand held razor
+disk because points were tight. I did work out a low cost version of the
+suicude bomb. Although it does a mere 5D6 RKA, same as the blaster, it is
+a continuing explosion that should kill just about any nearby life form
+that isn't heavily armored. The majority of his REC being in a focus was
+based on the fact that he used a breathing device in both movies. I
+reasoned that this device gives him a supply of his native air, allowing
+him to recover normally. Without it he recovers from exhertion much more
+slowly. The concentration on his multipower is there because he needs to
+mentally command his weapons to activate.
+
+History: This creature is a mystery to most cultures. He
+travels space looking for better prey. He prefers hot climates with
+battles going on before he arrives. He then takes to hunting down the most
+worthy prey one at a time, saving their skulls as tropheys.
+
+Powers: The alien known as the Predator can see in the infrared portion of
+the spectrum, but not in the visible light portion. He is more physically
+fit then a normal human ever could be and he has access to a number of
+advanced weapons and equipment. Among these are a shoulder mounted
+blaster, retractable claws, a spear, and a capture net.
+

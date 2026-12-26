@@ -1,0 +1,86 @@
+Name: Adam Destine
+
+Val	Char	Cost
+18	STR	8
+16	DEX	18
+16	CON	12
+15	BODY	10
+11	INT	1
+23	EGO	26
+35	PRE	25
+18	COM	4
+90	PD	86
+90	ED	87
+3	SPD	4
+7	REC	0
+32	END	0
+32	STUN	0
+
+Characteristic Rolls: STR: 13-, DEX: 12-, CON: 12-, INT: 11-, EGO: 14-, PER: 11-
+Run: 6", Swim: 2", Jump: 4", Lift: 303kg
+
+Cost	Powers	END/Roll
+30	Life Support (total)
+10	Lack of Weakness (-10 to Roll)
+50	Damage Resistance (50 PD/50 ED)
+50	Power Defense (50 pts)
+50	Mental Defense (55 pts); Add to Total
+10	Regeneration (1 BODY/Turn); Regenerate: Standard, +0
+25	Flash Defense (Sight, 5 pts)
+45	Hardened Defense (90 PD/90 ED); Hardened: 1, ¼
+30	Clinging (Clinging STR +60)
+
+Cost	Skills, Talents, Perks	Roll
+3	Climbing	12-
+22	Wrestling
+(3)	Slam (OCV +0, DCV +1, 3½d6+v/5)
+(3)	Take Down (OCV +2, DCV +1, 3½d6)
+(4)	Escape (OCV +0, DCV +0, STR 33)
+(3)	Hold (OCV -1, DCV -1, STR 28)
+(5)	Choke (OCV -2, DCV +0, Grab, 2d6 NND)
+(4)	Reversal (OCV +2, DCV +2)
+3	Riding	12-
+6	History	14-
+3	Linguist
+1	Arabic (Fluent Conv.); Literacy: Standard, 0
+1	French (Fluent Conv.); Literacy: Standard, 0
+1	Gaelic (Fluent Conv.); Literacy: Standard, 0
+1	German (Fluent Conv.); Literacy: Standard, 0
+2	Knowledge Skill: Politics	11-
+2	Common Melee Weapons
+2	Common Missile Weapons
+
+100+	Disadvantages
+15	Lack of sensation (All the Time, Slightly)
+20	Cold and aloof (Very Common, Strong)
+15	Secret Identity (Has lived many diferent "lives" throughout his 
+	lifetime, periodically changing names to hide immortality)
+
+OCV: 5; DCV: 5; ECV: 8; Mental Def.: 55; Phases: 4, 8, 12
+PD/rPD: 90/50; ED/rED: 90/50
+
+Costs:	Char.:	281	Disad.:	50
+	Powers:	+ 347	Base:	+ 100
+			Exp.:	+ 478
+	Total:	= 628	Total:	= 628
+
+Background: Adam is the head of the Destine family, born in the Middle-Age. 
+When he was still an adolescent, he had an accident and was about to die when 
+in the middle of fever dreams, he saw the face of an unearthly beautiful woman.
+Against all chances, he recovered and became a powerful warrior, supposed to be
+undefeatable. 
+
+During an adventure at the Crusades, he rescued the woman of his dream from a 
+sorcerer, and she resulted to be a genie.He married her, resulting their 
+children to have superpowers and a very long life-time. However, one of his 
+sons was evil, and Adam killed him, being abandoned and cursed by his wife to 
+live eternally in invulnerbility, watching his family die. 
+
+He escaped to space, being his twins just born, but came back to Earth when 
+the family went into the Griffin trouble. 
+
+===============================================================
+Hero System write-up by John Desmarais (john.desmarais@attglobal.net)
+Use as you please, but leave this note attached.
+
+

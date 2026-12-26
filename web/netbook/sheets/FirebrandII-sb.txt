@@ -1,0 +1,58 @@
+Name: Firebrand II (Danielle Reilly)
+
+Val	Char	Cost
+18 	STR 	 8
+20 	DEX 	30
+15 	CON 	10
+11 	BOD 	 2
+23 	INT 	13
+17 	EGO 	14
+20 	PRE 	10
+24 	COM 	 7
+ 8 	PD  	 4
+ 8 	ED  	 4
+ 5 	SPD 	20
+ 7 	REC 	 -
+30 	END 	 -
+28 	STN 	 -
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 12-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6", Swim: 2", Jump:  4", Lift: 303kg
+
+Cost	Powers	END/Roll
+34 	Elemental Control: Fire, 67.5 Active Points
+a-27 	9d6 Energy Blast, 0 End, No KB
+b-34 	20/25 Force Field, 0 End
+c-35 	23" Flight, 0 End
+d-29 	7d6 Energy Blast, 0 End, Damage Shield
+22 	+30 Resistant Energy Defense, Only vs Fire (-1)
+ 7 	+10 Resistant Physical Defense, Only vs Meltable (-1/2), Linked to
+        Damage Shield
+ 2 	Life Support vs Extreme Heat
+
+Cost	Skills, Talents, Perks	Roll
+ 4 	Science Skills: Geology, Vulcanology 11-
+ 6 	+2 w/Energy Blast
+
+100+	Disadvantages
+ 15 	Secret ID
+ 20 	Psyche Lim: Code vs Killing (Common, Total)
+ 15 	Psyche Lim: Superpatriot (Common, Strong)
+ 15 	Psyche Lim: Overconfident (Common, Strong)
+158 	Nepotism Bonus
+
+OCV: 7; DCV: 7; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 28(38)/20(30); ED/rED: 33(63)/25(55)
+
+Costs:	Char.:	 123   	Disad.:	  223
+	Powers:	+200   	Base:	+ 100
+	Total:	=323   	Total:	= 323
+
+The sister of Firebrand I, Danette Reilly fell into a pool of artificial lava
+created by Per Degaton and emerged as Firebrand II.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit,
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
+

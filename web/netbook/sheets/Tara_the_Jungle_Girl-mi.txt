@@ -1,0 +1,146 @@
+Name: Tara The Jungle Girl
+
+Val	Char	Cost
+13/63	STR	3
+18	DEX	24
+15/20	CON	10
+10/20	BODY	0
+13	INT	3
+11	EGO	2
+18	PRE	8
+20	COM	5
+10	PD	7
+10	ED	6
+4	SPD	12
+8	REC	2
+40	END	0
+28/38	STUN	1
+
+Characteristic Rolls: STR: 12/22-, DEX: 13-, CON: 12/13-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6/16", Swim: 2", Jump: 13", Lift: 151½kg/151½ ton
+
+Cost	Powers	END/Roll
+7	+5 CON; Linked (to Growth.): -½
+
+5	Elemental Control: Super size powers. (7-pt reserve); Linked (to 
+	Growth.): -½
+a-5	Armor (0 PD/10 ED); Linked (to Growth.): -½
+b-5	Armor (10 PD/0 ED); Linked (to Growth.): -½
+c-5	Damage Reduction (Energy, 25% Resistant); Linked (to Growth.): -½
+d-5	Damage Reduction (Physical, 25% Resistant); Linked (to Growth.): -½
+
+80	Growth-10 (×1000 mass, ×10 height); Mass: 0 kg/0.00 lbs; Height: 
+	0 cm/0"; Extra STR: 50; Knockback Reduction: -10; Extra BODY: 10; 
+	Extra STUN: 10; DCV Penalty: -7; PER Penalty: +7; Add to 
+	Characteristics: Yes; Concentrate: ½ DCV, -¼; Reduced END: Zero & 
+	Persistent, +1	0
+13	Running (+10", 16", NC: 32"); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): 30; Has Turn Mode: -¼; Only in Hero ID: -¼	3
+4	Armor: Protective Span-XX bikini. (4 PD/4 ED); OIF: -½; Activation: 
+	10-, -1¼
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	13-
+3	Animal Handler	11-
+3	Climbing	13-
+4	Fast Strike (OCV +2, DCV +0, 14½d6)
+3	Federal/National Police Powers
+8	+1 level w/All Combat
+3	Martial Grab (OCV -1, DCV -1, STR 73)
+3	Martial Throw (OCV +0, DCV +1, 12½d6+v/5)
+3	Paramedic	12-
+3	Professional Skill: Veterinarian	12-
+1	Planes
+1	Swords
+
+100+	Disadvantages
+10	DNPC: Various supporting cast. (Normal, 8-); Skills: Normal, +0
+10	DNPC: Various nature causes. (Normal, 8-); Skills: Normal, +0
+10	Distinctive Features: Beautiful tall jungle girl.; Concealability: 
+	Concealable, 10; Reaction: Noticed and Recognizable, +0
+20	Hunted: By various villains. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Enjoys her new powers. (Common, Moderate)
+15	Psych. Lim.: Protective of nature and animals. (Common, Strong)
+15	Psych. Lim.: Quick to use violence when nature is threatened. (Common, 
+	Strong)
+10	Public Identity: Tara Fremont
+15	Reputation: Super Heroine (14-)
+5	Rivalry: Justice Squad; Situation: Professional, 5; Position: Equal, 
+	+0; Rival: NPC, +0
+5	1d6 Unluck
+10	Watched: by the U.S. government. (11-); Capabilities: More Powerful, 
+	15; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 6; DCV: 6 / 0; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 24/14; ED/rED: 24/14
+
+Costs:	Char.:	83	Disad.:	135
+	Powers:	+ 167	Base:	+ 100
+			Exp.:	+ 15
+	Total:	= 250	Total:	= 250
+
+
+''Nobody makes a pet out of a 680 lb Bengal tiger.'' - Tara
+
+Real name: Tara Fremont
+Other known aliases: Too Tall Tara
+Occupation: Hero, supervisor and spokesperson for Jungle Island, former
+veterinarian.
+Current group affiliation: Femforce
+Past group affiliations:
+Major enemies:
+First appearance:
+Origin: Good Girl Art Quarterly Summer 1991 (gained growth powers).
+Description: Tara is an attractive and athletic woman in her late 20's. She
+is 5'8'' tall and weighs 132 lbs. when not employing her growth powers.
+She has tan skin, dark hair and brown eyes.
+
+Explanation of the conversion: The two sets of Characteristics represent
+Tara at normal size and with full Growth activated. The Elemental Control
+Linked to the Growth means that she only gets the Armor equal to the level
+of Growth she is at. No Armor when it is off, 1 point of Armor for one
+level of Growth, and all the way up to 10 points of Armor for 10 or more
+levels of Growth. She gets her Damage Reduction if she has any amount of
+Growth activated. She must Concentrate to change her size. When she
+activates her Growth her Running increases 1'' for each level of Growth.
+The low Activation roll on her Armor in a Focus represents how little of
+her body her Span-XX bikini covers.
+
+History: Tara Fremont was born in Winter Park, Florida on November 17th,
+1964. After graduating with her veterinarian degree, she asked her father
+to use some of his vast fortune to create a wildlife sanctuary. The
+project became known as Jungle Island and Tara, who acted as both
+supervisor and spokesperson, was dubbed the Jungle Girl.
+
+A few years later, the Femforce was sent on a mission into the Amazon
+jungle to locate Dr. Carlos Jimenez and his Time Triangle. Realizing the
+need for a jungle and tracking expert, Ms. Victory contacted Tara who
+readily agreed to help out. Tara has been a regular member of Femforce
+ever since, though lately she has been devoting more time to her
+environmental projects.
+
+Recently, while filming a commercial for Span-XX, Tara was slipped a dose
+of the Garganta formula by the producer who wanted a vivid demonstration
+of the miracle stretching cloth. While Tara was furious at first, she has
+since come to enjoy her new powers as it lets her feel she can finally
+pull her own weight on the team (Good Girl Art Quarterly Summer 1991).
+
+It has taken her some time to master her new powers, and she still must
+concentrate to grow to her maximum height.
+
+Tara attended the wedding ceremony of Barbaric and Ricochet along side
+other members of Femforce (Savage Dragon #41).
+
+Powers: Tara has the ability to grow from her normal height to up to 56
+feet tall by concentrating. As she grows she becomes extraordinarily
+strong and tough, and can run faster. At full height she can lift about
+160 tons. Because her powers would destroy normal clothes, she wears a
+bikini made of the adaptable Span-XX material, which protects what little
+of her body it covers.
+
+                      Character created by AC Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - December, 2001

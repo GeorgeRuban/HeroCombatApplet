@@ -1,0 +1,54 @@
+Name: Tyroc
+
+Val	Char	Cost
+20 	STR 	20 
+18 	DEX 	24 
+18 	CON 	16 
+12 	BODY	 4 
+18 	INT	 8 
+14 	EGO	 8 
+20 	PRE 	10 
+12 	COM	 1 
+ 8 	PD	 4 
+ 8 	ED	 4 
+ 5 	SPD 	22 
+ 8 	REC	 - 
+36 	END	 - 
+31 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll
+220 	Cosmic Power Pool: 100pt Base, Not usable in vacuum (-1/4) 
+
+ 83 	Flight Ring 
+  4 	Telepathic Earplugs 
+ 11 	Transsuit 
+
+Cost	Skills, Talents, Perks	Roll
+
+
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	121   	Disad.:	
+	Powers:	+ 318  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 439  	Total:	= 439
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+See Rokk for notes on equipment.
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1996 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

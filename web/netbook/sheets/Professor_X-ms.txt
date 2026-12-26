@@ -1,0 +1,141 @@
+Name: Professor X
+
+Val	Char	Cost
+10	STR	0
+11	DEX	3
+30	CON	40
+12	BODY	4
+23	INT	13
+33	EGO	46
+18	PRE	8
+12	COM	1
+7	PD	5
+6	ED	0
+4	SPD	19
+8	REC	0
+80	END	10
+32	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 11-, CON: 15-, INT: 14-, EGO: 16-, PER: 14-
+Run: 6/1", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+50	EC: Mental Powers (50-pt reserve)
+a-50	8d6 Ego Attack; Reduced END: Half, +¼	4
+b-50	16d6 Mind Control; Communication: Verbal, +0; Reduced END: Half, 
+        +¼	4
+c-50	16d6 Mental Illusions; Reduced END: Half, +¼	4
+d-50	16d6 Mind Scan; Attack Roll Bonus: 0; Reduced END: Half, +¼	4
+e-69	19d6 Telepathy; Reduced END: Half, +¼	4
+f-69	Force Wall (19 PD/19 ED); Range: 595; Width: 24", +0; Reduced END: Half, 
+        +¼	4
+g-55	Invisibility (Normal Sight, Sight, Hearing, Smell/Taste, Sight, No 
+        Fringe); Reduced END: Zero, +½	0
+h-56	Telekinesis (STR 50); Range: 530; Manipulation: Fine, +10; Reduced END: 
+        Half, +¼	4
+i-32	Astral Body
+        (30)	Desolidification; Reduced END: Zero, +½; Leaves Physical Body 
+        Behind: -1	0
+        (20)	E-DM: Astral Plane; Dimensions: One, +0; Time Travel: None, +0; 
+        Mass Multiplier: ×1, +0; Carrying Mass: None; Reduced END: Zero, +½; 
+        Linked: -½	0
+        (7)	Faster-Than-Light Travel (1 LY/Year); Linked: -½
+50	Mind Link; Minds: Any One Mind, +15; Number of Minds: 64, +30; Distance: 
+        Any, +5; Dimension: Current, +0; Link with: Anyone, +0
+20	Missile Deflection (All Ranged Attacks, None, OCV 4); Deflect Attacks: 
+        Normal, +0; Deflection Bonus: 0; OCV: 4
+23	Mental Defense (30 pts)
+-10	Running (-5", 1", NC: 2"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): -15	1
+10	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+        30; OAF: Hover Chair: -1	2
+89	Cerebro; Usable By Others: Power Lost, +¼; Reduced END: Zero, +½; OAF: -
+        1; Focus Mobility: Immobile, -1; Must Have the Mental Power: -½
+        (75)	5d6 Mind Scan; Attack Roll Bonus: 25, 50	7
+        (25)	5d6 Mind Control; Communication: Verbal, +0	2
+        (25)	5d6 Mental Illusions	2
+        (25)	5d6 Telepathy	2
+        (28)	Universal Translator	18-
+
+Cost	Skills, Talents, Perks	Roll
+3	Absolute Time Sense
+3	AK: New York	14-
+3	Bureaucratics	13-
+7	Computer Programming	16-
+3	Conversation	13-
+5	Cramming
+3	Criminology	14-
+3	Cryptography	14-
+32	Danger Sense (Against All Attacks, General Area); Works: Against All 
+        Attacks, +10; Range: General Area, +10	12-
+3	Deduction	14-
+10	Eidetic Memory
+1	High Society	8-
+3	Inventor	14-
+10	Luck (2d6)
+10	Money (Wealthy)
+5	Oratory	14-
+3	Paramedic	14-
+1	PERK: School License
+4	PS: Professor	15-
+6	SC: Psionics	17-
+5	SC: Mutant Biology	16-
+3	SC: Genetics	14-
+3	SC: Life Sciences	14-
+2	SC: Medicine	11-
+3	Systems Operation	14-
+3	Tactics	14-
+2	TF: Air Vehicles
+1	TF: Cars
+20	+10 level w/Mind Scan
+20	+2 level w/Overall Level
+16	+8 level w/Telekinesis
+
+100+	Disadvantages
+5	DF: Exotic bald features; Concealability: Easily, 5; Reaction: Noticed 
+        and Recognizable, +0
+5	DF: Scans as a Mutant; Concealability: Easily, 5; Reaction: Noticed and         
+        Recognizable, +0
+5	DNPC: Warren Worthington III (Slightly Less Powerful, 11-); Skills: 
+        Useful, -5
+5	DNPC: Hank McCoy (Slightly Less Powerful, 11-); Skills: Useful, -5
+5	DNPC: Scott Summers (Slightly Less Powerful, 11-); Skills: Useful, -5
+5	DNPC: Bobby Drake (Slightly Less Powerful, 11-); Skills: Useful, -5
+5	DNPC: Jean Grey (Slightly Less Powerful, 11-); Skills: Useful, -5
+5	DNPC: Moira McTaggert (Normal, 8-); Skills: Useful, -5
+25	HUN: Juggernaut (14-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting, 
+        ×1; Punishment: Harsh, 0
+20	HUN: Brotherhood of Evil Mutants (11-); Capabilities: More Powerful, 15; 
+        Non-combat Influence: None, +0; Geographical Area: Unlimited, -0; 
+        Actions: Hunting, ×1; Punishment: Harsh, 0
+20	PHY: Unable to Walk
+20	PSY: Code Against Killing (Common, Total)
+20	PSY: Protective of Team (Very Common, Strong)
+10	PSY: Mutant Idealist (Common, Moderate)
+15	REP: Mutant Advocate (11-, Extreme)
+15	S-ID: Charles Xavier
+5	1d6 Unluck
+10	WAT: US Government (8-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+700	Hero Bonus
+
+OCV: 4; DCV: 4; ECV: 11; Mental Def.: 30; Phases: 3, 6, 9, 12
+PD/rPD: 7/0; ED/rED: 6/0
+
+Costs:	Char.:	149	Disad.:	900
+	Powers:	+ 909	Base:	+ 100
+			Exp.:	+ 58
+	Total:	= 1058	Total:	= 1058
+
+
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

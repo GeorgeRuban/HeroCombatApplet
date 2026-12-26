@@ -1,0 +1,122 @@
+Name: Giant-Man
+
+Val	Char	Cost
+15/75	STR	5
+21	DEX	33
+20	CON	20
+11/20	BODY	2
+23	INT	13
+11	EGO	2
+15	PRE	5
+14	COM	2
+10	PD	7
+8	ED	4
+5	SPD	19
+10	REC	6
+50	END	5
+32/56	STUN	3
+
+Characteristic Rolls: STR: 12/24-, DEX: 13-, CON: 13-, INT: 14-, EGO: 11-, PER: 14-
+Run: 6/15", Swim: 2", Jump: 15", Lift: 200kg/800 ton
+
+Cost	Powers	END/Roll
+90	Multipower (90-pt reserve)
+u-6	Growth
+        (30)	Growth-3 (×8 mass, ×2 height); Mass: 640 kg/1,408 lbs; Height: 360 
+                cm/11'10"; Extra STR: 15; Knockback Reduction: -3; Extra BODY: 3; 
+                Extra STUN: 3; DCV Penalty: -2; PER Penalty: +2; Reduced END: 
+                Zero & Persistent, +1	0
+        (7)	+15 STR; Doesn't Affect Figured: -½; Linked: -½	1
+        (10)	+15 STUN; Linked: -½
+        (18)	Armor (9 PD/9 ED); Linked: -½
+u-9	Shrinking-6 (DCV +12, Height 2.8125 cm/1.11"); Mass: 0.00031 kg/0.00067 
+        lbs; Knockback Increase: 18; PER Bonus: -12; Reduced END: Zero, +½	0
+30	Growth-6 (×64 mass, ×4 height); Mass: 5,120 kg/11,264 lbs; Height: 720 
+        cm/23'7"; Extra STR: 30; Knockback Reduction: -6; Extra BODY: 6; Extra 
+        STUN: 6; DCV Penalty: -4; PER Penalty: +4	3
+12	Running (+9", 15", NC: 30"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+        (MPH): 33; Linked: -½	3
+ 	
+7	EC: Insect Control (10-pt reserve); Reduced END: Zero, +½; IIF: 
+        Circuitry: -¼; OAF: Insects: -1
+a-5	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+        37; Linked to Shrinking: -½; Reduced END: Zero, +½; IIF: Circuitry: -¼; 
+        OAF: Insects: -1	0
+!b-9	1d6 Flash (Normal Sight); Range: 175; Continuous: +1; Area Effect 
+        (Radius): 3" radius, +1; Reduced END: Zero, +½; IIF: Circuitry: -¼; OAF: 
+        Insects: -1	0
+c-7	CE: Insect Swarm (8" rad.); Effect: Fixed, +0; Reduced END: Zero, +½; 
+        IIF: Circuitry: -¼; OAF: Insects: -1	0
+d-14	2d6 Energy Blast; Range: 235; Versus: ED; No Normal Defense: +1; 
+        Continuous: +1; Area Effect (Radius): 4" radius, +1; Personal Immunity: 
+        +¼; Reduced END: Zero, +½; IIF: Circuitry: -¼; OAF: Insects: -1	0
+
+Cost	Skills, Talents, Perks	Roll
+3	Animal Handler	11-
+2	AK: New York	11-
+3	Bureaucratics	12-
+3	Computer Programming	14-
+3	Electronics	11-
+3	Forensic Medicine	14-
+7	Inventor	16-
+5	Mechanics	12-
+22	Scientist
+(3)	Scientist
+(5)	SC: Biochemistry	17-
+(3)	Robotics	15-
+(2)	SC: Computer Science	14-
+(2)	SC: Mechanical Engineering	14-
+(2)	SC: Cybernetics	14-
+(2)	SC: Microbiology	14-
+(1)	SC: Electrical Engineer	11-
+(1)	SC: Insect Biology	11-
+(1)	SC: Metallurgy	11-
+3	Shadowing	11-
+3	Systems Operation	14-
+2	TF: Air Vehicles
+2	TF: Ground Vehicles
+1	TF: Skiing
+2	TF: Water Vehicles
+2	WF: Small Arms
+5	Weaponsmith; Weapon Category: Energy Weapons	12-
+6	+2 level w/Punch, Grab & Haymaker
+
+100+	Disadvantages
+5	AC: Startled (8-)
+5	DF: Size; Concealability: Easily, 5; Reaction: Noticed and 
+        Recognizable, +0
+30	HUN: Ultron (14-); Capabilities: More Powerful, 15; Non-combat Influence: 
+        Extensive, +5; Geographical Area: Unlimited, -0; Actions: Hunting, ×1; 
+        Punishment: Harsh, 0
+15	HUN: Masters of Evil (8-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting, 
+        ×1; Punishment: Harsh, 0
+20	PSY: Code Against Killing (Common, Total)
+20	PSY: Must measure up (Very Common, Strong)
+10	In Love with Janet (Common, Moderate)
+10	REP: Avenger (11-)
+10	RIV: Tony Stark; Situation: Professional, 5; Position: Equal, +0; 
+        Rival: PC, +5
+15	S-ID: Henry Pym
+10	2d6 Unluck
+10	VUL: Strong Chemical Toxins (2× STUN); Attack: Uncommon, +5
+100	Hero Bonus
+
+OCV: 7; DCV: 7 / 1 / 19; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 19/9; ED/rED: 17/9
+
+Costs:	Char.:	126	Disad.:	260
+	Powers:	+ 266	Base:	+ 100
+			Exp.:	+ 32
+	Total:	= 392	Total:	= 392
+
+Height: 180/1440cm (5'11"/47'3"), Weight: 80/40960kg (176 lbs/90,112 lbs)
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

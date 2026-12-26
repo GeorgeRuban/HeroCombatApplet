@@ -1,0 +1,149 @@
+Name:  INSPECTOR GADGET
+
+Val     Char    Cost
+20	STR     10
+20	DEX     30
+18	CON     16
+13	BODY     6
+10	INT     
+10	EGO     
+10	PRE     
+10	COM     
+8	PD	 4
+8	ED	 4
+4	SPD     10
+8	REC     
+36	END     
+32	STUN    
+
+Characteristic Rolls: STR: 13-, DEX: 13-, CON: 13-, INT: 11-, EGO: 11-, PER: 11-
+Run: 21", Swim: 24", Jump: 34 ", Stretch: 3" (6" with HA), Lift: 400 kg
+
+Cost    Powers  END/Roll
+
+ 6	+2 Telescopic Sight and Hearing
+ 3	Radio Listen and Transmit, -1/2 limit Requires Skill Roll
+ 5	Extra Limbs (Mechanical Arms)
+15	Stretching 3" (Telescoping Limbs)
+ 9	6 PD, 6 ED Armor, -1 limit Activation 11- (Robot Body)
+ 4	2" Radius Police Light, -1 limit OAF Hat, -1/2 limit Requires Skill 
+	Roll
+15	Multipower, -1/2 limit OIF Trenchcoat, -1/2 limit Requires Skill 
+	Roll
+1-u	6 PD, 6 ED Force Globe, -1/2 limit No Range (Inflatable Coat)
+1-u	Flight 15" (Helicopter Backpack)
+1-u	6 D6 EB, +1/2 advantage No Range Penalty, -1/4 limit No Knockback, 
+	-1/4 limit 12 Charges (Glove Laser)
+1-u	+5 D6 HA with Punch, +3" Stretching (Extendable Boxing Glove)
+1-u	Superleap 30" (34" Total), High-Tension Leg Springs
+1-u	Running 15" (21" Total), Skates, Skis, Etc.
+1-u	Swimming 22" (24" Total), LS: Breathe Underwater, Withstand High 
+	Pressures
+
+Cost    Skills, Talents, Perks  Roll
+3     Perk:  Federal Police Powers
+3     Bureaucratics 11-
+3     Combat Driving 13-
+3     Criminology 11-
+7     Gadgeteering 13-
+2     KS:  Criminal Law 11-
+2     CK:  Campaign City 11-
+3     Familiar with Small Arms, Billy Club
+8     +1 Skill Level with All Combat
+
+100+    Disadvantages
+10	Watched 11-:  National Police Organization
+20	Hunted 11-:  MAD (International Villain Agency)
+ 3	Police Package Bonus
+15	Police Inspector, not concealable.  Always wears hat, trenchcoat.
+20	Always Draws the Wrong Conclusion From Evidence
+10	DNPC 11-:  Niece Penny, normal, useful skills
+
+OCV: 7; DCV: 7; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD:   8/6  ; ED/rED:   8/6  
+
+Costs:  Char.:    80	Disad.:   78
+	Powers: + 98	Base:   +100
+			Exp.:   + 
+	Total:  =178	Total: = 178
+
+Background: 
+
+The Walt Disney movie attempted to provide an origin story, but the DIC cartoon
+series told viewers little about Inspector Gadget's history.  He must have 
+originally been an ordinary policeman in order to have a human niece, and 
+despite the acquisition of a robot body he still attempts to lead a normal 
+life when off duty.  What we do know for certain is that Gadget is engaged in 
+an endless war against MAD -- a villainous agency in the SPECTRE or THRUSH 
+mold directed by the faceless mastermind Dr. Claw.
+
+Powers and Abilities:
+
+I created several versions of Inspector Gadget, including ones of up to 400 
+points, before two realizations helped me settle on this one.  The first 
+realization was that Gadget is essentially incompetent no matter how many 
+points you build him on.  The second was that while the Inspector appears to 
+have innumerable gizmos, they pretty much all duplicate the same core set of 
+abilities.  For instance, his feet may exude skates, skis, springs, or 
+miniature jet engines depending on the terrain, but the net effect is an 
+increase in his overall inches of Running.  Everything else is just special 
+effects.
+
+A third realization was that while some abilities are clearly built into his 
+robotic body, others appear to be installed in the rumpled gray hat and 
+trenchcoat that are his uniform.  That the clothing is removable was revealed 
+by an episode showing Gadget's closet filled with identical gray coats, hats, 
+and dress shirts.  However, there has to be a reason he always wears them 
+regardless of location, climate or weather.
+
+In addtion to being lightly armored, the Inspector's body contains lenses and 
+microphones that give him enhanced sight and hearing.  He is able to extend an 
+apparently limitless number of telescoping mechanical limbs a distance of 
+approximately three meters -- although he has difficulty controlling more than 
+three or four of them at a time.  Various other devices built into his 
+trenchcoat give him Flight, Superleap, Running, and occasionally Swimming.  
+Gadget is able to protect himself (and someone behind him) from projectiles 
+by inflating his coat into a bulky round Force Globe; while inflated, he is 
+effectively immobilized.  Surprisingly, he has few offensive powers.  His 
+glove contains a cutting laser which I've never seen him use against a live 
+opponent (he employs it to escape deathtraps).  His primary weapon is a 
+mechanical arm equipped with an oversized boxing glove; the extra tension in 
+this limb enables him to punch an adversary up to six meters away.
+
+Gadget possesses the skills in the basic Police Package, except he has Federal 
+Police Powers.  His Gadgeteering skill reflects the need for a Skill Roll to 
+control many of his robotic abilities.  If he fails his roll, a device other 
+than the one he intended activates with predictably disasterous results for 
+himself (and sometimes for the bad guys as well).  You will note that one 
+skill he does not possess is Deduction.  It's not that he can't uncover clues.  
+It's just that his interpretation of them consistently leads him to suspect 
+everyone but the actual culprit.
+
+Disadvantages:
+
+The Inspector's ability to jump to the wrong conclusion is legendary.  Were it 
+not for the efforts of his clever 11-year-old niece Penny, Gadget would probably
+have been decommissioned long ago.  Despite her deductive talents, however, 
+Penny is still a young girl attempting to thwart the schemes of the trained 
+criminals that make up MAD, the organization that is Gadget's primary foe.  
+Fortunately, Inspector Gadget's nemesis Dr. Claw hasn't yet figured out who 
+his true adversary is.
+
+Height:    cm (5' 4"), Weight:   kg (? lbs), Sex:  Male, Race:  Caucasian
+
+Appearance: 
+
+Inspector Gadget appears to be a slightly plump, clean-shaven man in his late 
+thirties or early forties.  What we can see of his hair is dark and wavy.  He 
+always wears his trademark gray hat and trenchcoat no matter what the occasion 
+or the temperature outside.  He also habitually wears a benign (vacant?) grin 
+except when he is confronting a suspect.
+
+Since he's a robot, the Inspector's real age is hard to determine.  Gadget's 
+real weight is also uncertain.  Since he's packed to the gills with electro-
+mechanical devices, we can assume he's much heavier than his size would 
+indicate.  This hasn't appeared to affect him while adventuring, but he's so 
+accident-prone how could we be sure?
+
+
+

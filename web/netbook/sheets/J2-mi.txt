@@ -1,0 +1,140 @@
+Name: J2
+
+Val	Char	Cost
+ 5/60	STR	-5
+   14	DEX	12
+10/30	CON	 0
+10/21	BODY	 0
+   13	INT	 3
+   14	EGO	 8
+10/20	PRE	 0
+   12	COM	 1
+ 8/18	PD	 7
+ 7/12	ED	 5
+    4	SPD	16
+ 4/17	REC	 2
+20/60	END	 0
+18/61	STUN	 0
+
+Characteristic Rolls: STR: 21-, DEX: 12-, CON: 15-, INT: 12-, EGO: 12-, PER: 12-
+Run: 10", Swim: 2", Jump: 10", Lift: 100ton
+
+Cost	Powers	END/Roll
+13	+10 BODY,Linked(-1/2),"to CON."	
+32	+20 CON,Only In Hero ID(-1/4)	
+
+ 3	EC (5),"Man-Mountain",Linked(-1/2),"to CON."	
+ a-19	11/11 Armor
+ b-3	1 LVLS Density Increase (stats already included),0 END Persistent
+	(+1)	0
+ 3c)   1 LVLS Growth (stats already included),0 END Persistent(+1)   0
+
+ 4	Instant Change,Concentrate(-1/4)	
+10	5" KB Resist	
+ 7	10 Lack Of Weakness,Linked(-1/2),"to CON."	
+ 7	+10 PRE,Linked(-1/2),"to CON."	
+ 7	1 BODY Regen,Linked(-1/2),"to CON."	
+10	+4" Running,x4 Non-Combat,Only In Hero ID(-1/4)	   1
+36	+45 STR,Only In Hero ID(-1/4)	 4
+
+23	43 Mental Defense,OIF(-1/2),Only In Hero ID(-1/4)	
+ 2	Radio XMIT/REC,"Avengers communicator.",OAF(-1)	
+
+Cost	Skills, Talents, Perks	Roll
+ 4	KS: Super hero history. 13-,(INT based)	
+16	2 Levels,all combat	
+ 2	Local Police Powers	
+
+
+100+	Disadvantages
+10	Accidental Chg,"Changes to normal ID after each hour as J2.",common,
+	occur 8-
+10	Distinctive,"The unstopable J2!",easily concealable,major
+15	Hunted,"by silly villains.",as powerful,harsh,appear 11-
+ 5	Physical Lim,"Limited vision.",infrequently,slightly
+ 5	Physical Lim,"Minor",infrequently,slightly 
+ 5	Physical Lim,"Big and heavy in hero ID.",infrequently, slightly
+10	Physical Lim,"Can't swim.",infrequently,greatly
+10	Psych Lim,"In awe of famous heroes.",common,moderate
+15	Psych Lim,"In love with Stinger III.",common,strong
+15	Psych Lim,"Overconfident.",common,strong
+20	Psych Lim,"Code vs. killing.",common,total
+10	Rep,"Superhero brick Avenger!",occur 8-,extreme reputation
+15	Secret ID,"Zane Yama"
+ 5	Watched,"by the media and fans.",less powerful,non-combat influence,
+	mild,appear 11-
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 43; Phases: 3, 6, 9, 12
+PD/rPD: 29/11; ED/rED: 23/11
+
+Costs:	Char.:	49   	Disad.:	150
+	Powers:	+ 201  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 250  	Total:	= 250
+
+''Listen, I'm real sorry you lost your father. At least you can be proud of
+him. Mine was a wanted criminal - a monster - who disappeared on me before
+I was old enough to know who or what he was! Trust me - you're not the
+only one of us who has something to prove!'' - Zane related with
+Thunderstrike II in A Next #2 - November 1996
+
+Real name: Zane Yama
+Other known aliases: Zane Marko, Juggie Jr., Masked Midget.
+Occupation: Hero and student.
+Current group affiliation: Avengers, ally of the Uncanny X-People and Wild
+Thing.
+Past group affiliations: Turned down membership in a group being formed by
+Magneta.
+Major enemies: Loki.
+First appearance: A Next #1
+Origin: J2 #1
+Description: Zane is an average to thin looking teenage boy who wears
+glasses. As J2 he is a muscular brute weighing near 900 lbs. and standing
+6'10'' tall.
+
+Explanation of the conversion: To represent his Accidential Change for
+every hour after turning into J2, Zane must roll 3 dice. If he rolls 8 or
+less he turns back into Zane, and must stay that way for an hour. The
+Physical Limitation of Limited Vision is different in his two forms. As
+Zane he is nearsighted. As J2 he has limited side vision because of his
+helmet.
+
+History: Zane Yama was a seemingly normal kid with a secret, his father was
+really the Juggernaut. In the alternate future he lives in the Juggernaut
+fell in love with a woman, turned himself in, married her secretly and
+joined the X-Men. Sadly after a few years as an X-Man, the Juggernaut was
+lost in another dimension during a mission. Zane knew his father as a
+hero, but didn't expect the biggest shock of his life when he was hiding
+from a bully after school one day. In a moment of panic he suddenly
+changed into a naked superhuman form. Frightened out of his wits Zane ran
+right through a wall, which didn't even slow him down. Eventually he
+changed back. He learned he could call on the changed at will, but only
+stay in superhuman form for a few hours at a time. He designed a costume
+for himself, using some of his father's old clothes and dubbed himself J2
+(J2 #1).
+
+After confronting Loki, J2 joined up with several other new heroes in
+forming a new rouster of the Avengers. These included Stinger III,
+Mainframe and Thunderstrike II (A Next #1).
+
+Although initially J2 depended solely on his enhanced physical abilities to
+get through fights, he learned that skill is also important and he started
+to take hand-to-hand combat lessons from the American Dream.
+
+When Spider-Girl tried out as a member of the Avengers, J2 faced her in
+combat and was defeated, but Spider-Girl was beaten by Stinger III.
+Spider-Girl was made a reserve Avenger (Spider-Girl #13).
+
+The Avengers were asked by Tony Stark to capture the hero known as the
+Buzz, thinking he was a thief and murderer, but he was assisted by
+Spider-Girl and Raptor who thought he was innocent (Spider-Girl #31).
+
+Powers: Zane can call on a portion of the power once wielded by his father,
+allowing him to turn into a lesser version of the Juggernaut. In this form
+he can lift 100 tons and is very resistant to harm. His clothes change to
+whatever he last wore in each form as well. He wears one of his father's
+helmets in J2 form, which protects him from mental attacks.
+
+				Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+					Last Updated - June, 2001

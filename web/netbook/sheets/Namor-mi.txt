@@ -1,0 +1,165 @@
+Name: Namor
+
+Val	Char	Cost
+55/60	STR	45
+20	DEX	30
+20/23	CON	20
+14	BODY	8
+10	INT	0
+10	EGO	0
+18	PRE	8
+16	COM	3
+12	PD	0
+5	ED	0
+4	SPD	10
+17	REC	0
+46	END	0
+56	STUN	0
+
+Characteristic Rolls: STR: 20/21-, DEX: 13-, CON: 13/14-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6/14", Swim: 2/20", Jump: 12", Lift: 50 ton/100 ton
+
+Cost	Powers	END/Roll
+6	Armor (0 PD/8 ED); Limited Power: Only vs. electricty.: -1
+4	+3 CON; Limited Power: Only if watered in the last five minutes.: -½
+3	+5 STR; Limited Power: Only if watered in the last five minutes.: -½   1
+2	Immune to Aging; Limited Power: Ages slowly.: -½
+8	Life Support
+(3)	Life Support: High Pressure/Vacuum
+(5)	Breathe in Unusual Environment
+
+5	Elemental Control: Whale powers. (5-pt reserve)
+a-11	Armor (7 PD/4 ED)
+b-7	Radar Sense; Concentrate: Throughout & ½ DCV, -½
+
+48	Multipower (48-pt reserve)
+u-4	24" Flight (NC: 48"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH):
+	71; Multipower: Fixed Slot; Limited Power: Cannot be used in space or 
+	under water.: -¼	5
+u-2	Running (+8", 14", NC: 28"); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): 24; Multipower: Fixed Slot	3
+u-2	Swimming (+18", 20", NC: 40"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 54; Multipower: Fixed Slot	4
+
+Cost	Skills, Talents, Perks	Roll
+3	Flying Tackle (OCV +0, DCV -1, 12+v/5)
+2	Knowledge Skill: Atlantean lore.	11-
+0	Atlantean (Native Accent); Literacy: Standard, 0
+4	English (Completely Fluent w/accent); Literacy: Literate (if not 
+	standard), 1
+4	Martial Disarm (OCV -1, DCV +1)
+3	Martial Throw (OCV +0, DCV +1, 12d6+v/5)
+2	Science: Marine Biology	11-
+2	Science: Oceanography	11-
+4	Transport Familiarities
+(2)	Air Vehicles
+(2)	Water Vehicles
+
+100+	Disadvantages
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+10	Distinctive Features: Striking man with pointed ears and ankle wings.; 
+	Concealability: Concealable, 10; Reaction: Noticed and Recognizable, +0
+20	Hunted: Various enemies. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Sterile (Infrequently, Slightly)
+15	Psych. Lim.: Loves Dorma, Marrina, Invisible Woman. (Common, Strong)
+15	Psych. Lim.: Overly dire and serious. (Very Common, Moderate)
+20	Psych. Lim.: Responsability to his people. (Common, Total)
+10	Public Identity: Namor McKenzie
+5	Reputation: Avenging son. (8-)
+20	Vulnerability: Heat and fire. (2× BODY); Attack: Common, +10
+20	Vulnerability: Heat and fire. (2× STUN); Attack: Common, +10
+
+OCV: 7; DCV: 7; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 19/7; ED/rED: 17/12
+
+Costs:	Char.:	124	Disad.:	150
+	Powers:	+ 126	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+''You young fool! Do not feel proud of what you have done! For, by
+returning my memory, you have signed the death warrant of the human
+race!'' - Namor in Fantastic Four #4
+
+Real name: Namor McKenzie
+Other known aliases: Avenging Son, Sub-Mariner.
+Occupation: Hero and adventurer, occasinal king of Atlantis and CEO of
+Orcale Inc.
+Current group affiliation: Avengers reserve member.
+Past group affiliations: Invaders, All Winners Squad, Avengers, Defenders,
+Queen's Vengeance. Ally of Alpha Flight and the Fantastic Four.
+First appearance: Fantastic Four #4 (first modern appearance)
+Origin:
+Description: Namor is a muscular man standing 6'2'' weighing 320 lbs. He
+has dark hair and blue-gray eyes.
+
+Explanation of the conversion: Having Enhanced Senses in a Power Framework
+requires special permission from the Game Master.
+
+History: Namor was born the hybrid offspring of Princess Fen of Atlantis
+and an American seaman, Captain Leonard McKenzie. McKenzie's ship was
+searching for the Lemurian city rumored to house the mythical Helmet of
+Power at the behest of one of his passengers, Paul Destiny. However,
+McKenzie distrusted the uses to which Destiny would put the Crown and
+caused an avalanche to bury the city. Making his way to safety, McKenzie
+planted explosives to break up the ice flows, unaware Atlantis lay
+beneath. The damage the city sustained prompted King Thakorr to send his
+daughter, Fen, to investigate. In a strange twist of fate, the captured
+princess married McKenzie. When Fen failed to return after several weeks,
+Thakorr dispatched a rescue party. The ensuing scuffle apparently killed
+McKenzie, and Fen returned to Atlantis. Nine months later, Namor was born.
+
+Namor grew up with a hostile attitude toward
+surface-dwellers. When Thakorr discovered men in diving suits near
+Atlantis, he assumed they were advance scouts for an invasion force and
+ordered Namor to attack New York, where he fought the original Human
+Torch. Shortly thereafter, Nazis attacked Atlantis. Namor joined the
+Invaders, and later, the All-Winners Squad, fighting the Nazi scourge
+alongside Captain America, the Human Torch, Spitfire and myriad other
+heroes of the day.
+
+Atlantis escaped much of the fighting during World War II, but severe
+earthquakes damaged the city. Namor again was dispatched to New York,
+where he fell afoul of Paul Destiny, who finally had obtained the Helmet
+of Power and was causing the quakes. His power destroyed much of Atlantis,
+killing Thakorr and Fen. Under compulsion of the Helmet, Namor returned to
+New York with amnesia and became a wandering derelict.
+
+Johnny Storm, the Human Torch II, eventually discovered Namor in the
+Bowery. Burning away the extra hair and substantial beard Namor had grown,
+Storm dropped the Atlantean in the harbor. The immersion restored most of
+Namor's memory, and he spent the next 10 years warring with the surface
+world. Eventually, he realized he must put aside his hatred of
+surface-dwellers on behalf of his undersea nation.
+
+The Sub-Mariner was a founding member of the loosely knit group of heroes
+known as the Defenders, brought together with Dr. Strange and the Hulk
+when an ultimate computer called the Omegatron threatened Earth. However,
+a curse forced the original three Defenders and the Silver Surfer to part
+ways. The condemnation was lifted, but Namor did not return to the
+Defenders at that time. The team eventually disbanded, due to
+circumstances beyond their control.
+
+The Super-Skrull was freed from the Van Allen belt and battled
+Namor (Namor The Sub-Mariner #17).
+
+Namor was among the people invited to the wedding of Rick Jones and Marlo
+Chandler (Incredible Hulk #418).
+
+Namor was among the members of the Avengers who were captured by Morgan Le
+Fay and mind controlled into becoming her personal guard, the Queen's
+Vengeance (Avengers III #2-3).
+
+Powers: Namor can lift about 100 tons at peak capacity, although his
+strength degrades the longer he is out of water, to a minimum of 50 tons.
+He is an amphibian, and breathes water and air with equal facility. Namor
+also can fly for several hours at peak speeds of 60 mph before tiring. In
+addition, he possesses limited invulnerability. He is very resistant to
+electricty but vulnerable to heat and flame. Be concentrating he can sense
+the world around him through a form of radar.
+
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                       Last Updated - October, 2001

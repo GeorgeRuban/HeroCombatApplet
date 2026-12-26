@@ -1,0 +1,61 @@
+Name: RobotMan
+
+Val	Char	Cost
+35/45	STR	25
+14	DEX	12
+31	CON	42
+23	BODY	26
+10	INT	 0
+10	EGO	 0
+25	PRE	15
+8	CCOM	-1
+28/30	PD	21
+18/20	ED	12
+4	SPD	16
+13	REC	 0
+62	END	 0
+57	STUN	 0
+
+Characteristic Rolls: STR: 16/18-, DEX: 12-, CON: 15-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6/8", Swim: 2", Jump: 9", Lift: 3200kg/12½ ton
+
+Cost	Powers	END/Roll
+ 7	Elemental Control (7-pt reserve) (7); Robotic Body
+ a-8	Damage Resistance (20 PD/10 ED) (15)
+ b-23	Damage Reduction (Physical, 50% Resistant) (30)
+ c-9	Density Increase-2 (×4 mass); Mass: 0 kg/0.00 lbs; Extra PD: +2; Extra 
+	ED: +2; Extra STR: +10; Knockback: -2"; Always On: -½; Reduced END: 
+	Zero & Persistent, 1 (20)	0
+
+ 4	Running (+2", 8", NC: 16") (4)	1
+ 3	Immune to Aging (3)
+ 3	Immune to Disease (3)
+10	Power Defense (10 pts) (10)
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Combat Driving	12-
+10	+2 level w/HTH Combat
+ 2	Ground Vehicles
+
+100+	Disadvantages
+25	Distinctive Features; Concealability: Not Concealable, 15; Reaction: 
+	Extreme, +10; Robotic Body
+
+10	Limited sense of touch (Frequently, Slightly)
+20	Code Against Killing (Common, Total)
+15	Hates robotic body (Common, Strong)
+10	DNPC (Incompetent, 8-); Skills: Useful, -5; Niles Chandler
+10	Vengeful (Uncommon, Strong)
+10	Public Identity
+15	Hunted by General Immortus (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5
+25	Hunted by the Brotherhood of Evil (11-); Capabilities: More Powerful, 
+	15; Non-combat Influence: Extensive, +5
+10	Vulnerability to Magnetic Attacks (2× STUN); Attack: Uncommon, +5
+
+OCV: 5; DCV: 5; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 30/20; ED/rED: 20/10
+
+Costs:	Char.:	168	Disadv.:  150
+	Powers:	+ 82	Base:	+ 100
+	Total:	= 250	Total:	= 250

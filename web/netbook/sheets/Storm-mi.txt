@@ -1,0 +1,170 @@
+Name: Storm
+
+Val	Char	Cost
+8	STR	-2
+14	DEX	12
+14	CON	8
+10	BODY	0
+13	INT	3
+14	EGO	8
+18	PRE	8
+18	COM	4
+6	PD	4
+6	ED	3
+4	SPD	16
+5	REC	0
+28	END	0
+21	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+17	Damage Reduction (Energy, 50% Resistant); Special Effect: Mutant 
+	Powers; Limited Power: Only vs. electricty, heat and cold.: -¾
+6	Mental Defense (9 pts); Add to Total; Special Effect: Mutant Powers
+
+92	Multipower: Weather Attacks (115-pt reserve); Special Effect: Mutant 
+	Powers; Concentrate: ½ DCV, -¼
+u-8	Change Environment (250" rad.); Effect: Variable, +1; Description: 
+	Change weather.; Special Effect: Mutant Powers; Multipower: Fixed Slot;
+	Reduced END: Half, +¼; Special Effect: Mutant Powers; Concentrate: ½ 
+	DCV, -¼	4
+u-6	4d6 Drain: Cold snap, drains DEX, STUN, END. (Return/turn); Range: 0; 
+	Affects: Single Power, +0; Special Effect: Mutant Powers; Multipower: 
+	Fixed Slot; Area Effect (Radius): 4" radius, +1; Special Effect: 
+	Mutant Powers; Concentrate: ½ DCV, -¼	8
+u-5	8d6 Energy Blast: Wind Blast; Range: 550; Versus: PD; Beam Attack: -¼; 
+	Special Effect: Mutant Powers; Multipower: Fixed Slot; Limited Power: 
+	Does no body.: -½; Double Knockback: +¾; Area Effect (Any Area): 7 
+	hexes, +1; Special Effect: Mutant Powers; Concentrate: ½ DCV, -¼	11
+u-8	11d6 Energy Blast: Lightning Bolt; Range: 480; Versus: ED; Special 
+	Effect: Electricity; Multipower: Fixed Slot; Indirect: Any Location & 
+	Any Direction, +¾; Special Effect: Mutant Powers; Concentrate: ½ 
+	DCV, -¼	10
+m-6	13" Flight (NC: 208"); Non-Combat Multiplier: ×16, +15; Non-Combat 
+	(MPH): 310; Special Effect: Air; Multipower: Variable Slot; Special 
+	Effect: Mutant Powers; Concentrate: ½ DCV, -¼	3
+
+5	Armor (4 PD/4 ED); OIF: -½; Activation: 12-, -¾
+
+Cost	Skills, Talents, Perks	Roll
+1	Breakfall	8-
+1	Climbing	8-
+3	English (Completely Fluent w/accent); Literacy: Standard, 0
+0	Kenyan (Native Accent); Literacy: Standard, 0
+1	Russian (Basic Conv.); Literacy: Standard, 0
+4	+2 level w/Lightning Bolt.
+3	Lockpicking	12-
+3	Security Systems	12-
+3	Sleight of Hand	12-
+3	Stealth	12-
+3	Streetwise	13-
+3	Survival	11-
+3	Tactics	12-
+1	Other Air Vehicles
+1	Swords
+
+100+	Disadvantages
+5	Distinctive Features: Accent; Concealability: Easily, 5; Reaction: 
+	Noticed and Recognizable, +0
+5	Distinctive Features: Black woman with blue eyes and white hair.; 
+	Concealability: Easily, 5; Reaction: Noticed and Recognizable, +0
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+25	Hunted: Various mutant hating groups. (11-); Capabilities: More 
+	Powerful, 15; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Chlaustrophobia (Uncommon, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Reputation: Mutant weather goddess. (8-, Extreme)
+10	2d6 Unluck
+5	Watched: by Professor X (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 5; Mental Def.: 9; Phases: 3, 6, 9, 12
+PD/rPD: 10/4; ED/rED: 10/4
+
+Costs:	Char.:	64	Disad.:	120
+	Powers:	+ 186	Base:	+ 100
+			Exp.:	+ 30
+	Total:	= 250	Total:	= 250
+
+Real name: Ororo Munroe
+Other known aliases: Beautiful Windrider, in the past she switched bodies
+with the White Queen for a short time.
+Occupation: Full time hero, former student and thief.
+Current group affiliation: X-Men (leader)
+Past group affiliations: Morlocks, Secret Wars Heroes, Brides of Set, Army
+of the Goddess.
+Major enemies: Magneto, Shadow King, Ghaur, Sentinels.
+First appearance: Giant Size X-Men #1
+Origin:
+Description: Ororo is an attractive woman in her late 20s who is 5'11''
+tall and weighs 127 lbs. She has dark skin, white hair and blue eyes.
+
+
+History: Storm is the descendant of an ancient line of African priestesses,
+all of whom have white hair, blue eyes, and the potential to wield magic.
+Her mother, N'Dare, was the princess of a tribe in Kenya. She married the
+American photojournalist David Munroe and moved with him to Manhattan,
+where Ororo was born.
+
+When Ororo was six months old, she and her parents moved to Cairo, Egypt.
+Five years later, their home was destroyed by a bomb. Ororo's parents were
+killed, but she survived, buried under rubble near her mother's body. This
+traumatizing effect left Ororo with the severe claustrophobia that still
+afflicts her today.
+
+Homeless and orphaned, Ororo came under the tutelage of master thief Achmed
+el-Gibar. She became his prize pupil in thievery and in picking locks.
+
+Years later, feeling a strong urge to go south, Ororo journeyed alone
+across the Sahara Desert and finally reached her ancestors' homeland, the
+Serengeti Plain, which lies in the modern nations of Kenya and Tanzania.
+By this time her mutant power to control the weather had emerged, and she
+used it to help the local tribes, who worshipped her as a goddess.
+
+[Uncanny X-Men #164] Ororo remained with the tribes for years until
+Professor Charles Xavier recruited her into the new team of X-Men he was
+assembling. She was given the code-name Storm after her power to affect
+the weather. Except for brief periods away from the team, Storm has
+remained in the X-Men ever since and shares leadership of the X-Men with
+Cyclops.
+
+She was chosen by Ghaur the Deviant priest to be a bride of the demon Set.
+
+Ororo was among the heroes who were mentally compelled into joining the
+Goddess in her Infinity Crusade (Infinity Crusade #1).
+
+Trivia: In the alternate time line depicted in New Warriors #11 to #13
+Storm was a member of the Avengers.
+
+[Storm] [Storm] [Storm] Note: The character of Storm appeared in the X-Men
+film as well as X-Men and X-Men: Evolution television series.
+
+Trivia: In the alternate future depicted in What If II #114 Ororo married
+and had a daughter with fellow X-Man Wolverine and named her Kendall
+Logan. This daughter became the hero known as Torrent, having some of her
+mother's control over weather as well as his father's feral abilities.
+
+Trivia: When the people at Marvel were making up the new X-Men lineup, the
+character of storm started out ar two different characters. One was a
+European man with a long cape who controlled the weather, and one was an
+African woman who was a thief and could shapeshift into a cat. They kept
+the name, cape and powers of the man, and combined them with the looks and
+history of the woman to make who we now know as Storm.
+
+Powers: Storm has the psionic ability to control the weather over limited
+areas. She can fly by creating winds strong enough to support her weight.
+Storm has limited immunity to extreme heat and cold.
+
+For a short time she inhabited the body of the White Queen, and while there
+had extensive telepathic powers.
+
+                    Character created by Marvel Comics.
+         Page layout by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - November, 2001
+

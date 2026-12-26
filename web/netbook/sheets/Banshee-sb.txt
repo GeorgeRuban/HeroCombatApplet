@@ -1,0 +1,78 @@
+Name: Banshee (Sean Cassidy)
+
+Val	Char	Cost
+15 	STR 	 5 
+20 	DEX 	30 
+18 	CON 	16 
+13 	BOD 	 6 
+18 	INT	 8 
+13 	EGO	 6 
+20 	PRE 	10 
+16 	COM	 3 
+10 	PD	 7 
+10 	ED	 6 
+ 5 	SPD 	20 
+ 7 	REC	 - 
+36 	END	 - 
+30 	STUN	 - 
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 12-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200 kg
+
+Cost	Powers	END/Roll
+150 	Multipower: Sonic Scream 
+u-10 	12d6 Energy Blast, Area of Effect Cone, 0 End, No Rng 
+u-13 	18d6 Energy Blast, 0 End 
+u-9 	8d6 RKA, 1/2 End [6], No Rng, No KB 
+u-7 	6d6 NND, 0 End, Area of Effect Radius, No Rng, Personal Immunity 
+u-10 	5d6 Flash vs Hearing, 0 End, Area of Effect Cone, x4 area (44" 
+        triangle) 
+  
+ 75 	30" Flight, 1/2 End   
+ 35 	Spatial Awareness, 360 degrees (active sonar) 
+  5 	8pts Mental Defense 
+
+  6 	3/3 Armor, OIF 
+
+Cost	Skills, Talents, Perks	Roll
+  2 	PS: Interpol Agent 11- 
+  1 	KS: Genetics 8- 
+  3 	Bureaucratics 13-
+  3	Streetwise 13- 
+  3 	Stealth 13-
+  3	Breakfall 13- 
+  3 	Concealment 13-
+  3	Paramedics 13- 
+  2 	WF: Small Arms Martial Arts (Commando) 
+  5 	Boxing Cross -2 OCV +1 DCV Strike+4d6r = 7d6 
+  3 	Aikido Throw +0 +1 Strike, target falls 
+  4 	Choke -2 +0 Grab, 2d6 NND 
+  4 	Disarm -1 +1 +10 Str disarm 
+  4 	Block +2 +2 abort, block   
+   
+ 10 	1 Overall level 
+ 16 	2 Combat levels 
+ 10 	2 levels w/Multipower 
+
+100+	Disadvantages
+ 10 	Hunted: Black Tom (AP, 8-) 
+ 20 	Hunted: misc mutant haters (AP, NCI, 11-) 
+ 20 	Psych: Protective towards Gen X (VC, str) 
+  5 	Love: Moira 
+  5 	Love: Theresa 
+356 	Blarney Bonus 
+
+OCV: 7; DCV: 7; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 13/3; ED/rED: 13/3  
+
+Costs:	Char.:	117   	Disad.:	416
+	Powers:	+ 399	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 516	Total:	= 516
+
+Background: 
+
+------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.
+------------------------------------------------------------------------------

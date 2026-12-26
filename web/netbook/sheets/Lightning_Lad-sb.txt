@@ -1,0 +1,73 @@
+Name: Lightning Lad (Garth Ranzz)
+
+Val	Char	Cost
+20 	STR 	10 
+23 	DEX 	39 
+18 	CON 	16 
+12 	BODY	 4 
+20 	INT 	10 
+14 	EGO	 8 
+18 	PRE	 8 
+16 	COM	 3 
+13 	PD	 9 
+13 	ED	 9 
+ 5 	SPD 	17 
+ 8 	REC	 - 
+36 	END	 - 
+31 	STUN	 - 
+
+Characteristic Rolls: STR: 13-, DEX: 14-, CON: 13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 4", Lift: 400 kg
+
+Cost	Powers	END/Roll 
+62 	125 pt Electric Elemental Control 
+a-50 	20d6 Energy Blast 1/2 End [5] No KB 
+b-31 	+83 Ed Armor, Only vs Electricity (+1) 
+c-31 	8d6 Energy Absorbtion, 1/2 -> Energy Blast, 1/2 -> End +170 to Max 
+	(Max= +218pts), Only vs Electric Attacks (+1) 
+  
+Cost	Skills, Talents, Perks	Roll
+ 3 	Bump of Direction (senses magnetic field) 
+ 3 	Paramedics 13- 
+ 3 	Electronics 11-   
+10 	1 Overall level 
+ 9 	+3 w/Energy Blast Flight Ring 
+
+75 	20" Flight, x16 Non-combat, Fully Invisible, 0 End IIF Concentrate 
+	(0 DCV) Max Speed=100"/seg (-1/4) 
+ 8 	Hyper Radio listen&tranmit, Distress Signal Only (-1) IIF Telepathic 
+	Earplugs 
+ 4 	Mind Link, Set Group (Legion), IIF, Max Range=8" (-1) Transsuit 
+11 	Lifesupport (Self Contained Breathing, Vacuum, Radiation Pressure, 
+	IIF, Not if character takes body (-1/4), !1 Day Max (1-/4) 
+
+100+	Disadvantages
+20 	CVK 
+15 	3d6 Unluck 
+ 5 	Love (Imra) 
+20 	DNPC: Graym (& Validus) 
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 13/  ; ED/rED: 13(96)/(83)
+
+Costs:	Char.:	133   	Disad.:	
+	Powers:	+ 300  	Base:	+ 100
+			Exp.:	+ 263
+	Total:	= 433  	Total:	= 433
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+Hyper Radio is a new power I just made up. It is just like radio, but it is 
+twice as expensive and travels instantaneously over interstellar distances.
+
+The flight ring's Max Speed is to keep Legionaire's with high Spd's from 
+outpacing their slower comrades.
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

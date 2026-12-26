@@ -1,0 +1,52 @@
+Name: "Iron" Monroe (Arnold Monroe)
+
+Val	Char	Cost
+60 	STR 	50
+30 	DEX 	60
+33 	CON 	46
+20 	BOD 	20
+18 	INT 	 8
+13 	EGO 	 6
+20 	PRE 	10
+16 	COM 	 3
+40 	PD  	28
+40 	ED  	33
+ 6 	SPD 	20
+19 	REC 	 -
+66 	END 	 -
+67 	STN 	 -
+
+Characteristic Rolls: STR: 21-, DEX: 15-, CON: 16-, INT: 13-, EGO: 12-, PER: 13-
+Run: 17", Swim: 2", Jump: 46", Lift: 100ton
+
+Cost	Powers	END/Roll
+40 	40/40 Resistant Pd/Ed
+34 	Multipower
+u-3 	+17" Running = 23"
+u-3 	+34" Superleap = 46"
+
+15 	1/2 End Str [3]
+
+100+	Disadvantages
+ 15 	Psyche Lim: Code vs Killing (Common, Strong)
+ 15 	Psyche Lim: Overconfident (Common, Strong)
+ 20 	Psyche Lim: Superpatriot (Common, Total)
+ 10 	Public ID
+139 	Skunk Bonus
+
+OCV: 10; DCV: 10; ECV: 4; Mental Def.: 0; Phases: 2, 4, 6, 8, 10, 12
+PD/rPD: 40/40; ED/rED: 40/40
+
+Costs:	Char.:	284   	Disad.: 179
+	Powers:	+  95  	Base:	+ 100
+	Total:	= 279  	Total:	= 279
+
+Background:
+
+The illegitimate son of Hugo Danner, a World War I-era metahuman.
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit,
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
+

@@ -1,0 +1,130 @@
+Name: Sibyl
+
+Val	Char	Cost
+15	STR	5
+18	DEX	24
+25	CON	30
+15	BODY	10
+18	INT	8
+42	EGO	64
+20	PRE	10
+22	COM	6
+8	PD	5
+8	ED	3
+5	SPD	22
+10	REC	4
+50	END	0
+50	STUN	14
+
+Characteristic Rolls: STR: 12-, DEX: 13-, CON: 14-, INT: 13-, EGO: 17-, PER: 13-
+Run: 6", Swim: 2", Jump: 3", Lift: 200kg
+
+Cost	Powers	END/Roll
+90	Multipower: Telekinetic Control (90-pt reserve)
+m-17	Telekinesis (STR 40); Range: 435; Manipulation: Fine, +10; Reduced END: 
+        Half, +¼	3
+m-18	9d6 Energy Blast; Range: 450; Versus: PD; Double Knockback: +¾; Reduced 
+        END: Half, +¼	4
+m-17	35" Force Flight (NC: 70"); Non-Combat Multiplier: ×2, +0; Usable by 
+        Others Number: 16, +1; Reduced END: Half, +¼	3
+m-18	Force Field (30 PD/30 ED); Hardened: ×1, ¼; Reduced END: Half, +¼	3
+m-12	Force Wall (13 PD/13 ED); Range: 485; Width: 19", +0; Force Wall 
+        Feedback: -1; Hardened: ×1, ¼; Reduced END: Half, +¼	4
+90	Multipower: Mental Powers (90-pt reserve)
+u-9	4d6 Ego Attack; Area Effect (Radius): 5" radius, +1; Reduced END: 
+        Half, +¼	4
+u-9	8d6 Mental Illusions; Area Effect (Any Area): 5 hexes, +1; Reduced END: 
+        Half, +¼; Extra Victim Effect: None, +0	4
+u-9	12d6 Mind Control; Communication: Telepathic, +¼; Reduced END: 
+        Half, +¼	3
+u-9	14d6 Telepathy; Reduced END: Half, +¼	3
+u-9	4d6 Sedation: (End/Ego Drain) (Return/turn); Range: 0; Affects: Single 
+        Power, +0; Reduced END: Half, +¼; Based on EGO Combat Value: vs. 
+        ECV, +1	4
+55	Imperial Guard Flight Ring; IIF: -¼
+(3)	Radio Hearing
+(20)	Mind Link: Other Guardsmen/Tactical Command; Minds: Related Group, +10; 
+        Number of Minds: 32, +25; Distance: Any, +5; Dimension: Current, +0; 
+        Link with: Those with Mind Link, -1
+(20)	10" Flight (NC: 20"); Non-Combat Multiplier: ×2, +0	2
+(3)	Absolute Time Sense
+(3)	Bump of Direction
+(20)	Universal Translator	13-
+40	10d6 Mind Scan; Attack Roll Bonus: 10, 20; Concentrate: ½ DCV, -¼; 
+        Extra Time: full phase, -½	7
+12	Mental Defense (20 pts)
+
+Cost	Skills, Talents, Perks	Roll
+20	Imperial Guardsman Training/Perks (18)
+(1)	Paramedic	8-
+(5)	Imperial Guardsman
+(5)	Money (Well Off)
+(3)	Interrogation	13-
+(2)	Knowledge Skill: Imperial Guard 	11-
+(2)	Knowledge Skill: Shi'ar Law	11-
+3	Breakfall	13-
+3	Bureaucratics	13-
+2	City Knowledge: Imperial Capital	11-
+3	Computer Programming	13-
+3	Conversation	13-
+3	Deduction	13-
+3	High Society	13-
+2	Knowledge Skill: Shi'ar Politics	11-
+25	Shi'ar Elite Combat Training
+(4)	Punch (OCV 0, DCV +2, 5d6)
+(5)	Kick (OCV -2, DCV +1, 7d6)
+(4)	Block (OCV +2, DCV +2)
+(4)	Chop (OCV -2, DCV 0, 1d6+1 HKA)
+(4)	Disarm (OCV -1, DCV +1)
+(4)	Escape (OCV --, DCV +5)
+3	Oratory	13-
+3	Persuasion	13-
+2	History	11-
+2	Literature	11-
+2	Psychology	11-
+2	Sociology	11-
+2	Theology	11-
+2	Political Science	11-
+3	Security Systems	13-
+3	Seduction	13-
+3	Stealth	13-
+3	Streetwise	13-
+3	Systems Operation	13-
+
+100+	Disadvantages
+10	Hunted: Enemies of Shi'ar (8-); Capabilities: As Powerful, 10; Non-
+        combat Influence: None, +0; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+10	Distinctive Features: Phoenix like Costume; Concealability: Easily, 5; 
+        Reaction: Always noticed & major reaction, +5
+20	Code Against Killing (Common, Total)
+15	In Love with Gladiator (Common, Strong)
+20	Superpatriot (Common, Total)
+10	Public Identity: Gayllenne B'rea
+15	Reputation: Imperial Guardsman (11-, Extreme)
+15	Watched: Imerial Command (14-); Capabilities: More Powerful, 15; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+
+OCV: 6; DCV: 6; ECV: 14; Mental Def.: 20; Phases: 3, 5, 8, 10, 12
+PD/rPD: 38/30; ED/rED: 38/30
+
+Costs:	Char.:	205	Disad.:	115
+	Powers:	+ 514	Base:	+ 100
+			Exp.:	+ 504
+	Total:	= 719	Total:	= 719
+
+Background: Joined early in life. Has a crush on Gladiator (but he's to 
+business-oriented to notice).
+
+Height: 186cm (6'1"), Weight: 60kg (132 lbs), Sex: Female, Race: Albino Shi'ar
+
+Appearance: Sibyl is an albino Shi'ar (like Magic and Tempest). She is tall 
+with an atheletic physique. Her costume is royal blue and gold. She also wears 
+a red sash at her waist with a gold pin.  Her costume bears more than a passing 
+reseblance to that of Phoenix, which is rather odd considering the rol of the 
+Shi'ar in the death of the original (dark)Phoenix.
+
+
+===============================================================================
+Character write-up by Chad Riley <chadriley01@sprynet.com>  

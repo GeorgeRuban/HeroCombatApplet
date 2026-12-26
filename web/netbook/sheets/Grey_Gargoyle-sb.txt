@@ -1,0 +1,67 @@
+Name: Grey Gargoyle (Paul Pierre Duval)
+
+Val	Char	Cost
+44 	STR 	24 
+17 	DEX 	21 
+43 	CON 	66 
+13 	BODY	 6 
+13 	INT	 3 
+10 	EGO	 - 
+20 	PRE 	10 
+12 	COM	 1 
+35 	PD 	26 
+35 	ED 	24 
+ 5 	SPD 	23 
+16 	REC	 - 
+86 	END	 - 
+52 	STUN	 - 
+
+Characteristic Rolls: STR: 18-, DEX: 12-, CON: 18-, INT: 12-, EGO: 11-, PER: 12-
+Run: 7", Swim: 2", Jump: 7", Lift: 11ton
+
+Cost	Powers	END/Roll
+ 20 	2 Levels Density Increase, 0 End, Persistant 
+ 27 	Life Support: All But Sleep 
+  5 	Flash Def 
+  5 	Lack of Weakness 
+ 18 	+4d6 Hand Attack, 0 End 
+280 	28d6 Major Transformation, 0 End, No Rng, Not vs forcefields/non-
+	skintight armor (-1/2) Not vs more than 3 levels growth (-1/4) 
+  2 	+1" Running 
+
+Cost	Skills, Talents, Perks	Roll
+  3 	Climbing 12- 
+  2 	Science: Chemistry 11-   
+ 16 	2 Combat levels 
+ 10 	+5 OCV w/Transformation Attack 
+
+100+	Disadvantages
+
+
+OCV: 6; DCV: 6; ECV: 3; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 35/  ; ED/rED: 35/  
+
+Costs:	Char.:	204   	Disad.:	
+	Powers:	+ 388  	Base:	+ 100
+			Exp.:	+ 
+	Total:	= 592  	Total:	= 
+
+Background: 
+
+Duval was a chemist who spilled an exprimental chemical on his hand and 
+discovered that he could turn anything to stone meerly by touching it. He 
+accidentally touched himself (clumsy guy, huh?) and found that he turned to a 
+stone-like, but still mobile form. He mostly fights Thor, but he has taken on 
+the Avengers by himself and with the Masters of Evil, and has also fought Iron
+Man.
+
+The transformation attack turns whatever is touched into a stone statue. They 
+revert to normal after 1 hour. If he cannot touch someone (because of a 
+forcefield or armor) he cannot affect them. Cloth does not stop him from 
+affecting people. He cannot affect anything larger than about 10 cubic feet. 
+If he tries it will have no effect (not partial effect).
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com). Permission granted to
+duplicate and transmit, as long as this note is not removed.

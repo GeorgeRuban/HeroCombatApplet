@@ -1,0 +1,148 @@
+Name: Titania II
+
+Val	Char	Cost
+54/59	STR	44
+14	DEX	12
+29	CON	38
+17	BODY	14
+13	INT	3
+10	EGO	0
+18	PRE	8
+18	COM	4
+17/18	PD	6
+17/18	ED	11
+4	SPD	16
+17	REC	0
+58	END	0
+59	STUN	0
+
+Characteristic Rolls: STR: 20/21-, DEX: 12-, CON: 15-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6/27", Swim: 2", Jump: 12", Lift: 43½ ton/87 ton
+
+Cost	Powers	END/Roll
+7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Always On: -½; Reduced END: Zero & Persistent, +1	0
+
+17	Elemental Control: Locomotive (17-pt reserve)
+a-17	Armor (12 PD/11 ED)
+b-25	Running (+21", 27", NC: 54"); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): 62	5
+
+6	Life Support
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+
+Cost	Skills, Talents, Perks	Roll
+16	+2 level w/All Combat
+3	Professional Skill: Whatever she used to be before gaining powers.	12-
+3	Streetwise	13-
+
+100+	Disadvantages
+15	Distinctive Features: Amazon build.; Concealability: Concealable, 10; 
+	Reaction: Always noticed & major reaction, +5
+5	Berserk: In combat. (8-, 14-, Enraged Only); Circumstances: Common, +10
+15	Hunted: By police and hero groups. (8-); Capabilities: As Powerful, 10;
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+5	Phys. Lim.: Big and heavy. (Infrequently, Slightly)
+10	Psych. Lim.: Overconfident (Uncommon, Strong)
+10	Psych. Lim.: Fears/hates Spider-Man. (Uncommon, Strong)
+15	Psych. Lim.: In love with the Absorbing Man. (Common, Strong)
+15	Psych. Lim.: Likes to fight. (Common, Strong)
+15	Psych. Lim.: Vengeful (Common, Strong)
+10	Public Identity: Mary Creel
+10	Reputation: Powerful brick criminal. (8-, Extreme)
+5	Rivalry: With other bricks.; Situation: Professional, 5; Position: 
+	Equal, +0; Rival: NPC, +0
+10	2d6 Unluck
+10	Watched: by the Absorbing Man. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 30/12; ED/rED: 29/11
+
+Costs:	Char.:	156	Disad.:	150
+	Powers:	+ 94	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Mary Creel, formerly Marry MacPharren
+Other known aliases: Skeeter
+Occupation: Professional criminal.
+Current group affiliation: Partner to the Absorbing Man.
+Past group affiliations: Masters of Evil V, Frightful Four, Masters of Evil
+IV, Secret Wars Villains, minion of Doctor Doom.
+Major enemies: Spider-Man, She-Hulk.
+First appearance: Marvel Super Heroes Secret Wars #3
+Origin: Marvel Super Heroes Secret Wars #3
+Description: Mary is a muscular and attractive woman of 6'6'' tall and
+weighs 545 lbs. due to the increased density of her body. She has blue
+eyes and red hair.
+
+History: Mary MacPharran was in the suburb of Denver that was transported
+to Battleworld by the Beyonder. Doctor Doom needed volunteers to become
+superhuman lackeys and Mary, 98-pound weakling, volunteered. Doctor Doom
+found that her body chemistry was perfect for a radiation treatment he had
+devised and gave her super-stength and power (Marvel Super Heroes Secret
+Wars #4). She fought Thor, Wolverine, Rogue, She-Hulk and Spider-Man
+(Marvel Super Heroes Secret Wars #4, 6-7). She met the Absorbing Man, and
+the two hit it off (Marvel Super Heroes Secret Wars #11).
+
+Titania II was among the villains recruited by Mister Bitterhorn into
+Mephisto's Legion Accursed. They were used in part of a plot to kill the
+Beyonder with Mephisto's Beyondersbane weapon, but were delayed by the
+Thing until the weapon melted down (Secret Wars II #7).
+
+She joined the Masters of Evil IV under Baron Zemo II in their attack on
+the Avengers Mansion (Avengers #273) and battled Wasp and Ant-Man II
+(Avengers #275). She later battled the She-Hulk (Solo Avengers #14). She
+then joined the Frightful Four along side the Wizard, Hydro-Man and Klaw,
+where she fought the Thing and Ms. Marvel II (Fantastic Four #326-328).
+She later sought a rematch with the Fantastic Four (Fantastic Four #333).
+She was captured and taken to the Vault. She was among the prisoners who
+tried to break out of the Vault but were stopped by Freedom Force and the
+Avengers (The Vault Graphic Novel). She eventually did escape along with a
+number of other criminals (Avengers Spotlight #26). During the Acts of
+Vengeance she was sent by Doctor Doom to confront Spider-Man and
+encountered the Puma and was taken captive (Web Of Spider-Man #59). On her
+way to the Vault she was freed by Graviton and fought alongside the
+Brothers Grim, Goliath III and the Trapster (Web of Spider-Man #64-65).
+Along with the Absorbing Man, she joined the fifth incarnation of the
+Masters of Evil under Doctor Octopus in attacking the Avengers mansion
+while the Avengers were away during the Infinity War, but was met by the
+Guardians of the Galaxy. She was knocked unconcious by a double full-power
+flast of Nikki's blast knuckles and the Absorbing Man accidentially became
+dirt and was blown apart by Charlie 27 (Guardians of the Galaxy #28). The
+Absorbing Man then got involved in a plot to try to scare her into going
+straight, but it was ruined by Spider-Man (Mighty Thor #448). Mary has
+started to show signs of cancer caused by her exposure to radiation when
+she was given her powers. The Absorbing Man had her checked into a
+hospital thanks to Thor and Doctor Jane Foster, despite the risk they they
+might both end up in jail (Thor II #26-27).
+
+Mary got married to the Absorbing Man in a large, super-villain filled
+wedding ceremony that was interrupted by the Avengers. Her bridesmaid was
+Volcana and the best man was the Wrecker. For the wedding march Klaw
+played the song ''More Human Then Human'' by White Zombie. (Avengers
+Unpluged #4). Crusher and Titania II were last seen at the high class
+resturant Heaven's Grill, where they attempted to rob the patrons, but
+were stopped by Luke Cage and the She-Hulk, who were eating there that
+night (Heroes for Hire #17).
+
+It was revealed that Titania II is dying of cancer, possibly due to the
+treatments that gave her her super powers.
+
+Trivia: In the alternate future depicted in What If II #114 Mary married
+and had a daughter with the Absorbing Man. This daughter inherited her
+father's powers and became the super villain called Chokehold.
+
+Powers: Titania II's body is super dense, durable and strong. She can lift
+90 tons. She can run at speeds of up to 60 mph because of the superhuman
+muscles in her legs. She has become a reasonable hand to hand combatant,
+but often relies on her strength advantage in combat, leaving her open to
+highly skilled fighters or those few people who can out muscle her.
+
+                    Character created by Marvel Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                        Last Updated - April, 2001

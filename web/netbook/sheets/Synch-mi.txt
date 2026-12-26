@@ -1,0 +1,132 @@
+Name: Synch
+
+Val	Char	Cost
+13	STR	3
+14	DEX	12
+13	CON	6
+10	BODY	0
+13	INT	3
+18	EGO	16
+13	PRE	3
+12	COM	1
+7	PD	4
+6	ED	3
+4	SPD	16
+6	REC	0
+26	END	0
+24	STUN	0
+
+Characteristic Rolls: STR: 12-, DEX: 12-, CON: 12-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 3", Lift: 151½kg
+
+Cost	Powers	END/Roll
+10	360-Degree Sensing: On detect. (Unusual Senses)
+7	Detect: Mutants (+1 to PER); Time Required: Instant, +2; Range: 
+	Touch, +0
+5	Discriminatory Sense (Detect)
+5	Mental Defense (9 pts); Add to Total
+5	Range: On detect. (Normal Sight)
+10	Tracking Scent: On detect.
+133	Can immitate any powers of nearby mutants. (80-pt Pool); Control Cost: 
+	40; Restricted Type of Powers Available: -½; No Skill Required for 
+	Change: +1
+0	Variable Power Pool Powers
+8	Armor (4 PD/4 ED); OIF: -½
+
+Cost	Skills, Talents, Perks	Roll
+3	Oratory	12-
+2	Common Melee Weapons
+
+100+	Disadvantages
+5	Distinctive Features: Runs around in colorful costume.; Concealability:
+	Easily, 5; Reaction: Noticed and Recognizable, +0
+10	Distinctive Features: Mutant; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+10	Distinctive Features: Rainbow aura when using any mutant power.; 
+	Concealability: Easily, 5; Reaction: Always noticed & major reaction, +5
+20	Hunted: Various mutant hating groups. (11-); Capabilities: As Powerful,
+	10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Overconfident. (Common, Moderate)
+15	Psych. Lim.: Involved with Jubilee or M II. (Common, Strong)
+15	Psych. Lim.: Self Sacrificing. (Common, Strong)
+15	Secret Identity: Thomas Everett
+10	2d6 Unluck
+10	Watched: by Banshee and the White Queen. (14-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: Extensive, +5; Geographical Area: 
+	Unlimited, -0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 5; DCV: 5; ECV: 6; Mental Def.: 9; Phases: 3, 6, 9, 12
+PD/rPD: 11/4; ED/rED: 10/4
+
+Costs:	Char.:	67	Disad.:	120
+	Powers:	+ 188	Base:	+ 100
+			Exp.:	+ 30
+	Total:	= 255	Total:	= 250
+
+Real name: Everett Thomas
+Other known aliases: None
+Occupation: Student and adventurer.
+Current group affiliation: Was a member of Generation X at time of death.
+Past group affiliations: None
+Major enemies: Emplate, Phalanx.
+First appearance: X-Men II #36
+Origin:
+Description: Everett is a solidly built young black man with brown eyes and
+a shaved head. He is 5'11'' tall and weighs 165 lbs. He has proven capable
+of increasing his size to that of someone he synchs with.
+
+
+History: Synch was one of several young mutants who were detected by
+Professor Xavier with the aid of Cerebro. Everett Thomas grew up as a
+straight-A student in St. Louis before his mutant power emerged. After his
+power manifested, the Phalanx entity known as Harvest attempted to capture
+Everett to experiment on him through the process of the assimilation of
+mutants. Everett defended himself by unwittingly duplicating the powers of
+Banshee, who was nearby at the time. He was rescued by Banshee, the White
+Queen, Jubilee, and Sabretooth, and assisted them in the rescue of the
+mutants Husk, M, Skin, and Blink from Harvest in California.
+
+Soon after the encounter with Harvest, Everett enrolled at the newly
+reopened Massachusetts Academy, where he joined the mutant team Generation
+X, and encountered numerous adversaries, including the villain known as
+Emplate.
+
+When the team encountered Emplate the second time, Everett, now known as
+Synch, was turned by Emplate into a creature like him that feeds on the
+bone marrow of mutants for survival. Emplate teleported Everett to St.
+Louis, where he attempted to turn his family into creatures like himself
+and Emplate. He was rescued by a combination of his own reluctance to
+bring harm to people he knows, and the assistance of the Generation X
+members Husk, M, and Jubilee. Synch is currently free of Emplate's
+influence, but the long-term effects of that influence, if any still
+exist, remain to be seen.
+
+When the school started to suffer from financial trouble, Emma Frost
+brought in her sister Adrienne to help run things. Adrienne had hired
+Paladin to retrieve a sword that had killed her husband from a man named
+Noy in Mandipoor. Paladin showed up having been defeated by the Rising
+Sons, super-mercinaries working for Noy. Synch and several other members
+of Generation X joined Paladin in returning to Mandipoor and retrieving
+the sword (Generation X #52-54). While there Synch was able to use his
+powers to duplicate the powers of Rising Sons member Nightwind.
+
+Although originally attracted to fellow Generation X member Jubilee,
+Everett started dating M II when she showed interest in him (Generation X
+#67).
+
+Powers: Everett is able to manipulate his mutant aura to synch in with
+those of other mutants in the area around him. This enables him to
+duplicate their mutant powers. He has shown the ability to utilize powers
+he duplicates in ways the original owner may not of thought of, and has
+successfully duplicated two mutants powers at the same time, combining
+them. By extending his aura and feeling for other mutants in the area he
+can sense their presence and track specific mutants he knows. When Synch
+uses his powers, a multi-colored aura appears around his body. The aura is
+caused by the energies he is absorbing splitting the ambient light around
+him, which causes the described effect.
+
+                    Character created by Marvel Comics.
+         Page setup by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - November, 2001
+

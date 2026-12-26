@@ -1,0 +1,188 @@
+Name: Ironman
+
+Val	Char	Cost
+15/55	STR	5
+17/25	DEX	21
+13/33	CON	6
+11	BODY	2
+25	INT	15
+14	EGO	8
+15/25	PRE	5
+20	COM	5
+6	PD	3
+5	ED	2
+4/5	SPD	13
+8/18	REC	4
+26/76	END	0
+35/75	STUN	9
+
+Characteristic Rolls: STR: 12/20-, DEX: 12/14-, CON: 12/16-, INT: 14-, EGO: 12-, PER: 14-
+Run: 6/15", Swim: 2", Jump: 11", Lift: 200kg/50 ton
+
+Cost	Powers	END/Roll
+ 	@=Only In Hero Id: -1/4
+144	Augmented Characteristics
+        (23)	+40 STR; Doesn't Affect Figured: -½; @: -¼	4
+        (14)	+8 DEX; Doesn't Affect Figured: -½; @: -¼
+        (23)	+20 CON; Doesn't Affect Figured: -½; @: -¼
+        (8)	+10 PRE; @: -¼
+        (8)	+1 SPD; @: -¼
+        (16)	+10 REC; @: -¼
+        (20)	+50 END; @: -¼
+        (32)	+40 STUN; @: -¼
+30	EC: Battlesuit (37-pt reserve); @: -¼
+a-33	FF (Magnetic Field) (12 PD/12 ED); Reduced END: Zero & Persistent, +1; 
+        Invisible: To All Senses, +1; Hardened: ×1, ¼; @: -¼	0
+b-30	Armor (20 PD/20 ED); Hardened: ×1, ¼; @: -¼
+c-30	10d6 Absorption (Fade/min., Max. 60); Affects: Single Power of Special 
+        Effect, +¼; @: -¼
+d-30	30" Flight (Boot Jets) (NC: 60"); Non-Combat Multiplier: ×2, +0; Non-
+        Combat (MPH): 112; Reduced END: Half, +¼; @: -¼	3
+80	MP: Armor Systems (100-pt reserve); @: -¼
+u-8	16d6 EB: Repulsors; Range: 500; Versus: ED; Reduced END: Half, +¼; 
+        @: -¼	4
+u-8	11d6 EB: Unibeam; Range: 480; Versus: ED; Armor Piercing: 1, +½; Reduced 
+        END: Half, +¼; @: -¼	4
+u-4	TK: Magnetic Attractor/Repellor (STR 50); Range: 470; Manipulation: 
+        Coarse, +0; Reduced END: Half, +¼; Metal Only: -1; @: -¼	3
+u-1	+40 STR; Doesn't Affect Figured: -½; Burnout: 12-, -½; Increased END: ×3, 
+        -1; @: -¼	12
+u-3	Supersonic Flight (Mach 4, 3,000 MPH); @: -¼; @: -¼	1
+u-5	1½d6 HKA (Drill) (Total 3d6+1); Range: 0; Armor Piercing: +2, +1; Reduced 
+        END: Half, +¼; @: -¼	2
+67	AE: Any 10 Hexes; Reduced END: Half, +¼; @: -¼; Both Arms must be 
+        Free: -¼	4
+42	Radar Sense; @: -¼
+        (12)	Radar Sense; @: -¼
+                (16)	Targeting Sense (Radar); @: -¼
+        (8)	360-Degree Sensing (Radio); @: -¼
+        (6)	Telescopic Sense (Radio, +5 to PER); @: -¼
+16	CE: Light (Unibeam) (8" rad.); Effect: Fixed, +0; @: -¼	2
+16	Life Support; @: -¼
+        (8)	Need Not Breathe; @: -¼
+        (2)	Immune to Disease; @: -¼
+        (2)	High Pressure/Vacuum; @: -¼
+        (2)	High Radiation; @: -¼
+        (2)	Intense Heat/Cold; @: -¼
+14	Running (Skates) (+9", 15", NC: 30"); Non-Combat Multiplier: ×2, +0; Non-
+        Combat (MPH): 33; @: -¼	3
+14	Flash Defense; @: -¼
+        !(1)	FD: Sight (Sight, 2 pts); Activation: 15-, -¼; @: -¼
+        (5)	FD: Sight (Sight, 8 pts); Only after activation points: -¼; @: -¼
+                (8)	FD: Hearing (Hearing, 10 pts); @: -¼
+14	Radio System; @: -¼
+        (10)	High Range Radio Hearing
+        (7)	Two-Way Radio; Inv. to Radio: One Sense Group, +½
+4	Ultraviolet Vision; @: -¼
+4	Infrared Vision; @: -¼
+4	Instant Change; Clothes: One Set, 5; @: -¼
+4	Lack of Weakness (-5 to Roll); @: -¼
+
+Cost	Skills, Talents, Perks	Roll
+4	AK: New York	13-
+3	Bureaucratics	14-
+3	Climbing	14-
+3	Combat Driving	14-
+3	Combat Piloting	14-
+9	Computer Programming	17-
+5	Cramming
+5	Demolitions	12-
+11	Electronics	15-
+3	Gambling	11-
+7	High Society	16-
+15	Inventor	20-
+19	Jiu-Jitsu
+        (3)	Slam (OCV +0, DCV +1, 11d6+v/5)
+        (5)	Choke Hold (OCV -2, DCV +0, Grab, 2d6 NND)
+        (3)	Sacrifice Throw (OCV +2, DCV +1, 11d6)
+        (4)	Disarm (OCV -1, DCV +1
+        (4)	Escape (OCV +0, DCV +0, STR 70)
+3	KS: Rival Corporations	12-
+3	KS: World Hotspots	12-
+2	KS: Terrorist Organizations	11-
+2	KS: World Politics	11-
+2	KS: Technological Trends	11-
+9	Mechanics	14-
+1	Navigation	8-
+3	Oratory	14-
+15	Money (Filthy Rich)
+7	PS: Corporate Business	16-
+37	Sciences
+        (3)	Scientist
+        (2)	Aeronautics	14-
+        (2)	Computer Science	14-
+        (5)	Cybernetics	17-
+        (6)	Electrical Engineer	18-
+        (4)	Energy Field Physics	16-
+        (2)	Mathematics	14-
+        (5)	Mechanical Engineering	17-
+        (2)	Metallurgy	14-
+        (4)	Robotics	16-
+        (2)	Vehicle Engineer	14-
+11	Security Systems	18-
+5	Seduction	15-
+3	Speed Reading
+7	Systems Operation	16-
+1	Tactics	8-
+1	TF Horses
+1	TF: Parachuting
+1	TF: Scuba
+1	TF: Skiing
+1	TF: Small Spaceships
+2	TF: Water Vehicles
+2	WF: Small Arms
+2	WF: Ironman Armor
+19	Weaponsmith; Weapon Category: Slugthrowers; Additional Weapon Category: 
+        Other, +1; Additional Weapon Category: Energy Weapons, +1	18-
+20	+2 level w/Overall Level
+16	+2 level w/All Combat
+10	+2 level w/Ranged Combat
+8	+4 level w/Ranged: Suit
+
+100+	Disadvantages
+5	DF: Handsome; Concealability: Easily, 5; Reaction: Noticed and 
+        Recognizable, +0
+10	DNPC: Jim Rhodes (Normal, 11-); Skills: Useful, -5
+25	HUN: Mandarin (11-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+15	HUN: Masters of Evil (8-); Capabilities: More Powerful, 15; Non-combat 
+        Influence: None, +0; Geographical Area: Unlimited, -0; Actions: Hunting, 
+        ×1; Punishment: Harsh, 0
+10	HUN: Stane International (8-); Capabilities: Less Powerful, 5; Non-combat 
+        Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+        Hunting, ×1; Punishment: Harsh, 0
+10	DEP: Armor Chestplate (1d6/Minute); Substance: Common, +10
+5	PHY: Alcoholic (Infrequently, Slightly)
+5	PHY: Damaged Heart (Infrequently, Slightly)
+15	PSY: Playboy (Very Common, Moderate)
+15	PSY: Competative (Common, Strong)
+10	PSY: Sense of Responsibility (Common, Moderate)
+10	PSY: Reluctant to Kill (Common, Moderate)
+10	REP: The Golden Avenger (11-)
+5	REP: Stark's Bodyguard (8-)
+15	S-ID: Tony Stark
+15	SUS: Strong Magnetic Fields (1d6 STUN/Phase); Condition: Uncommon, +5
+5	WAT: Competator Corporations (8-); Capabilities: Less Powerful, 5; Non-
+        combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+        Watching: ×½; Punishment: Harsh, 0
+700	Hero Bonus
+
+OCV: 8; DCV: 8; ECV: 5; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 38/32; ED/rED: 37/32
+
+Costs:	Char.:	98	Disad.:	885
+	Powers:	+ 890	Base:	+ 100
+			Exp.:	+ 3
+	Total:	= 988	Total:	= 988
+
+Height: 189cm (6'2"), Weight: 97kg (213 lbs)
+
+============================================================================
+Character write-up created by Mitchel Santorineos <mitchels@megsinet.net>
+for his Amalgam Champions Campaign.
+
+Amalgam is my Champions game set in a world that is a combination of both
+Marvel and DC comics.  The Amalgam Universe asks the question:
+     "What would happen if all the known comic book heroes existed on one
+      earth, and how would a small group of heroes match up to their idols".

@@ -1,0 +1,82 @@
+Name: Thing (Ben Grimm)
+
+Val	Char	Cost
+ 85 	STR	 70 
+ 14 	DEX	 12 
+ 63 	CON	106 
+ 30 	BODY	 40 
+ 13 	INT	  3 
+ 20 	EGO	 20 
+ 25 	PRE	 15 
+  4 	COM	 -3
+ 45 	PD	 28 
+ 45 	ED 	 31 
+  5 	SPD	 26 
+ 30 	REC	  2 
+126 	END	  - 
+102 	STUN	  - 
+
+Characteristic Rolls: STR: 26-, DEX: 12-, CON: 22-, INT: 12-, EGO: 13-, PER: 14-
+Run: 6", Swim: 2", Jump: 16", Lift: 3200ton
+
+Cost	Powers	END/Roll
+ 7 	1 level Density Increase (500#) Always on 
+44 	45pts Resistant Pd & Ed 
+33 	Hardened Pd & Ed 
+ 9 	Life Support vs Pressure, Temperature, Radiation 
+ 7 	Life Support, does not breathe, 10 minute maximum (+1/2 lim) 
+30 	1/4 Physical & Energy reduction 
+21 	1/2 End Str 8 -> 4 
+ 6 	10pts Mental Defense 
+20 	20pts Lack of Weakness
+
+Cost	Skills, Talents, Perks	Roll
+	Martial Arts: Boxing, Wrestling, Football 
+ 4 	Block +2 / +2 Block, Abort 
+ 3 	Jab +2 / +1 Str Strike (17d6) 
+ 3 	Punch +1 / +0 Str +2d6 Strike (19d6) 
+ 3 	Clinch -1 / -1 Grab, +10 Str 
+ 5 	Hook -2 / +1 Str +4d6 Strike (21d6) (It's clobberin' time!) 
+ 4 	Escape +0 / +0 +15 Str vs Grabs (115 Str) 
+ 3 	Slam +0 / +1 Str +v/5; Target Falls 
+ 3 	Tackle +0 / -1 Str +v/5; Target Falls; You Fall; Full Move 
+ 3 	Sack +1 / +1 Str; Target Falls 
+ 5 	Strip +0 / +0 Grab Weapon; +10 Str 
+ 3 	Climbing 12- 
+13 	Combat Pilot 17- 
+ 6 	Transport Familiarity: Planes, Helicopters, Small Spacecraft 
+ 3 	Disguise 11- 
+ 3 	Paramedics 11- 
+ 3 	Streetwise 14- 
+16 	2 Combat levels 
+10 	2 Hand to Hand levels 
+ 3 	1 Level w/Hook 
+ 2 	+1" Running 
+
+100+	Disadvantages
+15 	DNPC, Incompetent 8- Alicia Masters (except for days when she is a 
+	Skrull, grr) 
+20 	Distinctive Features: Not concealable, major reaction 
+ 5 	Hunted: Yancy Street Gang (LP, NCI, 8-, Only to Annoy) 
+10 	Public ID (and Idol of Millions) 
+15 	Overconfident (VC, mod) 
+15 	Code vs Killing (com, str) 
+
+OCV: 5; DCV: 5; ECV: 7; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 45/45; ED/rED: 45/45  
+
+Costs:	Char.:	  350	Disad.:	   80
+	Powers:	+ 275  	Base:	+ 100
+			Exp.:	+ 435
+	Total:	= 625  	Total:	= 615
+
+Background: 
+
+He's tough, but no Hercules. The 'Football' style is from Ninja Hero.
+
+------------------------------------------------------------------------------
+
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+Permission granted to duplicate and transmit, as long as this note is not 
+removed.
+

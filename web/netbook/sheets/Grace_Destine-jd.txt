@@ -1,0 +1,77 @@
+Name: Grace Destine
+
+Val	Char	Cost
+8	STR	-2
+10	DEX	0
+10	CON	0
+8	BODY	-4
+13	INT	3
+30	EGO	40
+20	PRE	10
+10	COM	0
+2	PD	0
+2	ED	0
+2	SPD	0
+4	REC	0
+20	END	0
+17	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 11-, CON: 11-, INT: 12-, EGO: 15-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76kg
+
+Cost	Powers	END/Roll
+50	Multipower (50-pt reserve)
+u-5	8d6 Mental Illusions; Reduced END: Half, +¼	2
+u-5	8d6 Telepathy; Reduced END: Half, +¼	2
+u-5	8d6 Mind Control; Communication: Verbal, +0; Reduced END: Half, +¼	2
+u-5	4d6 Ego Attack; Reduced END: Half, +¼	2
+u-5	Telekinesis (STR 20); Range: 250; Manipulation: Fine, +10; Reduced 
+	END: Half, +¼	2
+49	7d6 Mind Scan; Attack Roll Bonus: 2, 4; Reduced END: Half, +¼; Number 
+	of Minds: 1,000,000	2
+3	Immune to Aging
+75	Variable Power Pool (Ritual Magic) (50-pt Pool); Control Cost: 25
+17	Variable Power Modify	19-
+
+Cost	Skills, Talents, Perks	Roll
+3	Climbing	11-
+3	Scientist
+1	Anthropology	11-
+2	Archaeology	12-
+2	History	12-
+2	Occultism	12-
+1	Parapsychology	11-
+
+100+	Disadvantages
+20	Cynical (Very Common, Strong)
+15	Direct (to the point of being rude) (Very Common, Moderate)
+
+OCV: 3; DCV: 3; ECV: 10; Mental Def.: 0; Phases: 6, 12
+PD/rPD: 2/0; ED/rED: 2/0
+
+Costs:	Char.:	47	Disad.:	35
+	Powers:	+ 233	Base:	+ 100
+			Exp.:	+ 145
+	Total:	= 280	Total:	= 280
+
+Background: aka Grace Gamble
+
+As daughter to a human and a djinn, Gracie is bound to a very, very long life,
+though she's an old woman even for the Destine standarts. She's got as well 
+superhuman power, until now, telepathy and telekinesis. While working in an 
+archeological excavation, her group discovered the buried remains of an 
+ancient temple. Gracie knew of the evil lurking inside, becouse she had 
+stopped it once with the help of her sister Kay and professor Charles 
+Xavier - erasing the memory of the experience from his head in an attempt of 
+making him feel safe again- but this time, she tried to face it alone, using 
+magic. However the entity was prepared for that and used Gracie as a gate to 
+this reality , dissapearing her leaving no trace ... 
+
+Appearance: A smallish old woman, maybe 60 years old, maybe older. Short gray 
+hair, blue eyes. Her face is wrinkled and weathered, but her eyes are bright 
+and clear. Smokes a lot of really big cigars.
+
+===============================================================
+Hero System write-up by John Desmarais (john.desmarais@attglobal.net)
+Use as you please, but leave this note attached.
+

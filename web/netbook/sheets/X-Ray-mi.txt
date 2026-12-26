@@ -1,0 +1,99 @@
+Name: X-Ray
+
+Val	Char	Cost
+10	STR	0
+14	DEX	12
+20	CON	20
+10	BODY	0
+13	INT	3
+13	EGO	6
+13	PRE	3
+4	COM	-3
+4	PD	2
+5	ED	1
+4	SPD	16
+6	REC	0
+40	END	0
+25	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 13-, INT: 12-, EGO: 12-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 100kg
+
+Cost	Powers	END/Roll
+ 4	Damage Resistance (4 PD/4 ED)
+21	Life Support
+(10)	Need Not Breathe
+(5)	Doesn't Eat, Excrete or Sleep
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: High Radiation
+10	Mental Defense (13 pts); Add to Total
+
+30	Elemental Control: Radiation body. (30-pt reserve); Special Effect: 
+	Radiation
+a-30	Damage Reduction (Energy, 75% Resistant); Special Effect: Radiation
+b-20	Damage Reduction (Physical, 75% Resistant); Limited Power: Not vs. 
+	lead.: -½; Special Effect: Radiation
+c-32	10d6 Energy Blast; Range: 310; Versus: ED; Special Effect: Radiation; 
+	Variable Special Effects: Certain Group, +¼; Special Effect: 
+	Radiation	6
+d-30	20" Flight (NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	60; Special Effect: Radiation; Reduced END: Zero, +½; Special Effect: 
+	Radiation	0
+
+Cost	Skills, Talents, Perks	Roll
+1	Navigation	8-
+3	+2 level w/EB.
+3	Science: Chemistry	12-
+3	Science: Inorganic Chemistry	12-
+3	Science: Physics	12-
+
+100+	Disadvantages
+10	Distinctive Features: Constantly gives off low radiation.; 
+	Concealability: Easily, 5; Reaction: Always noticed & major reaction, +5
+25	Distinctive Features: Pink and black energy body.; Concealability: Not 
+	Concealable, 15; Reaction: Extreme, +10
+10	Berserk: If his sister is hurt. (14-, 11-, Enraged Only); 
+	Circumstances: Uncommon, +5
+15	Hunted: By authorities and heroes. (8-); Capabilities: As Powerful, 
+	10; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited,
+	-0; Actions: Hunting, ×1; Punishment: Harsh, 0
+20	Normal Characteristic Maxima
+10	Psych. Lim.: Follower mentality. (Common, Moderate)
+10	Psych. Lim.: Casual killer (Uncommon, Strong)
+15	Psych. Lim.: Power hungry (Common, Strong)
+10	Public Identity: James Darnell
+15	Reputation: Radioactive villain. (11-, Extreme)
+10	2d6 Unluck
+
+OCV: 5; DCV: 5; ECV: 4; Mental Def.: 13; Phases: 3, 6, 9, 12
+PD/rPD: 4/4; ED/rED: 5/4
+
+Costs:	Char.:	60	Disad.:	150
+	Powers:	+ 190	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+
+Real name: James Darnell
+Other known aliases: Jimmy
+Occupation: Professional criminal, former fuel scientist.
+Current group affiliation: U-Foes.
+Past group affiliations: Worked for the Leader and the Master of the World.
+Major enemies: Hulk, Avengers, Heroes For Hire.
+First appearance: Incredible Hulk II #254
+Origin: Incredible Hulk II #254
+Description: Jimmy is composed of solid radiation. He is 5'9'' tall and has
+no measurable weight. He appears to be a black and pink humanoid figure
+made of energy.
+
+Explanation of the conversion: According to Omnibus the cosmic radiaton the
+U-Foes were exposed to had made them difficult to control mentally, so I
+gave them Mental Defense.
+
+Powers: Jimmy was transformed into an being of radiation. He is completely
+self-sustaining and bristling with power. As X-Ray Jimmy is a solid mass
+of radiation is almost immune to physical harm and can generate a variety
+of radio-active blasts, such as x-rays, gamma rays and cosmic rays.
+                                    
+                    Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+                       Last Updated - October, 2001

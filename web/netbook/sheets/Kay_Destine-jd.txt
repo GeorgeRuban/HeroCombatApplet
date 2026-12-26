@@ -1,0 +1,95 @@
+Name: Kay Destine
+
+Val	Char	Cost
+9	STR	-1
+13	DEX	9
+9	CON	-2
+10	BODY	0
+18	INT	8
+35	EGO	50
+23	PRE	13
+18	COM	4
+2	PD	0
+2	ED	0
+3	SPD	7
+4	REC	0
+18	END	0
+20	STUN	0
+
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 11-, INT: 13-, EGO: 16-, PER: 13-
+Run: 6", Swim: 2", Jump: 2", Lift: 87kg
+
+Cost	Powers	END/Roll
+20	Desolidification; Leaves Physical Body Behind: -1	4
+20	7" Flight (NC: 56"); Non-Combat Multiplier: ×8, +10; Non-Combat (MPH): 62; Linked to Desolidification: -½; Reduced END: Half, +¼	1
+62	Multipower (62-pt reserve)
+u-6	10d6 Mental Illusions; Reduced END: Half, +¼	2
+u-6	10d6 Telepathy; Reduced END: Half, +¼	2
+u-6	10d6 Mind Control; Communication: Verbal, +0; Reduced END: Half, +¼	2
+u-6	5d6 Ego Attack; Reduced END: Half, +¼	2
+u-6	Telekinesis (STR 27); Range: 310; Manipulation: Fine, +10; Reduced 
+	END: Half, +¼	2
+67	10d6 Mind Scan; Attack Roll Bonus: 2, 4; Reduced END: Half, +¼; 
+	Number of Minds: 1,000,000,000	2
+30	Mind Link; Minds: Any One Mind, +15; Number of Minds: 8, +15; 
+	Distance: Single Planet, +0; Dimension: Current, +0; Link with: 
+	Anyone, +0
+45	Variable Power Pool (Ritual Magic) (30-pt Pool); Control Cost: 15
+3	Variable Power Modify	13-
+3	Immune to Aging
+
+Cost	Skills, Talents, Perks	Roll
+3	Acting	14-
+3	Bribery	14-
+3	Bureaucratics	14-
+3	Conversation	14-
+3	Knowledge Skill: Finance	13-
+3	Persuasion	14-
+3	Seduction	14-
+15	Money (Filthy Rich)
+
+100+	Disadvantages
+15	Reckless (Very Common, Moderate)
+10	Amoral (Common, Moderate)
+10	Bossy (Common, Moderate)
+15	Secret Identity (Changes bodys every generation or so)
+
+OCV: 4; DCV: 4; ECV: 12; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 2/0; ED/rED: 2/0
+
+Costs:	Char.:	88	Disad.:	50
+	Powers:	+ 316	Base:	+ 100
+			Exp.:	+ 254
+	Total:	= 404	Total:	= 404
+
+Background: aka Kay Cera aka Cuckoo
+
+Kay is part of the Destine family, all sons and daugthers to Adam, a Middle 
+Age Warrior blessed/doomed with eternal life, and a female djinn that Adam 
+rescued from a Sorcerer during the Crusades. The result of this marriage was 
+that all the brothers and sisters got superpowers when growing to adolescence.
+They also got an incredibly long life as well, and since they weren't willing 
+to be discovered, Newton, one of the members, developed a protocol to give 
+them all secret identities and allow them to live like normal human beings. 
+In the case of Kay, her power is telephathy, which she uses with no 
+restriction neither scruples to get whatever she wants at the moment. This is 
+how she became owner of a powerful design company with sede in New York and 
+shops all around the world. She also has the ability of changing her life 
+essence from one body to another, when the actual is badly injured or just too 
+wasted for her to enjoy life the way she likes. That is how she has lived 
+through hundreds of years (she doesn't seem to use a body much after the 
+forties), being her former body murdered by strange beings and taking the one 
+of a prostitute dying in the streets of Barcelona, healing it by means of 
+Albert, one of the oldest members of the Clan, that lives in a monastery in 
+the Tibet. She pretended later to be her own daugther in order to heritate 
+her fortune, and ,of course, succeded with a little help from her powers. Kay 
+has her own moral, and although most times she can appear as selfish and 
+unsensible to the rest of the family, the truth is that she worries about 
+them in her own way and always helps them in case of need. She is anyway 
+quite independant and self sure. 
+
+===============================================================
+Hero System write-up by John Desmarais (john.desmarais@attglobal.net)
+Use as you please, but leave this note attached.
+
+

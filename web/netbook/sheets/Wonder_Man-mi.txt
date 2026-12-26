@@ -1,0 +1,173 @@
+Name: Wonder Man
+
+Val	Char	Cost
+55/60	STR	45
+20	DEX	30
+23	CON	26
+13	BODY	6
+10	INT	0
+10	EGO	0
+18	PRE	8
+18	COM	4
+14/15	PD	3
+13/14	ED	8
+4	SPD	10
+16	REC	0
+46	END	0
+53	STUN	0
+
+Characteristic Rolls: STR: 20/21-, DEX: 13-, CON: 14-, INT: 11-, EGO: 11-, PER: 11-
+Run: 6/10", Swim: 2", Jump: 12", Lift: 50 ton/100 ton
+
+Cost	Powers	END/Roll
+7	Density Increase-1 (×2 mass); Mass: 0 kg/0.00 lbs; Extra PD: +1; Extra 
+	ED: +1; Extra STR: +5; Knockback: -1"; Add to Characteristics: Yes; 
+	Always On: -½; Reduced END: Zero & Persistent, +1	0
+
+15	Elemental Control: Ionic body. (15-pt reserve)
+a-15	Armor (10 PD/10 ED)
+b-20	20" Flight (NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat (MPH): 
+	60; Concentrate: ½ DCV, -¼	4
+
+30	Life Support
+8	Running (+4", 10", NC: 20"); Non-Combat Multiplier: ×2, +0; Non-Combat 
+	(MPH): 12	2
+2	Radio Listen and Transmit: Avengers ID card.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+1	Acting	8-
+3	Bureaucratics	13-
+5	Electronics	12-
+3	Federal/National Police Powers
+1	Other Air Vehicles
+
+100+	Disadvantages
+10	Distinctive Features: Eyes glow, whole body does when flying.; 
+	Concealability: Easily, 5; Reaction: Always noticed & major 
+	reaction, +5
+10	Berserk: If friends are injured. (11-, 8-, Enraged Only); 
+	Circumstances: Uncommon, +5
+20	Hunted: By various villains. (11-); Capabilities: As Powerful, 10; Non-
+	combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Wants to be a famous hero. (Common, Moderate)
+15	Psych. Lim.: In love with the Scarlet Witch. (Common, Strong)
+20	Psych. Lim.: Code vs. killing. (Common, Total)
+10	Public Identity: Simon Williams
+10	Reputation: Former criminal turned actor/Avenger. (11-)
+5	Rivalry: With the Vision II.; Situation: Romantic, 5; Position: Equal, 
+	+0; Rival: NPC, +0
+15	3d6 Unluck
+10	Vulnerability: Electrical attacks. (2× STUN); Attack: Uncommon, +5
+5	Watched: by the media. (8-); Capabilities: As Powerful, 10; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Actions: 
+	Only Watching, ×½; Punishment: Mild, -5
+10	Watched: by the U.S. government. (11-); Capabilities: More Powerful, 
+	15; Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, 
+	-0; Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 3; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 25/10; ED/rED: 24/10
+
+Costs:	Char.:	140	Disad.:	150
+	Powers:	+ 110	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Simon Williams
+Other known aliases: Mister Muscles
+Occupation: Hero and adventurer, former business executive and actor.
+Current group affiliation: Avengers
+Past group affiliations: Force Works, Army of the Goddess, Legion of the
+Unliving, ally to the Masters of Evil.
+Major enemies: Grim Reaper, Ultron, Count Nefaria.
+First appearance: Avengers #9
+Origin: Avengers #9
+Description: Simon is a muscular man standing 6' 2'' tall and weighing 380
+lbs. He has grey hair which he dyes dark. His eyes often glow red when he
+is angry or employing his strength. When he flies his whole body is
+surrounded by glowing purple ionic energy, except for his eyes and the W
+on his chest which are red.
+
+
+History: Simon Williams was the youngest son of Sanford Williams,
+industrialist and founder of Williams Innovations. Simon joined the family
+firm at a young age, and took over as CEO when his father died. At the age
+of 22, he found himself in charge of a multimillion dollar corporation,
+and sorely lacking in the skills necessary to run it. He eventually turned
+to embezzlement in an attempt to invest in other enterprises to generate
+enough money to save his failing business.
+
+Unfortunately, his investments were in companies with strong Maggia
+connections. His board of directors discovered his improprieties, and
+brought him to trial. He was found guilty, and was facing prison when
+Amora, the Enchantress, paid his bail and used her wiles to ensorcel the
+authorities. She presented Simon to Baron Heinrich Zemo, who had been
+following the case, and planned to use the fact that Simon blamed the
+success of Stark Industries to turn him into a weapon against Iron Man and
+the Avengers.
+
+Simon agreed to Zemo's plan, and allowed himself to be subjected to an
+ionic ray process that greatly increased his strength and durability. Zemo
+informed Williams that he was to infiltrate the Avengers, and upon gaining
+their trust, lead them into an ambush by the Masters of Evil. In order to
+ensure Simon's loyalty, Zemo told him that the process that had granted
+his power had side effects which would kill him if he didn't receive the
+antidote. An antidote that only Baron Zemo could provide.
+
+Wonder Man, as he was now known joined the Avengers and told them of his
+sickness. They attempted to cure him by all the means at their disposal,
+to no avail. Wonder Man led the Avengers into Zemo's trap, but at the last
+moment, his conscience told him he couldn't betray people who had shown
+him such kindness. He turned on the Masters of Evil, and saved the
+Avengers' lives. After telling the Avengers he was glad his last act had
+been one of a hero, he died, showing no vital signs (Avengers #9).
+
+The Avengers took Simon's body home for burial. Unbeknownst to the
+Avengers, Wonder man had not actually died, he had gone into a death like
+state brought on by Zemo's mutagenic treatments. His body was stolen by
+his brother, Eric. In an attempt to regain his brother, Eric, also known
+as the Grim Reaper offered to tape the Vision II's brain and copy it into
+his brothers' lifeless body. When this scheme failed, Grim Reaper fled,
+taking his brother's body with him (Avengers #102).
+
+The Grim reaper then had the Black Talon revive his brother's body,
+effectively turning him into a zombie. The zombie was shipped to the
+Avengers with orders to attack the Vision II and the Avengers. After the
+Avengers defeated Simon's resuscitated body, it mysteriously began to move
+about on it's own. Slowly, Simon came back to life. Upon examination, it
+was determined that Simon had been in a coma, while his body metamorphosed
+into an ionic state (Avengers #151-154).
+
+With the Avengers he faced the Elements of Doom while in
+Russia (Avengers #188) Wonder Man stayed with the Avengers for several
+more adventures, never really feeling like a hero.
+
+Eventually he left the Avengers to pursue an
+acting career. He moved to Los Angeles, and had a successful career as
+both an actor and stuntman. When Hawkeye founded the West Coast Avengers,
+Simon was there to answer the call, and finally came into his own as an
+Avenger. He was among the team members when they were attacked by the
+U-Foes in a plot by Loki (Avengers West Coast II #53).
+
+He stayed with the team almost until it's breakup.
+
+When he created Force Works, Iron Man contacted Wonder Man, and again he
+found himself working with other heroes on a team. Unfortunately, on their
+first mission, Simon was killed preventing a spaceship from crashing to
+earth.
+
+As a being of energy, Simon's energy lingered until it was brought back by
+actions of the Scarlet Witch, at first for short periods of time, then
+eventually for good. Simon aided the Avengers in defeating Morgan Le Fay
+and then joined up with them full time and dating the Scarlet Witch.
+
+Powers: Wonder Man's body has been augmented by radiation and ionic
+treatments. He can lift 100 tons, is nearly impervious to harm, he does
+not age or require food or air to survive and his speed has been enhanced
+to superhuman levels. By releasing ionic energy from his body Wonder Man
+can fly.
+
+                    Character created by Marvel Comics.
+         Page setup by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - October, 2001
+

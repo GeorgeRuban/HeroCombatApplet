@@ -1,0 +1,64 @@
+Name: She-Hulk (Jennifer Walters)
+
+Val	Char	Cost
+0/80	STR	-10
+18	DEX	24
+53	CON	86
+20/21	BODY	20
+18	INT	8
+13	EGO	6
+23	PRE	13
+20	COM	5
+35	PD	20
+35	ED	24
+5	SPD	22
+26	REC	0
+106	END	0
+85/86	STUN	0
+
+Characteristic Rolls: STR: 9/25-, DEX: 13-, CON: 20-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6/9", Swim: 2", Jump: 16/196", Lift: 25kg/1600 ton
+
+Cost	Powers	END/Roll
+10	Growth-1 (×2 mass, ×1.2 height); Mass: 590 kg/1,298 lbs; Height: 240 cm/7'10"; Extra STR: 5; Knockback Reduction: -1; Extra BODY: 1; Extra STUN: 1; DCV Penalty: -1; PER Penalty: +1; Reduced END: Zero & Persistent, +1	0
+20	Damage Resistance (20 PD/20 ED)
+3	Life Support: High Pressure/Vacuum
+3	Life Support: Intense Heat/Cold
+3	Life Support: High Radiation
+3	Immune to Disease
+94	+75 STR; Reduced END: Half, +¼	3
+6	Running (+3", 9", NC: 18"); Non-Combat Multiplier: ×2, +0	1
+180	Superleap (+180", 196", NC: 392"); Non-Combat Multiplier: ×2, +0	36
+
+Cost	Skills, Talents, Perks	Roll
+5	Professional Skill: Lawyer	14-
+4	Knowledge Skill: Criminal Law	13-
+3	Criminology	13-
+3	Deduction	13-
+10	+2 level w/HTH Combat
+16	+2 level w/All Combat
+
+100+	Disadvantages
+10	Public Identity
+20	Psych. Lim. - Believes she is a comic book character (sometimes) (Common, Total)
+15	Distinctive Features - huge and green; Concealability: Not Concealable, 15; Reaction: Noticed and Recognizable, +0
+
+OCV: 6; DCV: 6 / 5; ECV: 4; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 35/20; ED/rED: 35/20
+
+Costs:	Char.:	218	Disad.:	45
+	Powers:	+ 363	Base:	+ 100
+			Exp.:	+ 436
+	Total:	= 581	Total:	= 581
+
+Background: A gamma-irradiated blood transfusion from cousin Bruce "The Incredible Hulk" Banner gave Jen Hulkish powers: like Bruce, she turned mean, green and super-strong when she got excited. He was a bit stronger and she was a lot smarter. Jen kept her intellect as the She-Hulk, though she was much more impulsive and uninhibited in Hulk mode. In fact, Jen was happy when exposure to further radiation trapped her permanently in She-Hulk form. 
+
+Height: 200/240cm (6'7"/7'10"), Weight: 295/590kg (649 lbs/1,298 lbs), Sex: Female, Age: 31, Race: American
+
+Appearance: 6'7" and bright green, No matter what She-Hulks wears everyone still stares at her!
+
+
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================

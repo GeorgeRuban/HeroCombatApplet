@@ -1,0 +1,127 @@
+Name: Ratman
+
+Val	Char	Cost
+8/28	STR	-2
+10/26	DEX	0
+15/23	CON	10
+10	BODY	0
+13	INT	3
+18	EGO	16
+10/20	PRE	0
+10	COM	0
+8/12	PD	2
+7/14	ED	2
+4/5	SPD	10
+12	REC	2
+46	END	0
+36	STUN	0
+
+Characteristic Rolls: STR: 11/15-, DEX: 11/14-, CON: 12/14-, INT: 12-, EGO: 13-, PER: 14-
+Run: 6", Swim: 2", Jump: 6", Lift: 76kg/1212½kg
+
+Cost	Powers	END/Roll
+6	Armor (4 PD/4 ED); Only in Hero ID: -¼; Activation: 12-, -¾
+13	+8 CON; Only in Hero ID: -¼
+38	+16 DEX; Only in Hero ID: -¼
+
+15	Elemental Control: Lyncanthrope (15-pt reserve)
+ a-10	Damage Reduction (Physical, 50% Resistant); Limited Power: Not vs. 
+	silver.: -½
+ b-10	Damage Reduction (Energy, 50% Resistant); Limited Power: Not vs. 
+	fire.: -½
+ c-12	2d6 HKA (Total 3½d6); Range: 0; Versus: PD; Only in Hero ID: -¼	3
+
+6	+7 ED; Only in Hero ID: -¼
+5	Enhanced Perception (all) (+2 to PER); Only in Hero ID: -¼
+5	Instant Change; Clothes: One Set, 5
+6	Life Support
+(3)	Immune to Disease
+(3)	Immune to Aging
+3	+4 PD; Only in Hero ID: -¼
+8	+10 PRE; Only in Hero ID: -¼
+20	Regeneration (2 BODY/Turn); Regenerate: Standard, +0
+11	+1.4 SPD; Only in Hero ID: -¼
+16	+20 STR; Only in Hero ID: -¼	2
+
+Cost	Skills, Talents, Perks	Roll
+3	Acrobatics	14-
+4	+2 level w/claws.
+3	Paramedic	12-
+3	Stealth	14-
+3	Streetwise	13-
+3	Survival	11-
+3	Tactics	12-
+1	Small Ground Vehicles
+
+100+	Disadvantages
+10	Accidental Change: Changes to rat form when angry. (8-)
+10	Distinctive Features: Ratman; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+15	Distinctive Features: Creepy death aura.; Concealability: Not 
+	Concealable, 15; Reaction: Noticed and Recognizable, +0
+15	Hunted: by various supernatural threats. (11-); Capabilities: As 
+	Powerful, 10; Non-combat Influence: None, +0; Geographical Area: 
+	Unlimited, -0; Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Gets talkative when drunk - can't keep a secret. (Uncommon, 
+	Strong)
+10	Psych. Lim.: Vengeful (Uncommon, Strong)
+15	Psych. Lim.: Falls for nice girls at the drop of a hat. (Very Common, 
+	Moderate)
+15	Psych. Lim.: In love with Becky Golden/Fathom. (Common, Strong)
+15	Psych. Lim.: Overconfident. (Common, Strong)
+10	Public Identity: Edward Albert Fink
+5	Reputation: Supernatural wererat former villain. (8-)
+10	Rivalry: with Walker.; Situation: Romantic, 5; Position: Superior, +5; 
+	Rival: NPC, +0
+10	Watched: by the U.S. government. (11-); Capabilities: More Powerful, 15; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 9; DCV: 9; ECV: 6; Mental Def.: 0; Phases: 3, 5, 8, 10, 12
+PD/rPD: 16/4; ED/rED: 18/4
+
+Costs:	Char.:	43	Disad.:	150
+	Powers:	+ 207	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+Real name: Edward Albert Fink
+Other known aliases: Eddie
+Occupation: Government agent, former terrorist.
+Current group affiliation: Strikeforce America, ally to the Elementals.
+Past group affiliations: Congress of the Supernature, Destroyers.
+Major enemies: Lord Oblivion, Shadowspear, formerly the Elementals.
+First appearance:
+Origin:
+Description: Eddie is a smallish mousy looking fellow whose dress sense is
+at least half a century out of date. In Ratman form he has brown fur,
+enlarged ears, claws, pointed teeth and a long rat-like tail. He has a
+brown uniform with a stylized mouse head on it.
+
+History: Little is known about Edward's early years. It is known that he
+was born on December 21st, 1934 in Panama City. It would appear he became
+a supernatural being in his mid to late 20's. Somehow he found himself a
+member of the Destroyers working for Saker by the 1980's. He fell for
+Fathom of the Elementals when he was assigned to watch her after they had
+been captured. Even though Fathom used him to escape he never blamed her
+for that. After Saker was defeated Ratman came to the U.S. looking for
+Fathom, but was unable to win her heart. He was hired by the U.S.
+government to help explore Saker's island.
+
+The U.S. government discovered several superhumans in suspended animation
+there. These superhumans were formed into Strikeforce America and Ratman
+became an occasional member. He aided the Congress of the Supernature in
+their war against Oblivion. He had a brief romantic encounter with Lady
+Luck when he was wounded in the Oblivion War (Elementals Sex Special #3).
+
+Powers: Edward is a supernatural human lyncanthrope with the qualities of a
+rat. He has superhuman physical strength and speed, enhanced senses as
+well as lethal claws in his Ratman form. He has an amazing regeneration
+ability in either form and no longer ages. Like all members of the
+supernature he has a supernatural aura which makes the living uneasy
+around him. He has a costume made of ectoplasm which protects her and can
+be called to her at will.
+
+
+                       Character created by Comico.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - November, 2001

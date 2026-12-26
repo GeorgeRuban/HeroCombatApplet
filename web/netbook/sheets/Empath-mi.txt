@@ -1,0 +1,93 @@
+Name: Empath
+
+Val	Char	Cost
+ 8	STR	-2
+12	DEX	 6
+14	CON	 8
+10	BODY	 0
+13	INT	 3
+20	EGO	20
+13	PRE	 3
+12	COM	 1
+ 4	PD	 2
+ 4	ED	 1
+ 3	SPD	 8
+ 5	REC	 0
+28	END	 0
+21	STUN	 0
+
+Characteristic Rolls: STR: 11-, DEX: 11-, CON: 12-, INT: 12-, EGO: 13-, PER: 12-
+Run: 6", Swim: 2", Jump: 2", Lift: 76 kg
+
+Cost	Powers	END/Roll
+49	EC (Mutant Powers) (73),"Empath powers",Emotional commands only.(-1/4),
+	Concentrate(-1/4)	
+ a-59	13D6 Mind Control,telepathic contact,1/2 END(+1/4),Area Effect(+1),
+	radius	   7
+ b-29	13D6 Telepathy (Mutant Powers),No Range(-1/2),Read only.(-1/2),1/2 
+	END(+1/4),Area Effect(+1),radius  6
+
+20	24 Mental Defense	
+ 3	Acting 12-	
+19	13- Danger Sense,any attack,Only if coming from someone with hostile 
+	intent.(-1/4)	
+
+ 8	4/4 Armor,OIF(-1/2)
+
+Cost	Skills, Talents, Perks	Roll
+ 3	Lang: English,fluent w/accent	
+ 1	Lang: Latin	
+ 0	Lang: Spanish,native	
+ 3	Oratory 12-	
+ 3	Persuasion 12-	
+ 3	Seduction 12-	
+
+100+	Disadvantages
+10	Distinctive,"Detects as a mutant.",easily concealable,major
+15	Hunted,"Misc. enemies.",as powerful,non-combat influence,
+	   harsh,appear 8-
+20	Normal Stats
+10	Psych Lim,"Manipulates people.",common,moderate
+15	Psych Lim,"In love with Magma.",common,strong
+  5	Rep,"Former bad guy.",occur 8-
+10	Unluck,2D6
+
+OCV: 4; DCV: 4; ECV: 7; Mental Def.: 24; Phases: 4, 8, 12
+PD/rPD: 8/4; ED/rED: 8/4  
+
+Costs:	Char.:	50   	Disad.:	85
+	Powers:	+ 200  	Base:	+ 100
+			Exp.:	+ 65
+	Total:	= 250  	Total:	= 250
+
+
+Real name: Manuel Alfonso Rodrigo De La Rocha
+Other known aliases: None
+Occupation: Former student.
+Current group affiliation: None
+Past group affiliations: Hellions, partner to Magma.
+Major enemies: Formerly the New Mutants.
+First appearance: New Mutants #15
+Origin:
+Description:
+
+History: The third Hellion to be recruited was Manuel
+Alfonso De la Roach. Codenamed Empath, Manuel had the ability to sense and
+manipulate the emotions of others. He was first seen in a battle that
+pitted the New Mutants against the Hellions. It was during this contest
+that Empath and Magma supposedly fell in love with each other.
+
+Magma eventually left the New Mutants and joined the Hellions to be with
+Empath, and later the couple left the Hellions together and moved to New
+Roma. Magma left Nova Roma in search of her real family, and Empath
+disappeared for parts unknown.
+
+Powers: Manuel De La Rocha is able to sense the emotions of any one or
+group of individual as well as, trasmit his own emotions upon the
+individual. He is also capable to overriding the synaptic control of a
+single individual or a large group of individuals.
+
+================================================================================
+		Character created by Marvel Comics.
+    Champions rules conversion by Mathew R. Ignash - mignash@rust.net.
+		    Last Updated - March, 2001

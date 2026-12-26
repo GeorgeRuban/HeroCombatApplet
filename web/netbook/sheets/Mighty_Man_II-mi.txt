@@ -1,0 +1,197 @@
+                        Mighty Man II for Champions
+
+''You should be receiving counciling to deal with your antisocial
+tendencies, not be beaten senseless. I don't want to have to do this..!''
+- Mighty Man II deals with an assassin team in his own way in Freak Force
+#2.
+
+Real name: Ann Samantha Stevens
+Other known aliases: Sam
+Occupation: Nurse and hero, former bounty hunter.
+Current group affiliation: None
+Past group affiliations: Freak Force
+Major enemies:
+First appearance: Savage Dragon #2 (as Ann Stevens).
+Origin:
+Description: As Mighty Man II Ann is a man standing 6'4'' tall and weighing
+240 lbs. He has blonde hair and blue eyes. In her normal form Ann is a
+woman standing 5'6'' tall and weighing 118 lbs. She has brown hair and
+eyes.
+
+Characteristics
+
+63     STR     53
+20     DEX     30
+23     CON     26
+15     BODY    10
+13     INT      3 
+10     EGO      0
+18     PRE      8
+20     COM      5
+17     PD       4
+10     ED       5
+ 4     SPD     10
+18     REC      0
+46     END      0
+59     STUN     0
+Characteristics Cost: 154
+
+Powers and Skills
+
+15     EC (15)     
+15a)   10/10 Armor     
+25b)   20" Flight                                                   4
+ 3     Instant Change,Linked(-1/2),"to Multiform"     
+25     Life Support,doesn't breathe,safe in vacuum/pressure,safe in     
+        radiation,safe in heat/cold,immune to disease,immune to     
+        aging     
+ 2     25 Multiform,"Ann Samantha Stevens",Gestures(-1/4)     
+ 5     1 BODY Regen,recovery rate: per 5 hours     
+ 1     Navigation 8-     
+ 3     Paramedic 12-     
+ 2     PS: Nurse 11-     
+Powers Cost: 96
+
+Disadvantages
+
+Base Points: 100
+15     DNPC,"various innocents.",incompetent,appear 8-
+ 5     Distinctive,"Adept",easily concealable,minor
+ 5     Distinctive,"Muscle man in colorful suit.",easily
+        concealable,minor
+20     Hunted,"by various criminals.",as powerful,non-combat
+        influence,harsh,appear 11-
+ 5     Physical Lim,"Must return to Ann form to eat.",
+        infrequently,slightly
+ 5     Psych Lim,"Doesn't know her own strength.",uncommon,moderate
+10     Psych Lim,"Paranoid about her secret identity.",common,
+        moderate
+10     Psych Lim,"Sometimes forgets she's nearly invulnerable.",
+        uncommon,strong
+20     Psych Lim,"Code vs. killing.",common,total
+20     Rep,"World's mightiest "man".",occur 14-,extreme reputation
+15     Secret ID,"Ann Samantha Stevens"
+15     Unluck,3D6
+ 5     Watched,"by Dragon and other heroes.",as powerful,non-combat
+        influence,mild,appear 8-
+Disadvantages Total: 150
+
+Experience Spent: 0
+Total Points: 250
+
+
+Ann Samantha Stevens
+
+Characteristics
+
+ 5     STR     -5
+14     DEX     12
+14     CON      8
+10     BODY     0
+13     INT      3
+10     EGO      0
+13     PRE      3
+14     COM      2
+ 7     PD       6
+ 7     ED       4
+ 3     SPD      6
+ 6     REC      4
+30     END      1
+20     STUN     0
+Characteristics Cost: 44
+
+Skills
+
+1     Navigation 8-     
+3     Paramedic 12-     
+2     PS: Nurse 11-     
+Powers Cost: 6
+
+Disadvantages
+
+Base Points: 25
+10     Psych Lim,"Paranoid about her secret identity.",common,
+        moderate
+15     Psych Lim,"Code vs. killing.",uncommon,total
+Disadvantages Total: 25
+
+Experience Spent: 0
+Total Points: 50
+
+Explanation of the conversion: I decided to make Mighty Man II have a
+Multiform, since her normal and Mighty Man II forms were completely
+separate physical beings in the comic. Ann Stevens is a normal with some
+nursing skills.
+
+History: Ann Samantha Stevens was a nurse at Hillman Hospital in Chicago,
+and was on-call the day Robert Berman was brought in for emergency
+surgery. Berman, who had been revealed to be the golden age super hero
+Mighty Man by a local newspaper, had been attacked and severely injured by
+a gang of thugs. Blinded and sensing that his end was near, Berman sought
+to pass his powers on to his young nephew. In an attempt to comfort the
+dying man, Stevens held his hand. Thinking it was the hand of the intended
+recipient of his powers, Berman passed his super human abilities on to her
+as he died. It was days later when Ann tripped and accidentally knocked
+her wrists together that she became Mighty Man II for the first time.
+Despite the fact that Ann was a woman, the form of Mighty Man was male,
+which took some getting used to. She eventually discovered how to change
+back and forth, and after some time adjusting to her new powers, she
+assumed the mantle left by Mighty Man.
+
+It was Ann who hung the nickname Dragon on the strange green man with a fin
+on his head who was found in a burning field. A name he took as his own.
+
+When the members of Freak Force left the Police Department because of the
+various restrictions, Mighty Man II joined them and helped form the group
+of super-powered bounty-hunters called Freak Force, although she didn't
+reveal to them at first that she wasn't the original Mighty Man (Freak
+Force #1).
+
+Mighty Man II eventually revealed her secret identity to these new friends,
+who were shocked to learn she was a woman.
+
+When Mighty Man II was offered membership in the U.S. govenment's Special
+Operations Strikeforce, after Freak Force joined their ranks, she turned
+it down because she did not want to reveal her secret identity to the
+government, fearing that the word might get out and that she'd meet Robert
+Berman's fate. Ann Stevens still worked as a nurse when she was not
+fighting the forces of evil as Mighty Man II.
+
+Mighty Man II continued to fight crime solo in Chicago. She later revealed
+her feelings to the Dragon and they became romantically involved. This
+relationship barely began when the daughter of Dr. Nirvana, trapped in her
+father's elderly form, Chelsea Nirvana accomplished that which he never
+could: to murder Mighty Man. The woman then stole the powers from the
+dying form of Ann Stevens and went on to assault the former members of
+Freak Force before she was herself killed.
+
+When the Dragon killed the half-Martian child who would become the time
+traveling villain Darklord, it reset history. In this new world Ann had
+never discovered her powers, or was killed for them. Dragon, remembering
+the other world's history, approached her about joining him in defeating
+Cyberface, and showed her that she was Mighty Man II. Once the Dragon
+discovered she had no experience with her powers he left her to practice
+using them rather then joining him.
+
+Powers: When Ann Stevens slams her wrists together, a bright light is
+emitted, within which her body is exchanged with the body of Mighty Man.
+While her body changes from one form to another, her consciousness remains
+and is in control of the Mighty Man form. The Mighty Man entity has no
+mind or will of its own. The act of transforming into Mighty Man II or Ann
+Stevens sends the inactive body to another dimension, Ann Stevens' form is
+replaced by Mighty Man's, and vice-versa. Even though inactive, Ann
+Stevens' body needs nutrition regularly in order for her and the Mighty
+Man II identity to survive, so she must change back to the form of Ann
+Stevens so she can eat regularly.
+
+Mighty Man II has vast superhuman strength. He can fly at incredible
+speeds, has seemingly impenetrable skin, inhuman stamina and endurance,
+and an accelerated healing ability. The Mighty Man body can survive in
+outer space without harm. He is capable of lifting 150 tons. Whenever Ann
+assumes the form of Mighty Man II she is always clad in his heroic outfit,
+even if it was torn or destroyed the last time she used it.
+
+                     Character created by Erik Larsen.
+Champions rules conversion by Mathew R. Ignash - mathewignash@comcast.net.
+                       Last Updated - October, 2002
+

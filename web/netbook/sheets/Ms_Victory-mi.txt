@@ -1,0 +1,163 @@
+Name: Ms. Victory
+
+Val	Char	Cost
+5/80	STR	-5
+13/23	DEX	9
+11/21	CON	2
+10	BODY	0
+22	INT	12
+13	EGO	6
+20	PRE	10
+20	COM	5
+19	PD	3
+7	ED	3
+4	SPD	7
+20	REC	0
+42	END	0
+61	STUN	0
+
+Characteristic Rolls: STR: 10/25-, DEX: 12/14-, CON: 11/13-, INT: 13-, EGO: 12-, PER: 13-
+Run: 6", Swim: 2", Jump: 16", Lift: 50kg/1600 ton
+
+Cost	Powers	END/Roll
+16	+10 CON; Limited Power: Must take V-47 formula every day, or looses 
+	this ability.: -¼
+24	+10 DEX; Limited Power: Must take V-47 formula every day, or looses 
+	this ability.: -¼
+
+14	Elemental Control: Human Rocket (18-pt reserve); Limited Power: Must 
+	take V-47 formula every day, or looses this ability.: -¼
+a-14	Armor (12 PD/12 ED); Limited Power: Must take V-47 formula every day, 
+	or looses this ability.: -¼
+b-21	17" Flight (NC: 136"); Non-Combat Multiplier: ×8, +10; Non-Combat 
+	(MPH): 202; Limited Power: Must take V-47 formula every day, or looses 
+	this ability.: -¼	3
+
+3	Immune to Aging
+6	Need Not Breathe; Limited Power: Can hold breath for 4 hours max.: -½; 
+	Limited Power: Must take V-47 formula every day, or looses this 
+	ability.: -¼
+5	Regeneration (1 BODY/hour); Regenerate: Standard, +0; Limited Power: 
+	Must take V-47 formula every day, or looses this ability.: -¼
+60	+75 STR; Limited Power: Must take V-47 formula every day, or looses 
+	this ability.: -¼	7
+7	Telescopic Sense (Sight, +6 to PER); Limited Power: Must take V-47 
+	formula every day, or looses this ability.: -¼
+
+Cost	Skills, Talents, Perks	Roll
+8	Eidetic Memory; Limited Power: Must take V-47 formula every day, or 
+	looses this ability.: -¼
+3	Federal/National Police Powers
+3	High Society	13-
+3	Oratory	13-
+1	Paramedic	8-
+3	Persuasion	13-
+3	Science: Biochemistry	13-
+3	Tactics	13-
+1	Planes
+
+100+	Disadvantages
+10	DNPC: Supporting cast. (Normal, 8-); Skills: Normal, +0
+10	Distinctive Features: Bombshell!; Concealability: Concealable, 10; 
+	Reaction: Noticed and Recognizable, +0
+20	Hunted: By various villains. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Flashy style. (Common, Moderate)
+15	Psych. Lim.: Patriotic straight arrow. (Common, Strong)
+15	Psych. Lim.: Code vs. killing. (Common, Strong)
+15	Psych. Lim.: In love with Paragon. (Common, Strong)
+15	Reputation: Heroine, leader of Femforce. (14-)
+5	Rivalry: with the Justice Squad; Situation: Professional, 5; Position: 
+	Equal, +0; Rival: NPC, +0
+15	Secret Identity: Joan Wayne
+10	Watched: by the U.S. government. (14-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+10	Vulnerability: to drugs. (2× Effect); Attack: Uncommon, +5
+
+OCV: 8; DCV: 8; ECV: 4; Mental Def.: 0; Phases: 3, 6, 9, 12
+PD/rPD: 31/12; ED/rED: 19/12
+
+Costs:	Char.:	52	Disad.:	150
+	Powers:	+ 198	Base:	+ 100
+	Total:	= 250	Total:	= 250
+
+''Honorable citizens call me Miss Victory. I stand for the victory of right
+over wrong, patriotism over your kind of vermin, Mr. Axis, we will
+probably meet again!'' - Miss Victory in Captain Fearless #1
+
+Real name: Joan Wayne
+Other known aliases: Rad, Miss Victory
+Occupation: Full time hero, former villain and biochemist.
+Current group affiliation: Femforce (leader)
+Past group affiliations:
+Major enemies: Black Commando, formerly Femforce.
+First appearance: Captain Fearless #1
+Origin:
+Description: Joan is an attractive and shapely woman who appears to be in
+her late 20's. She is 5'8'' tall and weighs 125 lbs. She has blonde hair
+and blue eyes.
+
+Explanation of the conversion: The two sets of Characteristics represent
+Joan at normal human level and when she is taking the V-47 formula. The
+common Limitation on many of Ms. Victory's Powers of "Must take V-47
+formula every day, or looses this ability." is a combination of a Charge
+lasting 24 hours and a Focus. Normally in play it won't come up unless she
+is kept away from her drugs for more the 24 hours. This could come up if
+captured, off planet, or in another dimension for too long. She can
+recreate the V-47 formula if she has access to the right equipment and
+enough time.
+
+History: Joan Wayne was born May 21st, 1914 in Charleston, South Carolina.
+She became a biochemist. During World War II, she worked to develop a
+super-soldier serum for the U.S. Army. The first version they tried on a
+person, V-45, drove the subject insane, turning the Black Commando from a
+government agent into a raving madman. Unable to risk testing the formula
+on anyone else, Joan took V-47 herself. It worked, but because it was
+keyed to her body chemistry it only worked for her. She adopted the masked
+identify of Miss Victory and began fighting against saboteurs.
+
+In 1943, the Nazis launched an attack against America using a strange green
+gas and moss-like monsters. Miss Victory teamed up with She-Cat, Rio Rita,
+and the Blue Bulleteer to thwart the attack. Shortly thereafter, Eleanor
+Roosevelt sanctioned Femforce as an auxiliary to the War Department, and
+ever since then it has remained the premier American super-team. Sometime
+in the seventies Miss Victory changed her name to Ms. Victory.
+
+In 1986, a freed Black Commando forced Joan Wayne (who
+hadn't taken her V-47 for several days) to take a dose of V-45. The
+unstable drug warped her mind, turning her into the anti-social Rad
+(Nightveil #7).
+
+The government forced her daughter Jennifer, who shared her mother's unique
+body chemistry, to become the Ms. Victory II and take charge of Femforce.
+It took several years before Joan was finally caught and the V-45 removed
+from her system. Today she is once more in charge of Femforce, and
+recently decided to allow her Joan Wayne identity to die off. Her
+long-time romantic attachment to Paragon recently took a turn when he
+proposed marriage, and she has not as yet decided on her response.
+
+Joan attended the wedding ceremony of Barbaric and Ricochet along side
+other members of Femforce (Savage Dragon #41).
+
+When the demon Gorgana tired to open up dimensional gates
+to lead a demon invasion on Earth, the members of Femforce and the
+Sentinels of Justice tried to destroy those gates. Ms. Victory was able to
+defeat nearly defeated by an eye-blasting demon, but was saved by
+Nightveil and able to destroy the first gate. Stardust was able to defeat
+demons of fire, wind and ice and destroy the second. When Yankee Girl
+tried to destroy the third she faced a giant rock monster with hypnotic
+eyes, but Ms. Victory was able to smash the monster and Yankee Girl
+destroyed the third gate (Femforce #114).
+
+Powers: Joan can lift 1540 tons, has total recall and hyper fast reaction
+time. Her senses are all enhanced to peak ability, especially her vision,
+which far exceeds that. Nearly invulnerable, when she does get injured she
+heals quickly because of her incredible health. She can hold her breath
+for over four hours and can fly at well over 200 mph. She has an I.Q. of
+220!
+
+                      Character created by AC Comics.
+ Champions rules conversion by Mathew R. Ignash - mathewignash@yahoo.com.
+                       Last Updated - December, 2001

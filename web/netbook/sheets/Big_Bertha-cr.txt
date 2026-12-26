@@ -1,0 +1,94 @@
+Name: Big Bertha
+
+Val	Char	Cost
+10/40	STR	0
+14	DEX	12
+15/35	CON	10
+10/13	BODY	0
+13	INT	3
+11	EGO	2
+18	PRE	8
+18	COM	4
+3/15	PD	1
+3/15	ED	0
+3	SPD	6
+5	REC	0
+30	END	0
+30/33	STUN	7
+
+Characteristic Rolls: STR: 11/17-, DEX: 12-, CON: 12/16-, INT: 12-, EGO: 11-, PER: 12-
+Run: 6", Swim: 2", Jump: 8/23", Lift: 100kg/6400kg
+
+Cost	Powers	END/Roll
+150	Bertha Form
+52	Characteristics
+(9)	+15 STR; Doesn't Affect Figured: -½; Only in Hero ID: -¼	1
+(23)	+20 CON; Doesn't Affect Figured: -½; Only in Hero ID: -¼
+(10)	+12 PD; Only in Hero ID: -¼
+(10)	+12 ED; Only in Hero ID: -¼
+(18)	Growth-3 (×8 mass, ×2 height); Mass: 920 kg/2,024 lbs; Height: 
+	350 cm/11'6"; Extra STR: 15; Knockback Reduction: -3; Extra BODY: 3; 
+	Extra STUN: 3; DCV Penalty: -2; PER Penalty: +2; Reduced END: Zero, +½;
+	Only in Hero ID: -¼	0
+(6)	Kinetic Reflection (HA) (2d6, Total 7d6); Range: 0; Damage Shield: +½; 
+	Only in Hero ID: -¼; Limited Power: Slightly, -¼	1
+	Kinetic Reflection: Only works against Kinetic Attacks, only reflects 
+	1/2 damage taken (ie 6d6 for a 12d 6 attack)
+(48)	Damage Reduction (Physical, 75% Resistant); Only in Hero ID: -¼
+(16)	Damage Reduction (Energy, 50%); Only in Hero ID: -¼
+(10)	Superleap (+15", 23", NC: 46"); Non-Combat Multiplier: ×2, +0; 
+	Non-Combat (MPH): 33; Only in Hero ID: -¼; Only in Hero ID: -¼	3
+5	Instant Change; Clothes: One Set, 5
+
+Cost	Skills, Talents, Perks	Roll
+3	Conversation	13-
+3	High Society	13-
+2	Knowledge Skill: Fashion Industry	11-
+3	Persuasion	13-
+3	Professional Skill: Supermodel	13-
+	Fashion Model
+3	Seduction	13-
+4	Contact; Usefulness: Normal, +0	13-
+	Fashion Industry
+1	Contact: SHIELD; Usefulness: Normal, +0	8-
+1	Contact: Avengers; Usefulness: Normal, +0	8-
+	Avengers
+5	Money (Well Off)
+20	Mansion: 100
+	Summer House
+
+100+	Disadvantages
+10	Distinctive Features: Supermodel; Concealability: Easily, 5; Reaction: 
+	Always noticed & major reaction, +5
+15	Distinctive Features: Gigantic Obeese Woman; Concealability: Easily, 5;
+	Reaction: Extreme, +10
+5	Phys. Lim.: Large size makes it difficult to navigate tight spaces 
+	(Infrequently, Slightly)
+15	Reputation: Supermodel (11-, Extreme)
+15	Secret Identity: Ashley Crawford
+15	Overconfidence (Very Common, Moderate)
+15	Psych. Lim.: Enjoys combat/Adventure (Very Common, Moderate)
+10	Watched: Avengers (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+	Watching: ×½; Punishment: Harsh, 0
+10	Watched: SHIELD (8-); Capabilities: More Powerful, 15; Non-combat 
+	Influence: Extensive, +5; Geographical Area: Unlimited, -0; Only 
+	Watching: ×½; Punishment: Harsh, 0
+46	Fun Gal Bonus
+
+OCV: 5; DCV: 5 / 3; ECV: 4; Mental Def.: 0; Phases: 4, 8, 12
+PD/rPD: 15/0; ED/rED: 15/0
+
+Costs:	Char.:	53	Disad.:	156
+	Powers:	+ 203	Base:	+ 100
+	Total:	= 256	Total:	= 256
+
+Height: 175/350cm (5'9"/11'6"), Weight: 115/920kg (253 lbs/2,024 lbs), 
+Sex: Female, Age: 27
+Appearance: Supermodel. Red hair, tall, lovely. Green eyes.
+
+Background: Supermodel Ashley Crawford one day began using her powers to grow 
+to a giantly obeese woman of super human strength to fight crime. She provides 
+the funding for the Lightning Bolts
+
+

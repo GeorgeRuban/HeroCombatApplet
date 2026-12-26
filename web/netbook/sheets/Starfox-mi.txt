@@ -1,0 +1,132 @@
+Name: Starfox
+
+Val	Char	Cost
+43	STR	33
+20	DEX	30
+23	CON	26
+14	BODY	8
+18	INT	8
+23	EGO	26
+23	PRE	13
+24	COM	7
+11	PD	2
+11	ED	6
+4	SPD	10
+14	REC	0
+46	END	0
+48	STUN	0
+
+Characteristic Rolls: STR: 18-, DEX: 13-, CON: 14-, INT: 13-, EGO: 14-, PER: 13-
+Run: 6/20", Swim: 2", Jump: 9", Lift: 9½ ton
+
+Cost	Powers	END/Roll
+12	Armor (4 PD/4 ED)
+
+18	Elemental Control: Cosmic Powers (18-pt reserve)
+a-108	32" Flight (NC: 1024"); Non-Combat Multiplier: ×32, +20; Non-Combat 
+	(MPH): 1,524; Reduced END: Zero, +½	0
+b-58	14d6 Mind Control: Be happy and calm.; Communication: Telepathic, +¼; 
+	Single Command Only: -½; Invisible Power Effects: +¼	10
+c-19	1d6 Transform (Major, Anything); Range: 185; Cumulative: +½	4
+
+20	Life Support
+(5)	Doesn't Eat, Excrete or Sleep
+(3)	Life Support: High Pressure/Vacuum
+(3)	Life Support: High Radiation
+(3)	Life Support: Intense Heat/Cold
+(3)	Immune to Disease
+(3)	Immune to Aging
+7	Need Not Breathe; Limited Power: Can hold breath for 1 hour.: -½
+10	Mental Defense (15 pts); Add to Total
+5	Power Defense (5 pts)
+28	Running (+14", 20", NC: 40"); Non-Combat Multiplier: ×2, +0; Non-Combat
+	(MPH): 42	4
+6	Regeneration (1 BODY/hour); Regenerate: Standard, +0
+2	Radio Listen and Transmit: Avengers ID card.; OAF: -1
+
+Cost	Skills, Talents, Perks	Roll
+3	Acting	14-
+3	High Society	14-
+2	Local Police Powers
+4	Martial Dodge (OCV --, DCV +5)
+4	Martial Escape (OCV +0, DCV +0, STR 58)
+15	Money (Filthy Rich)
+3	Oratory	14-
+3	Persuasion	14-
+5	Seduction	15-
+5	Takeaway (OCV +0, DCV +0, STR 53)
+2	Transport Familiarities
+(1)	Planes
+(1)	Small Spaceships
+24	Universal Translator	15-
+
+100+	Disadvantages
+5	Distinctive Features: Red haired handsome devil.; Concealability: 
+	Easily, 5; Reaction: Noticed and Recognizable, +0
+20	Hunted: Various enemies. (11-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Hunting, ×1; Punishment: Harsh, 0
+10	Psych. Lim.: Gentleman (Uncommon, Strong)
+15	Psych. Lim.: Keeps his word. (Uncommon, Total)
+15	Psych. Lim.: Super-skirt chaser. (Common, Strong)
+10	Psych. Lim.: Feels responsible for Thanos' actions. (Uncommon, Strong)
+10	Public Identity: Eros
+10	Reputation: Inspiration for the greek love god. (8-, Extreme)
+5	Watched: by other Eternals. (8-); Capabilities: As Powerful, 10; 
+	Non-combat Influence: Extensive, +5; Geographical Area: Unlimited, -0; 
+	Actions: Only Watching, ×½; Punishment: Mild, -5
+
+OCV: 7; DCV: 7; ECV: 8; Mental Def.: 15; Phases: 3, 6, 9, 12
+PD/rPD: 15/4; ED/rED: 15/4
+
+Costs:	Char.:	169	Disad.:	100
+	Powers:	+ 366	Base:	+ 100
+			Exp.:	+ 335
+	Total:	= 535	Total:	= 535
+
+Real name: Eros
+Other known aliases: Knave of Hearts.
+Occupation: Adventurer, womanizer, former hero.
+Current group affiliation: Eternals of Titan, reserve member of the
+Avengers.
+Past group affiliations: Avengers, Queen's Vengeance.
+Major enemies: Thanos, Nebula.
+First appearance: Iron Man #55
+Origin: Captain Marvel #27
+Description: Eros is a striking man standing 6'1'' tall and weighing 190
+lbs. He has red hair and blue eyes.
+
+
+History: Eros is the son of Mentor and Sui-San, members of the Eternal
+race. He was born on Titan, a moon of Saturn. He met and became an ally of
+Captain Mar-Vell and later joined the Avengers. He often came into
+conflict with his brother Thanos.
+
+Starfox was among the members of the Avengers who were
+captured by Morgan Le Fay and mind controlled into becoming her personal
+guard, the Queen's Vengeance. While derving her he went by the name Knave
+of Hearts.
+
+After being freed from Le Fay he teamed up with Tigra and spent time on
+Deneb-7, a pleasure planet.
+
+After a while on Deneb-7 Tigra became bored and the two left seeking
+adventure. Tigra and Starfox were among the reserve Avengers who responded
+to Quasar III's call for assistance in investigating the destruction of a
+Rigelian outpost world. He traveled with Tigra to the outpost world and
+met up with Thor, Photon and Moondragon, where they found the only
+survivor to be the wounded Jack of Hearts. Together they fought a Servator
+of the Infinities (Avengers Infinity #1).
+
+Powers: Starfox is a member of the offshoot of humanity known as the
+Eternals. His body has been enhanced by cosmic energy to the point that it
+no longer ages and is superhumanly strong and resistant to harm. Eros can
+lift about 10 tons under optimal conditions. He can harnes his cosmic
+powers to enable himself to fly, transmute matter and to stimulate the
+pleasure centers people's brains, making them calm and open to suggestion
+using his persuasion skill.
+
+                    Character created by Marvel Comics.
+         Page layout by Mathew R. Ignash - mathewignash@yahoo.com.
+                        Last Updated - March, 2001
+

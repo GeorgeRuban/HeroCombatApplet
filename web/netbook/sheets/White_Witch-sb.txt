@@ -1,0 +1,83 @@
+Name: White Witch (Mysa Nal)
+
+Val	Char	Cost
+10 	STR	 - 
+17 	DEX	21 
+13 	CON	 6 
+10 	BODY	 - 
+33 	INT 	23 
+17 	EGO 	14 
+25 	PRE 	15 
+22 	COM	 6 
+ 8 	PD	 6 
+ 8 	ED	 5 
+ 5 	SPD 	23 
+ 5 	REC	 - 
+26 	END	 - 
+22 	STUN	 - 
+ 
+Characteristic Rolls: STR: 11-, DEX: 12-, CON: 12-, INT: 16-, EGO: 12-, PER: 16-
+Run: 6", Swim: 2", Jump: 2", Lift: 100 kg
+
+Cost	Powers	END/Roll
+ 12 	15pt Mental Defense 
+ 20 	Sense Magic @ range 360 degrees 
+ 10 	5" Fly 0 End Only to hover around (-1/2) 
+  
+309 	240pt Magic Pool Takes 1 Day to change spells (-1/2) No single power 
+	can exceed 120 active points (-1/4) 
+
+Cost	Skills, Talents, Perks	Roll
+ 21 	Magic Skill 25- 
+  3 	Scholar 
+  2 	Knowledge Skill: Elemental Control 16-
+  1 	Knowledge Skill: Mystic Artifacts 11-
+  1 	Knowledge Skill: Detection 11-
+  1 	Knowledge Skill: Illusions 11-
+  1 	Knowledge Skill: Life Force Control 11-
+  1 	Knowledge Skill: Counterspells 11-
+  1 	Knowledge Skill: Spirits 11-
+  1 	Knowledge Skill: Transportation  11-
+ 20 	2 Overall levels 
+ 10 	2 levels w/Magic Powers 
+  
+ 83 	Flight Ring 
+  4 	Telepathic Earplugs 
+ 11 	Transsuit 
+
+100+	Disadvantages
+  5 	Unusual looks 
+ 20 	CVK 
+506 	Zerox bonus 
+
+OCV: 6; DCV: 6; ECV: 6; Mental Def.: 15; Phases: 3, 5, 8, 10, 12
+PD/rPD: 8/  ; ED/rED: 8/  
+
+Costs:	Char.:	119   	Disad.:	25
+	Powers:	+ 512  	Base:	+ 100
+			Exp.:	+ 506
+	Total:	= 631  	Total:	= 631
+
+Background: 
+
+--------------------------------------------------------------------------------
+
+See Rokk for notes on equipment.
+
+Typical Pool configuration:
+
+active	real
+   120    80  16/16 Forcewall, 0 End, Concentrate 0 DCV (-1/2)
+   120    96  48 Str TK, 1/2 End [2] Full Invisible, Gestures (-1/4)
+   105    35  6d6 Aid to all damaged stats (+2) 0 End,
+		Only up to normal max (-1/2), 0 DCV (-1/2), 1 turn (-1)
+    72    29  16" T-Port, x16 mass, x16 non-combat, 0 DCV (-1/2) 1 turn (-1)
+	----
+	 240
+
+--------------------------------------------------------------------------------
+Write-up copyright © 1995 by Sam Bell (sam@eng.sun.com)
+===============================================================================
+Character write-up by Sam Bell.  Permission granted to duplicate and trasmit, 
+as long as this note is not removed.  Send comments to sam@shonen.Eng.Sun.COM
+===============================================================================
