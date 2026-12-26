@@ -14,7 +14,7 @@ const distance = (s: { from: number; to: number }) => `${Math.abs(s.to - s.from)
 /** One hero's action in the log: a line for what they did, then one for the
  * damage if they hit, and one if they ran out of END. */
 export function ActionSummary({ event }: { event: ActionEvent }) {
-  const { actor, action, steps, END, charges } = event
+  const { actor, action, steps, END, charges, insights } = event
   const stillProne = event.end.find((p) => p.name === actor)?.prone
   if (!action) return <p className="log-text">{actor} recovers from being stunned{stillProne && ', still lying down'}.</p>
 
@@ -96,6 +96,7 @@ export function ActionSummary({ event }: { event: ActionEvent }) {
           .
         </p>
       )}
+      {insights.map((line, i) => <p key={i} className="log-text muted">{line}</p>)}
     </>
   )
 }

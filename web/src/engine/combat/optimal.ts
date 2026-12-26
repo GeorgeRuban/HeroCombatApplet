@@ -78,6 +78,9 @@
  * attack made now from beyond where they would notice them, so shooting from
  * a distance can beat closing in.
  *
+ * Learned Attack is the same choice made from what the hero believes about
+ * the opponent, rather than from their character sheet: see knowledge.ts.
+ *
  * Not modelled:
  * - The opponent dodging or blocking (though a DCV they already have from
  *   a Dodge is what the hero aims at), and Block, which the engine lacks.
@@ -99,6 +102,7 @@ import { f32, idiv, int, jround } from '../java'
 import { Action, Attack, Move, TARGET_ECV, rangeMod } from './actions'
 import { type Defense, isResistant, nonResistant } from './defense'
 import type { CombatHero } from './combatHero'
+import type { Knowledge } from './knowledge'
 import { MovementPower } from './powers'
 import { phasesFor } from './speedChart'
 
@@ -378,8 +382,24 @@ function danger(replies: Reply[], n: number, down: number, stun: number): number
  * could expect to do by holding their ground. */
 const KEEP = 0.5
 
-/** The best action among those possible now, and how to spend skill levels with it. */
-export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Choice | null {
+/** A hero going by what they have learned, whose best attack is expected to
+ * do less than this (as a share of what the opponent has left), tries
+ * something untested instead. */
+const GETTING_NOWHERE = 0.1
+
+/** The best action among those possible now, and how to spend skill levels
+ * with it. With `known`, the choice is made from what the hero has learned
+ * about the opponent (see knowledge.ts) rather than from the truth. */
+export function optimalAttack(hero: CombatHero, actions: readonly unknown[], known: Knowledge | null = null): Choice | null {
+  const best = choose(hero, actions, known, false)
+  if (known == null || best?.attack == null || best.harm >= GETTING_NOWHERE) return best
+  // getting nowhere: is there an attack that would do better if the
+  // opponent had no defense against it? Only one not yet tested could be.
+  const hopeful = choose(hero, actions, known, true)
+  return hopeful?.attack != null && !known.defenses[hopeful.attack.defense] && hopeful.harm > best.harm ? hopeful : best
+}
+
+function choose(hero: CombatHero, actions: readonly unknown[], known: Knowledge | null, hopeful: boolean): Choice | null {
   const listed = actions.filter((a): a is Attack => a instanceof Attack)
   if (!hero.target) {
     // no opponent yet: biggest dice
@@ -392,12 +412,14 @@ export function optimalAttack(hero: CombatHero, actions: readonly unknown[]): Ch
     }
     return best
   }
-  const foe = hero.target
+  // the opponent as they are; or, for Learned Attack, as the hero believes them to be
+  const foe = known ? known.view(hero, hero.target, hopeful) : hero.target
   const usable = (h: CombatHero) => h.actionsVector.filter((a): a is Attack => a instanceof Attack && a.chargesLeft() !== 0)
   const heroAttacks = usable(hero)
-  const foeAttacks = usable(foe)
+  const expected = known?.expected(hero, hero.target)
+  const foeAttacks = expected ? expected.map((e) => e.attack) : usable(foe)
   const heroLevels = heroAttacks.map((a) => hero.levelsFor(a))
-  const foeLevels = foeAttacks.map((a) => foe.levelsFor(a))
+  const foeLevels = expected ? expected.map((e) => e.levels) : foeAttacks.map((a) => foe.levelsFor(a))
   const heroCV = baseCV(hero.DEX.value)
   const heroHalf = farthest(hero, true)
   const foeHalf = farthest(foe, true)

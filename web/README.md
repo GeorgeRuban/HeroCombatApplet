@@ -11,7 +11,7 @@ npm install
 npm run dev      # http://localhost:5173
 npm test         # golden + unit tests
 npm run build    # static site in dist/
-npm run benchmark  # how much Optimal Attack helps (about a minute)
+npm run benchmark  # how much Optimal Attack helps (about a minute); add -- --learned for Learned Attack
 ```
 
 ## Layout

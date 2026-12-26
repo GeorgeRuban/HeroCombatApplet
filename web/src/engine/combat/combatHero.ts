@@ -8,6 +8,7 @@ import {
   RESISTANT_PHYSICAL_DEFENSE, isResistant, nonResistant, perDefense,
 } from './defense'
 import { grown, growthLevels, reachOf, sizePenalty } from './growth'
+import { Knowledge } from './knowledge'
 import { type Narration, isDown } from './narration'
 import {
   ActionPower, AttackPower, Breakfall, DamageReduction, DefensePower, ForceField, MovementPower, type ParsedPower, SkillLevels,
@@ -25,7 +26,9 @@ export const BIGGEST_ATTACK = new Action('Biggest Attack', -1)
 /** The attack and skill levels with the best expected outcome (see optimal.ts). */
 export const OPTIMAL_ATTACK = new Action('Optimal Attack', -1)
 /** The strategy choices listed ahead of a hero's own actions, in order. */
-export const SPECIAL_ACTIONS = [RANDOM_ATTACK, BIGGEST_ATTACK, OPTIMAL_ATTACK, RANDOM_ACTION] as const
+/** Optimal Attack from what the hero has learned of the opponent (see knowledge.ts). */
+export const LEARNED_ATTACK = new Action('Learned Attack', -1)
+export const SPECIAL_ACTIONS = [RANDOM_ATTACK, BIGGEST_ATTACK, OPTIMAL_ATTACK, LEARNED_ATTACK, RANDOM_ACTION] as const
 
 /** The Dodge any character can make: +3 DCV, 1 END (5th Edition Revised, p. 386 and 425). */
 const DODGE = Object.assign(new ActionPower(), { name: 'Dodge', DCV: 3 })
@@ -93,6 +96,8 @@ export class CombatHero extends Hero {
   /** Until they have noticed the opponent, the farthest off they would notice
    * them (see perception.ts). An attack from beyond that is a surprise. */
   noticesWithin = Infinity
+  /** What the hero has worked out about the opponent, for Learned Attack. */
+  knowledge = new Knowledge()
   /** What the last action taken, and the skill levels used with it, add to
    * OCV and DCV. (`action` and the level fields may already hold plans for
    * the next one.) */
@@ -179,6 +184,7 @@ export class CombatHero extends Hero {
     this.stunned = false
     this.prone = this.gotUp = false
     this.noticesWithin = Infinity
+    this.knowledge = new Knowledge()
     this.stance = { OCV: 0, DCV: 0 }
     this.x = 0
     this.action = null
@@ -390,8 +396,9 @@ export class CombatHero extends Hero {
     const closeIn = current != null && usesAttack && attacks.length === 0
     if (current == null || closeIn) choice = RANDOM_ACTION
     // Optimal Attack may dodge or move instead, or back off before attacking
-    const best = choice === OPTIMAL_ATTACK ? optimalAttack(this, cav) : null
-    if (choice === OPTIMAL_ATTACK && best == null) choice = RANDOM_ACTION
+    const thinks = choice === OPTIMAL_ATTACK || choice === LEARNED_ATTACK
+    const best = thinks ? optimalAttack(this, cav, choice === LEARNED_ATTACK ? this.knowledge : null) : null
+    if (thinks && best == null) choice = RANDOM_ACTION
 
     if (best != null) {
       if (best.attack != null && this.target != null) {
@@ -590,6 +597,15 @@ export class CombatHero extends Hero {
       }
     }
     if (attack.selfFalls) this.fallInManeuver()
+    // those using Learned Attack take in what the attack showed
+    for (const line of [
+      this.actionChoice === LEARNED_ATTACK && this.knowledge.afterAttacking(this, target, attack, hit),
+      target.actionChoice === LEARNED_ATTACK && target.knowledge.afterBeingAttacked(target, this, attack),
+    ]) {
+      if (!line) continue
+      this.commentln(line)
+      this.commentStream?.current?.insights.push(line)
+    }
   }
 
   /** Thrown or tripped. (Breakfall doesn't prevent it.) */
