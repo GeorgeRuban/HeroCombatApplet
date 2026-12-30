@@ -102,6 +102,7 @@ import { f32, idiv, int, jround } from '../java'
 import { Action, Attack, Move, TARGET_ECV, rangeMod } from './actions'
 import { type Defense, isResistant, nonResistant } from './defense'
 import type { CombatHero } from './combatHero'
+import type { Fighter } from './fighter'
 import type { Knowledge } from './knowledge'
 import { MovementPower } from './powers'
 import { phasesFor } from './speedChart'
@@ -127,10 +128,10 @@ export interface Choice {
 // ---- dice -------------------------------------------------------------
 
 /** Joint distribution of (STUN, BODY), keyed STUN * KEY + BODY. */
-type Dist = Map<number, number>
-const KEY = 4096
+export type Dist = Map<number, number>
+export const KEY = 4096
 
-function convolve(a: Dist, outcomes: [number, number][], p: number): Dist {
+export function convolve(a: Dist, outcomes: [number, number][], p: number): Dist {
   const out: Dist = new Map()
   for (const [k, q] of a) {
     for (const [s, b] of outcomes) {
@@ -141,7 +142,7 @@ function convolve(a: Dist, outcomes: [number, number][], p: number): Dist {
   return out
 }
 
-const WHOLE_DIE: [number, number][] = [1, 2, 3, 4, 5, 6].map((d) => [d, d === 6 ? 2 : d > 1 ? 1 : 0])
+export const WHOLE_DIE: [number, number][] = [1, 2, 3, 4, 5, 6].map((d) => [d, d === 6 ? 2 : d > 1 ? 1 : 0])
 const HALF_DIE: [number, number][] = [1, 2, 3, 4, 5, 6].map((d) => [int((d + 1) / 2), d >= 4 ? 1 : 0])
 /** Killing STUN multiplier: 1d6-1, minimum 1. */
 const STUN_MULTIPLIER: [number, number][] = [[1, 2 / 6], [2, 1 / 6], [3, 1 / 6], [4, 1 / 6], [5, 1 / 6]]
@@ -193,7 +194,7 @@ export function rolled(damageClass: number, isKilling: boolean, isStunOnly: bool
 
 /** STUN and BODY that get through, as takeDamage and takeDamageAfterDefenses apply them. */
 export function afterDefenses(
-  target: CombatHero, stun: number, body: number, defense: Defense, isKilling: boolean,
+  target: Fighter, stun: number, body: number, defense: Defense, isKilling: boolean,
 ): [number, number] {
   body -= target.defenses[defense]
   if (isKilling && isResistant(defense) && target.defenses[defense] > 0) stun -= target.defenses[nonResistant(defense)]

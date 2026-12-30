@@ -4,19 +4,8 @@ import { Arena, type FightStep } from './app/arena'
 import { CombatLog } from './components/CombatLog'
 import { CombatStrip } from './components/CombatStrip'
 import { SPEEDS } from './app/pacing'
+import { DATASETS, fetchText } from './app/rosters'
 import { HeroPanel } from './components/HeroPanel'
-
-const DATASETS = [
-  { file: 'characters.txt', label: 'Classic roster (46 heroes)' },
-  { file: 'characters2.txt', label: 'Big roster (321 heroes)' },
-  { file: 'netbook.txt', label: 'Net Book (826 heroes)' },
-]
-
-async function fetchText(file: string): Promise<string> {
-  const res = await fetch(`${import.meta.env.BASE_URL}data/${file}`)
-  if (!res.ok) throw new Error(`${file}: ${res.status} ${res.statusText}`)
-  return new TextDecoder('iso-8859-1').decode(await res.arrayBuffer())
-}
 
 export default function App() {
   const arena = useMemo(() => new Arena(), [])
@@ -57,6 +46,7 @@ export default function App() {
           <p className="tagline">Champions characters fight it out under HERO System rules. A toy, not a game.</p>
         </div>
         <div className="toolbar">
+          <a href="patrol.html">On Patrol, the game</a>
           {loading && <span className="muted">Loading heroes…</span>}
           <select value={dataset} onChange={(e) => {
             setLoading(true)

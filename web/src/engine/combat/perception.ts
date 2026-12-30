@@ -5,7 +5,7 @@
 import type { Hero } from '../hero'
 import { f32, jround } from '../java'
 import { attackRoll } from '../rng'
-import type { CombatHero } from './combatHero'
+import type { Fighter } from './fighter'
 
 /** The farthest anyone notices anyone, in hexes. */
 export const FARTHEST = 64
@@ -69,7 +69,7 @@ export function sensesIn(text: string, hero: Hero): Senses {
   return s
 }
 
-export function sensesOf(hero: CombatHero): Senses {
+export function sensesOf(hero: Fighter): Senses {
   const total = sensesIn('', hero)
   for (const p of hero.written.powers) {
     const s = sensesIn(p.text, hero.written)
@@ -115,7 +115,7 @@ export interface Look {
  * against the other's Stealth, if they have it: whatever Stealth is made by
  * comes off the Perception roll (p. 353). `bonus` adds to the roll: for
  * shots that have flown past, when looking again. */
-export function look(viewer: CombatHero, other: CombatHero, bonus = 0): Look {
+export function look(viewer: Fighter, other: Fighter, bonus = 0): Look {
   const senses = sensesOf(viewer)
   const { stealth } = sensesOf(other)
   const roll = attackRoll()
@@ -138,7 +138,7 @@ export function look(viewer: CombatHero, other: CombatHero, bonus = 0): Look {
 
 /** A Danger Sense roll against a surprise attack (Talent, and p. 353 for
  * Stealth against it); null without Danger Sense. */
-export function senseDanger(hero: CombatHero, hidden: number): { success: boolean; rolls: string } | null {
+export function senseDanger(hero: Fighter, hidden: number): { success: boolean; rolls: string } | null {
   const { dangerSense } = sensesOf(hero)
   if (dangerSense === 0) return null
   const roll = attackRoll()

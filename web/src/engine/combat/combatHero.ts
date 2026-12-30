@@ -1,23 +1,15 @@
 /** A character in combat. Port of hero/combat/CombatHero.java. */
-import { Hero } from '../hero'
-import { IndexOutOfBoundsError, IllegalArgumentError, MAX_INT, charAt, f32, idiv, int, jround } from '../java'
+import type { Hero } from '../hero'
+import { IndexOutOfBoundsError, MAX_INT, charAt, idiv, int } from '../java'
 import { attackRoll, random } from '../rng'
-import { Action, Attack, Damage, Move, TARGET_ECV, diceString } from './actions'
-import {
-  ENERGY_DEFENSE, FLASH_DEFENSE, NO_NORMAL_DEFENSE, PHYSICAL_DEFENSE, POWER_DEFENSE,
-  RESISTANT_PHYSICAL_DEFENSE, isResistant, nonResistant, perDefense,
-} from './defense'
-import { grown, growthLevels, reachOf, sizePenalty } from './growth'
+import { Action, Attack, type Damage, Move, TARGET_ECV, diceString } from './actions'
+import { NO_NORMAL_DEFENSE, PHYSICAL_DEFENSE, RESISTANT_PHYSICAL_DEFENSE } from './defense'
+import { Fighter } from './fighter'
 import { Knowledge } from './knowledge'
-import { look } from './perception'
-import { type Narration, isDown } from './narration'
-import {
-  ActionPower, AttackPower, Breakfall, DamageReduction, DefensePower, ForceField, MovementPower, type ParsedPower, SkillLevels,
-  DCV as DCV_LEVELS, OCV as OCV_LEVELS,
-} from './powers'
+import { isDown } from './narration'
 import { optimalAttack } from './optimal'
-import { identifyPowers } from './powersParser'
-import { phasesFor } from './speedChart'
+import { look } from './perception'
+import { MovementPower } from './powers'
 import type { Combat } from './combat'
 
 /** Special action choices. */
@@ -34,16 +26,13 @@ export const SPECIAL_ACTIONS = [RANDOM_ATTACK, BIGGEST_ATTACK, OPTIMAL_ATTACK, L
 /** What each shot that has missed an unaware hero adds to their next Perception roll. */
 const SHOT_BONUS = 2
 
-/** The Dodge any character can make: +3 DCV, 1 END (5th Edition Revised, p. 386 and 425). */
-const DODGE = Object.assign(new ActionPower(), { name: 'Dodge', DCV: 3 })
-
 /** Adds an attack to a list of possible actions unless another attack in it
  * is at least as good (Attack.compareTo < 0), removing any attacks the new
  * one matches or beats. Since the list never holds an attack beaten by
  * another, the new attack can't both beat one and be beaten by another, so
  * the order of these checks doesn't matter. (The original compared the new
  * attack with all but the last action in the list.) */
-function addUndominated(actions: Action[], attack: Attack): void {
+export function addUndominated(actions: Action[], attack: Attack): void {
   if (actions.some((a) => a instanceof Attack && attack.compareTo(a) < 0)) return
   const kept = actions.filter((a) => !(a instanceof Attack && attack.compareTo(a) > 0))
   actions.length = 0
@@ -67,24 +56,12 @@ class CharBuf {
 
 /** How a ranged attack is drawn: energy, mental, flash and power attacks are
  * rays; physical and No Normal Defense attacks are missiles. */
-function projectileOf(attack: Attack): 'ray' | 'missile' {
+export function projectileOf(attack: Attack): 'ray' | 'missile' {
   const d = attack.defense
   return d === PHYSICAL_DEFENSE || d === RESISTANT_PHYSICAL_DEFENSE || d === NO_NORMAL_DEFENSE ? 'missile' : 'ray'
 }
 
-export class CombatHero extends Hero {
-  /** The hero as written up. */
-  written: Hero
-  /** Starting values (at full size, with Growth): combat damages the copy, not this. */
-  original: Hero
-  /** Levels of Growth. */
-  growth: number
-  /** Punch, Haymaker...: STR as an attack power. */
-  strength!: AttackPower
-  /** Total defenses by type (see defense.ts). */
-  defenses: number[] = perDefense()
-  stunReductions: number[] = perDefense()
-  bodyReductions: number[] = perDefense()
+export class CombatHero extends Fighter {
   OCVOnlyLevels = 0
   DCVOnlyLevels = 0
   OCVLevels = 0
@@ -92,11 +69,6 @@ export class CombatHero extends Hero {
   damageLevels = 0
   /** Levels usable with the current action, not yet assigned. */
   freeLevels = 0
-  stunned = false
-  /** Lying on the ground: at half DCV until they get up in their next phase. */
-  prone = false
-  /** Spent half of this phase getting up, so can't also half-move and act. */
-  private gotUp = false
   /** Until they have noticed the opponent, the farthest off they would notice
    * them (see perception.ts). An attack from beyond that is a surprise. */
   noticesWithin = Infinity
@@ -105,10 +77,6 @@ export class CombatHero extends Hero {
   shotsMissed = 0
   /** What the hero has worked out about the opponent, for Learned Attack. */
   knowledge = new Knowledge()
-  /** What the last action taken, and the skill levels used with it, add to
-   * OCV and DCV. (`action` and the level fields may already hold plans for
-   * the next one.) */
-  stance = { OCV: 0, DCV: 0 }
   /** Hex position on the 1D battle line. */
   x = 0
   /** +1 facing right, -1 left, 0 unset. */
@@ -125,11 +93,8 @@ export class CombatHero extends Hero {
   action: Action | null = null
   /** What the player chose: a real action or one of the specials. */
   actionChoice: Action = RANDOM_ACTION
-  commentStream: Narration | null = null
   combat: Combat | null = null
   target: CombatHero | null = null
-  /** Only parsed powers matter in combat. */
-  parsedPowers: ParsedPower[] = []
 
   actionBuf = new CharBuf()
   actionBuf0 = 0
@@ -137,12 +102,7 @@ export class CombatHero extends Hero {
   idOffset = 0
 
   constructor(h: Hero) {
-    super()
-    this.written = h
-    this.original = grown(h)
-    this.growth = growthLevels(h)
-    this.copy(this.original)
-    identifyPowers(this)
+    super(h)
     this.reinitialize()
   }
 
@@ -166,80 +126,25 @@ export class CombatHero extends Hero {
     return buf
   }
 
-  /** Back to full strength for a new fight, spent charges included. */
+  /** Back to full strength for a new fight. */
   reinitialize(): void {
-    this.copy(this.original)
-    // restore charges in place: actions, strength and moves refer to these power objects
-    for (const p of this.parsedPowers) p.charges = p.fullCharges
+    this.restore()
     this.target = null
-    this.actionsVector = [...SPECIAL_ACTIONS, this.strength.getAction()]
-    for (const p of this.parsedPowers) {
-      // a "1/2 END STR" power is the strength itself (see parseStrength), already added above
-      if (p instanceof ActionPower && !(p instanceof MovementPower) && p !== this.strength) {
-        this.actionsVector.push(p.getAction())
-      }
-    }
-    const reach = reachOf(this.growth)
-    if (reach > 0) {
-      for (const a of this.actionsVector) if (a instanceof Attack && a.range === 0) Object.assign(a, { range: reach, isReach: true })
-    }
-    // everyone can Dodge, though a martial artist's own Dodge is better
-    const own = this.actionsVector.slice(SPECIAL_ACTIONS.length)
-    if (!own.some((a) => !(a instanceof Attack) && a.DCV >= DODGE.DCV)) this.actionsVector.push(DODGE.getAction())
-    this.actionsVector.splice(SPECIAL_ACTIONS.length, 0, this.getMove(-1)!, this.getMove(1)!)
+    this.actionsVector = [...SPECIAL_ACTIONS, this.getMove(-1)!, this.getMove(1)!, ...this.ownActions()]
     this.currentActionsVector = []
-    this.stunned = false
-    this.prone = this.gotUp = false
     this.noticesWithin = Infinity
     this.shotsMissed = 0
     this.knowledge = new Knowledge()
-    this.stance = { OCV: 0, DCV: 0 }
     this.x = 0
     this.action = null
-    for (const f of this.forceFields()) f.up = true
-    this.calculateDefenses()
     this.calculateRange()
     this.findActions()
-  }
-
-  calculateStrength(): AttackPower {
-    this.strength = new AttackPower('strike')
-    this.strength.damageClass = f32(this.STR.value / 5)
-    this.strength.enduranceCost = idiv(this.STR.value + 4, 10)
-    return this.strength
   }
 
   calculateRange(): number {
     this.range = 0
     for (const a of this.actionsVector) if (a instanceof Attack && this.range < a.range) this.range = a.range
     return this.range
-  }
-
-  /** PD, ED, armor, damage reduction and special defenses. */
-  calculateDefenses(): void {
-    this.defenses = perDefense()
-    this.stunReductions = perDefense()
-    this.bodyReductions = perDefense()
-    this.defenses[PHYSICAL_DEFENSE] = this.PD.value
-    this.defenses[ENERGY_DEFENSE] = this.ED.value
-    for (const p of this.parsedPowers) {
-      if (p instanceof ForceField && !p.up) continue
-      if (p instanceof DefensePower) {
-        for (let j = 0; j < this.defenses.length; ++j) this.defenses[j] += p.defenses[j]
-      } else if (p instanceof DamageReduction) {
-        for (let j = 0; j < p.reductions.length; ++j) {
-          if (this.bodyReductions[j] < p.reductions[j]) this.bodyReductions[j] = p.reductions[j]
-          if (!p.bodyOnly && this.stunReductions[j] < p.reductions[j]) this.stunReductions[j] = p.reductions[j]
-        }
-      }
-    }
-    // "... Damage Reduction acts against ... NND and AVLD attacks ..."
-    const maxBody = Math.max(0, ...this.bodyReductions)
-    const maxStun = Math.max(0, ...this.stunReductions)
-    for (const d of [FLASH_DEFENSE, POWER_DEFENSE, NO_NORMAL_DEFENSE]) {
-      this.bodyReductions[d] = maxBody
-      this.stunReductions[d] = maxStun
-    }
   }
 
   /** Recomputes the actions possible at the current distance. */
@@ -283,12 +188,6 @@ export class CombatHero extends Hero {
     // the player's own choice stays available even if another attack beats it
     if (chosen != null && !v.includes(chosen)) v.push(chosen)
     return v
-  }
-
-  /** Whether getting up leaves only half a phase to act in. Someone still
-   * lying down might make a Breakfall roll and have it all, but can't plan on it. */
-  get halfPhase(): boolean {
-    return this.prone || this.gotUp
   }
 
   /** Best full move towards (+direction) or away, no farther than `limit`;
@@ -348,34 +247,6 @@ export class CombatHero extends Hero {
   /** DCV against an attack from this many hexes away: halved if it is a surprise (p. 380). */
   DCVFrom(distance: number): number {
     return this.DCVIf(this.prone, distance > this.noticesWithin)
-  }
-
-  /** DCV if they were, or weren't, lying down or surprised. It is halved only once. */
-  DCVIf(prone: boolean, surprised = false): number {
-    const DCV = Math.max(0, jround(f32(this.DEX.value / 3)) - sizePenalty(this.growth) + this.stance.DCV)
-    return this.stunned || prone || surprised ? idiv(DCV + 1, 2) : DCV
-  }
-
-  get OCV(): number {
-    return this.stunned ? 0 : jround(f32(this.DEX.value / 3)) + this.stance.OCV
-  }
-
-  get ECV(): number {
-    const ECV = jround(f32(this.EGO.value / 3))
-    return this.stunned ? idiv(ECV + 1, 2) : ECV
-  }
-
-  /** The skill levels usable with an action. */
-  levelsFor(action: Action): { free: number; OCVOnly: number; DCVOnly: number } {
-    const levels = { free: 0, OCVOnly: 0, DCVOnly: 0 }
-    for (const p of this.parsedPowers) {
-      if (p instanceof SkillLevels && p.applyAction(action)) {
-        if (p.type === DCV_LEVELS) levels.DCVOnly += p.value
-        else if (p.type === OCV_LEVELS) levels.OCVOnly += p.value
-        else levels.free += p.value
-      }
-    }
-    return levels
   }
 
   /** Assigns free levels; on invalid input assigns them randomly and returns false. */
@@ -588,15 +459,6 @@ export class CombatHero extends Hero {
     buf.setCharAt(this.x + this.actionBuf0, charAt(this.name, this.idOffset))
   }
 
-  /** Recovery at the end of a turn: regain REC in STUN and END. */
-  recover(): void {
-    const o = this.original
-    if (this.END.value < o.END.value) this.END.value = Math.min(this.END.value + this.REC.value, o.END.value)
-    if (this.STUN.value < o.STUN.value) this.STUN.value = Math.min(this.STUN.value + this.REC.value, o.STUN.value)
-    this.commentln(`${this.name} recovers to STUN ${this.STUN.value}/${o.STUN.value} END ${this.END.value}/${o.END.value}`
-      + ` BODY ${this.BODY.value}/${o.BODY.value}`)
-  }
-
   attack(attack: Attack, target: CombatHero): void {
     const toHit = attack.target === TARGET_ECV ? 11 + this.ECV - target.ECV : 11 + this.OCV - target.DCV
     const surprise = attack.target !== TARGET_ECV && Math.abs(this.x - target.x) - 1 > target.noticesWithin
@@ -668,205 +530,13 @@ export class CombatHero extends Hero {
     }
   }
 
-  /** Thrown or tripped. (Breakfall doesn't prevent it.) */
-  private fallInManeuver(): void {
-    if (!this.prone) this.commentStream?.step({ kind: 'fall', who: this.name, cause: 'maneuver' })
-    this.fall()
+  protected override knockBack(damage: Damage): number {
+    this.move(damage.knockback, damage.direction, null)
+    return idiv(damage.knockback, 2)
   }
 
-  payForUse(action: Action): void {
-    this.spendEndurance(action.enduranceCost)
-    if (action.chargesLeft() > 0) {
-      action.spendCharge()
-      if (this.commentStream?.current) this.commentStream.current.charges = action.chargesLeft()
-      this.commentln(`${this.name}'s ${action.name} is down to ${action.chargesLeft()} charges.`)
-      if (action.chargesLeft() === 0 && this.actionChoice === action) this.actionChoice = RANDOM_ACTION
-    }
-  }
-
-  /** The best Breakfall roll, 0 without the skill. */
-  get breakfall(): number {
-    return Math.max(0, ...this.parsedPowers.map((p) => (p instanceof Breakfall ? p.roll : 0)))
-  }
-
-  /** Rolls Breakfall, with commentary; null if they don't have it. */
-  private rollBreakfall(penalty: number): { needs: number; roll: number; success: boolean } | null {
-    if (this.breakfall === 0) return null
-    const needs = this.breakfall - penalty
-    const roll = attackRoll()
-    this.commentln(`${this.name} needs ${needs}- to breakfall; rolls ${roll}.`)
-    return { needs, roll, success: roll <= needs }
-  }
-
-  /** Whether they keep their feet when knocked back this far, or down. They
-   * can't try if the blow stunned them or put them out. */
-  private landsOnFeet(distance: number): boolean {
-    const tried = this.status() === '' ? this.rollBreakfall(idiv(distance, 2)) : null
-    if (tried) this.commentStream?.step({ kind: 'breakfall', who: this.name, ...tried })
-    if (tried?.success) this.prone = false
-    return tried?.success ?? false
-  }
-
-  private fall(): void {
-    if (this.prone) return
-    this.prone = true
-    this.commentln(`${this.name} is prone.`)
-  }
-
-  private getUp(): void {
-    const breakfall = this.rollBreakfall(0)
-    this.prone = false
-    this.gotUp = !breakfall?.success
-    this.commentln(`${this.name} gets up${this.gotUp ? ', taking a half phase' : ''}.`)
-    this.commentStream?.step({ kind: 'stand', who: this.name, breakfall })
-  }
-
-  /** Spends END; overspending causes STUN damage. */
-  spendEndurance(spent: number): void {
-    if (spent <= 0) return
-    this.comment(`${this.name} spends ${spent} END`)
-    this.END.value -= spent
-    const event = this.commentStream?.current
-    if (event) {
-      event.END.spent += spent
-      event.END.over += Math.max(0, -this.END.value)
-      if (this.END.value <= 0 && this.END.value + spent > 0) event.END.exhausted = true
-    }
-    if (this.END.value <= 0) {
-      if (this.END.value + spent > 0) this.comment(`; ${this.name} is exhausted`)
-      const over = -this.END.value
-      if (over > 0) {
-        this.comment(`; ${this.name} overspends ${over} END; `)
-        const damage = new Damage(f32(over / 2))
-        // no defense against this, so undo damage reduction in advance
-        damage.STUN = int(f32(damage.STUN / f32(1 - this.stunReductions[damage.defense])) + 0.5)
-        damage.BODY = 0
-        damage.setKnockback(-1)
-        this.takeDamageAfterDefenses(damage, 'END')
-      } else this.commentln('.')
-      this.END.value = 0 // Sam Bell's requested fix
-    } else this.commentln('.')
-  }
-
-  private forceFields(): ForceField[] {
-    return this.parsedPowers.filter((p) => p instanceof ForceField)
-  }
-
-  /** Whether a Force Field is up. (It fails if they are knocked out, too.) */
-  get shielded(): boolean {
-    return !isDown(this.status()) && this.forceFields().some((f) => f.up)
-  }
-
-  private setForceField(up: boolean): void {
-    for (const f of this.forceFields()) {
-      if (f.up === up) continue
-      f.up = up
-      this.commentln(`${this.name}'s ${f.name} ${up ? 'is back up' : 'drops'}.`)
-    }
-    this.calculateDefenses()
-  }
-
-  /** Pays this phase's END for any Force Field, or lets it drop. */
-  private keepForceFieldUp(): void {
-    const cost = this.forceFields().reduce((sum, f) => sum + f.enduranceCost, 0)
-    const canPay = this.END.value >= cost
-    this.setForceField(canPay)
-    if (canPay) this.spendEndurance(cost)
-  }
-
-  /** Takes damage before defenses. */
-  takeDamage(damage: Damage, cause: 'attack' | 'knockback' = 'attack'): void {
-    if (this.growth > 0 && (damage.knockback > 0 || damage.knocksDown)) damage.setKnockback(damage.knockback - this.growth)
-    damage.BODY -= this.defenses[damage.defense]
-    // killing attack vs any resistant defense: the whole defense counts vs STUN
-    if (damage.isKilling && isResistant(damage.defense) && this.defenses[damage.defense] > 0) {
-      damage.STUN -= this.defenses[nonResistant(damage.defense)]
-    } else {
-      damage.STUN -= this.defenses[damage.defense]
-    }
-    if (damage.BODY < 0) damage.BODY = 0
-    if (damage.STUN < damage.BODY) damage.STUN = damage.BODY
-    this.takeDamageAfterDefenses(damage, cause)
-  }
-
-  /** Takes damage that defenses don't apply to (damage reduction still does). */
-  takeDamageAfterDefenses(damage: Damage, cause: 'attack' | 'knockback' | 'END' = 'attack'): void {
-    const r = (x: number, red: number) => int(f32(f32(x * f32(1 - red)) + f32(0.49)))
-    damage.BODY = r(damage.BODY, this.bodyReductions[damage.defense])
-    damage.STUN = r(damage.STUN, this.stunReductions[damage.defense])
-    if (damage.BODY < 0) damage.BODY = 0
-    if (damage.STUN < damage.BODY) damage.STUN = damage.BODY
-
-    this.STUN.value -= damage.STUN
-    this.BODY.value -= damage.BODY
-    this.comment(`${this.name} takes ${damage.toString()}`)
-
-    if (damage.STUN > this.CON.value) {
-      this.comment(`; ${this.name} is stunned`)
-      this.stunned = true
-    }
-    this.commentln('.')
-    this.commentStream?.step({
-      kind: 'hit', who: this.name, cause, STUN: damage.STUN, BODY: damage.BODY,
-      stuns: damage.STUN > this.CON.value, stunned: this.stunned,
-      dropsField: this.stunned && this.forceFields().some((f) => f.up),
-    })
-    if (damage.knocksDown && !this.prone) {
-      this.commentln(`${this.name} is knocked down.`)
-      if (!this.landsOnFeet(0)) {
-        this.commentStream?.step({ kind: 'fall', who: this.name, cause: 'knockback' })
-        this.fall()
-      }
-    }
-    if (damage.knockback !== 0) {
-      if (damage.direction !== 0) {
-        this.comment('The knockback')
-        this.move(damage.knockback, damage.direction, null)
-      } else {
-        this.comment('The knockdown')
-      }
-      this.commentln('.')
-      if (!this.landsOnFeet(damage.knockback)) {
-        if (damage.direction === 0) this.commentStream?.step({ kind: 'knockdown', who: this.name })
-        const kb = new Damage(idiv(damage.knockback, 2))
-        kb.setKnockback(-1)
-        this.comment(`The landing does ${kb.toString()}; `)
-        this.takeDamage(kb, 'knockback')
-        this.fall()
-      }
-    }
-    if (this.stunned) this.setForceField(false)
-  }
-
-  /** "", "stunned", "unconscious", "dying" or "dead". */
-  status(): string {
-    if (this.BODY.value <= -this.original.BODY.value) return 'dead'
-    if (this.BODY.value <= 0) return 'dying'
-    if (this.STUN.value <= 0) return 'unconscious'
-    if (this.stunned) return 'stunned'
-    return ''
-  }
-
-  /** False if dying, unconscious or dead (with commentary). */
-  isActive(): boolean {
-    const status = this.status()
-    if (!isDown(status)) return true
-    const cause = status === 'unconscious' ? this.STUN : this.BODY
-    this.commentStream?.printlnTextOnly(`${this.name} is ${status}; ${cause.name} ${cause.value}.`)
-    return false
-  }
-
-  /** Whether this hero acts in a segment (1-12), from the SPD chart. */
-  actsOnPhase(phase: number): boolean {
-    if (phase < 1 || phase > 12) throw new IllegalArgumentError(`phase ${phase} not between 1 and 12`)
-    return phasesFor(this.SPD.value).includes(phase)
-  }
-
-  protected comment(s: string): void {
-    this.commentStream?.print(s)
-  }
-
-  protected commentln(s: string): void {
-    this.commentStream?.println(s)
+  override payForUse(action: Action): void {
+    super.payForUse(action)
+    if (action.chargesLeft() === 0 && this.actionChoice === action) this.actionChoice = RANDOM_ACTION
   }
 }
