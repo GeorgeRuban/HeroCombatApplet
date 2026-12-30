@@ -54,6 +54,7 @@ test('a wall blocks sight, and stops knockback', () => {
   clobber(m, { x: 18, y: 5 })
   expect(m.thugs[0]).toMatchObject({ x: 19, y: 5, out: true })
   expect(m.log.some((l) => l.text.includes('into a wall'))).toBe(true)
+  expect(m.log.some((l) => l.text.includes('is here'))).toBe(false) // nobody's awake to notice
 })
 
 test('knockback into a bystander hurts them too', () => {

@@ -532,8 +532,10 @@ export class Mugging {
   private raiseAlarm(): void {
     if (this.alarm) return
     this.alarm = true
-    for (const t of this.thugs) if (t.up) this.pop(t, '!', false)
-    if (this.thugs.some((t) => t.up)) this.note('thug', `The ${this.thugs.length > 1 ? 'muggers know' : 'mugger knows'} ${this.hero.name} is here.`)
+    // Whoever was just knocked out hasn't been counted out yet.
+    const awake = this.thugs.filter((t) => t.up && !t.down)
+    for (const t of awake) this.pop(t, '!', false)
+    if (awake.length) this.note('thug', `${awake.length > 1 ? 'The muggers know' : `${awake[0].name} knows`} ${this.hero.name} is here.`)
   }
 
   private thugActs(t: Figure, halves: number): void {
