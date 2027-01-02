@@ -1,5 +1,5 @@
 import type { Arena } from '../app/arena'
-import { type Action, Attack, Move, TARGET_ECV, diceString } from '../engine/combat/actions'
+import { type Action, Attack, Move, RECOVER, TARGET_ECV, diceString } from '../engine/combat/actions'
 import {
   BIGGEST_ATTACK, LEARNED_ATTACK, OPTIMAL_ATTACK, RANDOM_ACTION, RANDOM_ATTACK, SPECIAL_ACTIONS,
 } from '../engine/combat/combatHero'
@@ -25,7 +25,7 @@ const STRATEGIES = [
   { action: OPTIMAL_ATTACK, does: 'Works out the best action, knowing all about the opponent' },
   { action: BIGGEST_ATTACK, does: 'Always the attack with the most dice' },
   { action: RANDOM_ATTACK, does: 'Any attack in reach, at random' },
-  { action: RANDOM_ACTION, does: 'Any action at all, at random' },
+  { action: RANDOM_ACTION, does: 'Any action but Recover, at random' },
 ]
 
 const signed = (n: number) => (n >= 0 ? `+${n}` : String(n))
@@ -41,6 +41,7 @@ function moveName(m: Move, facing: number): string {
 
 function notes(a: Action): string {
   const list: string[] = []
+  if (a === RECOVER) list.push('whole phase, at half DCV; spoiled by damage')
   if (a.halfMove) list.push(`after a ${a.halfMove.distance}" ${a.halfMove.name}`)
   if (a instanceof Attack) {
     if (a.defense <= ENERGY_DEFENSE && a.isStunOnly) list.push('STUN only')

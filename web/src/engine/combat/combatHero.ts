@@ -2,7 +2,7 @@
 import type { Hero } from '../hero'
 import { IndexOutOfBoundsError, MAX_INT, charAt, idiv, int } from '../java'
 import { attackRoll, random } from '../rng'
-import { Action, Attack, type Damage, Move, TARGET_ECV, diceString } from './actions'
+import { Action, Attack, type Damage, Move, RECOVER, TARGET_ECV, diceString } from './actions'
 import { NO_NORMAL_DEFENSE, PHYSICAL_DEFENSE, RESISTANT_PHYSICAL_DEFENSE } from './defense'
 import { Fighter } from './fighter'
 import { Knowledge } from './knowledge'
@@ -75,6 +75,9 @@ export class CombatHero extends Fighter {
   /** Ranged attacks that have missed the hero while they were unaware: each
    * makes the next Perception roll to notice the opponent easier. */
   shotsMissed = 0
+  /** Taking a Recovery until their next phase, at half DCV: their STUN and
+   * BODY when they began, and whether it is still to come. */
+  recovering: { STUN: number; BODY: number; due: boolean } | null = null
   /** What the hero has worked out about the opponent, for Learned Attack. */
   knowledge = new Knowledge()
   /** Hex position on the 1D battle line. */
@@ -134,6 +137,7 @@ export class CombatHero extends Fighter {
     this.currentActionsVector = []
     this.noticesWithin = Infinity
     this.shotsMissed = 0
+    this.recovering = null
     this.knowledge = new Knowledge()
     this.x = 0
     this.action = null
@@ -147,8 +151,15 @@ export class CombatHero extends Fighter {
     return this.range
   }
 
-  /** Recomputes the actions possible at the current distance. */
-  findActions(): Action[] {
+  /** Whether there is anything to regain, and a whole phase to do it in. (One
+   * lying down can Recover without getting up.) */
+  get canRecover(): boolean {
+    return !this.gotUp && (this.STUN.value < this.original.STUN.value || this.END.value < this.original.END.value)
+  }
+
+  /** Recomputes the actions possible at the current distance. A Recovery is
+   * possible only at the start of a phase, before paying for a Force Field. */
+  findActions(phaseBegun = false): Action[] {
     const v = this.currentActionsVector
     v.length = 0
     const distance = this.target == null ? 0 : Math.abs(this.x - this.target.x) - 1
@@ -185,6 +196,7 @@ export class CombatHero extends Fighter {
         if (this.actionChoice.equals(a)) chosen = a
       }
     }
+    if (this.canRecover && !phaseBegun) v.push(RECOVER)
     // the player's own choice stays available even if another attack beats it
     if (chosen != null && !v.includes(chosen)) v.push(chosen)
     return v
@@ -246,7 +258,7 @@ export class CombatHero extends Fighter {
 
   /** DCV against an attack from this many hexes away: halved if it is a surprise (p. 380). */
   DCVFrom(distance: number): number {
-    return this.DCVIf(this.prone, distance > this.noticesWithin)
+    return this.DCVIf(this.prone || this.recovering != null, distance > this.noticesWithin)
   }
 
   /** Assigns free levels; on invalid input assigns them randomly and returns false. */
@@ -306,10 +318,10 @@ export class CombatHero extends Fighter {
         else best.attack.aim(distance, best.attack.range >= distance ? null : this.getHalfMove(this.direction))
       }
       if (best.dodge != null) best.dodge.halfMove = best.move
-      this.setAction(best.attack ?? best.dodge ?? best.move!)
+      this.setAction(best.attack ?? best.dodge ?? best.recover ?? best.move!)
       this.assignSkillLevels(best.OCVLevels, best.DCVLevels, best.damageLevels)
     } else if (choice === RANDOM_ACTION || choice === RANDOM_ATTACK || choice === BIGGEST_ATTACK) {
-      const from = choice === RANDOM_ATTACK ? attacks : cav.slice(SPECIAL_ACTIONS.length)
+      const from = choice === RANDOM_ATTACK ? attacks : cav.slice(SPECIAL_ACTIONS.length).filter((a) => a !== RECOVER)
       this.setAction(choice === BIGGEST_ATTACK
         ? attacks.reduce((best, a) => (a.damageClass > best.damageClass ? a : best))
         : from[int(random() * from.length)])
@@ -328,7 +340,7 @@ export class CombatHero extends Fighter {
   /** Plans an action, and finds the skill levels usable with it. */
   private setAction(action: Action): void {
     this.action = action
-    const levels = this.levelsFor(action)
+    const levels = action === RECOVER ? { free: 0, OCVOnly: 0, DCVOnly: 0 } : this.levelsFor(action)
     this.freeLevels = levels.free
     this.OCVOnlyLevels = levels.OCVOnly
     this.DCVOnlyLevels = levels.DCVOnly
@@ -344,6 +356,46 @@ export class CombatHero extends Fighter {
 
   private frame(): void {
     this.commentStream?.frame(this.actionBuf.toString(), this.markers())
+  }
+
+  /** Whether the hero will spend this phase on a Recovery. */
+  private plansRecovery(): boolean {
+    if (!this.canRecover) return false
+    if (this.actionChoice !== OPTIMAL_ATTACK && this.actionChoice !== LEARNED_ATTACK) return RECOVER.equals(this.actionChoice)
+    this.findActions()
+    return this.selectAction(this.actionChoice) === RECOVER
+  }
+
+  /** Starts a Recovery. Doing nothing else includes getting up, and keeping
+   * up a Force Field. */
+  private startRecovery(): void {
+    this.setAction(RECOVER)
+    this.assignSkillLevels(0, 0, 0)
+    this.stance = { OCV: 0, DCV: 0 }
+    this.commentln(`${this.name} takes a Recovery.`)
+    this.setForceField(false)
+    this.recovering = { STUN: this.STUN.value, BODY: this.BODY.value, due: true }
+    const event = this.commentStream?.current
+    if (event) event.action = { name: RECOVER.name, isMove: false, dice: null, levels: { OCV: 0, DCV: 0, damage: 0 } }
+    this.frame()
+  }
+
+  /** At the end of a segment: any Recovery begun in it comes through, unless
+   * the hero has taken damage since. */
+  finishRecovery(): void {
+    const r = this.recovering
+    if (!r?.due) return
+    r.due = false
+    const { STUN, END } = this
+    if (STUN.value < r.STUN || this.BODY.value < r.BODY) {
+      const line = `${this.name}'s Recovery is spoiled.`
+      this.commentln(line)
+      if (this.isActive()) this.commentStream?.current?.insights.push(line)
+      return
+    }
+    const before = { STUN: STUN.value, END: END.value }
+    this.recover()
+    this.commentStream?.step({ kind: 'recover', who: this.name, STUN: STUN.value - before.STUN, END: END.value - before.END })
   }
 
   /** Takes this hero's action for the phase. */
@@ -362,6 +414,7 @@ export class CombatHero extends Fighter {
     this.actionBuf.setCharAt(this.x + this.actionBuf0, charAt(this.name, this.idOffset))
     this.actionBuf.setCharAt(target.x + this.actionBuf0, charAt(target.name, target.idOffset))
 
+    this.recovering = null
     if (this.unaware) {
       // nobody to fight, as far as they know
       this.action = null
@@ -380,9 +433,13 @@ export class CombatHero extends Fighter {
       this.frame()
       return
     }
+    if (this.plansRecovery()) {
+      this.startRecovery()
+      return
+    }
     this.keepForceFieldUp()
     if (this.prone) this.getUp()
-    this.findActions()
+    this.findActions(true)
     this.selectAction(this.actionChoice)
     const action = this.action!
     this.comment(`${this.name} uses a ${action.toString()}`)

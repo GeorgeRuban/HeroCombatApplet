@@ -64,6 +64,11 @@ export class Action {
   }
 }
 
+/** Taking a Recovery (5th Edition Revised, p. 424): the whole phase, doing
+ * nothing else, at half DCV. It comes at the end of the segment, unless the
+ * hero takes damage first. */
+export const RECOVER = new Action('Recover', 0)
+
 /** To-hit targets. */
 export const TARGET_DCV = 0
 export const TARGET_ECV = 1

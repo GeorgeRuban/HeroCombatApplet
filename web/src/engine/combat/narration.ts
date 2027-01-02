@@ -67,6 +67,9 @@ export type ActionStep =
   | { kind: 'dodge'; who: string }
   /** Spent the phase recovering from being stunned. */
   | { kind: 'unstun'; who: string }
+  /** Regained this much as a Recovery they took came through, perhaps after
+   * the opponent's action in the same segment. */
+  | { kind: 'recover'; who: string; STUN: number; END: number }
 
 /** Everything one hero's action did, for the combat strip. */
 export interface ActionEvent {

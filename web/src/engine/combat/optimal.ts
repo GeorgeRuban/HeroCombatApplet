@@ -69,6 +69,16 @@
  * actions after the hero's next phase than after this one: otherwise a
  * hero who is losing would dodge for ever.
  *
+ * Recovering. If a Recovery is possible, it scores the STUN regained, as a
+ * share of what the hero has left, and the STUN that the END regained should
+ * save them from losing to exhaustion before the next free Recovery; both
+ * times the chance that no blow spoils it, if the opponent is still to act
+ * this segment. Against that stands the opponent's reply, worked out at half
+ * DCV and with no Force Field. As for a Dodge, the hero's best attack at
+ * their next phase is added. It is tried only when the hero is too short of
+ * END for that attack: otherwise a hero under no pressure would recover
+ * after every blow, and the fight would never end.
+ *
  * Being prone. A maneuver that ends with the hero lying down is judged with
  * their DCV halved until their next phase. One that puts the opponent down is
  * worth a better chance to hit them next time, but only if they don't act
@@ -95,11 +105,11 @@
  * - The opponent's blow stunning the hero.
  * - Opponents who don't come at the hero: one who backs off too, or
  *   dodges, or moves at random leaves the hero's forecast wrong.
- * - More than one phase ahead, and what STUN and END either recovers.
+ * - More than one phase ahead, and what the opponent recovers.
  */
 import { sizePenalty } from './growth'
 import { f32, idiv, int, jround } from '../java'
-import { Action, Attack, Move, TARGET_ECV, rangeMod } from './actions'
+import { Action, Attack, Move, RECOVER, TARGET_ECV, rangeMod } from './actions'
 import { type Defense, isResistant, nonResistant } from './defense'
 import type { CombatHero } from './combatHero'
 import type { Fighter } from './fighter'
@@ -112,6 +122,8 @@ export interface Choice {
   attack: Attack | null
   /** The Dodge to make instead of attacking, if any. */
   dodge: Action | null
+  /** Take a Recovery instead. */
+  recover?: Action
   /** The full move to make; or with an attack, a half move away to make
    * first (null if there is none: a half move towards is the attack's own);
    * or with a Dodge, the half move towards to make first, if any. */
@@ -311,6 +323,17 @@ export function toHitRoll(hero: CombatHero, a: Attack, OCVLevels: number, foe: C
     : 11 + baseCV(hero.DEX.value) + a.OCV + OCVLevels - foe.DCVFrom(a.distance)
 }
 
+/** Whether the opponent is still to act this segment. If the hero only
+ * believes they know the opponent's Speed: if that Speed acts now, and the
+ * hero has gone first. */
+function actsAfter(hero: CombatHero, believedSPD: number | null): boolean {
+  const target = hero.target!
+  const combat = hero.combat
+  if (!combat) return false
+  return believedSPD == null ? combat.actsLaterThisSegment(target)
+    : combat.opening !== hero && combat.hero1 !== target && phasesFor(believedSPD).includes(combat.phase)
+}
+
 /** How many times the opponent can act before the hero's next phase, after
  * the hero acts now (losing one action to unstunning if stunned). With
  * `later`, the same count between the hero's next phase and the one after. */
@@ -328,10 +351,7 @@ export function opponentActions(hero: CombatHero, later = false, believedSPD: nu
   const to = later ? coming[1] : coming[0]
   // on a shared segment the higher DEX (hero1) goes first
   const theyGoFirst = combat.hero1 === target
-  // still to act this segment? If the hero only believes they know the
-  // opponent's Speed: if that Speed acts now, and the hero has gone first
-  const stillToAct = believedSPD == null ? combat.actsLaterThisSegment(target)
-    : !opening && !theyGoFirst && theirs.includes(now)
+  const stillToAct = actsAfter(hero, believedSPD)
   let n = !later && stillToAct ? 1 : 0
   for (const s of theirs) {
     for (const seg of [s, s + 12, s + 24]) {
@@ -360,6 +380,14 @@ function exhaustion(hero: CombatHero, cost: number): number {
   return Math.min(1, (1.75 * over) / Math.max(hero.STUN.value, 1))
 }
 
+/** The hero with their Force Field down. */
+function unshielded(hero: CombatHero): CombatHero {
+  const fields = hero.forceFields().filter((f) => f.up)
+  if (fields.length === 0) return hero
+  const defenses = hero.defenses.map((value, d) => fields.reduce((left, f) => left - f.defenses[d], value))
+  return Object.create(hero, { defenses: { value: defenses } }) as CombatHero
+}
+
 /** One way the opponent can come at the hero: full moves to get an attack
  * within reach, then that attack each action. */
 interface Reply {
@@ -367,6 +395,8 @@ interface Reply {
   moves: number
   /** Expected harm from each attack after that. */
   harm: number
+  /** Chance that each such attack hits and hurts. */
+  hit: number
   /** Hexes between the two once the first attack is made. */
   after: number
 }
@@ -434,6 +464,11 @@ function choose(hero: CombatHero, actions: readonly unknown[], known: Knowledge 
   // the opponent's Speed, if the hero has yet to learn it: their own
   const believedSPD = known && !known.speed ? hero.SPD.value : null
   const foeTurns = opponentActions(hero, false, believedSPD)
+  // END a Force Field will take before anything else this phase, unless a
+  // Recovery is no longer possible because the phase has already begun
+  const canRecover = actions.includes(RECOVER)
+  const fields = canRecover ? hero.forceFields().reduce((sum, f) => sum + f.enduranceCost, 0) : 0
+  const upkeep = fields <= hero.END.value ? fields : 0
 
   // the opponent's harm to the hero per attack and damage levels, worked out once
   const foeHarms = new Map<number, number>()
@@ -442,13 +477,17 @@ function choose(hero: CombatHero, actions: readonly unknown[], known: Knowledge 
    * their usable skill levels between OCV and damage however suits them best.
    * (Levels they might keep for DCV don't change the harm they do, so aren't
    * considered.) */
-  function replies(distance: number, DCV: number, prone = false): Reply[] {
+  function replies(distance: number, DCV: number, halved = false, recovering = false): Reply[] {
     DCV = Math.max(0, DCV - sizePenalty(hero.growth))
-    if (prone) DCV = idiv(DCV + 1, 2)
+    if (halved) DCV = idiv(DCV + 1, 2)
+    // recovering, they have no Force Field (and this is asked only once, so isn't remembered)
+    const victim = recovering ? unshielded(hero) : hero
+    const harms = recovering ? new Map<number, number>() : foeHarms
     const cacheKey = distance * 1024 + DCV + 512
-    let out = replyCache.get(cacheKey)
+    let out = recovering ? undefined : replyCache.get(cacheKey)
     if (out) return out
-    replyCache.set(cacheKey, (out = []))
+    out = []
+    if (!recovering) replyCache.set(cacheKey, out)
     foeAttacks.forEach((a, i) => {
       const short = distance - a.range - foeHalf
       if (short > 0 && foeFull === 0) return
@@ -458,17 +497,21 @@ function choose(hero: CombatHero, actions: readonly unknown[], known: Knowledge 
       const levels = foeLevels[i]
       const OCV = baseCV(foe.DEX.value) + a.baseOCV + (a.noRangeMod ? 0 : rangeMod(from - halfMove)) + levels.OCVOnly
       let worst = 0
+      let hit = 0
       // g levels to damage, the rest to OCV (which mental attacks can't use)
       for (let g = 0; g <= levels.free; g++) {
         const toHit = a.target === TARGET_ECV
           ? 11 + baseCV(foe.EGO.value) - hero.ECV
           : 11 + OCV + levels.free - g - DCV
-        let h = foeHarms.get(i * 64 + g)
-        if (h == null) foeHarms.set(i * 64 + g, (h = blowOdds(a, f32(a.damageClass + f32(g / 2)), hero).harm))
+        let h = harms.get(i * 64 + g)
+        if (h == null) harms.set(i * 64 + g, (h = blowOdds(a, f32(a.damageClass + f32(g / 2)), victim).harm))
         const harm = hitChance(toHit) * h
-        if (harm > worst) worst = harm
+        if (harm > worst) {
+          worst = harm
+          hit = hitChance(toHit)
+        }
       }
-      out!.push({ moves, harm: worst, after: from - halfMove })
+      out!.push({ moves, harm: worst, hit, after: from - halfMove })
     })
     return out
   }
@@ -509,7 +552,7 @@ function choose(hero: CombatHero, actions: readonly unknown[], known: Knowledge 
   const laterTurns = opponentActions(hero, true, believedSPD)
   // an opponent lying down gets up if they act before the hero's next phase
   // (and has noticed the hero by then)
-  const laterDCV = foe.DCVIf(foe.prone && foeTurns === 0)
+  const laterDCV = foe.DCVIf((foe.prone || foe.recovering != null) && foeTurns === 0)
   /** The hero's best attack at their next phase, from this far away. */
   function future(distance: number, foeDCV = laterDCV): Choice | null {
     const key = distance * 256 + foeDCV
@@ -570,7 +613,7 @@ function choose(hero: CombatHero, actions: readonly unknown[], known: Knowledge 
           : halfMove > 0 ? hero.getHalfMove(hero.direction) : hero.getHalfMove(-hero.direction, -halfMove)
         const END = a.enduranceCost + (move?.enduranceCost ?? 0)
         const foeDCV = now ? foe.DCVFrom(gap) : laterDCV
-        const cost = now ? exhaustion(hero, END) : 0
+        const cost = now ? exhaustion(hero, END + upkeep) : 0
         for (let o = 0; o <= levels.free; o++) {
           for (let d = 0; d <= levels.free - o; d++) {
             const g = levels.free - o - d
@@ -633,7 +676,7 @@ function choose(hero: CombatHero, actions: readonly unknown[], known: Knowledge 
       // away; and since that takes two phases for one attack, only if that
       // attack does twice the share of harm that must be kept.
       if (away && (next <= Math.max(0, future(distance)?.score ?? 0) || then!.harm < 2 * KEEP * standing(distance))) continue
-      const score = next - exhaustion(hero, m.enduranceCost) - (foeTurns > 0 ? danger(options, foeTurns, 0, 0) : 0)
+      const score = next - exhaustion(hero, m.enduranceCost + upkeep) - (foeTurns > 0 ? danger(options, foeTurns, 0, 0) : 0)
       if (best == null || score > best.score + 1e-9) {
         best = { attack: null, dodge: null, move: m, OCVLevels: 0, DCVLevels: levels.free, damageLevels: 0, score, harm: 0 }
       }
@@ -654,11 +697,31 @@ function choose(hero: CombatHero, actions: readonly unknown[], known: Knowledge 
         const gap = distance - (m?.distance ?? 0)
         const options = replies(gap, heroCV + a.DCV + levels.free + levels.DCVOnly)
         const score = (future(gapAfter(options, gap, foeTurns))?.score ?? 0)
-          - exhaustion(hero, a.enduranceCost + (m?.enduranceCost ?? 0)) - danger(options, foeTurns, 0, 0)
+          - exhaustion(hero, a.enduranceCost + (m?.enduranceCost ?? 0) + upkeep) - danger(options, foeTurns, 0, 0)
         if (best == null || score > best.score + 1e-9) {
           best = { attack: null, dodge: a, move: m, OCVLevels: 0, DCVLevels: levels.free, damageLevels: 0, score, harm: 0 }
         }
       }
+    }
+  }
+  if (canRecover && (future(distance)?.attack?.enduranceCost ?? 0) + fields > hero.END.value) {
+    const REC = hero.REC.value
+    const phase = hero.combat?.phase ?? 12
+    // at the end of segment 12 another Recovery comes free
+    const free = phase === 12 ? REC : 0
+    const regained = (c: 'STUN' | 'END') => Math.max(0, Math.min(REC, hero.original[c].value - hero[c].value - free))
+    // END they would otherwise run short by before the next free Recovery
+    const acts = phasesFor(hero.SPD.value).filter((s) => phase === 12 || s > phase).length
+    const short = acts * ((best?.attack?.enduranceCost ?? 0) + fields) - hero.END.value - free
+    const saved = 1.75 * Math.max(0, Math.min(regained('END'), short))
+    const gain = Math.min(1, (regained('STUN') + saved) / Math.max(hero.STUN.value, 1))
+    const options = replies(distance, heroCV, true, true)
+    const spoiled = actsAfter(hero, believedSPD) && !foe.stunned && !hero.target.unaware
+      ? Math.max(0, ...options.filter((r) => r.moves === 0 && r.harm > 0).map((r) => r.hit)) : 0
+    const score = (1 - spoiled) * gain - danger(options, foeTurns, 0, 0)
+      + (future(gapAfter(options, distance, foeTurns))?.score ?? 0)
+    if (best == null || score > best.score + 1e-9) {
+      best = { attack: null, dodge: null, recover: RECOVER, move: null, OCVLevels: 0, DCVLevels: 0, damageLevels: 0, score, harm: 0 }
     }
   }
   return best

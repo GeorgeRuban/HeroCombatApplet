@@ -154,6 +154,7 @@ export class Combat {
     this.narration.header(this.round, this.phase)
     this.narration.beginAction(this.round, this.phase, actor.name, this.positions())
     actor.act()
+    if (this.heroesThisSegment?.length === 0) for (const h of [this.hero1, this.hero2]) h.finishRecovery()
     this.narration.endAction(this.positions())
     // anyone unaware notices an opponent who has come close enough
     const gap = Math.abs(this.hero1.x - this.hero2.x) - 1

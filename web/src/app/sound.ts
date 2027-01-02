@@ -186,6 +186,12 @@ export const sounds = {
     tone('sine', 660, 660, 0.18, pan, 0.15)
     tone('sine', 990, 990, 0.25, pan, 0.15, 0.12)
   },
+  /** A Recovery coming through: a long breath in, and out. */
+  recover(ms: number, pan: number) {
+    const s = sec(ms)
+    hiss('bandpass', 500, 1300, s * 0.5, pan, 0.3)
+    hiss('bandpass', 1100, 350, s * 0.5, pan, 0.3, s * 0.5)
+  },
   /** Someone has won. */
   victory() {
     ;[523, 659, 784, 1047].forEach((f, i) => tone('triangle', f, f, i === 3 ? 0.6 : 0.16, 0, 0.18, i * 0.13))

@@ -71,9 +71,15 @@ hero unstuns, while the rule says at the end of the segment they were stunned in
 
 ### Rules not modelled
 
-- **Taking a Recovery as an action** (p. 424). Exhausted heroes keep attacking
-  and can knock themselves out instead. Probably the most valuable addition,
-  and a natural option for the Optimal strategy.
+- ~~**Taking a Recovery as an action**~~ (p. 424). Done 2027-01-01, in the engine
+  and `optimal.ts`; not in the Java copy, as the original's strategies never
+  choose it. Offered when STUN or END is below full: the whole phase, at half
+  DCV until the next one, with any Force Field down and no getting up. It comes
+  at the end of the segment, unless the hero takes damage first. Optimal and
+  Learned Attack consider it only when too short of END for their next attack;
+  allowed at any time, about half of Amazing Man vs. Antimony never ended.
+  Biggest and Random Attack still exhaust themselves. On patrol, a Force Field
+  stays up during a Recovery, which it shouldn't.
 - ~~**Being prone.**~~ Done 2026-12-23, in the engine, `optimal.ts` and the Java
   copy. Knockback leaves its victim prone, and so does a roll of exactly 0
   (p. 418). "Target Falls" maneuvers and Throws do too if they hit; "You Fall"
@@ -214,5 +220,5 @@ Clean up first with the output unchanged, then add powers.
 4. Decide D1-D5, then the remaining small rule fixes.
 5. Parser clean-up, then other powers. (Force Field and Growth are done.) Next: extra STR
    and plain OCV levels.
-6. Recovery as an action.
+6. ~~Recovery as an action.~~ Done.
 7. ~~Being prone.~~ Done.

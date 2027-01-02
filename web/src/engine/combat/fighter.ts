@@ -156,7 +156,7 @@ export abstract class Fighter extends Hero {
     return levels
   }
 
-  /** Recovery at the end of a turn: regain REC in STUN and END. */
+  /** Regain REC in STUN and END, at the end of a turn or by taking a Recovery. */
   recover(): void {
     const o = this.original
     if (this.END.value < o.END.value) this.END.value = Math.min(this.END.value + this.REC.value, o.END.value)
@@ -264,7 +264,7 @@ export abstract class Fighter extends Hero {
     return !isDown(this.status()) && this.forceFields().some((f) => f.up)
   }
 
-  private setForceField(up: boolean): void {
+  protected setForceField(up: boolean): void {
     for (const f of this.forceFields()) {
       if (f.up === up) continue
       f.up = up

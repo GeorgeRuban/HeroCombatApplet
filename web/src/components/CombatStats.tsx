@@ -30,6 +30,7 @@ export function CombatStats({ arena, side }: { arena: Arena; side: number }) {
       <div className="cvs">
         {status && <span className={`status status-${status}`}>{status}</span>}
         {hero.prone && !isDown(status) && <span className="status" title="Half DCV until they get up">prone</span>}
+        {hero.recovering && !isDown(status) && <span className="status" title="Half DCV until their next phase">recovering</span>}
         {hero.noticesWithin < Infinity && <span className="status" title={hero.noticesWithin < 0
           ? "Hasn't noticed the opponent: half DCV against a surprise attack"
           : `Hasn't noticed the opponent: half DCV if attacked from more than ${hero.noticesWithin}" away`}>unaware</span>}

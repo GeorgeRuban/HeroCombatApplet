@@ -133,7 +133,7 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
   const [landed, setLanded] = useState<{ event: ActionEvent | null; names: string[] }>({ event: null, names: [] })
   const held = new Set<string>()
   if (event && animates) {
-    for (const s of event.steps) if (['hit', 'knockdown', 'fall', 'stand'].includes(s.kind) && 'who' in s) held.add(s.who)
+    for (const s of event.steps) if (['hit', 'knockdown', 'fall', 'stand', 'recover'].includes(s.kind) && 'who' in s) held.add(s.who)
     if (landed.event === event) landed.names.forEach((n) => held.delete(n))
   }
   const shown = (h: CombatHero) => {
@@ -265,6 +265,11 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
           sfx(() => sounds.dodge(ms, pan(at(s.who))))
           await play(el, ['0) rotate(0', '-25%) rotate(-14deg', '20%) rotate(11deg', '0) rotate(0']
             .map((t) => ({ transform: `translateX(${t})` })), ms)
+        } else if (s.kind === 'recover') {
+          // a deep breath, as the bars fill
+          land(s.who)
+          sfx(() => sounds.recover(ms, pan(at(s.who))))
+          await play(el, [{ transform: 'scale(1)' }, { transform: 'scale(1.12)', filter: 'brightness(1.4)' }, { transform: 'scale(1)' }], ms)
         } else if (s.kind === 'unstun') {
           sfx(() => sounds.unstun(pan(at(s.who))))
           await play(el, [{ transform: 'scale(1)' }, { transform: 'scale(1.25)' }, { transform: 'scale(1)' }], ms)

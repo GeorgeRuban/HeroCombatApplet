@@ -1,3 +1,4 @@
+import { RECOVER } from '../engine/combat/actions'
 import { type ActionEvent, type ActionStep, isDown } from '../engine/combat/narration'
 
 type Kind = ActionStep['kind']
@@ -8,6 +9,10 @@ function amount({ STUN, BODY }: { STUN: number; BODY: number }): string {
   const parts = [STUN > 0 && `${STUN} STUN`, BODY > 0 && `${BODY} BODY`].filter(Boolean)
   return parts.join(', ') || 'no damage'
 }
+
+/** What a Recovery gave back. */
+const regained = ({ STUN, END }: { STUN: number; END: number }) =>
+  [STUN > 0 && `${STUN} STUN`, END > 0 && `${END} END`].filter(Boolean).join(' and ')
 
 const distance = (s: { from: number; to: number }) => `${Math.abs(s.to - s.from)}"`
 
@@ -20,6 +25,27 @@ export function ActionSummary({ event }: { event: ActionEvent }) {
   if (!action) return <p className="log-text">{actor} recovers from being stunned{stillProne && ', still lying down'}.</p>
 
   const all = <K extends Kind>(kind: K) => steps.filter((s): s is Step<K> & ActionStep => s.kind === kind)
+  const recoveries = all('recover')
+  // one taken earlier in the segment, by the opponent
+  const other = recoveries.find((s) => s.who !== actor)
+  const closing = (
+    <>
+      {other && <p className="log-text">{other.who} recovers {regained(other)}.</p>}
+      {insights.map((line, i) => <p key={i} className="log-text muted">{line}</p>)}
+    </>
+  )
+  if (action.name === RECOVER.name) {
+    const own = recoveries.find((s) => s.who === actor)
+    const dropped = event.start.find((p) => p.name === actor)?.shielded
+    return (
+      <>
+        <p className="log-text">
+          {actor} takes a Recovery{dropped && ', letting their Force Field drop'}{own && `: regains ${regained(own)}`}.
+        </p>
+        {closing}
+      </>
+    )
+  }
   const [move] = all('move')
   const [attack] = all('attack')
   const hits = all('hit')
@@ -97,7 +123,7 @@ export function ActionSummary({ event }: { event: ActionEvent }) {
           .
         </p>
       )}
-      {insights.map((line, i) => <p key={i} className="log-text muted">{line}</p>)}
+      {closing}
     </>
   )
 }
