@@ -339,66 +339,61 @@ function drawFigure(ctx: CanvasRenderingContext2D, f: Figure, at: Hex, cell: num
     y += (to.y * cell - y) * k
   }
   const color = SIDES[f.side]
-  const solid = f.up
-  const r = cell * 0.43
   if (chosen) {
+    outline(ctx, { x: f.x, y: f.y }, cell, 1.5)
     ctx.strokeStyle = '#ffe08a'
     ctx.lineWidth = 3
-    ctx.beginPath()
-    ctx.arc(x, y, r + 3, 0, Math.PI * 2)
     ctx.stroke()
   }
-  ctx.beginPath()
-  ctx.arc(x, y, r, 0, Math.PI * 2)
-  ctx.fillStyle = solid ? color : '#e9eaee'
-  ctx.fill()
-  ctx.strokeStyle = solid ? '#ffffff' : color
-  ctx.lineWidth = 1.5
-  ctx.stroke()
 
-  // A figure: standing, hands up, or lying down.
+  // A figure: standing, hands up, or lying down. Fainter when out of it.
+  // To scale: a hex is 2 m across, and they're 1.7 m tall with the outline.
+  const u = cell * 0.32
   ctx.save()
   ctx.translate(x, y)
   if (f.prone) ctx.rotate(Math.PI / 2)
-  const u = r * 0.62
-  ctx.strokeStyle = ctx.fillStyle = solid ? '#ffffff' : color
-  ctx.lineWidth = Math.max(1.6, cell * 0.075)
-  ctx.lineCap = 'round'
-  ctx.beginPath()
-  ctx.arc(0, -u * 0.75, u * 0.3, 0, Math.PI * 2)
-  ctx.fill()
+  if (!f.up) ctx.globalAlpha = 0.6
+  ctx.lineCap = ctx.lineJoin = 'round'
   const hands = f.surrendered ? -u * 0.9 : u * 0.3
-  ctx.beginPath()
-  ctx.moveTo(-u * 0.75, hands)
-  ctx.lineTo(0, -u * 0.25)
-  ctx.lineTo(u * 0.75, hands)
-  ctx.moveTo(0, -u * 0.4)
-  ctx.lineTo(0, u * 0.4)
-  ctx.lineTo(-u * 0.5, u * 1.15)
-  ctx.moveTo(0, u * 0.4)
-  ctx.lineTo(u * 0.5, u * 1.15)
-  ctx.stroke()
+  const body = new Path2D()
+  body.moveTo(-u * 0.75, hands)
+  body.lineTo(0, -u * 0.25)
+  body.lineTo(u * 0.75, hands)
+  body.moveTo(0, -u * 0.4)
+  body.lineTo(0, u * 0.4)
+  body.lineTo(-u * 0.5, u * 1.15)
+  body.moveTo(0, u * 0.4)
+  body.lineTo(u * 0.5, u * 1.15)
+  const thick = Math.max(2, cell * 0.1)
+  // The white outline is the same figure, a little thicker, underneath.
+  for (const [ink, edge] of [['#ffffff', Math.max(1, cell * 0.045)], [color, 0]] as const) {
+    ctx.strokeStyle = ctx.fillStyle = ink
+    ctx.lineWidth = thick + 2 * edge
+    ctx.stroke(body)
+    ctx.beginPath()
+    ctx.arc(0, -u * 0.75, u * 0.32 + edge, 0, Math.PI * 2)
+    ctx.fill()
+  }
   ctx.restore()
 
-  const badge = f.side === 'thug' ? /\d/.exec(f.name)?.[0] : undefined
-  if (badge) {
-    ctx.beginPath()
-    ctx.arc(x + r * 0.8, y - r * 0.8, cell * 0.22, 0, Math.PI * 2)
+  const number = f.side === 'thug' ? /\d/.exec(f.name)?.[0] : undefined
+  if (number) {
     ctx.fillStyle = '#ffffff'
-    ctx.fill()
-    ctx.fillStyle = color
-    ctx.font = `700 ${cell * 0.36}px system-ui, sans-serif`
+    ctx.font = `700 ${cell * 0.4}px system-ui, sans-serif`
     ctx.textAlign = 'center'
-    ctx.textBaseline = 'middle'
-    ctx.fillText(badge, x + r * 0.8, y - r * 0.77)
-    ctx.textBaseline = 'alphabetic'
+    ctx.lineJoin = 'round'
+    ctx.strokeStyle = '#101218'
+    ctx.lineWidth = 3
+    ctx.strokeText(number, x + cell * 0.36, y - cell * 0.16)
+    ctx.fillText(number, x + cell * 0.36, y - cell * 0.16)
   }
+  const r = cell * 0.4
   const health = Math.max(0, f.STUN.value) / f.original.STUN.value
   if (f.up && health < 1) {
     ctx.fillStyle = '#101218'
-    ctx.fillRect(x - r, y + r * 0.95, r * 2, 4)
+    ctx.fillRect(x - r, y + cell * 0.48, r * 2, 4)
     ctx.fillStyle = '#ffffff'
-    ctx.fillRect(x - r, y + r * 0.95, r * 2 * health, 4)
+    ctx.fillRect(x - r, y + cell * 0.48, r * 2 * health, 4)
   }
 }
 
