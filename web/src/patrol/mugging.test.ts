@@ -5,7 +5,7 @@ import { SamBellParser } from '../engine/parser/samBell'
 import { mulberry32, setRandomSource } from '../engine/rng'
 import { play } from './bot'
 import { type Hex, apart, beyond, hexAt, middleOf, neighbors } from './hex'
-import { Mugging, type Pace } from './mugging'
+import { type Arrival, Mugging, type Pace } from './mugging'
 import { careful, outlook } from './odds'
 import { HEIGHT, Street, type Tile, WIDTH, makeStreet } from './street'
 
@@ -100,6 +100,40 @@ test('a flyer hovers after flying, until they fall', () => {
   expect(m.hero.hovering).toBe(false)
 })
 
+/** Lets a mugging run its course, with the hero too far off to be noticed. */
+function watch(arrival: Arrival): Mugging {
+  const m = new Mugging(named('Black Panther'), lot({ x: 39, y: 24 }), 2, arrival)
+  while (!m.over) {
+    if (m.yours) m.wait()
+    else m.advance()
+  }
+  return m
+}
+
+test('early, the victim is followed home and then robbed', () => {
+  const m = watch('early')
+  const told = m.log.map((l) => l.text).join(' ')
+  expect(told).toMatch(/walking home.*follows.*looking for the key.*demands money.*gets away with the money/)
+})
+
+test('muggers who see the hero in time rob nobody', () => {
+  const m = new Mugging(named('Colossus'), lot({ x: 39, y: 24 }), 2, 'early')
+  const [lead] = m.thugs
+  Object.assign(m.hero, { x: lead.x + 1, y: lead.y })
+  while (!m.over) {
+    if (m.yours) m.wait()
+    else m.advance()
+  }
+  expect(m.deterred).toBe(true)
+  expect(m.thugs.some((t) => t.hasPurse)).toBe(false)
+})
+
+test('late, they already have the money', () => {
+  const m = new Mugging(named('Thing'), makeStreet(), 2, 'late')
+  expect(m.thugs[0].hasPurse).toBe(true)
+  expect(apart(m.hero, m.victim)).toBeLessThan(20)
+})
+
 test('careful blows take muggers out without leaving them dying', () => {
   const m = new Mugging(named('She-Hulk'), lot({ x: 2, y: 12 }), 1)
   const [thug] = m.thugs
@@ -113,7 +147,8 @@ test('careful blows take muggers out without leaving them dying', () => {
 test('any hero can play a mugging to its end', () => {
   heroes.forEach((h, i) => {
     setRandomSource(mulberry32(i))
-    const m = new Mugging(h)
+    const arrivals: Arrival[] = ['early', 'on time', 'late']
+    const m = new Mugging(h, undefined, undefined, arrivals[i % 3])
     play(m)
     expect(m.result!.points).toBeLessThanOrEqual(m.result!.best)
   })

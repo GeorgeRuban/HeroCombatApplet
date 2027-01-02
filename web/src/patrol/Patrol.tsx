@@ -66,7 +66,7 @@ export default function Patrol() {
       <header className="masthead">
         <div>
           <h1>On Patrol</h1>
-          <p className="tagline">{m ? sentence(`${m.victim.name} is being mugged`) : 'Champions heroes against street crime, under HERO System rules.'}</p>
+          <p className="tagline">{m ? sentence(m.premise) : 'Champions heroes against street crime, under HERO System rules.'}</p>
         </div>
         <div className="toolbar">
           {m && <button aria-pressed={session.sound} onClick={() => session.toggleSound()}>{session.sound ? '🔊 Sound' : '🔇 Muted'}</button>}
@@ -136,6 +136,10 @@ function Scene({ session, m }: { session: Session; m: Mugging }) {
           <p>
             Click a bright hex to move and still act, or a dim one to use the whole phase. The blue ones are
             twice as far, at non-combat speed: that leaves you at half DCV until your next phase. Click a mugger to aim at them.
+          </p>
+          <p>
+            You may arrive a turn early, just in time, or a turn late. Early, they’ve done nothing yet. If they see you they’ll give
+            it up and leave, which saves the victim but catches nobody. Late, they’re already running.
           </p>
           <p>
             <b>Careful</b> uses the most effective blow that’s safe for whoever it hits: fewer dice, or a pulled punch (half BODY,

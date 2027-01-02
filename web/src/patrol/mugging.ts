@@ -12,7 +12,7 @@ import { attackRoll, random } from '../engine/rng'
 import { Figure, goesHigh, makeThug, makeVictim } from './figure'
 import { type Hex, apart, between, beyond, neighbors, same } from './hex'
 import { type Force, type Outlook, careful, outlook } from './odds'
-import { Street, makeStreet } from './street'
+import { Street, WIDTH, makeStreet } from './street'
 
 /** What to draw and play for something that happened. */
 export type Step =
@@ -80,6 +80,21 @@ const STRAY_ROLL = 8
 
 const NAMES = ['the student', 'the nurse', 'the bus driver', 'the accountant', 'the baker', 'the tourist', 'the librarian', 'the musician']
 
+/** When the hero gets there: a turn before the robbery, as it starts, or as the muggers make off. */
+export type Arrival = 'early' | 'on time' | 'late'
+
+/** Rolls for it: the middle of the table in Champions II (Revised), p. 64, where a turn
+ * early or late comes up 5 times for every 6 on time. */
+export const rollArrival = (): Arrival => {
+  const roll = Math.floor(random() * 16)
+  return roll < 5 ? 'early' : roll < 10 ? 'late' : 'on time'
+}
+
+/** How far from home the victim is, if the hero is early: a turn's walk, at half speed. */
+const WALK = 8
+/** How far behind the muggers follow. */
+const TRAIL = 3
+
 export class Mugging {
   readonly street: Street
   readonly hero: Figure
@@ -90,6 +105,11 @@ export class Mugging {
   turn = 1
   /** 1-12; it starts, as every fight does, on 12. */
   segment = 12
+  readonly arrival: Arrival
+  /** The muggers saw the hero before they'd done anything, and gave it up. */
+  deterred = false
+  /** They know someone's after them, so they run flat out. */
+  private panicked = false
   /** The muggers know the hero is there. */
   alarm = false
   over = false
@@ -102,24 +122,66 @@ export class Mugging {
   private steps: Step[] = []
   private narration = new Narration()
 
-  constructor(hero: Hero, street = makeStreet(), gang = 1 + Math.floor(random() * 3)) {
+  constructor(hero: Hero, street = makeStreet(), gang = 1 + Math.floor(random() * 3), arrival: Arrival = 'on time') {
     this.street = street
+    this.arrival = arrival
     this.hero = new Figure(0, 'hero', hero)
     this.victim = makeVictim(1, NAMES[Math.floor(random() * NAMES.length)])
     this.thugs = Array.from({ length: gang }, (_, i) =>
       makeThug(i + 2, gang > 1 ? `Mugger ${i + 1}` : 'the mugger', i === 0, random() < 0.5 ? 'pistol' : 'knife'))
     this.figures = [this.hero, this.victim, ...this.thugs]
-    Object.assign(this.victim, street.scene)
     Object.assign(this.hero, street.arrival)
-    // The muggers crowd around, the boss closest.
-    const near = [...street.walk(street.scene, 3)].map(([i, { steps }]) => ({ h: Street.at(i), steps }))
+    // In time to cut them off, from the nearer end of the street.
+    if (arrival === 'late') this.hero.x = WIDTH - 1 - street.arrival.x
+    if (arrival === 'early') this.placeWalkers()
+    else this.placeRobbery()
+    for (const f of this.figures) f.onKnockBack = (damage) => this.push(f, damage)
+    if (arrival === 'late') {
+      this.thugs[0].hasPurse = true
+      for (const t of this.thugs) t.fleeing = true
+    }
+    const away = `${apart(this.hero, this.victim)}" away`
+    this.note(null, arrival === 'early' ? `${this.premise}, ${away}. They haven’t noticed.`
+      : arrival === 'late' ? `“Stop, thief!” ${this.premise}, ${away}.` : `${this.premise}, ${away}.`)
+    this.fillQueue()
+  }
+
+  /** What the hero comes upon. */
+  get premise(): string {
+    const { victim, thugs } = this
+    switch (this.arrival) {
+      case 'early': return `${victim.name} is walking home, followed by ${thugs.length > 1 ? `${thugs.length} armed muggers` : 'an armed mugger'}`
+      case 'on time': return `${victim.name} is being mugged`
+      case 'late': return `${victim.name} has just been robbed`
+    }
+  }
+
+  /** Puts the muggers around the victim, the boss closest. */
+  private placeRobbery(): void {
+    const { scene } = this.street
+    Object.assign(this.victim, scene)
+    const near = [...this.street.walk(scene, 3)].map(([i, { steps }]) => ({ h: Street.at(i), steps }))
     this.thugs.forEach((t, i) => {
       const spots = near.filter(({ h, steps }) => steps === (i === 0 ? 1 : 2) && !this.at(h))
       Object.assign(t, spots[Math.floor(random() * spots.length)].h)
     })
-    for (const f of this.figures) f.onKnockBack = (damage) => this.push(f, damage)
-    this.note(null, `${this.victim.name} is being mugged, ${apart(this.hero, this.victim)}" away.`)
-    this.fillQueue()
+  }
+
+  /** Puts the victim a turn's walk from home, and the muggers behind, coming from the hero's side
+   * of it: farther off, they'd be too near the edge of the map to catch. */
+  private placeWalkers(): void {
+    const { street, hero } = this
+    const toHome = street.walk(street.scene)
+    const nearest = (hexes: Iterable<number>, fits: (i: number) => boolean): Hex =>
+      [...hexes].filter((i) => !this.at(Street.at(i)) && fits(i)).map(Street.at)
+        .reduce((a, b) => (apart(b, hero) < apart(a, hero) ? b : a))
+    // Out of the way until they have been placed.
+    for (const f of [this.victim, ...this.thugs]) Object.assign(f, { x: hero.x, y: hero.y })
+    Object.assign(this.victim, nearest(toHome.keys(), (i) => toHome.get(i)!.steps === WALK))
+    const behind = street.walk(this.victim, TRAIL + 1)
+    for (const t of this.thugs) {
+      Object.assign(t, nearest(behind.keys(), (i) => behind.get(i)!.steps >= TRAIL && toHome.get(i)!.steps > WALK))
+    }
   }
 
   /** Whether the hero can do something now. */
@@ -531,6 +593,7 @@ export class Mugging {
   // ---- everyone else ----
 
   private raiseAlarm(): void {
+    this.panicked = true
     if (this.alarm) return
     this.alarm = true
     // Whoever was just knocked out hasn't been counted out yet.
@@ -544,10 +607,13 @@ export class Mugging {
     if (!this.alarm) {
       const seen = this.sees(t, hero) ? look(t, hero).distance : UNNOTICED
       if (seen < apart(t, hero) - 1) {
-        if (t === this.thugs[0]) this.rob(t)
+        if (t.fleeing) this.flee(t, halves < 2)
+        else if (this.arrival === 'early' && this.robbed === 0) this.stalk(t, halves < 2)
+        else if (t === this.thugs[0]) this.rob(t)
         return
       }
-      this.raiseAlarm()
+      if (this.arrival === 'early' && this.robbed === 0) this.deter(t)
+      else this.raiseAlarm()
     }
 
     // Anyone near the victim may lash out in panic, unless the hero is right there.
@@ -600,6 +666,25 @@ export class Mugging {
     this.strike(t, hero, attack, { power: attack.damageClass, pull: false })
   }
 
+  /** Follows the victim, and closes in once they're home. */
+  private stalk(t: Figure, half: boolean): void {
+    const { victim } = this
+    const home = same(victim, this.street.scene)
+    const path = apart(t, victim) > 1 ? this.pathBeside(t, victim) : null
+    const steps = path?.slice(0, home ? undefined : Math.max(0, path.length + 1 - TRAIL)) ?? []
+    const moved = this.follow(t, steps, half)
+    if (home && t === this.thugs[0] && apart(t, victim) === 1) this.rob(t)
+    else if (moved) this.note('thug', `${t.name} ${home ? 'closes in' : 'follows'}.`)
+  }
+
+  /** The hero has been seen in time: nobody will be robbed. */
+  private deter(t: Figure): void {
+    this.alarm = this.deterred = true
+    for (const o of this.thugs) o.fleeing = true
+    this.pop(t, '!', false)
+    this.note('thug', `${t.name} sees ${this.hero.name}, and ${this.thugs.length > 1 ? 'they think' : 'thinks'} better of it.`)
+  }
+
   private rob(t: Figure): void {
     if (++this.robbed < ROBBERY) {
       this.note('thug', `${t.name} ${this.robbed === 1 ? `waves a ${t.weapon!.name}` : 'grabs'}${this.robbed === 1 ? ' and demands money' : ` ${this.victim.name} by the collar`}.`)
@@ -607,7 +692,7 @@ export class Mugging {
     }
     this.snatch(t, 'takes')
     for (const o of this.thugs) o.fleeing = true
-    this.alarm = true
+    this.alarm = this.panicked = true
   }
 
   private snatch(t: Figure, how: string): void {
@@ -618,13 +703,28 @@ export class Mugging {
 
   private victimActs(halves: number): void {
     const { victim } = this
-    // Nobody moves with a gun in their face, until there's a distraction.
-    if (this.alarm) this.flee(victim, halves < 2)
+    if (this.alarm && !this.deterred) this.flee(victim, halves < 2)
+    else if (this.arrival === 'early' && this.robbed === 0) this.walkHome()
+    // Otherwise, nobody moves with a gun in their face until there's a distraction.
   }
 
-  /** Runs for a way off the map that's near, and away from trouble, as fast as they can. */
+  private walkHome(): void {
+    const { victim, street } = this
+    const home = Street.index(street.scene)
+    if (!same(victim, street.scene)) {
+      const reached = street.walk(victim, Infinity, this.blocked(victim))
+      if (reached.has(home) && this.follow(victim, this.pathTo(reached, home), true)) {
+        this.note('victim', `${victim.name} ${same(victim, street.scene) ? 'stops at a door, looking for the key' : 'walks on'}.`)
+      }
+    } else if (this.deterred) {
+      victim.gone = true
+      this.note('victim', `${victim.name} gets home, and never knows.`)
+    }
+  }
+
+  /** Makes for a way off the map that's near, and away from trouble. */
   private flee(f: Figure, half: boolean): void {
-    const danger = f.side === 'thug' ? [this.hero] : this.thugs.filter((t) => t.up && !t.fleeing)
+    const danger = f.side === 'thug' ? (this.alarm ? [this.hero] : []) : this.thugs.filter((t) => t.up && !t.fleeing)
     const reached = this.street.walk(f, Infinity, this.blocked(f))
     let best = -1
     let least = Infinity
@@ -635,11 +735,11 @@ export class Mugging {
       if (cost < least) [best, least] = [i, cost]
     }
     if (best < 0) return
-    const moved = this.follow(f, this.pathTo(reached, best), half, true)
+    const moved = this.follow(f, this.pathTo(reached, best), half, f.side === 'victim' || this.panicked)
     if (this.street.isExit(f)) {
       f.gone = true
       this.note(f.side, f.side === 'victim' ? `${f.name} gets away safely.` : `${f.name} gets away${f.hasPurse ? ' with the money' : ''}.`)
-    } else if (moved) this.note(f.side, `${f.name} runs.`)
+    } else if (moved) this.note(f.side, `${f.name} ${f.side === 'victim' || this.panicked ? 'runs' : 'makes off'}.`)
   }
 
   /** The way to the nearest free hex beside someone. */
@@ -666,6 +766,7 @@ export class Mugging {
       if (t.status() === 'dead') add(-5, `${t.name} is dead.`)
       else if (t.dying) add(-1, `${t.name} is caught, but badly hurt.`)
       else if (t.out || t.surrendered) add(2, `${t.name} is caught.`)
+      else if (this.deterred) add(1, `${t.name} was scared off.`)
       else add(0, `${t.name} got away.`)
     }
     const thief = thugs.find((t) => t.hasPurse)
@@ -687,7 +788,7 @@ export class Mugging {
 export const wayName = (by: MovementPower): string => by.name!.replace(/:.*/, '')
 
 /** Capitalizes "the mugger" wherever a sentence starts with it. */
-export const sentence = (text: string): string => text.replace(/(^|[.!?] )the /g, '$1The ')
+export const sentence = (text: string): string => text.replace(/(^|[.!?]”? )the /g, '$1The ')
 
 const halfOf = (by: MovementPower): number => Math.floor((by.distance + 1) / 2)
 

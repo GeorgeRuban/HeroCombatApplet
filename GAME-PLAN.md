@@ -136,7 +136,7 @@ Each ends with something to play.
 |---|---|---|
 | **0. Groundwork** | Nothing new to see | Split `CombatHero`; hex grid with sight, paths and range; tests |
 | **1. A mugging** | One hero, a street, 1-3 armed thugs and a victim | Map page, movement, attacks, pulled punches, knockback into things, thug behavior, a score |
-| **2. A night's patrol** | Five encounters, ending with a villain | The encounter tables, arrival times, recovery, matching the villain, saving, results screen |
+| **2. A night's patrol** | Five encounters, ending with a villain | The encounter tables, recovery, matching the villain, saving, results screen |
 | **3. Rescues** | Burning cars, house fires, falling people | Grabbing and carrying, lifting and breaking, fire that spreads, clocks |
 | **4. Major crimes** | Bank robbery, hostages, agents | Sneaking in, presence attacks, holding a hostage, area attacks, larger groups |
 | **5. A team** | Up to four heroes, some played by the computer | Several heroes, companion behavior, bigger encounters |
@@ -160,6 +160,11 @@ shared half of the old `CombatHero`, and the game is in `web/src/patrol/`, at
   carefully, it gets a perfect rescue 60-90% of the time with the suggested heroes.
 - Non-combat speed: twice as far for the whole phase, at half DCV until the next.
   Anyone running away uses it too.
+- **Arrival:** a turn early (5 in 16), on time (6) or a turn late (5), the middle of
+  the book's table. Early, the victim is walking home with the muggers behind, who
+  give it up if they see the hero (1 point each, not the 2 for catching them). Late,
+  they have the money and are leaving, and the hero comes from the nearer end of the
+  street. Played by the bot, early is easiest and late is hardest.
 - Not modelled: smashing through walls and cars, cover, holding a phase, and height
   (flyers and leapers pass over buildings, but always land in the street).
 

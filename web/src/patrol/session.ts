@@ -2,7 +2,7 @@
 import type { Hero } from '../engine/hero'
 import type { Figure } from './figure'
 import { type Hex, apart } from './hex'
-import { type AttackOption, type Happening, Mugging, type Step } from './mugging'
+import { type AttackOption, type Happening, Mugging, type Step, rollArrival } from './mugging'
 import type { Force } from './odds'
 import { Street } from './street'
 
@@ -46,7 +46,7 @@ export class Session {
   }
 
   start(hero: Hero): void {
-    this.mugging = new Mugging(hero)
+    this.mugging = new Mugging(hero, undefined, undefined, rollArrival())
     this.targetId = -1
     this.shownBy = 0
     this.ended = false
