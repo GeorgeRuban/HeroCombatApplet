@@ -1,26 +1,32 @@
-/** A night's patrol: four minor crimes, each chosen from two that are reported,
+/** A night's patrol: four crimes and accidents, each chosen from two that are reported,
  * and then a villain. STUN and END come back between them. Wounds and spent
  * charges don't. */
 import type { Hero } from '../engine/hero'
 import { random } from '../engine/rng'
 import { play } from './bot'
-import { type Arrival, CRIMES, type CrimeKind, randomGang } from './crimes'
+import { type Arrival, CRIMES, type CrimeKind, randomGang, shuffled } from './crimes'
 import type { Encounter } from './encounter'
 import { Figure } from './figure'
+import { RESCUES, type RescueKind, suits } from './rescues'
 import { Showdown } from './showdown'
 
 /** Encounters in a night, the villain included. */
 export const LENGTH = 5
 
+export type TroubleKind = CrimeKind | RescueKind
+const TROUBLE = { ...CRIMES, ...RESCUES }
+const isRescue = (k: TroubleKind): k is RescueKind => k in RESCUES
+
 export interface Call {
-  kind: CrimeKind
+  kind: TroubleKind
   /** How far off, in city blocks. */
   blocks: number
+  /** How many are behind it, or need rescuing. */
   gang: number
 }
 
 export interface Done {
-  kind: CrimeKind | 'villain'
+  kind: TroubleKind | 'villain'
   title: string
   points: number
   best: number
@@ -28,15 +34,6 @@ export interface Done {
 
 /** Why the night is over. */
 export type End = 'finished' | 'wounded' | 'went home'
-
-const shuffled = <T>(from: readonly T[]): T[] => {
-  const all = [...from]
-  for (let i = all.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1))
-    ;[all[i], all[j]] = [all[j], all[i]]
-  }
-  return all
-}
 
 // ---- getting there ----
 
@@ -163,17 +160,17 @@ export class Night {
     return this.done.length === LENGTH - 1
   }
 
-  /** Two different crimes, neither the same as the last, with bigger gangs later on. */
+  /** Two different kinds of trouble, neither the same as the last and both within the hero's powers, and bigger later on. */
   private listen(): void {
     const last = this.done.at(-1)?.kind
     const more = this.done.length >= 2 ? 1 : 0
-    this.calls = this.villainNext || this.end ? [] : shuffled((Object.keys(CRIMES) as CrimeKind[]).filter((k) => k !== last)).slice(0, 2)
-      .map((kind) => ({ kind, blocks: 1 + Math.floor(random() * 10), gang: randomGang() + more }))
+    this.calls = this.villainNext || this.end ? [] : shuffled((Object.keys(TROUBLE) as TroubleKind[]).filter((k) => k !== last && (!isRescue(k) || suits(k, this.figure())))).slice(0, 2)
+      .map((kind) => ({ kind, blocks: 1 + Math.floor(random() * 10), gang: (isRescue(kind) ? (kind === 'fall' ? 2 : 1) + Math.floor(random() * 2) : randomGang()) + more }))
   }
 
   answer(call: Call): Encounter {
     const hero = this.figure()
-    return new CRIMES[call.kind](hero, undefined, call.gang, rollArrival(hero, call.blocks))
+    return new TROUBLE[call.kind](hero, undefined, call.gang, rollArrival(hero, call.blocks))
   }
 
   face(): Encounter {
@@ -211,7 +208,7 @@ export class Night {
       const find = ({ name, group }: { name: string; group: string }) => roster.find((h) => h.name === name && h.group === group)
       const [hero, villain] = [find(s.hero), find(s.villain)]
       if (s.version !== 1 || !hero || !villain || !Array.isArray(s.charges) || !Array.isArray(s.done) || !Array.isArray(s.calls)) return null
-      if (s.calls.some((c: Call) => !(c.kind in CRIMES))) return null
+      if (s.calls.some((c: Call) => !(c.kind in TROUBLE))) return null
       const { wounds, charges, done, calls, end } = s
       return Object.assign(new Night(hero, villain), { wounds, charges, done, calls, end })
     } catch {

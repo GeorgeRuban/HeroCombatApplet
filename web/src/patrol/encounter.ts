@@ -16,11 +16,15 @@ import { Street } from './street'
 
 /** What to draw and play for something that happened. */
 export type Step =
-  | { kind: 'move'; id: number; path: Hex[]; by: string }
+  /** `carrying` are those who go along, over their shoulder. */
+  | { kind: 'move'; id: number; path: Hex[]; by: string; carrying?: number[] }
   | { kind: 'push'; id: number; path: Hex[] }
   | { kind: 'shot'; from: Hex; to: Hex; projectile: 'ray' | 'missile' }
   | { kind: 'swing'; id: number; at: Hex }
+  | { kind: 'blast'; at: Hex; radius: number }
   | { kind: 'pop'; id: number; text: string; hit: boolean }
+  /** Someone nobody knew the whereabouts of. */
+  | { kind: 'found'; id: number; at: Hex }
 
 export interface Happening {
   id: number
@@ -42,6 +46,19 @@ export interface MoveOption {
   END: number
   /** Half a phase, leaving time to act; a whole one; or a whole one at non-combat speed, with half DCV. */
   pace: Pace
+  /** Burning hexes on the way. */
+  burns: number
+}
+
+/** Something to do other than move, attack or wait. */
+export interface Task {
+  name: string
+  note: string
+  /** Halves of a phase it takes: 2 is whatever is left. */
+  halves: 1 | 2
+  /** How likely it is to work, if that's in doubt. */
+  chance?: number
+  act: () => void
 }
 
 export interface AttackOption {
@@ -67,10 +84,12 @@ const SOLID = { building: 8, car: 18 } as const
 const INTO = { building: 'a wall', car: 'a parked car' } as const
 
 /** How many times further someone can go at non-combat speed. */
-const NON_COMBAT = 2
+export const NON_COMBAT = 2
 /** When they scatter: how near two ways out are to count as the same, and how much further they'll go for another. */
 const CLOSE = 5
 const DETOUR = 12
+/** How far a swing goes under a ceiling, which is no more than 4 m up. */
+const INDOOR_SWING = 2
 /** The roll at which skill levels go to defense instead. */
 const SURE = 14
 /** How far a shot that misses is still dangerous, and the roll for it to hit someone. */
@@ -80,7 +99,9 @@ const STRAY_ROLL = 8
 export abstract class Encounter {
   readonly street: Street
   readonly hero: Figure
-  /** Someone to be kept safe, if anyone is there. */
+  /** Those to be kept safe. */
+  readonly victims: Figure[]
+  /** The first of them, if anyone is there. */
   readonly victim: Figure | null
   /** Those to be stopped. */
   readonly thugs: Figure[]
@@ -96,6 +117,8 @@ export abstract class Encounter {
   /** They know the hero is there. */
   alarm = false
   over = false
+  /** Burning hexes, by index, and how fiercely: 1 to 3. */
+  readonly fires = new Map<number, number>()
   result: Result | null = null
   /** Halves of the hero's phase left; 0 when it's someone else's. */
   halves = 0
@@ -104,12 +127,13 @@ export abstract class Encounter {
   private steps: Step[] = []
   private narration = new Narration()
 
-  constructor(hero: Hero, street: Street, victim: Figure | null, thugs: Figure[]) {
+  constructor(hero: Hero, street: Street, victims: Figure[], thugs: Figure[]) {
     this.street = street
     this.hero = hero instanceof Figure ? hero : new Figure(0, 'hero', hero)
-    this.victim = victim
+    this.victims = victims
+    this.victim = victims[0] ?? null
     this.thugs = thugs
-    this.figures = [this.hero, ...(victim ? [victim] : []), ...thugs]
+    this.figures = [this.hero, ...victims, ...thugs]
     Object.assign(this.hero, street.arrival)
     for (const f of this.figures) f.onKnockBack = (damage) => this.push(f, damage)
   }
@@ -128,6 +152,42 @@ export abstract class Encounter {
   protected abstract victimActs(victim: Figure, halves: number): void
   protected abstract judge(): Result
 
+  /** Whether there's nothing more the hero can do. */
+  protected get settled(): boolean {
+    return !this.thugs.some((t) => t.up)
+  }
+
+  /** What happens by itself at the end of each segment. */
+  protected passTime(): void {}
+
+  /** How long there is, in words. */
+  get urgency(): string | null {
+    return null
+  }
+
+  /** Other things the hero could do now. */
+  tasks(): Task[] {
+    return []
+  }
+
+  /** Other things the hero could do to a hex beside them, by index. */
+  spots(): Map<number, Task> {
+    return new Map()
+  }
+
+  perform(t: Task): void {
+    if (!this.yours) throw new Error('It isn’t the hero’s phase')
+    t.act()
+    this.halves = Math.max(0, this.halves - t.halves)
+    if (this.halves === 0) this.finishPhase()
+    else this.settle()
+  }
+
+  /** Whether a hex is on fire. */
+  burning(h: Hex): boolean {
+    return this.fires.has(Street.index(h)) && Street.inside(h)
+  }
+
   /** Whether the hero can do something now. */
   get yours(): boolean {
     return !this.over && this.halves > 0
@@ -135,7 +195,18 @@ export abstract class Encounter {
 
   /** Whoever is in a hex, standing or not. */
   at(h: Hex): Figure | undefined {
-    return this.figures.find((f) => !f.gone && same(f, h))
+    return this.figures.find((f) => !f.gone && f.onGround && same(f, h))
+  }
+
+  /** Whether the player doesn't know yet where someone is. */
+  hidden(_f: Figure): boolean {
+    return false
+  }
+
+  /** Whoever is known to be in a hex. */
+  knownAt(h: Hex): Figure | undefined {
+    const who = this.at(h)
+    return who && !this.hidden(who) ? who : undefined
   }
 
   sees(a: Hex, b: Hex): boolean {
@@ -146,6 +217,15 @@ export abstract class Encounter {
 
   protected note(side: Happening['side'], text: string): void {
     this.log.push({ id: this.log.length, turn: this.turn, segment: this.segment, side, text: sentence(text), steps: this.steps })
+    this.steps = []
+  }
+
+  protected step(s: Step): void {
+    this.steps.push(s)
+  }
+
+  /** Keeps quiet about what has just happened. */
+  protected hush(): void {
     this.steps = []
   }
 
@@ -168,10 +248,8 @@ export abstract class Encounter {
         this.endSegment()
         continue
       }
-      if (!next.up) continue
-      this.narration = new Narration()
-      this.narration.beginAction(this.turn, this.segment, next.name, [])
-      for (const f of this.figures) f.commentStream = this.narration
+      if (!next.up || next.stuck) continue
+      this.narrate(next.name)
       if (next.stunned) {
         next.stunned = false
         next.stance = { OCV: 0, DCV: 0 }
@@ -185,11 +263,12 @@ export abstract class Encounter {
       const halves = next.begin()
       if (next === this.hero) {
         if (wasDown) this.note('hero', `${next.name} gets up${halves < 2 ? ', which takes half the phase' : ' in one motion'}.`)
+        this.look()
         this.settle()
         if (!this.over) this.halves = halves
       } else {
         const before = this.log.length
-        if (next === this.victim) this.victimActs(next, halves)
+        if (next.side === 'victim') this.victimActs(next, halves)
         else this.foeActs(next, halves)
         this.settle()
         if (this.log.length === before) continue
@@ -198,7 +277,17 @@ export abstract class Encounter {
     }
   }
 
+  private narrate(who: string): void {
+    this.narration = new Narration()
+    this.narration.beginAction(this.turn, this.segment, who, [])
+    for (const f of this.figures) f.commentStream = this.narration
+  }
+
   private endSegment(): void {
+    this.narrate('')
+    this.passTime()
+    this.settle()
+    if (this.over) return
     // A Recovery comes at the end of the segment, if nothing has spoiled it.
     for (const f of this.figures) {
       if (!f.recovering?.due || !f.up) continue
@@ -222,15 +311,17 @@ export abstract class Encounter {
     if (told && gained.length) this.note(f.side, `${f.name} recovers ${gained.join(' and ')}.`)
   }
 
+  /** The hero looks and listens, at the start of their phase. */
+  protected look(): void {}
+
   /** Sees who is out of it, and whether it's all over. */
-  private settle(): void {
+  protected settle(): void {
     for (const f of this.figures) {
       if (f.out || !f.down) continue
       f.out = f.prone = true
       f.stunned = false
     }
-    const { hero, thugs } = this
-    if (this.over || (!hero.out && thugs.some((t) => t.up))) return
+    if (this.over || (!this.hero.out && !this.settled)) return
     this.over = true
     this.halves = 0
     this.result = this.judge()
@@ -249,13 +340,27 @@ export abstract class Encounter {
     const out = new Map<number, MoveOption>()
     const { street } = this
     const offer = (i: number, by: MovementPower, inches: number, path: () => Hex[]) => {
-      if (this.at(Street.at(i))) return
+      const who = f === this.hero ? this.knownAt(Street.at(i)) : this.at(Street.at(i))
+      if (who && who !== f) return
       const pace: Pace = inches <= halfOf(by) ? 'half' : inches <= by.distance ? 'full' : 'non-combat'
       const END = moving(by, inches).enduranceCost
       const known = out.get(i)
-      const better = known && PACES.indexOf(known.pace) - PACES.indexOf(pace)
-      if (known && (better! < 0 || (better === 0 && known.END <= END))) return
-      out.set(i, { by, path: path(), END, pace })
+      const way = known && fires.size > 0 ? path() : undefined
+      const burns = way ? this.burns(way) : 0
+      // Staying out of the fire matters more than getting there sooner.
+      if (known && burns > known.burns) return
+      const better = known && burns === known.burns && PACES.indexOf(known.pace) - PACES.indexOf(pace)
+      if (known && better !== false && (better! < 0 || (better === 0 && known.END <= END))) return
+      const route = way ?? path()
+      out.set(i, { by, path: route, END, pace, burns: way ? burns : this.burns(route) })
+    }
+    const fires = this.fires
+    const walk = (by: MovementPower, limit: number) => {
+      const blocked = this.blocked(f)
+      for (const closed of fires.size ? [new Set([...blocked, ...fires.keys()]), blocked] : [blocked]) {
+        const reached = street.walk(f, limit, closed)
+        for (const [i, { steps }] of reached) if (steps > 0) offer(i, by, steps, () => this.pathTo(reached, i))
+      }
     }
     for (const by of f.ways) {
       const limit = halves > 1 ? by.distance * NON_COMBAT : halfOf(by)
@@ -263,19 +368,23 @@ export abstract class Encounter {
         street.tiles.forEach((_, i) => {
           const h = Street.at(i)
           const inches = apart(f, h)
-          if (inches > 0 && inches <= limit && street.open(h)) offer(i, by, inches, () => [h])
+          // Under a roof, or getting out from under one, there's only the way everyone else goes.
+          const over = /teleport/i.test(by.name!) || (!street.indoors(f) && !street.indoors(h))
+          if (over && inches > 0 && inches <= limit && street.open(h)) offer(i, by, inches, () => [h])
         })
-      } else {
-        const reached = street.walk(f, limit, this.blocked(f))
-        for (const [i, { steps }] of reached) if (steps > 0) offer(i, by, steps, () => this.pathTo(reached, i))
-      }
+        if (street.indoors(f) || street.tiles.includes('floor')) walk(by, /swing/i.test(by.name!) ? Math.min(limit, INDOOR_SWING) : limit)
+      } else walk(by, limit)
     }
     return out
   }
 
+  private burns(path: Hex[]): number {
+    return path.filter((h) => this.burning(h)).length
+  }
+
   /** Hexes someone can't walk through. */
   protected blocked(f: Figure): Set<number> {
-    return new Set(this.figures.filter((o) => o !== f && o.standing).map(Street.index))
+    return new Set(this.figures.filter((o) => o !== f && o.standing && !(f === this.hero && this.hidden(o))).map(Street.index))
   }
 
   protected pathTo(reached: ReturnType<Street['walk']>, i: number): Hex[] {
@@ -285,8 +394,10 @@ export abstract class Encounter {
   }
 
   protected travel(f: Figure, by: MovementPower, path: Hex[], inches: number): void {
-    this.steps.push({ kind: 'move', id: f.id, path, by: wayName(by) })
-    Object.assign(f, { x: path[path.length - 1].x, y: path[path.length - 1].y })
+    const carried = this.figures.filter((o) => o.heldBy === f)
+    this.steps.push({ kind: 'move', id: f.id, path, by: wayName(by), carrying: carried.map((o) => o.id) })
+    const { x, y } = path[path.length - 1]
+    for (const o of [f, ...carried]) Object.assign(o, { x, y })
     f.movedBy(by.name!)
     f.hurrying = inches > by.distance
     f.payForUse(moving(by, inches))
@@ -297,15 +408,23 @@ export abstract class Encounter {
     const option = this.moves().get(Street.index(to))
     if (!option) throw new Error('Can’t move there')
     const { hero } = this
-    this.go(hero, to, option)
-    this.halves -= option.pace === 'half' ? 1 : 2
+    // Someone may turn out to be there already.
+    const free = option.path.findLastIndex((h) => !this.at(h) || this.at(h) === hero) + 1
+    if (free > 0) option.path.length = free
+    this.go(hero, option.path[option.path.length - 1], option)
+    this.moved(option)
+    if (hero.stunned || hero.down) this.halves = 0
+    this.halves = Math.max(0, this.halves - (option.pace === 'half' ? 1 : 2))
     if (this.halves === 0) this.finishPhase()
     else this.settle()
   }
 
+  /** What comes of the hero's moving. */
+  protected moved(_option: MoveOption): void {}
+
   /** Makes one of someone's possible moves. */
   protected go(f: Figure, to: Hex, { by, path }: MoveOption): void {
-    const inches = goesHigh(by) ? apart(f, to) : path.length
+    const inches = path.length > 1 ? path.length : apart(f, to)
     this.travel(f, by, path, inches)
     this.note(f.side, `${f.name} moves ${inches}" (${wayName(by).toLowerCase()}${f.hurrying ? ', at non-combat speed' : ''}).`)
   }
@@ -368,7 +487,8 @@ export abstract class Encounter {
       if (who?.standing) return { what: who.name, away: i + 1 }
       if (!Street.inside(line[i])) return null
       const tile = this.street.tile(line[i])
-      if (tile === 'building' || tile === 'car') return { what: INTO[tile], away: i + 1 }
+      if (tile !== 'building' && tile !== 'car') continue
+      return { what: INTO[tile], away: i + 1 }
     }
     return null
   }
@@ -430,7 +550,7 @@ export abstract class Encounter {
   /** What the last knockback did, for the log. */
   private flight = ''
 
-  private take(target: Figure, damage: Damage, cause: 'attack' | 'knockback'): string {
+  protected take(target: Figure, damage: Damage, cause: 'attack' | 'knockback'): string {
     const told = this.narration.current!.steps
     const first = told.length
     this.flight = ''
@@ -542,7 +662,7 @@ export abstract class Encounter {
     if (this.yours) this.finishPhase()
   }
 
-  private finishPhase(): void {
+  protected finishPhase(): void {
     this.halves = 0
     this.settle()
   }
@@ -596,10 +716,10 @@ export const wayName = (by: MovementPower): string => by.name!.replace(/:.*/, ''
 /** Capitalizes "the mugger" or "a bag" wherever a sentence starts with it. */
 export const sentence = (text: string): string => (text[0].toUpperCase() + text.slice(1)).replace(/(^|[.!?]”? )(the|a) /g, (_, before: string, word: string) => `${before}${word[0].toUpperCase()}${word.slice(1)} `)
 
-const halfOf = (by: MovementPower): number => Math.floor((by.distance + 1) / 2)
+export const halfOf = (by: MovementPower): number => Math.floor((by.distance + 1) / 2)
 
 /** A move of some inches, which at non-combat speed takes only as much END as the same share of a full move. */
-const moving = (by: MovementPower, inches: number): Action =>
+export const moving = (by: MovementPower, inches: number): Action =>
   by.getMove(inches > by.distance ? Math.ceil(inches / NON_COMBAT) : inches, 1)
 
 /** Taking someone out is best; wearing them down is something. */

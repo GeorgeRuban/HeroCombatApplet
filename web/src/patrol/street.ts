@@ -1,11 +1,11 @@
-/** A stretch of street, seen from above: where people can stand, walk and see. */
+/** A stretch of street, or a house, seen from above: where people can stand, walk and see. */
 import { random } from '../engine/rng'
 import { type Hex, between, neighbors } from './hex'
 
 export const WIDTH = 40
 export const HEIGHT = 25
 
-export type Tile = 'road' | 'walk' | 'alley' | 'building' | 'car'
+export type Tile = 'road' | 'walk' | 'alley' | 'building' | 'car' | 'floor' | 'door' | 'wall'
 
 const pick = <T>(from: readonly T[]): T => from[Math.floor(random() * from.length)]
 const upTo = (n: number): number => Math.floor(random() * n)
@@ -43,7 +43,13 @@ export class Street {
   /** Whether anyone can stand there. */
   open(h: Hex): boolean {
     const t = this.tile(h)
-    return t !== 'building' && t !== 'car'
+    return t !== 'building' && t !== 'car' && t !== 'wall'
+  }
+
+  /** Whether it's under a roof. */
+  indoors(h: Hex): boolean {
+    const t = this.tile(h)
+    return t === 'floor' || t === 'door'
   }
 
   /** Whether it's a way off the map. */
@@ -53,8 +59,17 @@ export class Street {
 
   /** Whether nothing but cars and people is between two hexes. Works the same both ways. */
   clear(a: Hex, b: Hex): boolean {
-    const free = (lean: number) => between(a, b, lean).every((h) => this.tile(h) !== 'building')
+    const free = (lean: number) => between(a, b, lean).every((h) => this.tile(h) !== 'building' && this.tile(h) !== 'wall')
     return free(1) || free(-1)
+  }
+
+  /** How many walls are between two hexes. */
+  walls(a: Hex, b: Hex): number {
+    const count = (lean: number) => {
+      const line = between(a, b, lean).map((h) => this.tile(h) === 'wall')
+      return line.filter((wall, i) => wall && !line[i - 1]).length
+    }
+    return Math.min(count(1), count(-1))
   }
 
   /** On foot from a hex: for everywhere within `limit` steps, how many steps
@@ -111,4 +126,49 @@ export function makeStreet(): Street {
   // From whichever end is farther, so there's some way to go.
   const arrival = { x: scene.x < WIDTH / 2 ? WIDTH - 1 : 0, y: NORTH + 4 }
   return new Street(tiles, scene, arrival)
+}
+
+// ---- a house ----
+
+const [LEFT, RIGHT, TOP, BOTTOM] = [9, 30, 2, 17] // the outer walls
+const HALL = [8, 11] // the walls on either side of the corridor
+const ROOMS = [16, 23] // the walls between rooms
+
+export interface Room {
+  name: string
+  middle: Hex
+}
+
+/** Which room of the house a hex is in, doorways included. */
+export function roomAt({ x, y }: Hex): Room {
+  if (y > HALL[0] && y < HALL[1]) return { name: 'the corridor', middle: { x: (LEFT + RIGHT) >> 1, y: (HALL[0] + HALL[1]) >> 1 } }
+  const edges = [LEFT, ...ROOMS, RIGHT]
+  const i = x < ROOMS[0] ? 0 : x < ROOMS[1] ? 1 : 2
+  const back = y <= HALL[0]
+  return {
+    name: `the ${back ? 'back' : 'front'} ${['left', 'middle', 'right'][i]} room`,
+    middle: { x: (edges[i] + edges[i + 1]) >> 1, y: back ? (TOP + HALL[0]) >> 1 : (HALL[1] + BOTTOM) >> 1 },
+  }
+}
+
+/** A house on its own, with three rooms on each side of a corridor. The front
+ * door, toward the street, is in the middle one. `scene` is just inside it. */
+export function makeHouse(): Street {
+  const tiles: Tile[] = Array.from({ length: WIDTH * HEIGHT }, (_, i) => {
+    const { x, y } = Street.at(i)
+    if (y > BOTTOM) return y > BOTTOM + 3 ? 'road' : 'walk'
+    if (x < LEFT - 2 || x > RIGHT + 2) return 'building'
+    if (x < LEFT || x > RIGHT || y < TOP) return 'alley'
+    const inside = x > LEFT && x < RIGHT && y > TOP && y < BOTTOM
+    const between = HALL.includes(y) || (ROOMS.includes(x) && (y < HALL[0] || y > HALL[1]))
+    return inside && !between ? 'floor' : 'wall'
+  })
+  const set = (x: number, y: number, t: Tile) => {
+    tiles[Street.index({ x, y })] = t
+  }
+  const edges = [LEFT, ...ROOMS, RIGHT]
+  for (const y of HALL) for (let i = 0; i < 3; i++) set(edges[i] + 2 + upTo(edges[i + 1] - edges[i] - 3), y, 'door')
+  const front = ROOMS[0] + 2 + upTo(ROOMS[1] - ROOMS[0] - 3)
+  set(front, BOTTOM, 'door')
+  return new Street(tiles, { x: front, y: BOTTOM - 1 }, { x: random() < 0.5 ? 0 : WIDTH - 1, y: BOTTOM + 5 })
 }

@@ -34,6 +34,15 @@ it('reads Perception bonuses, telescopic senses and Danger Sense, however they a
   for (const name of ['Attuma', 'Crimson Dynamo', 'Dr Fate']) expect(sensesOf(hero(name))).toMatchObject({ ...none, stealth: expect.any(Number) as number })
 })
 
+it('knows which senses reach through walls', () => {
+  const through = (name: string) => sensesOf(hero(name)).throughWalls
+  expect(through('Daredevil')).toBe('Spatial Awareness')
+  expect(through('Superman')).toBe('N-Ray Vision')
+  expect(through('Dawnstar')).toBe('Detect Life')
+  expect(through('Shadow Lass')).toBe('') // "can't see through anything solid"
+  expect(through('Batman')).toBe('')
+})
+
 it('telescopic senses reach farther, but only if the roll succeeds', () => {
   expect(noticedAt(0, 4)).toBe(16)
   expect(noticedAt(-1, 20)).toBe(UNNOTICED)

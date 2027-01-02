@@ -101,6 +101,14 @@ test('a flyer hovers after flying, until they fall', () => {
   expect(m.hero.hovering).toBe(false)
 })
 
+test('a swinger hangs from the line after swinging, and not after running', () => {
+  const m = new Mugging(named('Daredevil'), lot({ x: 2, y: 12 }), 1)
+  m.hero.movedBy('Swinging')
+  expect([m.hero.swinging, m.hero.hovering]).toEqual([true, false])
+  m.hero.movedBy('Run')
+  expect(m.hero.swinging).toBe(false)
+})
+
 /** Lets a mugging run its course, with the hero too far off to be noticed. */
 function watch(arrival: Arrival): Mugging {
   const m = new Mugging(named('Black Panther'), lot({ x: 39, y: 24 }), 2, arrival)

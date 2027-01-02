@@ -138,7 +138,7 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
   }
   const shown = (h: CombatHero) => {
     const before = held.has(h.name) ? event?.start.find((p) => p.name === h.name) : undefined
-    return before ?? { status: h.status(), STUN: h.STUN.value, BODY: h.BODY.value, END: h.END.value, shielded: h.shielded, prone: h.prone, hovering: h.hovering }
+    return before ?? { status: h.status(), STUN: h.STUN.value, BODY: h.BODY.value, END: h.END.value, shielded: h.shielded, prone: h.prone, hovering: h.hovering, swinging: h.swinging }
   }
 
   // Keep each name-and-bars label inside the strip: near an edge it would
@@ -304,7 +304,7 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
         return (
         <div key={h.name} data-hero={h.name} data-x={h.x}
           // the name trails away from the opponent, so adjacent names don't overlap
-          className={`token side-${sideOf(h.name)} ${look.status}${look.prone ? ' prone' : ''}${look.hovering ? ' hovering' : ''} ${h.x <= heroes[1 - i].x ? 'name-left' : 'name-right'}`}
+          className={`token side-${sideOf(h.name)} ${look.status}${look.prone ? ' prone' : ''}${look.hovering ? ' hovering' : look.swinging ? ' swinging' : ''} ${h.x <= heroes[1 - i].x ? 'name-left' : 'name-right'}`}
           style={{ '--x': h.x, '--grow': growScale(h.growth) } as CSSProperties}>
           <div className="token-label">
             <span className="token-name">{h.name}</span>

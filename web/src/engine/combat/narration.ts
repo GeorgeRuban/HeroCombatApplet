@@ -25,6 +25,8 @@ export interface HexPosition {
   prone: boolean
   /** Up in the air. */
   hovering: boolean
+  /** Hanging from a line. */
+  swinging: boolean
 }
 
 /** One animatable thing that happened during an action, in order. */

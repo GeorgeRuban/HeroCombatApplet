@@ -4,6 +4,7 @@ import { sounds } from '../app/sound'
 import type { Figure } from './figure'
 import { type Hex, ROW, apart, hexAt, middleOf } from './hex'
 import { type Encounter, type Pace, type Step, sentence, wayName } from './encounter'
+import { HouseFire, Wreck } from './rescues'
 import { type Session, stepTime } from './session'
 import { HEIGHT, Street, type Tile, WIDTH } from './street'
 
@@ -12,7 +13,7 @@ const SMALLEST = 22
 const LARGEST = 34
 const POP = 1300
 
-const COLORS: Record<Tile, string> = { road: '#4a4f5c', walk: '#8b8f98', alley: '#666a74', building: '#23262f', car: '#4a4f5c' }
+const COLORS: Record<Tile, string> = { road: '#4a4f5c', walk: '#8b8f98', alley: '#666a74', building: '#23262f', car: '#4a4f5c', floor: '#8a7a66', door: '#b59a74', wall: '#3d3430' }
 const SIDES = { hero: '#2b7de0', thug: '#d2402f', victim: '#2c9a5c' }
 const CARS = ['#b7bcc6', '#7d93b8', '#a9b89a', '#c2a878', '#9b8fb0']
 
@@ -21,6 +22,8 @@ interface Trip {
   points: Hex[]
   since: number
   time: number
+  /** Over someone's shoulder. */
+  carried?: boolean
 }
 
 interface Effect {
@@ -36,6 +39,8 @@ interface Playing {
   until: number
   trips: Map<number, Trip[]>
   effects: Effect[]
+  /** When those who had to be found were, by id. */
+  found: Map<number, number>
   /** How far off the ground people are drawn, from 0 to 1, by id, and as of when. */
   lifts: Map<number, number>
   liftedAt: number
@@ -47,7 +52,7 @@ export default function StreetMap({ session }: { session: Session }) {
   const m = session.encounter!
   const canvas = useRef<HTMLCanvasElement>(null)
   const box = useRef<HTMLDivElement>(null)
-  const playing = useRef<Playing>({ of: null, shown: 0, until: 0, trips: new Map(), effects: [], lifts: new Map(), liftedAt: 0 })
+  const playing = useRef<Playing>({ of: null, shown: 0, until: 0, trips: new Map(), effects: [], found: new Map(), lifts: new Map(), liftedAt: 0 })
   const [size, setSize] = useState({ w: 900, h: 480 })
   const [hover, setHover] = useState<Hex | null>(null)
   const cell = Math.max(SMALLEST, Math.min(LARGEST, size.w / WORLD.w))
@@ -68,7 +73,7 @@ export default function StreetMap({ session }: { session: Session }) {
     el.width = size.w * scale
     el.height = size.h * scale
     const p = playing.current
-    if (p.of !== m) Object.assign(p, { of: m, shown: m.log.length, until: 0, trips: new Map(), effects: [], lifts: new Map(), liftedAt: 0 })
+    if (p.of !== m) Object.assign(p, { of: m, shown: m.log.length, until: 0, trips: new Map(), effects: [], found: new Map(), lifts: new Map(), liftedAt: 0 })
     schedule(p, m, session.sound)
 
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -86,7 +91,7 @@ export default function StreetMap({ session }: { session: Session }) {
       draw(ctx, session, size, cell, p, hover, moves, now)
       if (p.effects.length || now < p.until || !settled) frame = requestAnimationFrame(paint)
       // Just bobbing, which is too slow to need every frame.
-      else if (m.figures.some((f) => f.hovering) && !still) nap = setTimeout(() => { frame = requestAnimationFrame(paint) }, 40)
+      else if ((m.figures.some(offGround) || m.fires.size) && !still) nap = setTimeout(() => { frame = requestAnimationFrame(paint) }, 40)
     }
     paint()
     return () => {
@@ -102,7 +107,7 @@ export default function StreetMap({ session }: { session: Session }) {
     return Street.inside(h) ? h : null
   }
 
-  const label = `Map of the street. ${m.figures.filter((f) => !f.gone && f !== m.hero)
+  const label = `Map of the street. ${m.figures.filter((f) => !f.gone && f !== m.hero && !m.hidden(f))
     .map((f) => `${describe(f)}, ${apart(f, m.hero)} inches away`).join('; ')}.`
 
   return (
@@ -133,11 +138,18 @@ function schedule(p: Playing, m: Encounter, sound: boolean): void {
     for (const step of steps) {
       const time = stepTime(step)
       if (step.kind === 'move' || step.kind === 'push') {
-        const trips = p.trips.get(step.id) ?? []
-        // Where they set out from is where the last trip ended.
-        const from = trips.at(-1)?.points.at(-1) ?? step.path[0]
-        trips.push({ points: [from, ...step.path], since: still ? 0 : since, time })
-        p.trips.set(step.id, trips.slice(-4))
+        const carried = step.kind === 'move' ? step.carrying ?? [] : []
+        for (const id of [step.id, ...carried]) {
+          const trips = p.trips.get(id) ?? []
+          // Where they set out from is where the last trip ended.
+          const from = trips.at(-1)?.points.at(-1) ?? step.path[0]
+          trips.push({ points: [from, ...step.path], since: still ? 0 : since, time, carried: carried.includes(id) })
+          p.trips.set(id, trips.slice(-4))
+        }
+      }
+      if (step.kind === 'found') {
+        p.trips.set(step.id, [{ points: [step.at], since: 0, time: 0 }])
+        p.found.set(step.id, since)
       }
       if (sound) play(step, since - performance.now(), time, pan, m)
       p.effects.push({ step, since })
@@ -153,31 +165,52 @@ function schedule(p: Playing, m: Encounter, sound: boolean): void {
 function play(step: Step, wait: number, ms: number, pan: (h: Hex) => number, m: Encounter): void {
   const at = 'id' in step ? pan(m.figures.find((f) => f.id === step.id)!) : 0
   setTimeout(() => {
-    if (step.kind === 'move') sounds.move(step.by, ms, pan(step.path[0]), pan(step.path.at(-1)!))
+    if (step.kind === 'move') {
+      // Nobody hears those being carried.
+      if (step.by) sounds.move(step.by, ms, pan(step.path[0]), pan(step.path.at(-1)!))
+    }
     else if (step.kind === 'push') sounds.knockback(ms, pan(step.path[0]), pan(step.path.at(-1)!))
     else if (step.kind === 'shot') sounds[step.projectile](ms, pan(step.from))
     else if (step.kind === 'swing') sounds.swing(ms, pan(step.at))
-    else if (step.hit) sounds.hit(at, step.text === 'Stunned')
+    else if (step.kind === 'blast') sounds.blast(pan(step.at))
+    else if (step.kind === 'pop' && step.hit) sounds.hit(at, step.text === 'Stunned')
   }, Math.max(0, wait))
 }
 
 /** How long taking off or landing takes, and bobbing up and down once. */
 const TAKEOFF = 250
 const BOB = 1600
+/** How long swaying from side to side and back takes, and how far, in radians. */
+const SWAY = 2200
+const TILT = 0.14
+
+const offGround = (f: Figure): boolean => f.hovering || f.swinging
 
 /** Brings everyone a little nearer to hovering, or to the ground. Returns whether they're there. */
 function rise(p: Playing, m: Encounter, still: boolean, now: number): boolean {
   // No more than a little at once, however long it is since the last time this was drawn.
   const step = still ? 1 : Math.min(0.1, (now - p.liftedAt) / TAKEOFF)
   p.liftedAt = now
-  for (const f of m.figures) p.lifts.set(f.id, Math.max(0, Math.min(1, (p.lifts.get(f.id) ?? 0) + (f.hovering ? step : -step))))
-  return m.figures.every((f) => p.lifts.get(f.id) === (f.hovering ? 1 : 0))
+  for (const f of m.figures) p.lifts.set(f.id, Math.max(0, Math.min(1, (p.lifts.get(f.id) ?? 0) + (offGround(f) ? step : -step))))
+  return m.figures.every((f) => p.lifts.get(f.id) === (offGround(f) ? 1 : 0))
+}
+
+/** Where someone is going, or last went, as far as has been shown. */
+function tripOf(p: Playing, f: Figure, now: number): Trip {
+  const trips = p.trips.get(f.id)!
+  return trips.findLast((t) => now >= t.since) ?? trips[0]
+}
+
+/** Whoever appears to be carrying someone. */
+function bearer(p: Playing, m: Encounter, f: Figure, now: number): Figure | null {
+  // Just picked up, and there by now; or on the way, even if they've been put down since.
+  const trip = tripOf(p, f, now)
+  return trip.carried ? m.hero : f.heldBy && trip === p.trips.get(f.id)!.at(-1) && now >= trip.since + trip.time ? f.heldBy : null
 }
 
 /** Where someone appears to be. */
 function place(p: Playing, f: Figure, now: number): Hex {
-  const trips = p.trips.get(f.id)!
-  const trip = trips.findLast((t) => now >= t.since) ?? trips[0]
+  const trip = tripOf(p, f, now)
   const points = trip.points.map(middleOf)
   const k = trip.time ? Math.max(0, Math.min(1, (now - trip.since) / trip.time)) * (points.length - 1) : points.length - 1
   const i = Math.min(points.length - 1, Math.floor(k))
@@ -204,17 +237,22 @@ function describe(f: Figure): string {
 const PACE: Record<Pace, string> = {
   half: 'half a phase', full: 'the whole phase', 'non-combat': 'non-combat speed, the whole phase, half DCV',
 }
+/** Over rooms the hero hasn't looked into. */
+const UNSEEN = '#1a1c24a0'
 const TINT: Record<Pace, string> = { half: '#ffe08a66', full: '#ffe08a26', 'non-combat': '#6db3ff30' }
 
 /** What's under the pointer. */
 function hint(m: Encounter, h: Hex | null): string {
   if (!h) return m.yours ? 'Bright hexes: move and still act. Dim: the whole phase. Blue: non-combat speed.' : ''
-  const who = m.at(h)
+  const who = m.knownAt(h) ?? m.figures.find((f) => f.height > 0 && f.x === h.x && f.y === h.y)
+  if (who?.height) return `${sentence(who.name)}, ${who.height}" up`
   if (who) return who === m.hero ? who.name : `${sentence(describe(who))}, ${apart(who, m.hero)}" away`
+  const spot = m.spots().get(Street.index(h))
+  if (spot) return `${spot.name} ${spot.note}: ${Math.round(Math.min(0.99, spot.chance ?? 1) * 100)}% likely, the whole phase`
   const move = m.moves().get(Street.index(h))
-  if (move) return `${wayName(move.by)[0].toUpperCase()}${wayName(move.by).slice(1)} here: ${PACE[move.pace]}, ${move.END} END`
-  const names: Partial<Record<Tile, string>> = { building: 'A building', car: 'A parked car' }
-  return names[m.street.tile(h)] ?? (m.street.isExit(h) ? 'A way out' : `${apart(m.hero, h)}" away`)
+  if (move) return `${wayName(move.by)[0].toUpperCase()}${wayName(move.by).slice(1)} here: ${PACE[move.pace]}, ${move.END} END${move.burns ? `, THROUGH FIRE (${move.burns}")` : ''}`
+  const names: Partial<Record<Tile, string>> = { building: 'A building', car: m instanceof Wreck ? 'A car' : 'A parked car', wall: 'A wall', door: 'A door' }
+  return (m.burning(h) ? 'On fire' : names[m.street.tile(h)]) ?? (m.street.isExit(h) ? 'A way out' : `${apart(m.hero, h)}" away`)
 }
 
 /** The outline of a hex, `inset` smaller all around. */
@@ -247,6 +285,10 @@ function draw(
     outline(ctx, h, cell)
     ctx.fillStyle = COLORS[tile]
     ctx.fill()
+    if (tile === 'floor' && m instanceof HouseFire && !m.searched.has(i)) {
+      ctx.fillStyle = UNSEEN
+      ctx.fill()
+    }
     const move = moves?.get(i)
     if (move) {
       ctx.fillStyle = TINT[move.pace]
@@ -258,6 +300,15 @@ function draw(
   })
   drawRoofs(ctx, street, cell)
   drawCars(ctx, street, cell)
+  drawFires(ctx, m.fires, cell, now)
+  if (moves) {
+    for (const i of m.spots().keys()) {
+      outline(ctx, Street.at(i), cell, 2)
+      ctx.strokeStyle = '#ffe08a99'
+      ctx.lineWidth = 1.5
+      ctx.stroke()
+    }
+  }
 
   if (hover && moves?.has(Street.index(hover))) {
     outline(ctx, hover, cell, 2)
@@ -267,14 +318,24 @@ function draw(
   }
 
   const { target } = session
-  const here = m.figures.filter((f) => !f.gone || (p.trips.get(f.id)!.at(-1)!.since + 700 > now && now < p.until))
+  const here = m.figures.filter((f) => !m.hidden(f) && (p.found.get(f.id) ?? 0) <= now).filter((f) => !f.gone || (p.trips.get(f.id)!.at(-1)!.since + 700 > now && now < p.until))
   // Those lying down go under those on their feet.
   for (const f of here.sort((a, b) => Number(b.out) - Number(a.out) || Number(a === hero) - Number(b === hero))) {
-    drawFigure(ctx, f, place(p, f, now), cell, f === target && !m.over, p, now)
+    drawFigure(ctx, f, bearer(p, m, f, now), place(p, f, now), cell, f === target && !m.over, p, now)
   }
 
   for (const { step, since } of p.effects) {
     if (now < since) continue
+    if (step.kind === 'blast') {
+      const c = middleOf(step.at)
+      const k = Math.min(1, (now - since) / stepTime(step))
+      ctx.globalAlpha = 0.75 * (1 - k)
+      ctx.fillStyle = '#ffb347'
+      ctx.beginPath()
+      ctx.arc(c.x * cell, c.y * cell, Math.sqrt(k) * step.radius * cell, 0, Math.PI * 2)
+      ctx.fill()
+      ctx.globalAlpha = 1
+    }
     if (step.kind === 'shot') {
       const [a, b] = [middleOf(step.from), middleOf(step.to)]
       const k = Math.min(1, (now - since) / (stepTime(step) * 0.7))
@@ -288,6 +349,21 @@ function draw(
     }
   }
 
+  // Calls for help, from rooms where nobody has been found yet.
+  if (m instanceof HouseFire && !m.over) {
+    ctx.textAlign = 'center'
+    ctx.lineJoin = 'round'
+    ctx.font = `700 ${Math.max(13, cell * 0.6)}px system-ui, sans-serif`
+    for (const { middle } of new Map([...m.heard.values()].map((r) => [r.name, r])).values()) {
+      const c = middleOf(middle)
+      ctx.strokeStyle = '#101218'
+      ctx.lineWidth = 4
+      ctx.strokeText('Help!', c.x * cell, c.y * cell + 5)
+      ctx.fillStyle = '#8fe3b0'
+      ctx.fillText('Help!', c.x * cell, c.y * cell + 5)
+    }
+  }
+
   // Words rise from whoever they're about, one above another.
   ctx.textAlign = 'center'
   ctx.lineJoin = 'round'
@@ -298,7 +374,8 @@ function draw(
     const row = stack.get(step.id) ?? 0
     stack.set(step.id, row + 1)
     const k = (now - since) / POP
-    const c = place(p, m.figures.find((f) => f.id === step.id)!, now)
+    const who = m.figures.find((f) => f.id === step.id)!
+    const c = place(p, who, now)
     const x = Math.max(30, Math.min(WORLD.w * cell - 30, c.x * cell))
     const y = Math.max(16, (c.y - 0.65) * cell - k * 10 - row * cell * 0.6)
     ctx.globalAlpha = Math.min(1, 3 - 3 * k)
@@ -355,9 +432,47 @@ function drawCars(ctx: CanvasRenderingContext2D, street: Street, cell: number): 
   })
 }
 
-function drawFigure(ctx: CanvasRenderingContext2D, f: Figure, at: Hex, cell: number, chosen: boolean, p: Playing, now: number): void {
+/** Flames, flickering out of step with each other. */
+function drawFires(ctx: CanvasRenderingContext2D, fires: ReadonlyMap<number, number>, cell: number, now: number): void {
+  for (const [i, level] of fires) {
+    const c = middleOf(Street.at(i))
+    const [x, y] = [c.x * cell, (c.y + 0.4) * cell]
+    for (const [color, size] of [['#e2541b', 1], ['#ffc53d', 0.55]] as const) {
+      const tall = cell * (0.35 + 0.2 * level) * size * (1 + 0.15 * Math.sin(now / 130 + i * 2.3))
+      const wide = cell * (0.16 + 0.09 * level) * size
+      ctx.fillStyle = color
+      ctx.beginPath()
+      ctx.moveTo(x, y - tall)
+      ctx.quadraticCurveTo(x + wide * 1.6, y - tall * 0.3, x + wide, y)
+      ctx.lineTo(x - wide, y)
+      ctx.quadraticCurveTo(x - wide * 1.6, y - tall * 0.3, x, y - tall)
+      ctx.fill()
+    }
+  }
+}
+
+function drawFigure(ctx: CanvasRenderingContext2D, f: Figure, bearer: Figure | null, at: Hex, cell: number, chosen: boolean, p: Playing, now: number): void {
   let [x, y] = [at.x * cell, at.y * cell]
-  y -= (p.lifts.get(f.id) ?? 0) * cell * (0.3 - 0.07 * Math.cos((now / BOB) * 2 * Math.PI))
+  if (f.height > 0) {
+    // Their shadow, and how far down it is.
+    ctx.fillStyle = '#00000066'
+    ctx.beginPath()
+    ctx.ellipse(x, y + cell * 0.3, cell * 0.3, cell * 0.12, 0, 0, Math.PI * 2)
+    ctx.fill()
+    y -= cell * (0.5 + f.height * 0.06)
+    ctx.font = `700 ${cell * 0.45}px system-ui, sans-serif`
+    ctx.textAlign = 'center'
+    ctx.lineJoin = 'round'
+    ctx.strokeStyle = '#101218'
+    ctx.lineWidth = 3
+    ctx.strokeText(`${f.height}"`, x, y - cell * 0.5)
+    ctx.fillStyle = '#ffffff'
+    ctx.fillText(`${f.height}"`, x, y - cell * 0.5)
+  }
+  // Those being carried hover and sway with whoever has them.
+  const mover = bearer ?? f
+  const lift = p.lifts.get(mover.id) ?? 0
+  y -= lift * cell * (0.3 - (mover.swinging ? 0 : 0.07 * Math.cos((now / BOB) * 2 * Math.PI)))
   const swing = p.effects.find((e) => e.step.kind === 'swing' && e.step.id === f.id && now >= e.since)
   if (swing?.step.kind === 'swing') {
     const to = middleOf(swing.step.at)
@@ -378,7 +493,15 @@ function drawFigure(ctx: CanvasRenderingContext2D, f: Figure, at: Hex, cell: num
   const u = cell * 0.32
   ctx.save()
   ctx.translate(x, y)
-  if (f.prone) ctx.rotate(Math.PI / 2)
+  if (mover.swinging && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    // From above the head, where the line is.
+    ctx.translate(0, -u * 1.1)
+    ctx.rotate(lift * TILT * Math.sin((now / SWAY) * 2 * Math.PI))
+    ctx.translate(0, u * 1.1)
+  }
+  // Over the shoulder.
+  if (bearer) ctx.translate(cell * 0.22, -cell * 0.3)
+  if (f.prone || (bearer && f.out)) ctx.rotate(Math.PI / 2)
   if (!f.up) ctx.globalAlpha = 0.6
   ctx.lineCap = ctx.lineJoin = 'round'
   const hands = f.surrendered ? -u * 0.9 : u * 0.3
@@ -416,7 +539,7 @@ function drawFigure(ctx: CanvasRenderingContext2D, f: Figure, at: Hex, cell: num
   }
   const r = cell * 0.4
   const health = Math.max(0, f.STUN.value) / f.original.STUN.value
-  if (f.up && health < 1) {
+  if (f.up && health < 1 && !bearer) {
     ctx.fillStyle = '#101218'
     ctx.fillRect(x - r, y + cell * 0.48, r * 2, 4)
     ctx.fillStyle = '#ffffff'

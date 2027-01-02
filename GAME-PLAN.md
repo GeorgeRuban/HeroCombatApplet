@@ -187,6 +187,35 @@ every encounter shares, `crimes.ts` the minor crimes and `showdown.ts` the villa
   back to before it.
 - Left out: the roll for whether anything happens, and matching the crimes to the hero.
 
+**Stage 3 is built** (2027-01-02): three rescues in `rescues.ts`, reported alongside the crimes.
+Nobody is fought. Time does the harm, at the end of each segment.
+
+- **A car on fire:** someone is stuck in it, and others may be lying nearby. It blows up
+  after 2d6 segments and the time the hero needs to get there, with 12d6 that drop by one
+  for each inch. Early gives 6 segments more, and on time 2.
+- **A house fire:** six rooms and a corridor. The fire spreads through doors and grows from
+  1 pip to 2d6 killing damage. Smoke is STUN that only Life Support stops, until someone is
+  out, and then 1 BODY a phase as well, as for drowning. The roof comes down in the end. Walls can be broken through.
+- **People falling:** they hang on, one slips after another, and they fall by the rules.
+  Flyers, swingers, leapers and telekinetics catch them in the air. The strong can stand
+  underneath, where each 5 STR takes a die off. Only heroes who can do one of these are sent.
+- **Freeing and carrying:** enough STR frees someone at once. Otherwise break what holds
+  them, or make a STR Roll, which gets easier each time. STR 15 carries two. Telekinesis
+  works from a distance. Whoever is carried out of danger is put down without being asked.
+- **Weight:** everyone weighs 100 kg. Carrying a quarter or more of what the hero can lift takes
+  1" to 8" off every way of moving (p. 379). The rest of Encumbrance is for heroic games only.
+- **Swinging indoors** goes no more than 2", for want of anything high to swing from. The book
+  leaves that to the GM. Leaping and flying indoors only have to follow the rooms.
+- **Finding people:** in a house, they're only shown once the hero sees them. Those who are awake
+  call for help: a Perception roll each phase, by hearing, at -2 for each wall in the way (our number), tells which
+  room they're in, since hearing is no targeting sense. N-Ray Vision, Spatial Awareness and
+  Detects for life at range reach through the walls. Radar, Active Sonar and infrared don't.
+  Flames are always shown, and so is everyone outdoors, even around corners.
+- The bot saves everyone most of the time when there are one or two. Three people, or arriving late,
+  is hard.
+- Left out: putting fires out (only one character in the roster has an attack named for
+  cold, wind or water), Force Walls, lifting or throwing the car, and preventing the accident.
+
 ## Powers the engine doesn't handle yet
 
 The duel ignores these, but on a map they matter. Heroes in the 321 roster whose

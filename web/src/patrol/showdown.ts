@@ -19,7 +19,7 @@ export class Showdown extends Encounter {
 
   constructor(hero: Hero, villain: Hero, street = makeStreet()) {
     const foe = new Figure(2, 'thug', villain)
-    super(hero, street, someone(), [foe])
+    super(hero, street, [someone()], [foe])
     this.villain = foe
     // In the open, in the middle of the street, with someone caught a little way off.
     const open = street.walk(street.arrival)

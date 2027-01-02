@@ -182,6 +182,7 @@ export class Combat {
       shielded: h.shielded,
       prone: h.prone,
       hovering: h.hovering,
+      swinging: h.swinging,
     }))
   }
 

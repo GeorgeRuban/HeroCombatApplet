@@ -161,6 +161,11 @@ export const sounds = {
     hiss('lowpass', 3000, 300, 0.15, pan, 0.6)
     if (stunned) tone('triangle', 900, 600, 0.5, pan, 0.08, 0.1)
   },
+  /** An explosion: a deep boom, with a long roar after it. */
+  blast(pan: number) {
+    tone('sine', 120, 28, 0.9, pan, 1)
+    hiss('lowpass', 1800, 90, 1.4, pan, 1)
+  },
   /** Knocked down: a low thump. */
   knockdown(pan: number) {
     tone('sine', 90, 35, 0.35, pan, 0.7)

@@ -793,12 +793,12 @@ abbr[title] {
   }
 }
 
-/* in flight: off the ground, label and all, and bobbing a little */
-.token.hovering .figure {
+/* in flight, or on a line: off the ground, label and all, and bobbing or swaying a little */
+.token:is(.hovering, .swinging) .figure {
   translate: 0 calc(var(--size) * -0.25);
 }
 
-.token.hovering .token-label {
+.token:is(.hovering, .swinging) .token-label {
   bottom: calc(100% + 0.15rem + var(--size) * 0.25);
 }
 
@@ -810,11 +810,23 @@ abbr[title] {
   .token.hovering .bob {
     animation: bob 0.8s ease-in-out infinite alternate;
   }
+
+  /* from where the hands hold the line */
+  .token.swinging .bob {
+    transform-box: fill-box;
+    transform-origin: 50% 0;
+    animation: sway 1.1s ease-in-out infinite alternate;
+  }
 }
 
 @keyframes bob {
   from { transform: translateY(0); }
   to { transform: translateY(-2.5px); }
+}
+
+@keyframes sway {
+  from { transform: rotate(-8deg); }
+  to { transform: rotate(8deg); }
 }
 
 /* a halo around the figure, fading in and out as the field goes up and down */

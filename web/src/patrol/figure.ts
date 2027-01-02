@@ -14,6 +14,26 @@ const HIGH = /fl[iy]|glid|swing|leap|teleport/i
 
 export const goesHigh = (p: MovementPower): boolean => HIGH.test(p.name!)
 
+/** Something with DEF and BODY that can be broken. */
+export interface Solid {
+  DEF: number
+  /** What's left of it. */
+  BODY: number
+}
+
+export interface Trap extends Solid {
+  /** "a jammed door" */
+  what: string
+  /** STR enough to shift it without trouble. */
+  STR: number
+}
+
+/** What an ordinary person weighs, in kg, and how much a STR of 0 can lift; each 5 STR doubles it. */
+export const PERSON = 100
+const LIFT = 25
+/** Inches off every way of moving for carrying at least this share of what one can lift (5th Edition Revised, p. 379). */
+const SLOWED = [[0.9, 8], [0.75, 4], [0.5, 2], [0.25, 1]] as const
+
 export class Figure extends Fighter implements Hex {
   readonly id: number
   readonly side: Side
@@ -38,6 +58,14 @@ export class Figure extends Fighter implements Hex {
   recovering: { STUN: number; BODY: number; due: boolean } | null = null
   /** Moved at non-combat speed: half DCV until their next phase. */
   hurrying = false
+  /** Who has hold of them. */
+  heldBy: Figure | null = null
+  /** How much they're carrying, in kg. */
+  load = 0
+  /** What keeps them where they are. */
+  trap: Trap | null = null
+  /** How high up they are, in inches, with nothing but a grip on something between them and the ground. */
+  height = 0
   /** Moves them when they're knocked back, and returns the dice of damage that does. */
   onKnockBack: (damage: Damage) => number = () => 0
 
@@ -55,7 +83,17 @@ export class Figure extends Fighter implements Hex {
 
   /** In the way of others. */
   get standing(): boolean {
-    return !this.out && !this.gone
+    return !this.out && !this.gone && this.onGround
+  }
+
+  /** In a hex of their own. */
+  get onGround(): boolean {
+    return !this.heldBy && this.height === 0
+  }
+
+  /** Can't do anything for themselves. */
+  get stuck(): boolean {
+    return !this.onGround || this.trap !== null
   }
 
   get down(): boolean {
@@ -90,9 +128,24 @@ export class Figure extends Fighter implements Hex {
     this.setForceField(false)
   }
 
-  /** Ways of getting about a street. */
+  /** Inches off every move for what they're carrying. */
+  get slowed(): number {
+    const share = this.load / (LIFT * 2 ** (this.STR.value / 5))
+    return SLOWED.find(([least]) => share >= least)?.[1] ?? 0
+  }
+
+  /** Ways of getting about a street, as fast as their load allows. */
   get ways(): MovementPower[] {
-    return this.parsedPowers.filter((p): p is MovementPower => p instanceof MovementPower && !/swim|tunnel/i.test(p.name!) && p.charges !== 0)
+    const { slowed } = this
+    const ways = this.parsedPowers.filter((p): p is MovementPower => p instanceof MovementPower && !/swim|tunnel/i.test(p.name!) && p.charges !== 0)
+    if (slowed === 0) return ways
+    return ways.map((p) => {
+      const distance = Math.min(p.distance, Math.max(1, p.distance - slowed))
+      const slower = Object.assign(Object.create(Object.getPrototypeOf(p)) as MovementPower, p, { distance })
+      // Each inch is as tiring as ever.
+      slower.enduranceCost = (p.enduranceCost * distance) / p.distance
+      return slower
+    })
   }
 
   /** DCV against an attack, halved (once) if they're lying down, taking a Recovery, at non-combat speed, or surprised. */

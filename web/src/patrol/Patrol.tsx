@@ -7,10 +7,11 @@ import type { Hero } from '../engine/hero'
 import { SamBellParser } from '../engine/parser/samBell'
 import { Figure } from './figure'
 import { apart } from './hex'
-import type { Arrival, CrimeKind } from './crimes'
-import { type AttackOption, type Encounter, nameOf, sentence, wayName } from './encounter'
-import { type Call, LENGTH, type Night, arrivalOdds } from './night'
+import type { Arrival } from './crimes'
+import { type AttackOption, type Encounter, type Task, nameOf, sentence, wayName } from './encounter'
+import { type Call, LENGTH, type Night, type TroubleKind, arrivalOdds } from './night'
 import type { Force } from './odds'
+import { Rescue } from './rescues'
 import { Session } from './session'
 import StreetMap from './StreetMap'
 
@@ -28,11 +29,14 @@ function onKey(session: Session, e: KeyboardEvent): void {
   const on = e.target as HTMLElement
   if (on.closest('input, select, textarea') || (on.closest('button, summary') && (e.key === ' ' || e.key === 'Enter'))) return
   const digit = /^Digit([1-9])$/.exec(e.code)?.[1]
-  if (digit) {
+  if (digit && !m.thugs.length) {
+    const t = m.tasks()[Number(digit) - 1]
+    if (t) session.perform(t)
+  } else if (digit) {
     const o = session.target && m.attacksOn(session.target)[Number(digit) - 1]
     if (o) session.attack(o, e.shiftKey ? o.full : o.careful)
   } else if (e.key === 't') session.nextTarget()
-  else if (e.key === 'd') session.dodge()
+  else if (e.key === 'd' && m.thugs.length) session.dodge()
   else if (e.key === 'r') session.rest()
   else if (e.key === ' ') session.wait()
   else return
@@ -69,7 +73,7 @@ export default function Patrol() {
       <header className="masthead">
         <div>
           <h1>On Patrol</h1>
-          <p className="tagline">{m ? sentence(m.premise) : night ? `${night.hero.name}’s night, ${night.done.length} of ${LENGTH} done` : 'Champions heroes against street crime, under HERO System rules.'}</p>
+          <p className="tagline">{m ? sentence(m.premise) : night ? `${night.hero.name}’s night, ${night.done.length} of ${LENGTH} done` : 'Champions heroes against street crime and worse, under HERO System rules.'}</p>
         </div>
         <div className="toolbar">
           {m && <button aria-pressed={session.sound} onClick={() => session.toggleSound()}>{session.sound ? '🔊 Sound' : '🔇 Muted'}</button>}
@@ -106,9 +110,9 @@ function Title({ session, roster, onPick }: { session: Session; roster: Hero[]; 
   return (
     <>
       <p className="premise">
-        Four crimes and then a supervillain, in one night. Muggers and burglars are no match for you, and that’s the trouble: a
+        Four calls for help and then a supervillain, in one night. Muggers and burglars are no match for you, and that’s the trouble: a
         blow that would stagger the villain would kill them. Get there in time, catch them all, and see that nobody is badly
-        hurt, you included. Who’s on patrol tonight?
+        hurt, you included. And crooks aren’t the only trouble: cars crash, houses burn, and people fall. Who’s on patrol tonight?
       </p>
       {saved && (
         <p className="premise">
@@ -137,8 +141,9 @@ function Title({ session, roster, onPick }: { session: Session; roster: Hero[]; 
   )
 }
 
-const CRIME: Record<CrimeKind | 'villain', string> = {
-  mugging: 'Mugging', assault: 'Assault', burglary: 'Burglary', deal: 'Drug deal', villain: 'Supervillain',
+const TROUBLE: Record<TroubleKind | 'villain', string> = {
+  mugging: 'Mugging', assault: 'Assault', burglary: 'Burglary', deal: 'Drug deal',
+  wreck: 'Car on fire', fire: 'House fire', fall: 'Someone falling', villain: 'Supervillain',
 }
 
 /** What the police radio has to say. */
@@ -148,6 +153,9 @@ function report({ kind, gang }: Call): string {
     case 'assault': return `Somebody is in for a beating from ${gang === 1 ? 'one attacker' : `${gang} attackers`}.`
     case 'burglary': return `${gang === 1 ? 'A burglar' : `${gang} burglars`} behind a shop. Nobody else is in danger.`
     case 'deal': return `Drugs for cash. Expect ${gang <= 2 ? 'a pistol' : `${gang - 1} pistols`}.`
+    case 'wreck': return gang === 1 ? 'A crash, with someone stuck in the car.' : `A crash: someone is stuck in the car, and ${gang - 1} more hurt.`
+    case 'fire': return `${gang === 1 ? 'Someone is' : `${gang} people are`} trapped inside.`
+    case 'fall': return `${gang === 1 ? 'Someone is' : `${gang} people are`} hanging from a building.`
   }
 }
 
@@ -169,14 +177,14 @@ function City({ session, night }: { session: Session; night: Night }) {
           </>
         ) : (
           <>
-            <p className="muted">There’s only time for one. The police will see to the other.</p>
+            <p className="muted">There’s only time for one. The police and the firefighters will see to the other.</p>
             <ul className="calls">
               {night.calls.map((c) => {
                 const odds = arrivalOdds(hero, c.blocks)
                 return (
                   <li key={c.kind}>
                     <button onClick={() => session.answer(c)}>
-                      <strong>{CRIME[c.kind]}, {c.blocks} block{c.blocks > 1 ? 's' : ''} away</strong>
+                      <strong>{TROUBLE[c.kind]}, {c.blocks} block{c.blocks > 1 ? 's' : ''} away</strong>
                       <span>{report(c)}</span>
                       <span className="muted">You’d be {ARRIVALS.map(([a, word]) => `${word} ${percent(odds[a])}`).join(', ')}.</span>
                     </button>
@@ -203,7 +211,7 @@ function Tally({ night }: { night: Night }) {
   return (
     <>
       <ol className="tally">
-        {night.done.map((d, i) => <li key={i}><b>{CRIME[d.kind]}</b> <span className="muted">{d.title}</span> <span>{d.points}/{d.best}</span></li>)}
+        {night.done.map((d, i) => <li key={i}><b>{TROUBLE[d.kind]}</b> <span className="muted">{d.title}</span> <span>{d.points}/{d.best}</span></li>)}
       </ol>
       <p>{night.points} of a possible {night.best}{night.end ? '' : ' so far'}.</p>
     </>
@@ -255,6 +263,14 @@ function Scene({ session, m }: { session: Session; m: Encounter }) {
             Late, they’re already leaving.
           </p>
           <p>
+            <b>Rescues</b> are against time, which runs by the segment. Get beside people to free them or pick them up, and carry
+            them out of danger: it takes STR 15 to carry two, and the weight slows down all but the strong. In a
+            burning house, smoke knocks people out, and then kills them. You have to find them first: look into the dark rooms, or
+            listen for those who are awake, which tells you the room. N-Ray Vision and Spatial Awareness reach through walls. Click a wall beside you to
+            break through it, if you’re strong enough. Someone falling can be caught in the air, or from
+            right underneath: each 5 STR takes a die off the fall, and you both take the rest.
+          </p>
+          <p>
             STUN and END come back between encounters. BODY and spent charges don’t, all night.
           </p>
           <p>
@@ -283,6 +299,7 @@ function Clock({ m, ended }: { m: Encounter; ended: boolean }) {
         {ended ? m.result!.title : m.yours ? `Your phase${m.halves === 1 ? ': half of it left' : ''}` : 'Meanwhile…'}
       </strong>
       <span className="muted">Turn {m.turn}, segment {m.segment}</span>
+      {!ended && m.urgency && <span className={m.urgency.endsWith('!') ? 'danger' : ''}>{m.urgency}</span>}
       <ol aria-hidden="true" title="The twelve segments of a turn. The hero acts in the blue ones.">
         {Array.from({ length: 12 }, (_, i) => (
           <li key={i} className={`${m.hero.actsOnPhase(i + 1) ? 'phase' : ''} ${m.segment === i + 1 ? 'now' : ''}`}>{i + 1}</li>
@@ -300,6 +317,7 @@ function Actions({ session, m }: { session: Session; m: Encounter }) {
   const options = target ? m.attacksOn(target) : []
   const behind = target && options.length > 0 ? m.behind(target) : null
   const { yours, hero } = m
+  const tasks = m.tasks()
   const dodge = m.dodgeAction
 
   const blow = (o: AttackOption, force: AttackOption['full'], label: string) => (
@@ -314,15 +332,21 @@ function Actions({ session, m }: { session: Session; m: Encounter }) {
 
   return (
     <section className="card choices" aria-label="Actions">
-      <div className="foes" role="group" aria-label="Foe to aim at">
+      {m instanceof Rescue && <People m={m} />}
+      {m.thugs.length > 0 && <div className="foes" role="group" aria-label="Foe to aim at">
         {session.foes.map((t) => (
           <button key={t.id} aria-pressed={t === target} onClick={() => session.aim(t.id)}>
             <b>{sentence(t.name)}</b> <span className="muted">{t.weapon ? `${t.weapon.name}, ` : ''}{apart(t, hero)}" away{t.carries ? `, has ${t.carries}` : ''}{t.stunned ? ', stunned' : ''}</span>
           </button>
         ))}
-      </div>
+      </div>}
       {!yours ? <p className="muted">Waiting for the others…</p> : (
         <>
+          {tasks.length > 0 && (
+            <div className="others">
+              {tasks.map((t, i) => <TaskButton key={i} task={t} onClick={() => session.perform(t)} />)}
+            </div>
+          )}
           {options.length > 0 ? (
             <ul className="attacks">
               {options.slice(0, all ? undefined : FEW).map((o, i) => (
@@ -341,13 +365,31 @@ function Actions({ session, m }: { session: Session; m: Encounter }) {
           {options.length > FEW && <button className="more" onClick={() => setAll(!all)}>{all ? 'Fewer attacks' : `${options.length - FEW} more attacks`}</button>}
           {behind && <p className="behind">Behind {target!.name}: {behind.what}, {behind.away}" away.</p>}
           <div className="others">
-            <button onClick={() => session.dodge()}>{dodge.name} <small className="muted">+{dodge.DCV} DCV</small></button>
+            {m.thugs.length > 0 && <button onClick={() => session.dodge()}>{dodge.name} <small className="muted">+{dodge.DCV} DCV</small></button>}
             <button disabled={!m.canRecover} onClick={() => session.rest()} title="Takes the whole phase, at half DCV">Recover <small className="muted">{hero.REC.value} STUN and END</small></button>
             <button onClick={() => session.wait()}>End phase</button>
           </div>
         </>
       )}
     </section>
+  )
+}
+
+/** Those who need rescuing, and how they are. */
+function People({ m }: { m: Rescue }) {
+  return (
+    <ul className="people">
+      {m.victims.map((v) => <li key={v.id}><b>{sentence(v.name)}</b> <span className="muted">{m.stateOf(v)}</span></li>)}
+    </ul>
+  )
+}
+
+function TaskButton({ task, onClick }: { task: Task; onClick: () => void }) {
+  return (
+    <button className="blow" onClick={onClick}>
+      <b>{task.name}</b>
+      <small>{[task.note, task.chance !== undefined && `${percent(Math.min(0.99, task.chance))} likely`, task.halves === 1 ? 'half a phase' : 'the whole phase'].filter(Boolean).join(', ')}</small>
+    </button>
   )
 }
 

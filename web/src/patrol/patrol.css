@@ -37,6 +37,7 @@
 .choices { display: grid; gap: 0.6rem; min-height: 12rem; align-content: start; }
 .foes, .others { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .foes [aria-pressed='true'] { border-color: var(--thug); box-shadow: inset 0 0 0 1px var(--thug); }
+.people { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.2rem 1.2rem; }
 .attacks { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
 .attacks li { display: grid; grid-template-columns: minmax(8rem, 1fr) minmax(0, 13rem) minmax(0, 13rem); gap: 0.5rem; align-items: center; }
 .attack-name small { display: block; }

@@ -33,8 +33,21 @@ const TRAIL = 3
 
 const NAMES = ['the student', 'the nurse', 'the bus driver', 'the accountant', 'the baker', 'the tourist', 'the librarian', 'the musician']
 const pick = <T>(from: readonly T[]): T => from[Math.floor(random() * from.length)]
+export const shuffled = <T>(from: readonly T[]): T[] => {
+  const all = [...from]
+  for (let i = all.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1))
+    ;[all[i], all[j]] = [all[j], all[i]]
+  }
+  return all
+}
 
 export const someone = (): Figure => makeVictim(1, pick(NAMES))
+/** So many different people. */
+export const people = (n: number): Figure[] => {
+  const names = shuffled(NAMES)
+  return Array.from({ length: n }, (_, i) => makeVictim(i + 1, names[i]))
+}
 export const randomGang = (): number => 1 + Math.floor(random() * 3)
 
 /** So many of them, armed from a list. The first is the boss. */
@@ -51,8 +64,8 @@ abstract class Crime extends Encounter {
   protected abstract readonly goods: number
   protected readonly victimBest: number = 3
 
-  constructor(hero: Hero, street: Street, victim: Figure | null, thugs: Figure[], arrival: Arrival) {
-    super(hero, street, victim, thugs)
+  constructor(hero: Hero, street: Street, victims: Figure[], thugs: Figure[], arrival: Arrival) {
+    super(hero, street, victims, thugs)
     this.arrival = arrival
     // In time to cut them off, from the nearer end of the street.
     if (arrival === 'late') {
@@ -206,7 +219,7 @@ export class Mugging extends Crime {
   private robbed = 0
 
   constructor(hero: Hero, street = makeStreet(), gang = randomGang(), arrival: Arrival = 'on time') {
-    super(hero, street, someone(), makeGang('mugger', gang, ['pistol', 'knife']), arrival)
+    super(hero, street, [someone()], makeGang('mugger', gang, ['pistol', 'knife']), arrival)
     if (arrival === 'early') this.placeWalkers()
     else {
       Object.assign(this.victim!, street.scene)
@@ -323,7 +336,7 @@ export class Assault extends Crime {
   private extra = 0
 
   constructor(hero: Hero, street = makeStreet(), gang = randomGang(), arrival: Arrival = 'on time') {
-    super(hero, street, someone(), makeGang('attacker', gang, ['bat', 'chain']), arrival)
+    super(hero, street, [someone()], makeGang('attacker', gang, ['bat', 'chain']), arrival)
     const victim = this.victim!
     Object.assign(victim, street.scene)
     this.gather(this.thugs)
@@ -380,7 +393,7 @@ export class Burglary extends Crime {
   private done: number
 
   constructor(hero: Hero, street = makeStreet(), gang = randomGang(), arrival: Arrival = 'on time') {
-    super(hero, street, null, makeGang('burglar', gang, ['pistol', 'knife']), arrival)
+    super(hero, street, [], makeGang('burglar', gang, ['pistol', 'knife']), arrival)
     this.gather(this.thugs)
     this.lookout = gang > 1 ? this.thugs[gang - 1] : null
     this.goods = gang - Number(gang > 1)
@@ -439,7 +452,7 @@ export class Deal extends Crime {
   constructor(hero: Hero, street = makeStreet(), gang = randomGang(), arrival: Arrival = 'on time') {
     const dealers = makeGang('dealer', Math.max(1, gang - 1), ['pistol'])
     const buyer = makeThug(dealers.length + 2, 'the buyer', false, 'knife')
-    super(hero, street, null, [...dealers, buyer], arrival)
+    super(hero, street, [], [...dealers, buyer], arrival)
     this.buyer = buyer
     this.gather(this.thugs)
     dealers[0].carries = 'the drugs'

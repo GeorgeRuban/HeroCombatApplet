@@ -2,7 +2,7 @@
 import type { Hero } from '../engine/hero'
 import type { Figure } from './figure'
 import { type Hex, apart } from './hex'
-import type { AttackOption, Encounter, Happening, Step } from './encounter'
+import type { AttackOption, Encounter, Happening, Step, Task } from './encounter'
 import { type Call, type Done, Night, seekVillain } from './night'
 import type { Force } from './odds'
 import { Street } from './street'
@@ -14,7 +14,8 @@ export function stepTime(s: Step): number {
     case 'push': return 260
     case 'shot': return 260
     case 'swing': return 220
-    case 'pop': return 0
+    case 'blast': return 700
+    case 'pop': case 'found': return 0
   }
 }
 
@@ -170,7 +171,12 @@ export class Session {
     const m = this.encounter!
     const who = m.at(h)
     if (who?.side === 'thug' && who.up) this.aim(who.id)
+    else if (m.spots().has(Street.index(h))) this.perform(m.spots().get(Street.index(h))!)
     else if (m.moves().has(Street.index(h))) this.act(() => m.move(h))
+  }
+
+  perform(task: Task): void {
+    if (this.encounter!.yours) this.act((m) => m.perform(task))
   }
 
   dodge(): void {

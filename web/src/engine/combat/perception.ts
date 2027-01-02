@@ -25,14 +25,26 @@ export interface Senses {
   /** Skill rolls, 0 without the skill. */
   stealth: number
   dangerSense: number
+  /** A sense that walls don't stop, or ''. */
+  throughWalls: string
 }
+
+/** Senses that reach through walls by the rules for Enhanced Senses, or find living things without
+ * seeing them. Radar and Active Sonar don't: they bounce off whatever is in the way. */
+const THROUGH_WALLS: readonly [string, RegExp][] = [
+  ['N-Ray Vision', /\bn-?ray\b|\bx-?ray vision/i],
+  ['Spatial Awareness', /spatial awareness/i],
+  ['Detect Life', /^(detect|sense)\b(?=.*(@|at|:) *range|.*ranged).*\b(life|living|sentient|heartbeat)/i],
+]
+/** Something else about those senses, or one that's no use for it. */
+const NOT_THROUGH = /^(targeting|discrim|enhanced|telescopic|360.degree sensing|invisib)|d6|anything solid|\bonly through/i
 
 /** A Perception roll without bonuses: 9 + INT/5. */
 export const perceptionOf = (hero: Hero) => 9 + jround(f32(hero.INT.value / 5))
 
 /** What one power, as written, adds. */
 export function sensesIn(text: string, hero: Hero): Senses {
-  const s: Senses = { sight: 0, hearing: 0, farSight: 0, farHearing: 0, stealthLevels: 0, stealth: 0, dangerSense: 0 }
+  const s: Senses = { sight: 0, hearing: 0, farSight: 0, farHearing: 0, stealthLevels: 0, stealth: 0, dangerSense: 0, throughWalls: '' }
 
   // "+3 to Perception rolls", "+4 w/Hearing Per Rolls". Not a Detect's own
   // bonus, one for smell, or one for special conditions such as "Only Underwater".
@@ -66,6 +78,8 @@ export function sensesIn(text: string, hero: Hero): Senses {
     const roll = /(\d+)-/.exec(text)
     s.dangerSense = roll ? Number(roll[1]) : perceptionOf(hero)
   }
+
+  if (!NOT_THROUGH.test(text)) s.throughWalls = THROUGH_WALLS.find(([, written]) => written.test(text))?.[0] ?? ''
   return s
 }
 
@@ -77,6 +91,7 @@ export function sensesOf(hero: Fighter): Senses {
     total.hearing += s.hearing
     total.stealthLevels += s.stealthLevels
     for (const k of ['farSight', 'farHearing', 'stealth', 'dangerSense'] as const) total[k] = Math.max(total[k], s[k])
+    total.throughWalls ||= s.throughWalls
   }
   if (total.stealth > 0) total.stealth += total.stealthLevels
   return total
@@ -84,7 +99,7 @@ export function sensesOf(hero: Fighter): Senses {
 
 /** How the character sheet shows what a power adds; '' if nothing. */
 export function describeSenses(text: string, hero: Hero): string {
-  const { sight, hearing, farSight, farHearing, stealthLevels, stealth, dangerSense } = sensesIn(text, hero)
+  const { sight, hearing, farSight, farHearing, stealthLevels, stealth, dangerSense, throughWalls } = sensesIn(text, hero)
   return [
     sight > 0 && `+${sight} ${hearing === sight ? '' : 'Sight '}Perception`,
     hearing > 0 && hearing !== sight && `+${hearing} Hearing Perception`,
@@ -93,6 +108,7 @@ export function describeSenses(text: string, hero: Hero): string {
     stealthLevels > 0 && `+${stealthLevels} Stealth`,
     stealth > 0 && `Stealth ${stealth}-`,
     dangerSense > 0 && `Danger Sense ${dangerSense}-`,
+    throughWalls && `${throughWalls}, through walls`,
   ].filter(Boolean).join('; ')
 }
 

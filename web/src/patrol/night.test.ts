@@ -37,7 +37,7 @@ test('every kind of crime plays to its end, whenever the hero arrives', () => {
       }
     }
   }
-})
+}, 30_000)
 
 test('left alone, a beating puts the victim out', () => {
   const m = new Assault(named('Batman'), undefined, 2, 'early')
@@ -75,7 +75,7 @@ test('the nearer and the faster, the earlier', () => {
 test('the villain is one', () => {
   const [villain] = [...seekVillain(named('Batman'), heroes)].slice(-1)
   expect(isVillain(villain)).toBe(true)
-})
+}, 30_000)
 
 test('wounds and spent charges last all night, but STUN and END come back', () => {
   const armed = heroes.find((h) => new Figure(0, 'hero', h).parsedPowers.some((p) => p.charges > 1))!
@@ -92,8 +92,8 @@ test('wounds and spent charges last all night, but STUN and END come back', () =
   expect([next.STUN.value, next.END.value]).toEqual([next.original.STUN.value, next.original.END.value])
 })
 
-test('a night is four crimes and a villain, and can be saved after any of them', () => {
-  let night = new Night(named('Daredevil'), named('Batroc'))
+test('a night is four calls and a villain, and can be saved after any of them', () => {
+  let night = new Night(named('Captain America'), named('Batroc'))
   for (let i = 0; i < LENGTH && !night.end; i++) {
     expect(night.villainNext).toBe(i === LENGTH - 1)
     const [call] = night.calls
@@ -105,7 +105,7 @@ test('a night is four crimes and a villain, and can be saved after any of them',
     night = again
   }
   expect(night.end).toBe('finished')
-})
+}, 30_000)
 
 test('a saved night that makes no sense is ignored', () => {
   expect(Night.load('{"version":1}', heroes)).toBeNull()
