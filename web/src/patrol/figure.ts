@@ -1,6 +1,6 @@
-/** Everyone on the map: the hero, muggers, and the person they're robbing. */
+/** Everyone on the map: the hero, those making trouble, and whoever they're making it for. */
 import type { Attack, Damage } from '../engine/combat/actions'
-import { RESISTANT_PHYSICAL_DEFENSE } from '../engine/combat/defense'
+import { PHYSICAL_DEFENSE, RESISTANT_PHYSICAL_DEFENSE } from '../engine/combat/defense'
 import { Fighter } from '../engine/combat/fighter'
 import { isDown } from '../engine/combat/narration'
 import { AttackPower, MovementPower } from '../engine/combat/powers'
@@ -26,14 +26,16 @@ export class Figure extends Fighter implements Hex {
   surrendered = false
   /** Left the map. */
   gone = false
-  /** Has the victim's money. */
-  hasPurse = false
+  /** What they're making off with. */
+  carries: string | null = null
+  /** The way out they're making for. */
+  heading: Hex | null = null
   /** Given up fighting, and looking for a way out. */
   fleeing = false
   /** Attacks of theirs that the hero shrugged off. */
   shruggedOff = 0
-  /** Taking a Recovery until their next phase, at half DCV: their STUN and BODY when they began. */
-  recovering: { STUN: number; BODY: number } | null = null
+  /** Taking a Recovery until their next phase, at half DCV: their STUN and BODY when they began, and whether it's still to come. */
+  recovering: { STUN: number; BODY: number; due: boolean } | null = null
   /** Moved at non-combat speed: half DCV until their next phase. */
   hurrying = false
   /** Moves them when they're knocked back, and returns the dice of damage that does. */
@@ -83,6 +85,11 @@ export class Figure extends Fighter implements Hex {
     return this.gotUp ? 1 : 2
   }
 
+  /** Someone recovering can't keep up a Force Field. It comes back in their next phase. */
+  letFieldDrop(): void {
+    this.setForceField(false)
+  }
+
   /** Ways of getting about a street. */
   get ways(): MovementPower[] {
     return this.parsedPowers.filter((p): p is MovementPower => p instanceof MovementPower && !/swim|tunnel/i.test(p.name!) && p.charges !== 0)
@@ -105,12 +112,19 @@ function person(name: string, values: Partial<Record<CharacteristicName, number>
 const TOUGH = { DEX: 11, CON: 13, PD: 4, ED: 3, SPD: 2, REC: 5, END: 26, STUN: 22 }
 const TOUGHER = { ...TOUGH, STR: 13, PD: 5, SPD: 3, STUN: 24 }
 
-export function makeThug(id: number, name: string, boss: boolean, armed: 'knife' | 'pistol'): Figure {
+const LETHAL = { damageClass: 3, isKilling: true, defense: RESISTANT_PHYSICAL_DEFENSE, OCV: 1 }
+const BLUNT = { defense: PHYSICAL_DEFENSE, enduranceCost: 1 }
+const WEAPONS = {
+  knife: { ...LETHAL, enduranceCost: 1 },
+  pistol: { ...LETHAL, range: 75, enduranceCost: 0, charges: 6, fullCharges: 6 },
+  bat: { ...BLUNT, damageClass: 4 },
+  chain: { ...BLUNT, damageClass: 3, OCV: 1 },
+}
+export type Weapon = keyof typeof WEAPONS
+
+export function makeThug(id: number, name: string, boss: boolean, armed: Weapon): Figure {
   const thug = new Figure(id, 'thug', person(name, boss ? TOUGHER : TOUGH))
-  const weapon = Object.assign(new AttackPower(armed), {
-    damageClass: 3, isKilling: true, defense: RESISTANT_PHYSICAL_DEFENSE, OCV: 1,
-    ...(armed === 'pistol' ? { range: 75, enduranceCost: 0, charges: 6, fullCharges: 6 } : { enduranceCost: 1 }),
-  })
+  const weapon = Object.assign(new AttackPower(armed), WEAPONS[armed])
   thug.parsedPowers.push(weapon)
   thug.weapon = { name: armed, attack: weapon.getAction() as Attack }
   return thug

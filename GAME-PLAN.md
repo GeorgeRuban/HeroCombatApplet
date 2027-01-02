@@ -168,6 +168,25 @@ shared half of the old `CombatHero`, and the game is in `web/src/patrol/`, at
 - Not modelled: smashing through walls and cars, cover, holding a phase, and height
   (flyers and leapers pass over buildings, but always land in the street).
 
+**Stage 2 is built** (2027-01-01): `night.ts` runs the night, `encounter.ts` has the rules
+every encounter shares, `crimes.ts` the minor crimes and `showdown.ts` the villain.
+
+- **Four minor crimes:** a mugging, a beating, a burglary and a drug deal. Each has its
+  own early, on time and late.
+- **Two reports at a time, and time for one.** The nearer it is and the faster the hero,
+  the likelier to be early. The other has no consequences. Gangs grow by one after the second.
+- **STUN and END come back between encounters; BODY and spent charges don't.** Being
+  knocked out costs points, not the night. Reaching 0 BODY ends it, and so does going home.
+- **The villain** comes from the roster's villain teams, and some others named in
+  `night.ts`. Up to 20 are tried, in up to 8 quick fights each on the map, for one the bot
+  beats about half the time. One not beaten in eight turns leaves.
+  Those nearest the hero in points are tried first, with some chance in it. Over eight
+  heroes the bot then wins 32-68% of the time; in random order, 51-91% over five of them.
+  More chance gives more variety, but less even fights.
+- **Saving** is in the browser, between encounters only. Leaving in the middle of one goes
+  back to before it.
+- Left out: the roll for whether anything happens, and matching the crimes to the hero.
+
 ## Powers the engine doesn't handle yet
 
 The duel ignores these, but on a map they matter. Heroes in the 321 roster whose

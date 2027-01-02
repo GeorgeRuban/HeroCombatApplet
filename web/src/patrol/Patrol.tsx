@@ -7,12 +7,14 @@ import type { Hero } from '../engine/hero'
 import { SamBellParser } from '../engine/parser/samBell'
 import { Figure } from './figure'
 import { apart } from './hex'
-import { type AttackOption, type Mugging, nameOf, sentence, wayName } from './mugging'
+import type { Arrival, CrimeKind } from './crimes'
+import { type AttackOption, type Encounter, nameOf, sentence, wayName } from './encounter'
+import { type Call, LENGTH, type Night, arrivalOdds } from './night'
 import type { Force } from './odds'
 import { Session } from './session'
 import StreetMap from './StreetMap'
 
-/** Heroes who suit a mugging: not so strong that a tap would kill, nor so weak that a pistol would. */
+/** Heroes who suit street crime: not so strong that a tap would kill, nor so weak that a pistol would. */
 const SUGGESTED = [
   'Batman', 'Daredevil', 'Captain America', 'Black Panther', 'Spiderman', 'Hawkeye',
   'Cyclops', 'Storm', 'Hawkwoman', 'Colossus', 'Thing', 'She-Hulk',
@@ -21,7 +23,7 @@ const SUGGESTED = [
 const FEW = 4
 
 function onKey(session: Session, e: KeyboardEvent): void {
-  const m = session.mugging
+  const m = session.encounter
   if (!m?.yours || e.ctrlKey || e.metaKey || e.altKey) return
   const on = e.target as HTMLElement
   if (on.closest('input, select, textarea') || (on.closest('button, summary') && (e.key === ' ' || e.key === 'Enter'))) return
@@ -42,7 +44,8 @@ export default function Patrol() {
   const version = useSyncExternalStore(session.subscribe, session.getVersion)
   const [roster, setRoster] = useState<Hero[]>([])
   const [error, setError] = useState<string | null>(null)
-  const m = session.mugging
+  const m = session.encounter
+  const { night } = session
 
   useEffect(() => {
     fetchText('characters2.txt').then((text) => setRoster(new SamBellParser().readAll(text).heroes), (e: Error) => setError(e.message))
@@ -66,15 +69,21 @@ export default function Patrol() {
       <header className="masthead">
         <div>
           <h1>On Patrol</h1>
-          <p className="tagline">{m ? sentence(m.premise) : 'Champions heroes against street crime, under HERO System rules.'}</p>
+          <p className="tagline">{m ? sentence(m.premise) : night ? `${night.hero.name}’s night, ${night.done.length} of ${LENGTH} done` : 'Champions heroes against street crime, under HERO System rules.'}</p>
         </div>
         <div className="toolbar">
           {m && <button aria-pressed={session.sound} onClick={() => session.toggleSound()}>{session.sound ? '🔊 Sound' : '🔇 Muted'}</button>}
-          {m ? <button onClick={() => session.leave()}>Choose another hero</button> : <a href="./">HERO Combat, the duel</a>}
+          {night ? <button title={m && !session.ended ? 'The night is kept as it was before this encounter' : 'The night is kept'} onClick={() => session.leave()}>Leave</button> : <a href="./">HERO Combat, the duel</a>}
         </div>
         {error && <p className="error">{error}</p>}
       </header>
-      <main>{m ? <Scene session={session} m={m} /> : <Title roster={roster} onPick={(h) => session.start(h)} />}</main>
+      <main>
+        {m ? <Scene session={session} m={m} />
+          : night?.end ? <Morning session={session} night={night} onAgain={() => void session.start(night.hero, roster)} />
+            : night ? <City session={session} night={night} />
+              : session.seeking ? <p className="muted" role="status">Somewhere in the city, someone is planning something…</p>
+              : <Title session={session} roster={roster} onPick={(h) => void session.start(h, roster)} />}
+      </main>
       <footer className="credits">
         <p>
           Character writeups by the late Sam Bell, used with his permission: “Permission granted to duplicate and transmit, as
@@ -86,19 +95,27 @@ export default function Patrol() {
   )
 }
 
-function Title({ roster, onPick }: { roster: Hero[]; onPick: (h: Hero) => void }) {
+function Title({ session, roster, onPick }: { session: Session; roster: Hero[]; onPick: (h: Hero) => void }) {
   const cards = useMemo(() => SUGGESTED.flatMap((name) => {
     const h = roster.find((r) => r.name === name)
     return h ? [new Figure(0, 'hero', h)] : []
   }), [roster])
+  const saved = useMemo(() => session.saved(roster), [session, roster])
   const groups = useMemo(() => [...new Set(roster.map((h) => h.group))], [roster])
   if (!roster.length) return <p className="muted">Loading heroes…</p>
   return (
     <>
       <p className="premise">
-        Someone is being mugged. The muggers are no match for you, and that’s the trouble: a blow that would stagger a supervillain
-        would kill them. Get there in time, catch them all, and see that nobody is badly hurt. Who’s on patrol tonight?
+        Four crimes and then a supervillain, in one night. Muggers and burglars are no match for you, and that’s the trouble: a
+        blow that would stagger the villain would kill them. Get there in time, catch them all, and see that nobody is badly
+        hurt, you included. Who’s on patrol tonight?
       </p>
+      {saved && (
+        <p className="premise">
+          <button className="primary" onClick={() => session.resume(saved)}>Go on with {saved.hero.name}’s night</button>{' '}
+          <span className="muted">{saved.done.length} of {LENGTH} done. Starting another night replaces it.</span>
+        </p>
+      )}
       <ul className="heroes">
         {cards.map((f) => {
           const way = f.ways.reduce((a: MovementPower, b) => (b.distance > a.distance ? b : a))
@@ -120,7 +137,102 @@ function Title({ roster, onPick }: { roster: Hero[]; onPick: (h: Hero) => void }
   )
 }
 
-function Scene({ session, m }: { session: Session; m: Mugging }) {
+const CRIME: Record<CrimeKind | 'villain', string> = {
+  mugging: 'Mugging', assault: 'Assault', burglary: 'Burglary', deal: 'Drug deal', villain: 'Supervillain',
+}
+
+/** What the police radio has to say. */
+function report({ kind, gang }: Call): string {
+  switch (kind) {
+    case 'mugging': return `Armed muggers, ${gang === 1 ? 'one' : gang} of them, and someone walking home.`
+    case 'assault': return `Somebody is in for a beating from ${gang === 1 ? 'one attacker' : `${gang} attackers`}.`
+    case 'burglary': return `${gang === 1 ? 'A burglar' : `${gang} burglars`} behind a shop. Nobody else is in danger.`
+    case 'deal': return `Drugs for cash. Expect ${gang <= 2 ? 'a pistol' : `${gang - 1} pistols`}.`
+  }
+}
+
+const ARRIVALS: [Arrival, string][] = [['early', 'early'], ['on time', 'in time'], ['late', 'late']]
+
+/** Between encounters: what's been done, what shape the hero is in, and what's reported. */
+function City({ session, night }: { session: Session; night: Night }) {
+  const hero = night.figure()
+  const { BODY } = hero
+  const spent = hero.parsedPowers.filter((p) => p.charges >= 0 && p.charges < p.fullCharges)
+  return (
+    <div className="city">
+      <section className="card">
+        <h2>{night.villainNext ? 'One last report' : 'On the police radio'}</h2>
+        {night.villainNext ? (
+          <>
+            <p>{night.villain.name} is tearing up the street, and someone is caught out there. No need to hold back as much this time.</p>
+            <div className="others"><button className="primary" onClick={() => session.answer(null)}>Face {night.villain.name}</button></div>
+          </>
+        ) : (
+          <>
+            <p className="muted">There’s only time for one. The police will see to the other.</p>
+            <ul className="calls">
+              {night.calls.map((c) => {
+                const odds = arrivalOdds(hero, c.blocks)
+                return (
+                  <li key={c.kind}>
+                    <button onClick={() => session.answer(c)}>
+                      <strong>{CRIME[c.kind]}, {c.blocks} block{c.blocks > 1 ? 's' : ''} away</strong>
+                      <span>{report(c)}</span>
+                      <span className="muted">You’d be {ARRIVALS.map(([a, word]) => `${word} ${percent(odds[a])}`).join(', ')}.</span>
+                    </button>
+                  </li>
+                )
+              })}
+            </ul>
+          </>
+        )}
+      </section>
+      <section className="card">
+        <h2>{hero.name}</h2>
+        <p>BODY {BODY.value}/{hero.original.BODY.value}{night.wounds > 0 && <span className="danger"> wounded</span>}, rested and ready.</p>
+        {spent.map((p, i) => <p key={i} className="muted">{p.name}: {p.charges} of {p.fullCharges} charges left.</p>)}
+        <Tally night={night} />
+        <div className="others"><button onClick={() => session.goHome()}>Call it a night</button></div>
+      </section>
+    </div>
+  )
+}
+
+function Tally({ night }: { night: Night }) {
+  if (!night.done.length) return null
+  return (
+    <>
+      <ol className="tally">
+        {night.done.map((d, i) => <li key={i}><b>{CRIME[d.kind]}</b> <span className="muted">{d.title}</span> <span>{d.points}/{d.best}</span></li>)}
+      </ol>
+      <p>{night.points} of a possible {night.best}{night.end ? '' : ' so far'}.</p>
+    </>
+  )
+}
+
+/** How the night went. */
+function Morning({ session, night, onAgain }: { session: Session; night: Night; onAgain: () => void }) {
+  const { end, hero, done } = night
+  const share = night.best > 0 ? night.points / night.best : 0
+  const verdict = !done.length ? 'A quiet night in.'
+    : end === 'wounded' ? `${hero.name} is in the hospital.`
+      : share >= 0.9 ? 'The city sleeps soundly.'
+        : share >= 0.6 ? 'A good night’s work.'
+          : share > 0.2 ? 'The city is still standing.' : 'The papers ask who needs heroes.'
+  return (
+    <section className="card ending morning">
+      <h2>{verdict}</h2>
+      {end === 'went home' && done.length > 0 && <p>{hero.name} went home after {done.length} of {LENGTH}.</p>}
+      <Tally night={night} />
+      <div className="others">
+        <button className="primary" onClick={onAgain}>Another night</button>
+        <button onClick={() => session.leave()}>Another hero</button>
+      </div>
+    </section>
+  )
+}
+
+function Scene({ session, m }: { session: Session; m: Encounter }) {
   return (
     <div className="scene">
       <div>
@@ -135,11 +247,15 @@ function Scene({ session, m }: { session: Session; m: Mugging }) {
           <summary>How to play</summary>
           <p>
             Click a bright hex to move and still act, or a dim one to use the whole phase. The blue ones are
-            twice as far, at non-combat speed: that leaves you at half DCV until your next phase. Click a mugger to aim at them.
+            twice as far, at non-combat speed: that leaves you at half DCV until your next phase. Click a foe to aim at them.
           </p>
           <p>
-            You may arrive a turn early, just in time, or a turn late. Early, they’ve done nothing yet. If they see you they’ll give
-            it up and leave, which saves the victim but catches nobody. Late, they’re already running.
+            You may arrive a turn early, just in time, or a turn late: the nearer it is and the faster you are, the better. Early,
+            they’ve usually done nothing yet, and if they see you they’ll give it up, which hurts nobody but catches nobody.
+            Late, they’re already leaving.
+          </p>
+          <p>
+            STUN and END come back between encounters. BODY and spent charges don’t, all night.
           </p>
           <p>
             <b>Careful</b> uses the most effective blow that’s safe for whoever it hits: fewer dice, or a pulled punch (half BODY,
@@ -150,7 +266,7 @@ function Scene({ session, m }: { session: Session; m: Mugging }) {
             <b>To knock out</b> is the chance that a blow, if it hits, leaves them unconscious or worse.
           </p>
           <p>
-            <kbd>1</kbd>–<kbd>9</kbd> attack carefully, with <kbd>Shift</kbd> all out; <kbd>t</kbd> next mugger; <kbd>d</kbd> dodge;{' '}
+            <kbd>1</kbd>–<kbd>9</kbd> attack carefully, with <kbd>Shift</kbd> all out; <kbd>t</kbd> next foe; <kbd>d</kbd> dodge;{' '}
             <kbd>r</kbd> recover; <kbd>Space</kbd> ends the phase.
           </p>
         </details>
@@ -160,7 +276,7 @@ function Scene({ session, m }: { session: Session; m: Mugging }) {
 }
 
 /** The Speed Chart: the turn's twelve segments, and the hero's phases among them. */
-function Clock({ m, ended }: { m: Mugging; ended: boolean }) {
+function Clock({ m, ended }: { m: Encounter; ended: boolean }) {
   return (
     <div className="clock">
       <strong aria-live="polite">
@@ -178,7 +294,7 @@ function Clock({ m, ended }: { m: Mugging; ended: boolean }) {
 
 const percent = (p: number) => `${Math.round(p * 100)}%`
 
-function Actions({ session, m }: { session: Session; m: Mugging }) {
+function Actions({ session, m }: { session: Session; m: Encounter }) {
   const [all, setAll] = useState(false)
   const { target } = session
   const options = target ? m.attacksOn(target) : []
@@ -198,10 +314,10 @@ function Actions({ session, m }: { session: Session; m: Mugging }) {
 
   return (
     <section className="card choices" aria-label="Actions">
-      <div className="foes" role="group" aria-label="Mugger to aim at">
+      <div className="foes" role="group" aria-label="Foe to aim at">
         {session.foes.map((t) => (
           <button key={t.id} aria-pressed={t === target} onClick={() => session.aim(t.id)}>
-            <b>{sentence(t.name)}</b> <span className="muted">{t.weapon!.name}, {apart(t, hero)}" away{t.hasPurse ? ', has the money' : ''}{t.stunned ? ', stunned' : ''}</span>
+            <b>{sentence(t.name)}</b> <span className="muted">{t.weapon ? `${t.weapon.name}, ` : ''}{apart(t, hero)}" away{t.carries ? `, has ${t.carries}` : ''}{t.stunned ? ', stunned' : ''}</span>
           </button>
         ))}
       </div>
@@ -235,7 +351,7 @@ function Actions({ session, m }: { session: Session; m: Mugging }) {
   )
 }
 
-function Ending({ session, m }: { session: Session; m: Mugging }) {
+function Ending({ session, m }: { session: Session; m: Encounter }) {
   const { title, points, best, lines } = m.result!
   return (
     <section className="card ending" aria-live="polite">
@@ -245,14 +361,13 @@ function Ending({ session, m }: { session: Session; m: Mugging }) {
       </ul>
       <p>{points} of a possible {best}.</p>
       <div className="others">
-        <button className="primary" onClick={() => session.start(m.hero.written)}>Another mugging</button>
-        <button onClick={() => session.leave()}>Another hero</button>
+        <button className="primary" onClick={() => session.moveOn()}>{session.night!.end ? 'The morning after' : 'Back on patrol'}</button>
       </div>
     </section>
   )
 }
 
-function Vitals({ m }: { m: Mugging }) {
+function Vitals({ m }: { m: Encounter }) {
   const { hero } = m
   return (
     <section className="card vitals" aria-label={hero.name}>
@@ -275,7 +390,7 @@ function Vitals({ m }: { m: Mugging }) {
   )
 }
 
-function Log({ m }: { m: Mugging }) {
+function Log({ m }: { m: Encounter }) {
   const list = useRef<HTMLOListElement>(null)
   const { length } = m.log
   useEffect(() => {

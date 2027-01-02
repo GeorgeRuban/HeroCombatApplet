@@ -1,18 +1,18 @@
-/** A mugging: someone in an alley, one to three people robbing them, and a
- * hero coming down the street. Everyone acts in the segments their Speed
- * gives them, as in the duel, but on a map (street.ts). */
+/** Trouble on the street, and a hero in the middle of it: whose phase it is,
+ * moving, and fighting. Everyone acts in the segments their Speed gives them,
+ * as in the duel, but on a map (street.ts). What the trouble is, and what
+ * those behind it do, is up to each kind: see crimes.ts and showdown.ts. */
 import { Action, Attack, Damage, TARGET_ECV } from '../engine/combat/actions'
 import { addUndominated, projectileOf } from '../engine/combat/combatHero'
 import { Narration } from '../engine/combat/narration'
 import { hitChance } from '../engine/combat/optimal'
-import { UNNOTICED, look } from '../engine/combat/perception'
 import type { MovementPower } from '../engine/combat/powers'
 import type { Hero } from '../engine/hero'
-import { attackRoll, random } from '../engine/rng'
-import { Figure, goesHigh, makeThug, makeVictim } from './figure'
+import { attackRoll } from '../engine/rng'
+import { Figure, goesHigh } from './figure'
 import { type Hex, apart, between, beyond, neighbors, same } from './hex'
 import { type Force, type Outlook, careful, outlook } from './odds'
-import { Street, WIDTH, makeStreet } from './street'
+import { Street } from './street'
 
 /** What to draw and play for something that happened. */
 export type Step =
@@ -68,49 +68,32 @@ const INTO = { building: 'a wall', car: 'a parked car' } as const
 
 /** How many times further someone can go at non-combat speed. */
 const NON_COMBAT = 2
-/** Phases it takes to rob someone. */
-const ROBBERY = 3
-/** Chance that a mugger beside the victim attacks them once the hero is noticed. */
-const PANIC = 0.5
+/** When they scatter: how near two ways out are to count as the same, and how much further they'll go for another. */
+const CLOSE = 5
+const DETOUR = 12
 /** The roll at which skill levels go to defense instead. */
 const SURE = 14
 /** How far a shot that misses is still dangerous, and the roll for it to hit someone. */
 const STRAY = 10
 const STRAY_ROLL = 8
 
-const NAMES = ['the student', 'the nurse', 'the bus driver', 'the accountant', 'the baker', 'the tourist', 'the librarian', 'the musician']
-
-/** When the hero gets there: a turn before the robbery, as it starts, or as the muggers make off. */
-export type Arrival = 'early' | 'on time' | 'late'
-
-/** Rolls for it: the middle of the table in Champions II (Revised), p. 64, where a turn
- * early or late comes up 5 times for every 6 on time. */
-export const rollArrival = (): Arrival => {
-  const roll = Math.floor(random() * 16)
-  return roll < 5 ? 'early' : roll < 10 ? 'late' : 'on time'
-}
-
-/** How far from home the victim is, if the hero is early: a turn's walk, at half speed. */
-const WALK = 8
-/** How far behind the muggers follow. */
-const TRAIL = 3
-
-export class Mugging {
+export abstract class Encounter {
   readonly street: Street
   readonly hero: Figure
-  readonly victim: Figure
+  /** Someone to be kept safe, if anyone is there. */
+  readonly victim: Figure | null
+  /** Those to be stopped. */
   readonly thugs: Figure[]
   readonly figures: Figure[]
   readonly log: Happening[] = []
   turn = 1
   /** 1-12; it starts, as every fight does, on 12. */
   segment = 12
-  readonly arrival: Arrival
-  /** The muggers saw the hero before they'd done anything, and gave it up. */
-  deterred = false
+  /** They make off in different directions. */
+  protected scatter = false
   /** They know someone's after them, so they run flat out. */
-  private panicked = false
-  /** The muggers know the hero is there. */
+  protected panicked = false
+  /** They know the hero is there. */
   alarm = false
   over = false
   result: Result | null = null
@@ -118,71 +101,32 @@ export class Mugging {
   halves = 0
   /** Whoever is still to act this segment. */
   private queue: Figure[] = []
-  private robbed = 0
   private steps: Step[] = []
   private narration = new Narration()
 
-  constructor(hero: Hero, street = makeStreet(), gang = 1 + Math.floor(random() * 3), arrival: Arrival = 'on time') {
+  constructor(hero: Hero, street: Street, victim: Figure | null, thugs: Figure[]) {
     this.street = street
-    this.arrival = arrival
-    this.hero = new Figure(0, 'hero', hero)
-    this.victim = makeVictim(1, NAMES[Math.floor(random() * NAMES.length)])
-    this.thugs = Array.from({ length: gang }, (_, i) =>
-      makeThug(i + 2, gang > 1 ? `Mugger ${i + 1}` : 'the mugger', i === 0, random() < 0.5 ? 'pistol' : 'knife'))
-    this.figures = [this.hero, this.victim, ...this.thugs]
+    this.hero = hero instanceof Figure ? hero : new Figure(0, 'hero', hero)
+    this.victim = victim
+    this.thugs = thugs
+    this.figures = [this.hero, ...(victim ? [victim] : []), ...thugs]
     Object.assign(this.hero, street.arrival)
-    // In time to cut them off, from the nearer end of the street.
-    if (arrival === 'late') this.hero.x = WIDTH - 1 - street.arrival.x
-    if (arrival === 'early') this.placeWalkers()
-    else this.placeRobbery()
     for (const f of this.figures) f.onKnockBack = (damage) => this.push(f, damage)
-    if (arrival === 'late') {
-      this.thugs[0].hasPurse = true
-      for (const t of this.thugs) t.fleeing = true
-    }
-    const away = `${apart(this.hero, this.victim)}" away`
-    this.note(null, arrival === 'early' ? `${this.premise}, ${away}. They haven’t noticed.`
-      : arrival === 'late' ? `“Stop, thief!” ${this.premise}, ${away}.` : `${this.premise}, ${away}.`)
+  }
+
+  /** Starts the clock, once everyone is in place. */
+  protected begin(text: string): void {
+    this.note(null, text)
     this.fillQueue()
   }
 
   /** What the hero comes upon. */
-  get premise(): string {
-    const { victim, thugs } = this
-    switch (this.arrival) {
-      case 'early': return `${victim.name} is walking home, followed by ${thugs.length > 1 ? `${thugs.length} armed muggers` : 'an armed mugger'}`
-      case 'on time': return `${victim.name} is being mugged`
-      case 'late': return `${victim.name} has just been robbed`
-    }
-  }
-
-  /** Puts the muggers around the victim, the boss closest. */
-  private placeRobbery(): void {
-    const { scene } = this.street
-    Object.assign(this.victim, scene)
-    const near = [...this.street.walk(scene, 3)].map(([i, { steps }]) => ({ h: Street.at(i), steps }))
-    this.thugs.forEach((t, i) => {
-      const spots = near.filter(({ h, steps }) => steps === (i === 0 ? 1 : 2) && !this.at(h))
-      Object.assign(t, spots[Math.floor(random() * spots.length)].h)
-    })
-  }
-
-  /** Puts the victim a turn's walk from home, and the muggers behind, coming from the hero's side
-   * of it: farther off, they'd be too near the edge of the map to catch. */
-  private placeWalkers(): void {
-    const { street, hero } = this
-    const toHome = street.walk(street.scene)
-    const nearest = (hexes: Iterable<number>, fits: (i: number) => boolean): Hex =>
-      [...hexes].filter((i) => !this.at(Street.at(i)) && fits(i)).map(Street.at)
-        .reduce((a, b) => (apart(b, hero) < apart(a, hero) ? b : a))
-    // Out of the way until they have been placed.
-    for (const f of [this.victim, ...this.thugs]) Object.assign(f, { x: hero.x, y: hero.y })
-    Object.assign(this.victim, nearest(toHome.keys(), (i) => toHome.get(i)!.steps === WALK))
-    const behind = street.walk(this.victim, TRAIL + 1)
-    for (const t of this.thugs) {
-      Object.assign(t, nearest(behind.keys(), (i) => behind.get(i)!.steps >= TRAIL && toHome.get(i)!.steps > WALK))
-    }
-  }
+  abstract get premise(): string
+  /** What to call them all. */
+  protected abstract readonly gang: string
+  protected abstract foeActs(f: Figure, halves: number): void
+  protected abstract victimActs(victim: Figure, halves: number): void
+  protected abstract judge(): Result
 
   /** Whether the hero can do something now. */
   get yours(): boolean {
@@ -200,12 +144,12 @@ export class Mugging {
 
   // ---- telling what happened ----
 
-  private note(side: Happening['side'], text: string): void {
+  protected note(side: Happening['side'], text: string): void {
     this.log.push({ id: this.log.length, turn: this.turn, segment: this.segment, side, text: sentence(text), steps: this.steps })
     this.steps = []
   }
 
-  private pop(f: Figure, text: string, hit = true): void {
+  protected pop(f: Figure, text: string, hit = true): void {
     this.steps.push({ kind: 'pop', id: f.id, text, hit })
   }
 
@@ -245,8 +189,8 @@ export class Mugging {
         if (!this.over) this.halves = halves
       } else {
         const before = this.log.length
-        if (next === this.victim) this.victimActs(halves)
-        else this.thugActs(next, halves)
+        if (next === this.victim) this.victimActs(next, halves)
+        else this.foeActs(next, halves)
         this.settle()
         if (this.log.length === before) continue
       }
@@ -256,12 +200,11 @@ export class Mugging {
 
   private endSegment(): void {
     // A Recovery comes at the end of the segment, if nothing has spoiled it.
-    const { hero } = this
-    if (hero.recovering && this.resting) {
-      this.resting = false
-      const { STUN, BODY } = hero.recovering
-      if (hero.STUN.value < STUN || hero.BODY.value < BODY) this.note('hero', `${hero.name}’s recovery is interrupted.`)
-      else this.recover(hero)
+    for (const f of this.figures) {
+      if (!f.recovering?.due || !f.up) continue
+      f.recovering.due = false
+      if (f.STUN.value < f.recovering.STUN || f.BODY.value < f.recovering.BODY) this.note(f.side, `${f.name}’s recovery is interrupted.`)
+      else this.recover(f, true)
     }
     if (this.segment < 12) this.segment++
     else {
@@ -272,13 +215,11 @@ export class Mugging {
     this.fillQueue()
   }
 
-  private resting = false
-
-  private recover(f: Figure): void {
+  private recover(f: Figure, told = f === this.hero): void {
     const [STUN, END] = [f.STUN.value, f.END.value]
     f.recover()
     const gained = [f.STUN.value > STUN && `${f.STUN.value - STUN} STUN`, f.END.value > END && `${f.END.value - END} END`].filter(Boolean)
-    if (f === this.hero && gained.length) this.note('hero', `${f.name} recovers ${gained.join(' and ')}.`)
+    if (told && gained.length) this.note(f.side, `${f.name} recovers ${gained.join(' and ')}.`)
   }
 
   /** Sees who is out of it, and whether it's all over. */
@@ -300,9 +241,13 @@ export class Mugging {
 
   /** Everywhere the hero could go now, by index. */
   moves(): Map<number, MoveOption> {
+    return this.yours ? this.movesOf(this.hero, this.halves) : new Map()
+  }
+
+  /** Everywhere someone could go, with this many halves of a phase. */
+  protected movesOf(f: Figure, halves: number): Map<number, MoveOption> {
     const out = new Map<number, MoveOption>()
-    const { hero, street } = this
-    if (!this.yours) return out
+    const { street } = this
     const offer = (i: number, by: MovementPower, inches: number, path: () => Hex[]) => {
       if (this.at(Street.at(i))) return
       const pace: Pace = inches <= halfOf(by) ? 'half' : inches <= by.distance ? 'full' : 'non-combat'
@@ -312,16 +257,16 @@ export class Mugging {
       if (known && (better! < 0 || (better === 0 && known.END <= END))) return
       out.set(i, { by, path: path(), END, pace })
     }
-    for (const by of hero.ways) {
-      const limit = this.halves > 1 ? by.distance * NON_COMBAT : halfOf(by)
+    for (const by of f.ways) {
+      const limit = halves > 1 ? by.distance * NON_COMBAT : halfOf(by)
       if (goesHigh(by)) {
         street.tiles.forEach((_, i) => {
           const h = Street.at(i)
-          const inches = apart(hero, h)
+          const inches = apart(f, h)
           if (inches > 0 && inches <= limit && street.open(h)) offer(i, by, inches, () => [h])
         })
       } else {
-        const reached = street.walk(hero, limit, this.blocked(hero))
+        const reached = street.walk(f, limit, this.blocked(f))
         for (const [i, { steps }] of reached) if (steps > 0) offer(i, by, steps, () => this.pathTo(reached, i))
       }
     }
@@ -329,17 +274,17 @@ export class Mugging {
   }
 
   /** Hexes someone can't walk through. */
-  private blocked(f: Figure): Set<number> {
+  protected blocked(f: Figure): Set<number> {
     return new Set(this.figures.filter((o) => o !== f && o.standing).map(Street.index))
   }
 
-  private pathTo(reached: ReturnType<Street['walk']>, i: number): Hex[] {
+  protected pathTo(reached: ReturnType<Street['walk']>, i: number): Hex[] {
     const path: Hex[] = []
     for (; reached.get(i)!.steps > 0; i = reached.get(i)!.before) path.unshift(Street.at(i))
     return path
   }
 
-  private travel(f: Figure, by: MovementPower, path: Hex[], inches: number): void {
+  protected travel(f: Figure, by: MovementPower, path: Hex[], inches: number): void {
     this.steps.push({ kind: 'move', id: f.id, path, by: wayName(by) })
     Object.assign(f, { x: path[path.length - 1].x, y: path[path.length - 1].y })
     f.movedBy(by.name!)
@@ -352,16 +297,21 @@ export class Mugging {
     const option = this.moves().get(Street.index(to))
     if (!option) throw new Error('Can’t move there')
     const { hero } = this
-    const inches = goesHigh(option.by) ? apart(hero, to) : option.path.length
-    this.travel(hero, option.by, option.path, inches)
-    this.note('hero', `${hero.name} moves ${inches}" (${wayName(option.by).toLowerCase()}${hero.hurrying ? ', at non-combat speed' : ''}).`)
+    this.go(hero, to, option)
     this.halves -= option.pace === 'half' ? 1 : 2
     if (this.halves === 0) this.finishPhase()
     else this.settle()
   }
 
+  /** Makes one of someone's possible moves. */
+  protected go(f: Figure, to: Hex, { by, path }: MoveOption): void {
+    const inches = goesHigh(by) ? apart(f, to) : path.length
+    this.travel(f, by, path, inches)
+    this.note(f.side, `${f.name} moves ${inches}" (${wayName(by).toLowerCase()}${f.hurrying ? ', at non-combat speed' : ''}).`)
+  }
+
   /** Walks someone along a path, as far as they can get in a phase or half of one. Returns whether they moved. */
-  private follow(f: Figure, path: Hex[], half: boolean, hurry = false): boolean {
+  protected follow(f: Figure, path: Hex[], half: boolean, hurry = false): boolean {
     const by = f.ways.filter((w) => !goesHigh(w)).reduce((a, b) => (b.distance > a.distance ? b : a))
     let steps = path.slice(0, half ? halfOf(by) : by.distance * (hurry ? NON_COMBAT : 1))
     while (steps.length && this.at(steps[steps.length - 1])) steps = steps.slice(0, -1)
@@ -373,7 +323,7 @@ export class Mugging {
   // ---- fighting ----
 
   /** The roll someone needs to hit, and the skill levels that takes. */
-  private aim(f: Figure, target: Figure, attack: Attack): { needs: number; OCV: number; DCV: number } {
+  protected aim(f: Figure, target: Figure, attack: Attack): { needs: number; OCV: number; DCV: number } {
     const levels = f.levelsFor(attack)
     if (attack.target === TARGET_ECV) {
       return { needs: 11 + f.ECV - target.ECV, OCV: 0, DCV: levels.DCVOnly + levels.free }
@@ -385,25 +335,29 @@ export class Mugging {
     return { needs: base + used, OCV: levels.OCVOnly + used, DCV: levels.DCVOnly + levels.free - used }
   }
 
-  /** What the hero could hit someone with from here, hardest first. */
+  /** What the hero could hit someone with from here, most effective first. */
   attacksOn(target: Figure): AttackOption[] {
     const { hero } = this
-    const distance = apart(hero, target) - 1
     if (!this.yours || !target.up || !this.sees(hero, target)) return []
-    const attacks: Action[] = []
-    for (const a of hero.ownActions()) {
-      if (!(a instanceof Attack) || a.chargesLeft() === 0 || a.range < distance || a.damageClass <= 0) continue
-      a.aim(distance, null)
-      addUndominated(attacks, a)
-    }
-    return (attacks as Attack[]).map((attack) => {
+    return this.attacksFrom(hero, apart(hero, target) - 1).map((attack) => {
       const { needs } = this.aim(hero, target, attack)
       const describe = (force: Force) => ({ ...force, ...outlook(attack, force, target, needs), END: costOf(attack, force) })
       return {
         attack, needs, chance: hitChance(needs),
         full: describe({ power: attack.damageClass, pull: false }), careful: describe(careful(attack, target, needs)),
       }
-    }).sort((a, b) => b.chance * b.careful.out - a.chance * a.careful.out || b.attack.damageClass - a.attack.damageClass)
+    }).sort((a, b) => b.chance * worth(b.careful) - a.chance * worth(a.careful) || b.attack.damageClass - a.attack.damageClass)
+  }
+
+  /** Someone's attacks that reach this far, less any that others beat, aimed. */
+  protected attacksFrom(f: Figure, distance: number): Attack[] {
+    const attacks: Action[] = []
+    for (const a of f.ownActions()) {
+      if (!(a instanceof Attack) || a.chargesLeft() === 0 || a.range < distance || a.damageClass <= 0) continue
+      a.aim(distance, null)
+      addUndominated(attacks, a)
+    }
+    return attacks as Attack[]
   }
 
   /** What's behind someone as the hero faces them, if a good blow could knock them into it. */
@@ -425,7 +379,7 @@ export class Mugging {
     this.finishPhase()
   }
 
-  private strike(f: Figure, target: Figure, attack: Attack, force: Force): void {
+  protected strike(f: Figure, target: Figure, attack: Attack, force: Force): void {
     const { needs, OCV, DCV } = this.aim(f, target, attack)
     const surprised = target.side === 'thug' && !this.alarm
     f.stance = { OCV: attack.OCV + OCV, DCV: attack.DCV + DCV }
@@ -573,11 +527,14 @@ export class Mugging {
 
   rest(): void {
     if (!this.canRecover) return
-    const { hero } = this
-    hero.recovering = { STUN: hero.STUN.value, BODY: hero.BODY.value }
-    this.resting = true
-    this.note('hero', `${hero.name} stops to recover, at half DCV.`)
+    this.stopToRecover(this.hero)
     this.finishPhase()
+  }
+
+  protected stopToRecover(f: Figure): void {
+    f.recovering = { STUN: f.STUN.value, BODY: f.BODY.value, due: true }
+    f.letFieldDrop()
+    this.note(f.side, `${f.name} stops to recover, at half DCV.`)
   }
 
   /** Ends the hero's phase, doing nothing more. */
@@ -592,138 +549,18 @@ export class Mugging {
 
   // ---- everyone else ----
 
-  private raiseAlarm(): void {
+  protected raiseAlarm(): void {
     this.panicked = true
     if (this.alarm) return
     this.alarm = true
     // Whoever was just knocked out hasn't been counted out yet.
     const awake = this.thugs.filter((t) => t.up && !t.down)
     for (const t of awake) this.pop(t, '!', false)
-    if (awake.length) this.note('thug', `${awake.length > 1 ? 'The muggers know' : `${awake[0].name} knows`} ${this.hero.name} is here.`)
-  }
-
-  private thugActs(t: Figure, halves: number): void {
-    const { hero, victim } = this
-    if (!this.alarm) {
-      const seen = this.sees(t, hero) ? look(t, hero).distance : UNNOTICED
-      if (seen < apart(t, hero) - 1) {
-        if (t.fleeing) this.flee(t, halves < 2)
-        else if (this.arrival === 'early' && this.robbed === 0) this.stalk(t, halves < 2)
-        else if (t === this.thugs[0]) this.rob(t)
-        return
-      }
-      if (this.arrival === 'early' && this.robbed === 0) this.deter(t)
-      else this.raiseAlarm()
-    }
-
-    // Anyone near the victim may lash out in panic, unless the hero is right there.
-    if (!t.fleeing && victim.up && t.weapon!.attack.chargesLeft() !== 0 && apart(t, victim) <= 2 && apart(t, hero) > 1 && random() < PANIC) {
-      const { attack } = t.weapon!
-      if (apart(t, victim) - 1 <= attack.range) {
-        attack.aim(apart(t, victim) - 1, null)
-        this.strike(t, victim, attack, { power: attack.damageClass, pull: false })
-        return
-      }
-    }
-    // The boss grabs the money and runs, if it's within reach.
-    if (t === this.thugs[0] && !this.thugs.some((o) => o.hasPurse) && victim.up && apart(t, victim) === 1 && apart(t, hero) > 1) {
-      this.snatch(t, 'snatches')
-      t.fleeing = true
-      this.flee(t, true)
-      return
-    }
-    // Their nerve goes as friends fall and nothing they do hurts.
-    const shaken = this.thugs.filter((o) => o.out || o.surrendered).length + t.shruggedOff
-    if (!t.fleeing && shaken > 0 && attackRoll() > 13 - 2 * shaken) t.fleeing = true
-    if (t.fleeing) {
-      if (apart(t, hero) <= 3 && this.sees(t, hero) && random() < 0.5) {
-        t.surrendered = true
-        this.pop(t, 'Gives up', false)
-        this.note('thug', `${t.name} drops the ${t.weapon!.name} and gives up.`)
-      } else this.flee(t, halves < 2)
-      return
-    }
-
-    const { attack } = t.weapon!
-    const inReach = () => this.sees(t, hero) && attack.range >= apart(t, hero) - 1
-    if (attack.chargesLeft() === 0) {
-      t.fleeing = true
-      this.flee(t, halves < 2)
-      return
-    }
-    if (!inReach()) {
-      const path = this.pathBeside(t, hero)
-      if (!path) return
-      // Half a move, if that's enough to attack; otherwise everything they have.
-      const enough = halves > 1 && (attack.range > 0 || path.length <= 3)
-      this.follow(t, path, enough || halves < 2)
-      if (!enough || !inReach()) {
-        this.note('thug', `${t.name} ${attack.range > 0 ? 'looks for a clear shot' : `goes for ${hero.name}`}.`)
-        return
-      }
-    }
-    attack.aim(apart(t, hero) - 1, null)
-    this.strike(t, hero, attack, { power: attack.damageClass, pull: false })
-  }
-
-  /** Follows the victim, and closes in once they're home. */
-  private stalk(t: Figure, half: boolean): void {
-    const { victim } = this
-    const home = same(victim, this.street.scene)
-    const path = apart(t, victim) > 1 ? this.pathBeside(t, victim) : null
-    const steps = path?.slice(0, home ? undefined : Math.max(0, path.length + 1 - TRAIL)) ?? []
-    const moved = this.follow(t, steps, half)
-    if (home && t === this.thugs[0] && apart(t, victim) === 1) this.rob(t)
-    else if (moved) this.note('thug', `${t.name} ${home ? 'closes in' : 'follows'}.`)
-  }
-
-  /** The hero has been seen in time: nobody will be robbed. */
-  private deter(t: Figure): void {
-    this.alarm = this.deterred = true
-    for (const o of this.thugs) o.fleeing = true
-    this.pop(t, '!', false)
-    this.note('thug', `${t.name} sees ${this.hero.name}, and ${this.thugs.length > 1 ? 'they think' : 'thinks'} better of it.`)
-  }
-
-  private rob(t: Figure): void {
-    if (++this.robbed < ROBBERY) {
-      this.note('thug', `${t.name} ${this.robbed === 1 ? `waves a ${t.weapon!.name}` : 'grabs'}${this.robbed === 1 ? ' and demands money' : ` ${this.victim.name} by the collar`}.`)
-      return
-    }
-    this.snatch(t, 'takes')
-    for (const o of this.thugs) o.fleeing = true
-    this.alarm = this.panicked = true
-  }
-
-  private snatch(t: Figure, how: string): void {
-    t.hasPurse = true
-    this.pop(t, 'Money!', false)
-    this.note('thug', `${t.name} ${how} ${this.victim.name}’s money and runs.`)
-  }
-
-  private victimActs(halves: number): void {
-    const { victim } = this
-    if (this.alarm && !this.deterred) this.flee(victim, halves < 2)
-    else if (this.arrival === 'early' && this.robbed === 0) this.walkHome()
-    // Otherwise, nobody moves with a gun in their face until there's a distraction.
-  }
-
-  private walkHome(): void {
-    const { victim, street } = this
-    const home = Street.index(street.scene)
-    if (!same(victim, street.scene)) {
-      const reached = street.walk(victim, Infinity, this.blocked(victim))
-      if (reached.has(home) && this.follow(victim, this.pathTo(reached, home), true)) {
-        this.note('victim', `${victim.name} ${same(victim, street.scene) ? 'stops at a door, looking for the key' : 'walks on'}.`)
-      }
-    } else if (this.deterred) {
-      victim.gone = true
-      this.note('victim', `${victim.name} gets home, and never knows.`)
-    }
+    if (awake.length) this.note('thug', `${awake.length > 1 ? `The ${this.gang} know` : `${awake[0].name} knows`} ${this.hero.name} is here.`)
   }
 
   /** Makes for a way off the map that's near, and away from trouble. */
-  private flee(f: Figure, half: boolean): void {
+  protected flee(f: Figure, half: boolean): void {
     const danger = f.side === 'thug' ? (this.alarm ? [this.hero] : []) : this.thugs.filter((t) => t.up && !t.fleeing)
     const reached = this.street.walk(f, Infinity, this.blocked(f))
     let best = -1
@@ -731,70 +568,42 @@ export class Mugging {
     for (const [i, { steps }] of reached) {
       const h = Street.at(i)
       if (!this.street.isExit(h) || (steps > 0 && this.at(h))) continue
-      const cost = steps - Math.min(...danger.map((d) => apart(d, h)), 20) / 2
+      const taken = this.scatter && this.thugs.some((o) => o !== f && o.up && o.heading && apart(o.heading, h) < CLOSE)
+      const cost = steps - Math.min(...danger.map((d) => apart(d, h)), 20) / 2 + (taken ? DETOUR : 0)
       if (cost < least) [best, least] = [i, cost]
     }
     if (best < 0) return
+    f.heading = Street.at(best)
     const moved = this.follow(f, this.pathTo(reached, best), half, f.side === 'victim' || this.panicked)
     if (this.street.isExit(f)) {
       f.gone = true
-      this.note(f.side, f.side === 'victim' ? `${f.name} gets away safely.` : `${f.name} gets away${f.hasPurse ? ' with the money' : ''}.`)
+      this.note(f.side, f.side === 'victim' ? `${f.name} gets away safely.` : `${f.name} gets away${f.carries ? ` with ${f.carries}` : ''}.`)
     } else if (moved) this.note(f.side, `${f.name} ${f.side === 'victim' || this.panicked ? 'runs' : 'makes off'}.`)
   }
 
   /** The way to the nearest free hex beside someone. */
-  private pathBeside(f: Figure, goal: Hex): Hex[] | null {
+  protected pathBeside(f: Figure, goal: Hex): Hex[] | null {
     const reached = this.street.walk(f, Infinity, this.blocked(f))
     const spots = neighbors(goal).filter((h) => Street.inside(h) && !this.at(h)).map(Street.index).filter((i) => reached.has(i))
     if (!spots.length) return null
     return this.pathTo(reached, spots.reduce((a, b) => (reached.get(b)!.steps < reached.get(a)!.steps ? b : a)))
-  }
-
-  // ---- how it went ----
-
-  private judge(): Result {
-    const { hero, victim, thugs } = this
-    const lines: Result['lines'] = []
-    const add = (points: number, text: string) => lines.push({ points, text: sentence(text) })
-
-    if (victim.status() === 'dead') add(-8, `${victim.name} is dead.`)
-    else if (victim.dying) add(-3, `${victim.name} is rushed to the hospital.`)
-    else if (victim.hurt > 0 || victim.out) add(1, `${victim.name} is hurt, but will be fine.`)
-    else add(3, `${victim.name} is unharmed.`)
-
-    for (const t of thugs) {
-      if (t.status() === 'dead') add(-5, `${t.name} is dead.`)
-      else if (t.dying) add(-1, `${t.name} is caught, but badly hurt.`)
-      else if (t.out || t.surrendered) add(2, `${t.name} is caught.`)
-      else if (this.deterred) add(1, `${t.name} was scared off.`)
-      else add(0, `${t.name} got away.`)
-    }
-    const thief = thugs.find((t) => t.hasPurse)
-    const lost = hero.out || thief?.gone
-    add(lost ? -1 : 1, lost ? 'The money is gone.' : thief ? 'The money is returned.' : 'Nothing was stolen.')
-    if (hero.out) add(-3, `${hero.name} was ${hero.dying ? 'badly wounded' : 'knocked out'}.`)
-
-    const points = lines.reduce((sum, l) => sum + l.points, 0)
-    const best = 4 + 2 * thugs.length
-    const title = hero.out ? `${hero.name} is down!`
-      : points === best ? 'A perfect rescue!'
-        : points >= best * 0.6 ? 'Well done!'
-          : points > 0 ? 'It could have been worse.' : 'The papers will not be kind.'
-    return { title, points, best, lines }
   }
 }
 
 /** "Swinging", from 'Swinging: "Bat Line"'. */
 export const wayName = (by: MovementPower): string => by.name!.replace(/:.*/, '')
 
-/** Capitalizes "the mugger" wherever a sentence starts with it. */
-export const sentence = (text: string): string => text.replace(/(^|[.!?]”? )the /g, '$1The ')
+/** Capitalizes "the mugger" or "a bag" wherever a sentence starts with it. */
+export const sentence = (text: string): string => (text[0].toUpperCase() + text.slice(1)).replace(/(^|[.!?]”? )(the|a) /g, (_, before: string, word: string) => `${before}${word[0].toUpperCase()}${word.slice(1)} `)
 
 const halfOf = (by: MovementPower): number => Math.floor((by.distance + 1) / 2)
 
 /** A move of some inches, which at non-combat speed takes only as much END as the same share of a full move. */
 const moving = (by: MovementPower, inches: number): Action =>
   by.getMove(inches > by.distance ? Math.ceil(inches / NON_COMBAT) : inches, 1)
+
+/** Taking someone out is best; wearing them down is something. */
+const worth = ({ out, harm }: Outlook): number => out + harm / 4
 
 /** An attack's name in a sentence. */
 export const nameOf = (a: Attack): string => a.name.replaceAll('"', '').replace(/^s(?=trike$)/, 'S')
@@ -805,5 +614,3 @@ const costOf = (a: Attack, { power }: Force): number => Math.ceil((a.enduranceCo
 function scaled(a: Attack, force: Force): Attack {
   return Object.assign(Object.create(Object.getPrototypeOf(a)) as Attack, a, { damageClass: force.power, enduranceCost: costOf(a, force) })
 }
-
-

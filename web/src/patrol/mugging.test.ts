@@ -5,7 +5,8 @@ import { SamBellParser } from '../engine/parser/samBell'
 import { mulberry32, setRandomSource } from '../engine/rng'
 import { play } from './bot'
 import { type Hex, apart, beyond, hexAt, middleOf, neighbors } from './hex'
-import { type Arrival, Mugging, type Pace } from './mugging'
+import { type Arrival, Mugging } from './crimes'
+import type { Pace } from './encounter'
 import { careful, outlook } from './odds'
 import { HEIGHT, Street, type Tile, WIDTH, makeStreet } from './street'
 
@@ -59,11 +60,11 @@ test('a wall blocks sight, and stops knockback', () => {
 
 test('knockback into a bystander hurts them too', () => {
   const m = new Mugging(named('Thing'), lot({ x: 11, y: 5 }), 1)
-  Object.assign(m.victim, { x: 14, y: 5 })
+  Object.assign(m.victim!, { x: 14, y: 5 })
   m.advance()
   clobber(m, { x: 12, y: 5 })
   expect(m.thugs[0]).toMatchObject({ x: 13, y: 5 })
-  expect(m.victim.STUN.value).toBeLessThan(m.victim.original.STUN.value)
+  expect(m.victim!.STUN.value).toBeLessThan(m.victim!.original.STUN.value)
 })
 
 test('a half move leaves time to attack, and a full move doesn’t', () => {
@@ -125,13 +126,13 @@ test('muggers who see the hero in time rob nobody', () => {
     else m.advance()
   }
   expect(m.deterred).toBe(true)
-  expect(m.thugs.some((t) => t.hasPurse)).toBe(false)
+  expect(m.thugs.some((t) => t.carries !== null)).toBe(false)
 })
 
 test('late, they already have the money', () => {
   const m = new Mugging(named('Thing'), makeStreet(), 2, 'late')
-  expect(m.thugs[0].hasPurse).toBe(true)
-  expect(apart(m.hero, m.victim)).toBeLessThan(20)
+  expect(m.thugs[0].carries !== null).toBe(true)
+  expect(apart(m.hero, m.victim!)).toBeLessThan(20)
 })
 
 test('careful blows take muggers out without leaving them dying', () => {

@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { sounds } from '../app/sound'
 import type { Figure } from './figure'
 import { type Hex, ROW, apart, hexAt, middleOf } from './hex'
-import { type Mugging, type Pace, type Step, sentence, wayName } from './mugging'
+import { type Encounter, type Pace, type Step, sentence, wayName } from './encounter'
 import { type Session, stepTime } from './session'
 import { HEIGHT, Street, type Tile, WIDTH } from './street'
 
@@ -30,23 +30,24 @@ interface Effect {
 }
 
 interface Playing {
-  of: Mugging | null
+  of: Encounter | null
   /** How much of the log has been put on screen. */
   shown: number
   until: number
   trips: Map<number, Trip[]>
   effects: Effect[]
-  /** How far off the ground the hero is drawn, from 0 to 1, and as of when. */
-  lift: { height: number; at: number }
+  /** How far off the ground people are drawn, from 0 to 1, by id, and as of when. */
+  lifts: Map<number, number>
+  liftedAt: number
 }
 
 const WORLD = { w: WIDTH + 0.5, h: (HEIGHT - 1) * ROW + 2 / Math.sqrt(3) }
 
 export default function StreetMap({ session }: { session: Session }) {
-  const m = session.mugging!
+  const m = session.encounter!
   const canvas = useRef<HTMLCanvasElement>(null)
   const box = useRef<HTMLDivElement>(null)
-  const playing = useRef<Playing>({ of: null, shown: 0, until: 0, trips: new Map(), effects: [], lift: { height: 0, at: 0 } })
+  const playing = useRef<Playing>({ of: null, shown: 0, until: 0, trips: new Map(), effects: [], lifts: new Map(), liftedAt: 0 })
   const [size, setSize] = useState({ w: 900, h: 480 })
   const [hover, setHover] = useState<Hex | null>(null)
   const cell = Math.max(SMALLEST, Math.min(LARGEST, size.w / WORLD.w))
@@ -67,26 +68,25 @@ export default function StreetMap({ session }: { session: Session }) {
     el.width = size.w * scale
     el.height = size.h * scale
     const p = playing.current
-    if (p.of !== m) Object.assign(p, { of: m, shown: m.log.length, until: 0, trips: new Map(), effects: [], lift: { height: 0, at: 0 } })
+    if (p.of !== m) Object.assign(p, { of: m, shown: m.log.length, until: 0, trips: new Map(), effects: [], lifts: new Map(), liftedAt: 0 })
     schedule(p, m, session.sound)
 
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches
     // The same until the next change, so there's no need to work them out for every frame.
-    let moves: ReturnType<Mugging['moves']> | null = null
+    let moves: ReturnType<Encounter['moves']> | null = null
     let frame = 0
     let nap: ReturnType<typeof setTimeout> | undefined
     const paint = () => {
       const now = performance.now()
       p.effects = p.effects.filter((e) => now < e.since + (e.step.kind === 'pop' ? POP : stepTime(e.step)))
       ctx.setTransform(scale, 0, 0, scale, 0, 0)
-      rise(p, m.hero.hovering, still, now)
+      const settled = rise(p, m, still, now)
       // Wait for everything to have been shown before offering moves.
       if (now >= p.until) moves ??= m.moves()
       draw(ctx, session, size, cell, p, hover, moves, now)
-      const settled = p.lift.height === (m.hero.hovering ? 1 : 0)
       if (p.effects.length || now < p.until || !settled) frame = requestAnimationFrame(paint)
       // Just bobbing, which is too slow to need every frame.
-      else if (p.lift.height > 0 && !still) nap = setTimeout(() => { frame = requestAnimationFrame(paint) }, 40)
+      else if (m.figures.some((f) => f.hovering) && !still) nap = setTimeout(() => { frame = requestAnimationFrame(paint) }, 40)
     }
     paint()
     return () => {
@@ -125,7 +125,7 @@ export default function StreetMap({ session }: { session: Session }) {
 }
 
 /** Puts whatever is new in the log on screen, one thing after another. */
-function schedule(p: Playing, m: Mugging, sound: boolean): void {
+function schedule(p: Playing, m: Encounter, sound: boolean): void {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches
   const pan = (h: Hex) => (h.x / WIDTH) * 1.4 - 0.7
   for (const { steps } of m.log.slice(p.shown)) {
@@ -150,8 +150,8 @@ function schedule(p: Playing, m: Mugging, sound: boolean): void {
   for (const f of m.figures) if (!p.trips.has(f.id)) p.trips.set(f.id, [{ points: [{ x: f.x, y: f.y }], since: 0, time: 0 }])
 }
 
-function play(step: Step, wait: number, ms: number, pan: (h: Hex) => number, m: Mugging): void {
-  const at = 'id' in step ? pan(m.figures[step.id]) : 0
+function play(step: Step, wait: number, ms: number, pan: (h: Hex) => number, m: Encounter): void {
+  const at = 'id' in step ? pan(m.figures.find((f) => f.id === step.id)!) : 0
   setTimeout(() => {
     if (step.kind === 'move') sounds.move(step.by, ms, pan(step.path[0]), pan(step.path.at(-1)!))
     else if (step.kind === 'push') sounds.knockback(ms, pan(step.path[0]), pan(step.path.at(-1)!))
@@ -165,11 +165,13 @@ function play(step: Step, wait: number, ms: number, pan: (h: Hex) => number, m: 
 const TAKEOFF = 250
 const BOB = 1600
 
-/** Brings the hero a little nearer to hovering, or to the ground. */
-function rise(p: Playing, up: boolean, still: boolean, now: number): void {
+/** Brings everyone a little nearer to hovering, or to the ground. Returns whether they're there. */
+function rise(p: Playing, m: Encounter, still: boolean, now: number): boolean {
   // No more than a little at once, however long it is since the last time this was drawn.
-  const step = still ? 1 : Math.min(0.1, (now - p.lift.at) / TAKEOFF)
-  p.lift = { height: Math.max(0, Math.min(1, p.lift.height + (up ? step : -step))), at: now }
+  const step = still ? 1 : Math.min(0.1, (now - p.liftedAt) / TAKEOFF)
+  p.liftedAt = now
+  for (const f of m.figures) p.lifts.set(f.id, Math.max(0, Math.min(1, (p.lifts.get(f.id) ?? 0) + (f.hovering ? step : -step))))
+  return m.figures.every((f) => p.lifts.get(f.id) === (f.hovering ? 1 : 0))
 }
 
 /** Where someone appears to be. */
@@ -184,7 +186,7 @@ function place(p: Playing, f: Figure, now: number): Hex {
 }
 
 /** The top left corner of the view in pixels: around the hero, but not past the edges. */
-function camera(m: Mugging, p: Playing, { w, h }: { w: number; h: number }, cell: number, now: number): Hex {
+function camera(m: Encounter, p: Playing, { w, h }: { w: number; h: number }, cell: number, now: number): Hex {
   const at = p.trips.has(0) ? place(p, m.hero, now) : middleOf(m.hero)
   const along = (middle: number, view: number, whole: number) =>
     view >= whole ? (whole - view) / 2 : Math.max(0, Math.min(whole - view, middle - view / 2))
@@ -196,7 +198,7 @@ const condition = (f: Figure): string =>
 
 function describe(f: Figure): string {
   const state = condition(f)
-  return `${f.name}${f.weapon && f.up ? ` (${f.weapon.name})` : ''}${state ? `, ${state}` : ''}${f.hasPurse && f.up ? ', with the money' : ''}`
+  return `${f.name}${f.weapon && f.up ? ` (${f.weapon.name})` : ''}${state ? `, ${state}` : ''}${f.carries && f.up ? `, with ${f.carries}` : ''}`
 }
 
 const PACE: Record<Pace, string> = {
@@ -205,7 +207,7 @@ const PACE: Record<Pace, string> = {
 const TINT: Record<Pace, string> = { half: '#ffe08a66', full: '#ffe08a26', 'non-combat': '#6db3ff30' }
 
 /** What's under the pointer. */
-function hint(m: Mugging, h: Hex | null): string {
+function hint(m: Encounter, h: Hex | null): string {
   if (!h) return m.yours ? 'Bright hexes: move and still act. Dim: the whole phase. Blue: non-combat speed.' : ''
   const who = m.at(h)
   if (who) return who === m.hero ? who.name : `${sentence(describe(who))}, ${apart(who, m.hero)}" away`
@@ -229,9 +231,9 @@ function outline(ctx: CanvasRenderingContext2D, h: Hex, cell: number, inset = 0)
 
 function draw(
   ctx: CanvasRenderingContext2D, session: Session, size: { w: number; h: number }, cell: number,
-  p: Playing, hover: Hex | null, moves: ReturnType<Mugging['moves']> | null, now: number,
+  p: Playing, hover: Hex | null, moves: ReturnType<Encounter['moves']> | null, now: number,
 ): void {
-  const m = session.mugging!
+  const m = session.encounter!
   const { street, hero } = m
   const cam = camera(m, p, size, cell, now)
   ctx.fillStyle = COLORS.building
@@ -296,7 +298,7 @@ function draw(
     const row = stack.get(step.id) ?? 0
     stack.set(step.id, row + 1)
     const k = (now - since) / POP
-    const c = place(p, m.figures[step.id], now)
+    const c = place(p, m.figures.find((f) => f.id === step.id)!, now)
     const x = Math.max(30, Math.min(WORLD.w * cell - 30, c.x * cell))
     const y = Math.max(16, (c.y - 0.65) * cell - k * 10 - row * cell * 0.6)
     ctx.globalAlpha = Math.min(1, 3 - 3 * k)
@@ -355,8 +357,7 @@ function drawCars(ctx: CanvasRenderingContext2D, street: Street, cell: number): 
 
 function drawFigure(ctx: CanvasRenderingContext2D, f: Figure, at: Hex, cell: number, chosen: boolean, p: Playing, now: number): void {
   let [x, y] = [at.x * cell, at.y * cell]
-  // Muggers and their victims can't fly.
-  if (f.side === 'hero') y -= p.lift.height * cell * (0.3 - 0.07 * Math.cos((now / BOB) * 2 * Math.PI))
+  y -= (p.lifts.get(f.id) ?? 0) * cell * (0.3 - 0.07 * Math.cos((now / BOB) * 2 * Math.PI))
   const swing = p.effects.find((e) => e.step.kind === 'swing' && e.step.id === f.id && now >= e.since)
   if (swing?.step.kind === 'swing') {
     const to = middleOf(swing.step.at)

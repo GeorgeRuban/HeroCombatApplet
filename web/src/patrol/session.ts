@@ -1,8 +1,9 @@
-/** What the page shows: the mugging being played, and who the hero is looking at. */
+/** What the page shows: the night, the encounter being played, and who the hero is looking at. */
 import type { Hero } from '../engine/hero'
 import type { Figure } from './figure'
 import { type Hex, apart } from './hex'
-import { type AttackOption, type Happening, Mugging, type Step, rollArrival } from './mugging'
+import type { AttackOption, Encounter, Happening, Step } from './encounter'
+import { type Call, type Done, Night, seekVillain } from './night'
 import type { Force } from './odds'
 import { Street } from './street'
 
@@ -22,12 +23,22 @@ export const happeningTime = (h: Happening): number => h.steps.reduce((t, s) => 
 /** A moment to take in what someone did before the next does something. */
 const PAUSE = 450
 
+/** The longest to spend looking for a fair villain, in milliseconds. */
+const SEARCH = 4000
+
+/** Where the night is saved between encounters. */
+const SAVED = 'on-patrol-night'
+
 export class Session {
-  mugging: Mugging | null = null
+  night: Night | null = null
+  encounter: Encounter | null = null
+  private kind: Done['kind'] = 'villain'
   sound = true
   private targetId = -1
   /** When everything that has happened will have been shown. */
   private shownBy = 0
+  /** Finding a villain for the night. */
+  seeking = false
   /** The last of it has been shown, so the result can be. */
   ended = false
   private version = 0
@@ -45,17 +56,72 @@ export class Session {
     for (const listener of this.listeners) listener()
   }
 
-  start(hero: Hero): void {
-    this.mugging = new Mugging(hero, undefined, undefined, rollArrival())
+  async start(hero: Hero, roster: readonly Hero[]): Promise<void> {
+    if (this.seeking) return
+    this.seeking = true
+    this.night = this.encounter = null
+    this.changed()
+    const since = performance.now()
+    let villain = hero
+    for (const found of seekVillain(hero, roster)) {
+      villain = found
+      // Let the page breathe between one and the next.
+      await new Promise((done) => setTimeout(done))
+      if (performance.now() - since > SEARCH) break
+    }
+    this.seeking = false
+    this.night = new Night(hero, villain)
+    this.save()
+    this.changed()
+  }
+
+  resume(night: Night): void {
+    this.night = night
+    this.encounter = null
+    this.changed()
+  }
+
+  /** Heads for a crime, or without one for the villain. */
+  answer(call: Call | null): void {
+    this.encounter = call ? this.night!.answer(call) : this.night!.face()
+    this.kind = call?.kind ?? 'villain'
     this.targetId = -1
     this.shownBy = 0
     this.ended = false
     this.changed()
   }
 
-  leave(): void {
-    this.mugging = null
+  /** From an encounter that's over, back to the city. */
+  moveOn(): void {
+    this.encounter = null
     this.changed()
+  }
+
+  goHome(): void {
+    this.night!.goHome()
+    this.save()
+    this.changed()
+  }
+
+  /** Back to choosing a hero. The night is kept, unless it's over. */
+  leave(): void {
+    this.night = this.encounter = null
+    this.changed()
+  }
+
+  private save(): void {
+    try {
+      if (this.night!.end) localStorage.removeItem(SAVED)
+      else localStorage.setItem(SAVED, this.night!.save())
+    } catch { /* No storage: it just won't be kept. */ }
+  }
+
+  saved(roster: readonly Hero[]): Night | null {
+    try {
+      return Night.load(localStorage.getItem(SAVED), roster)
+    } catch {
+      return null
+    }
   }
 
   toggleSound(): void {
@@ -63,16 +129,16 @@ export class Session {
     this.changed()
   }
 
-  /** Muggers still in play, nearest first. */
+  /** Those still in play, nearest first. */
   get foes(): Figure[] {
-    const { thugs, hero } = this.mugging!
+    const { thugs, hero } = this.encounter!
     return thugs.filter((t) => t.up).sort((a, b) => apart(a, hero) - apart(b, hero))
   }
 
   /** Whoever was picked, or else the nearest the hero can see. */
   get target(): Figure | null {
-    const { foes, mugging } = this
-    return foes.find((t) => t.id === this.targetId) ?? foes.find((t) => mugging!.sees(mugging!.hero, t)) ?? foes[0] ?? null
+    const { foes, encounter } = this
+    return foes.find((t) => t.id === this.targetId) ?? foes.find((t) => encounter!.sees(encounter!.hero, t)) ?? foes[0] ?? null
   }
 
   aim(id: number): void {
@@ -85,9 +151,9 @@ export class Session {
     if (foes.length) this.aim(foes[(foes.indexOf(target!) + 1) % foes.length].id)
   }
 
-  /** Changes the mugging, and allows time to show what happened. */
-  private act(change: (m: Mugging) => void): void {
-    const m = this.mugging!
+  /** Changes the encounter, and allows time to show what happened. */
+  private act(change: (m: Encounter) => void): void {
+    const m = this.encounter!
     const before = m.log.length
     change(m)
     const time = m.log.slice(before).reduce((t, h) => t + happeningTime(h), 0)
@@ -97,11 +163,11 @@ export class Session {
 
   attack(option: AttackOption, force: Force): void {
     const { target } = this
-    if (target && this.mugging!.yours) this.act((m) => m.attack(target, option, force))
+    if (target && this.encounter!.yours) this.act((m) => m.attack(target, option, force))
   }
 
   click(h: Hex): void {
-    const m = this.mugging!
+    const m = this.encounter!
     const who = m.at(h)
     if (who?.side === 'thug' && who.up) this.aim(who.id)
     else if (m.moves().has(Street.index(h))) this.act(() => m.move(h))
@@ -121,15 +187,17 @@ export class Session {
 
   /** How long until something happens by itself, or null if it's up to the player. */
   get delay(): number | null {
-    const m = this.mugging
+    const m = this.encounter
     return !m || this.ended || m.yours ? null : Math.max(0, this.shownBy - performance.now())
   }
 
   tick(): void {
-    const m = this.mugging
+    const m = this.encounter
     if (!m || m.yours) return
     if (!m.over) return this.act(() => m.advance())
     this.ended = true
+    this.night!.finish(m, this.kind)
+    this.save()
     this.changed()
   }
 }

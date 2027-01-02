@@ -78,8 +78,7 @@ hero unstuns, while the rule says at the end of the segment they were stunned in
   at the end of the segment, unless the hero takes damage first. Optimal and
   Learned Attack consider it only when too short of END for their next attack;
   allowed at any time, about half of Amazing Man vs. Antimony never ended.
-  Biggest and Random Attack still exhaust themselves. On patrol, a Force Field
-  stays up during a Recovery, which it shouldn't.
+  Biggest and Random Attack still exhaust themselves.
 - ~~**Being prone.**~~ Done 2026-12-23, in the engine, `optimal.ts` and the Java
   copy. Knockback leaves its victim prone, and so does a roll of exactly 0
   (p. 418). "Target Falls" maneuvers and Throws do too if they hit; "You Fall"
