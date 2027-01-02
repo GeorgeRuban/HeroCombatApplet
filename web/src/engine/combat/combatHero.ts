@@ -429,6 +429,7 @@ export class CombatHero extends Fighter {
   /** Makes a Move, with commentary. */
   moveBy(m: Move): void {
     this.move(m.distance, m.direction, m.name)
+    this.movedBy(m.name)
     this.commentln('.')
     // an opponent using Learned Attack now knows this way of moving
     const watcher = this.target

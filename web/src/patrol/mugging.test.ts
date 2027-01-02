@@ -88,6 +88,18 @@ test('non-combat speed goes twice as far, at half DCV', () => {
   expect([m.yours, m.hero.defending(false)]).toEqual([false, Math.floor((DCV + 1) / 2)])
 })
 
+test('a flyer hovers after flying, until they fall', () => {
+  const m = new Mugging(named('Storm'), lot({ x: 2, y: 12 }), 1)
+  m.advance()
+  expect(m.hero.hovering).toBe(false)
+  m.move({ x: 5, y: 5 })
+  expect(m.hero.hovering).toBe(true)
+  m.hero.fall()
+  expect(m.hero.hovering).toBe(false)
+  m.hero.getUp()
+  expect(m.hero.hovering).toBe(false)
+})
+
 test('careful blows take muggers out without leaving them dying', () => {
   const m = new Mugging(named('She-Hulk'), lot({ x: 2, y: 12 }), 1)
   const [thug] = m.thugs

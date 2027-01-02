@@ -280,6 +280,7 @@ export class Mugging {
   private travel(f: Figure, by: MovementPower, path: Hex[], inches: number): void {
     this.steps.push({ kind: 'move', id: f.id, path, by: wayName(by) })
     Object.assign(f, { x: path[path.length - 1].x, y: path[path.length - 1].y })
+    f.movedBy(by.name!)
     f.hurrying = inches > by.distance
     f.payForUse(moving(by, inches))
   }

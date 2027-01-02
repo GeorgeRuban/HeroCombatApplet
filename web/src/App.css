@@ -793,6 +793,30 @@ abbr[title] {
   }
 }
 
+/* in flight: off the ground, label and all, and bobbing a little */
+.token.hovering .figure {
+  translate: 0 calc(var(--size) * -0.25);
+}
+
+.token.hovering .token-label {
+  bottom: calc(100% + 0.15rem + var(--size) * 0.25);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .token-label {
+    transition: bottom 0.25s ease-in;
+  }
+
+  .token.hovering .bob {
+    animation: bob 0.8s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes bob {
+  from { transform: translateY(0); }
+  to { transform: translateY(-2.5px); }
+}
+
 /* a halo around the figure, fading in and out as the field goes up and down */
 .force-field {
   opacity: 0;

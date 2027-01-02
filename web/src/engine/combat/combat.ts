@@ -180,6 +180,7 @@ export class Combat {
       END: h.END.value,
       shielded: h.shielded,
       prone: h.prone,
+      hovering: h.hovering,
     }))
   }
 

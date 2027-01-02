@@ -36,6 +36,8 @@ interface Playing {
   until: number
   trips: Map<number, Trip[]>
   effects: Effect[]
+  /** How far off the ground the hero is drawn, from 0 to 1, and as of when. */
+  lift: { height: number; at: number }
 }
 
 const WORLD = { w: WIDTH + 0.5, h: (HEIGHT - 1) * ROW + 2 / Math.sqrt(3) }
@@ -44,7 +46,7 @@ export default function StreetMap({ session }: { session: Session }) {
   const m = session.mugging!
   const canvas = useRef<HTMLCanvasElement>(null)
   const box = useRef<HTMLDivElement>(null)
-  const playing = useRef<Playing>({ of: null, shown: 0, until: 0, trips: new Map(), effects: [] })
+  const playing = useRef<Playing>({ of: null, shown: 0, until: 0, trips: new Map(), effects: [], lift: { height: 0, at: 0 } })
   const [size, setSize] = useState({ w: 900, h: 480 })
   const [hover, setHover] = useState<Hex | null>(null)
   const cell = Math.max(SMALLEST, Math.min(LARGEST, size.w / WORLD.w))
@@ -65,19 +67,32 @@ export default function StreetMap({ session }: { session: Session }) {
     el.width = size.w * scale
     el.height = size.h * scale
     const p = playing.current
-    if (p.of !== m) Object.assign(p, { of: m, shown: m.log.length, until: 0, trips: new Map(), effects: [] })
+    if (p.of !== m) Object.assign(p, { of: m, shown: m.log.length, until: 0, trips: new Map(), effects: [], lift: { height: 0, at: 0 } })
     schedule(p, m, session.sound)
 
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches
+    // The same until the next change, so there's no need to work them out for every frame.
+    let moves: ReturnType<Mugging['moves']> | null = null
     let frame = 0
+    let nap: ReturnType<typeof setTimeout> | undefined
     const paint = () => {
       const now = performance.now()
       p.effects = p.effects.filter((e) => now < e.since + (e.step.kind === 'pop' ? POP : stepTime(e.step)))
       ctx.setTransform(scale, 0, 0, scale, 0, 0)
-      draw(ctx, session, size, cell, p, hover, now)
-      if (p.effects.length || now < p.until) frame = requestAnimationFrame(paint)
+      rise(p, m.hero.hovering, still, now)
+      // Wait for everything to have been shown before offering moves.
+      if (now >= p.until) moves ??= m.moves()
+      draw(ctx, session, size, cell, p, hover, moves, now)
+      const settled = p.lift.height === (m.hero.hovering ? 1 : 0)
+      if (p.effects.length || now < p.until || !settled) frame = requestAnimationFrame(paint)
+      // Just bobbing, which is too slow to need every frame.
+      else if (p.lift.height > 0 && !still) nap = setTimeout(() => { frame = requestAnimationFrame(paint) }, 40)
     }
     paint()
-    return () => cancelAnimationFrame(frame)
+    return () => {
+      cancelAnimationFrame(frame)
+      clearTimeout(nap)
+    }
   })
 
   const hexUnder = (e: React.PointerEvent | React.MouseEvent): Hex | null => {
@@ -146,6 +161,17 @@ function play(step: Step, wait: number, ms: number, pan: (h: Hex) => number, m: 
   }, Math.max(0, wait))
 }
 
+/** How long taking off or landing takes, and bobbing up and down once. */
+const TAKEOFF = 250
+const BOB = 1600
+
+/** Brings the hero a little nearer to hovering, or to the ground. */
+function rise(p: Playing, up: boolean, still: boolean, now: number): void {
+  // No more than a little at once, however long it is since the last time this was drawn.
+  const step = still ? 1 : Math.min(0.1, (now - p.lift.at) / TAKEOFF)
+  p.lift = { height: Math.max(0, Math.min(1, p.lift.height + (up ? step : -step))), at: now }
+}
+
 /** Where someone appears to be. */
 function place(p: Playing, f: Figure, now: number): Hex {
   const trips = p.trips.get(f.id)!
@@ -203,7 +229,7 @@ function outline(ctx: CanvasRenderingContext2D, h: Hex, cell: number, inset = 0)
 
 function draw(
   ctx: CanvasRenderingContext2D, session: Session, size: { w: number; h: number }, cell: number,
-  p: Playing, hover: Hex | null, now: number,
+  p: Playing, hover: Hex | null, moves: ReturnType<Mugging['moves']> | null, now: number,
 ): void {
   const m = session.mugging!
   const { street, hero } = m
@@ -213,15 +239,13 @@ function draw(
   ctx.save()
   ctx.translate(-Math.round(cam.x), -Math.round(cam.y))
 
-  // Wait for everything to have been shown before offering moves.
-  const moves = now >= p.until ? m.moves() : new Map<number, { pace: Pace }>()
   street.tiles.forEach((tile, i) => {
     const h = Street.at(i)
     if (tile === 'building') return
     outline(ctx, h, cell)
     ctx.fillStyle = COLORS[tile]
     ctx.fill()
-    const move = moves.get(i)
+    const move = moves?.get(i)
     if (move) {
       ctx.fillStyle = TINT[move.pace]
       ctx.fill()
@@ -233,7 +257,7 @@ function draw(
   drawRoofs(ctx, street, cell)
   drawCars(ctx, street, cell)
 
-  if (hover && moves.has(Street.index(hover))) {
+  if (hover && moves?.has(Street.index(hover))) {
     outline(ctx, hover, cell, 2)
     ctx.strokeStyle = '#ffe08a'
     ctx.lineWidth = 2.5
@@ -331,6 +355,8 @@ function drawCars(ctx: CanvasRenderingContext2D, street: Street, cell: number): 
 
 function drawFigure(ctx: CanvasRenderingContext2D, f: Figure, at: Hex, cell: number, chosen: boolean, p: Playing, now: number): void {
   let [x, y] = [at.x * cell, at.y * cell]
+  // Muggers and their victims can't fly.
+  if (f.side === 'hero') y -= p.lift.height * cell * (0.3 - 0.07 * Math.cos((now / BOB) * 2 * Math.PI))
   const swing = p.effects.find((e) => e.step.kind === 'swing' && e.step.id === f.id && now >= e.since)
   if (swing?.step.kind === 'swing') {
     const to = middleOf(swing.step.at)

@@ -82,13 +82,15 @@ function Figure({ facing, shielded }: { facing: number; shielded: boolean }) {
   return (
     <svg className="figure" viewBox="0 0 24 36" aria-hidden="true"
       style={{ transform: facing < 0 ? 'scaleX(-1)' : undefined }}>
-      <g className="force-field" data-up={shielded} stroke="currentColor" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" fill="none">
-        <circle cx="12" cy="5" r="2.6" />
-        {BODY_LINES}
-      </g>
-      <circle cx="12" cy="5" r="4.2" fill="currentColor" />
-      <g stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" fill="none">
-        {BODY_LINES}
+      <g className="bob">
+        <g className="force-field" data-up={shielded} stroke="currentColor" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" fill="none">
+          <circle cx="12" cy="5" r="2.6" />
+          {BODY_LINES}
+        </g>
+        <circle cx="12" cy="5" r="4.2" fill="currentColor" />
+        <g stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" fill="none">
+          {BODY_LINES}
+        </g>
       </g>
     </svg>
   )
@@ -136,7 +138,7 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
   }
   const shown = (h: CombatHero) => {
     const before = held.has(h.name) ? event?.start.find((p) => p.name === h.name) : undefined
-    return before ?? { status: h.status(), STUN: h.STUN.value, BODY: h.BODY.value, END: h.END.value, shielded: h.shielded, prone: h.prone }
+    return before ?? { status: h.status(), STUN: h.STUN.value, BODY: h.BODY.value, END: h.END.value, shielded: h.shielded, prone: h.prone, hovering: h.hovering }
   }
 
   // Keep each name-and-bars label inside the strip: near an edge it would
@@ -297,7 +299,7 @@ export function CombatStrip({ combat, waiting, sideOf, speed, sound }: {
         return (
         <div key={h.name} data-hero={h.name} data-x={h.x}
           // the name trails away from the opponent, so adjacent names don't overlap
-          className={`token side-${sideOf(h.name)} ${look.status}${look.prone ? ' prone' : ''} ${h.x <= heroes[1 - i].x ? 'name-left' : 'name-right'}`}
+          className={`token side-${sideOf(h.name)} ${look.status}${look.prone ? ' prone' : ''}${look.hovering ? ' hovering' : ''} ${h.x <= heroes[1 - i].x ? 'name-left' : 'name-right'}`}
           style={{ '--x': h.x, '--grow': growScale(h.growth) } as CSSProperties}>
           <div className="token-label">
             <span className="token-name">{h.name}</span>

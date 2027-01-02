@@ -23,6 +23,8 @@ export interface HexPosition {
   shielded: boolean
   /** Lying on the ground. */
   prone: boolean
+  /** Up in the air. */
+  hovering: boolean
 }
 
 /** One animatable thing that happened during an action, in order. */

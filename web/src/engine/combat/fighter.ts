@@ -36,6 +36,8 @@ export abstract class Fighter extends Hero {
   stunned = false
   /** Lying on the ground: at half DCV until they get up in their next phase. */
   prone = false
+  /** Flew, the last time they moved, and hasn't come down since. */
+  private aloft = false
   /** Spent half of this phase getting up, so can't also half-move and act. */
   protected gotUp = false
   /** What the last action taken, and the skill levels used with it, add to
@@ -61,7 +63,7 @@ export abstract class Fighter extends Hero {
     // restore charges in place: actions, strength and moves refer to these power objects
     for (const p of this.parsedPowers) p.charges = p.fullCharges
     this.stunned = false
-    this.prone = this.gotUp = false
+    this.prone = this.gotUp = this.aloft = false
     this.stance = { OCV: 0, DCV: 0 }
     for (const f of this.forceFields()) f.up = true
     this.calculateDefenses()
@@ -207,7 +209,18 @@ export abstract class Fighter extends Hero {
     this.commentln(`${this.name} is prone.`)
   }
 
+  /** Notes a way of moving, by its name. */
+  movedBy(name: string): void {
+    this.aloft = /^flight/i.test(name)
+  }
+
+  /** In the air, rather than standing or lying on the ground. (Only for show.) */
+  get hovering(): boolean {
+    return this.aloft && !this.prone && !isDown(this.status())
+  }
+
   getUp(): void {
+    this.aloft = false
     const breakfall = this.rollBreakfall(0)
     this.prone = false
     this.gotUp = !breakfall?.success
@@ -293,6 +306,7 @@ export abstract class Fighter extends Hero {
 
     this.STUN.value -= damage.STUN
     this.BODY.value -= damage.BODY
+    if (isDown(this.status())) this.aloft = false
     this.comment(`${this.name} takes ${damage.toString()}`)
 
     if (damage.STUN > this.CON.value) {
